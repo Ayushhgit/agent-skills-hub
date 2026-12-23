@@ -1,0 +1,17 @@
+# Design pack: a starter set for UI, taste and frontend work.
+# Install with:  python scripts/skills.py install --pack design
+# One skill per line, written as owner/repo:skill. Lines starting with # are ignored.
+# This is a first cut picked from the most-starred 04-design repos: edit it freely.
+
+anthropics/skills:frontend-design
+nextlevelbuilder/ui-ux-pro-max-skill:ui-ux-pro-max
+nextlevelbuilder/ui-ux-pro-max-skill:design-system
+Leonxlnx/taste-skill:taste-skill
+pbakaus/impeccable:impeccable
+heydamir/unslop
+jakubkrehel/skills:better-typography
+jakubkrehel/skills:better-colors
+jakubkrehel/skills:better-layout
+jakubkrehel/skills:better-accessibility
+emilkowalski/skills:emil-design-eng
+zarazhangrui/frontend-slides

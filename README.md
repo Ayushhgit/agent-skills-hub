@@ -31,6 +31,12 @@ python scripts/skills.py install superpowers:test-driven-development
 python scripts/skills.py install antialgorithm --project
 
 # Install for another agent: --target ~/.codex/skills, ~/.cursor/skills, ...
+
+# Install a hand-picked pack (packs/*.txt), or a spread from a whole category
+python scripts/skills.py packs
+python scripts/skills.py install --pack design
+python scripts/skills.py install --category design --top 10 --dry-run
+# a second skill with a name already in the batch goes in <owner>__<name>
 ```
 
 Fetch whole sub-repos when you want to browse them:
