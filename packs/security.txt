@@ -1,0 +1,16 @@
+# Security pack: review and harden code you own. Defensive work only: no offensive tooling.
+# Install with:  python scripts/skills.py install --pack security
+# One skill per line, written as owner/repo:skill. Lines starting with # are ignored.
+# A first cut picked from 08-security and the official security reviews: edit it freely.
+
+cloudflare/security-audit-skill:security-audit
+getsentry/skills:security-review
+getsentry/skills:gha-security-review
+getsentry/skills:skill-scanner
+trailofbits/skills:differential-review
+trailofbits/skills:sharp-edges
+trailofbits/skills:semgrep
+trailofbits/skills:codeql
+trailofbits/skills:supply-chain-risk-auditor
+trailofbits/skills:secure-workflow-guide
+addyosmani/agent-skills:security-and-hardening

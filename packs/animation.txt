@@ -1,0 +1,17 @@
+# Animation pack: web motion, GSAP, Three.js and video from code.
+# Install with:  python scripts/skills.py install --pack animation
+# One skill per line, written as owner/repo:skill. Lines starting with # are ignored.
+# A first cut picked from the most-starred 16-animation-motion repos: edit it freely.
+
+emilkowalski/skills:animate
+emilkowalski/skills:improve-animations
+emilkowalski/skills:animation-performance
+greensock/gsap-skills:gsap-core
+greensock/gsap-skills:gsap-timeline
+greensock/gsap-skills:gsap-scrolltrigger
+greensock/gsap-skills:gsap-react
+CloudAI-X/threejs-skills:threejs-fundamentals
+CloudAI-X/threejs-skills:threejs-animation
+CloudAI-X/threejs-skills:threejs-shaders
+remotion-dev/skills:remotion-best-practices
+heygen-com/hyperframes:hyperframes

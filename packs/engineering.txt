@@ -1,0 +1,17 @@
+# Engineering pack: plan, test, debug and review with an agent.
+# Install with:  python scripts/skills.py install --pack engineering
+# One skill per line, written as owner/repo:skill. Lines starting with # are ignored.
+# A first cut picked from the most-starred 02-engineering repos: edit it freely.
+
+obra/superpowers:brainstorming
+obra/superpowers:writing-plans
+obra/superpowers:test-driven-development
+obra/superpowers:systematic-debugging
+obra/superpowers:verification-before-completion
+obra/superpowers:using-git-worktrees
+mattpocock/skills:grill-me
+mattpocock/skills:codebase-design
+mattpocock/skills:diagnosing-bugs
+addyosmani/agent-skills:code-simplification
+addyosmani/agent-skills:planning-and-task-breakdown
+multica-ai/andrej-karpathy-skills
