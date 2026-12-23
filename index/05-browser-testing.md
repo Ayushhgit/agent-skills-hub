@@ -6,32 +6,32 @@ Let the agent drive a real browser, run Playwright and check its own work.
 
 ## [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
 
-56.6k stars, 13 skills, Apache-2.0
+56.7k stars, 13 skills, Apache-2.0
 
 _Browser automation CLI for AI agents_
 
-- [technical-writer](https://github.com/vercel-labs/agent-browser/blob/main/.agents/skills/technical-writer/SKILL.md) `.agents/skills/technical-writer`
-- [agentcore](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/agentcore/SKILL.md) `skill-data/agentcore`
-- [core](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/core/SKILL.md) `skill-data/core`
-- [derive-client](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/derive-client/SKILL.md) `skill-data/derive-client`
-- [dogfood](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/dogfood/SKILL.md) `skill-data/dogfood`
-- [electron](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/electron/SKILL.md) `skill-data/electron`
-- [modern-web-guidance](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/modern-web-guidance/SKILL.md) `skill-data/modern-web-guidance`
-- [poppy](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/poppy/SKILL.md) `skill-data/poppy`
-- [slack](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/slack/SKILL.md) `skill-data/slack`
-- [vercel-sandbox](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/vercel-sandbox/SKILL.md) `skill-data/vercel-sandbox`
-- [vercel](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/vercel/SKILL.md) `skill-data/vercel`
-- [webmcp-gen](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/webmcp-gen/SKILL.md) `skill-data/webmcp-gen`
-- [agent-browser](https://github.com/vercel-labs/agent-browser/blob/main/skills/agent-browser/SKILL.md) `skills/agent-browser`
+- [technical-writer](https://github.com/vercel-labs/agent-browser/blob/main/.agents/skills/technical-writer/SKILL.md) `.agents/skills/technical-writer`: Write, review, and edit developer documentation for SDKs, libraries, and frameworks, including sites such as agent-brow…
+- [agentcore](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/agentcore/SKILL.md) `skill-data/agentcore`: Run agent-browser on AWS Bedrock AgentCore cloud browsers. Use when the user wants to use AgentCore, run browser automa…
+- [core](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/core/SKILL.md) `skill-data/core`: Core agent-browser usage guide. Read this before running any agent-browser commands. Covers the snapshot-and-ref workfl…
+- [derive-client](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/derive-client/SKILL.md) `skill-data/derive-client`: Reverse-engineer a website's internal API by recording browser traffic into a HAR file, then generate a standalone clie…
+- [dogfood](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/dogfood/SKILL.md) `skill-data/dogfood`: Systematically explore and test a web application to find bugs, UX issues, and other problems. Use when asked to "dogfo…
+- [electron](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/electron/SKILL.md) `skill-data/electron`: Automate Electron desktop apps (VS Code, Slack, Discord, Figma, Notion, Spotify, etc.) using agent-browser via Chrome D…
+- [modern-web-guidance](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/modern-web-guidance/SKILL.md) `skill-data/modern-web-guidance`: Apply Chrome's Modern Web Guidance to frontend code, then verify the built page in a real browser with agent-browser. U…
+- [poppy](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/poppy/SKILL.md) `skill-data/poppy`: Join a browser that agent-browser controls to a Personal Agent Protocol Session with the experimental `agent-browser po…
+- [slack](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/slack/SKILL.md) `skill-data/slack`: Interact with Slack workspaces using browser automation. Use when the user needs to check unread channels, navigate Sla…
+- [vercel-sandbox](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/vercel-sandbox/SKILL.md) `skill-data/vercel-sandbox`: Run agent-browser + Chrome inside Vercel Sandbox microVMs for browser automation from any Vercel-deployed app. Use when…
+- [vercel](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/vercel/SKILL.md) `skill-data/vercel`: Access and test Vercel deployments with agent-browser, behind Deployment Protection or at a different feature flag vari…
+- [webmcp-gen](https://github.com/vercel-labs/agent-browser/blob/main/skill-data/webmcp-gen/SKILL.md) `skill-data/webmcp-gen`: Build and validate experimental WebMCP tools for an existing web page. Use when an agent needs to expose a site's real…
+- [agent-browser](https://github.com/vercel-labs/agent-browser/blob/main/skills/agent-browser/SKILL.md) `skills/agent-browser`: Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, fi…
 
 ## [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli)
 
-16.1k stars, 2 skills, Apache-2.0
+16.2k stars, 2 skills, Apache-2.0
 
 _CLI for common Playwright actions. Record and generate Playwright code, inspect selectors and take screenshots._
 
-- [dev](https://github.com/microsoft/playwright-cli/blob/main/.claude/skills/dev/SKILL.md) `.claude/skills/dev`
-- [playwright-cli](https://github.com/microsoft/playwright-cli/blob/main/skills/playwright-cli/SKILL.md) `skills/playwright-cli`
+- [dev](https://github.com/microsoft/playwright-cli/blob/main/.claude/skills/dev/SKILL.md) `.claude/skills/dev`: Development workflows for the playwright-cli repository. Use when the user asks about rolling dependencies, releasing,…
+- [playwright-cli](https://github.com/microsoft/playwright-cli/blob/main/skills/playwright-cli/SKILL.md) `skills/playwright-cli`: Automate browser interactions, test web pages and work with Playwright tests.
 
 ## [SawyerHood/dev-browser](https://github.com/SawyerHood/dev-browser)
 
@@ -39,7 +39,7 @@ _CLI for common Playwright actions. Record and generate Playwright code, inspect
 
 _A Claude Skill to give your agent the ability to use a web browser_
 
-- [dev-browser](https://github.com/SawyerHood/dev-browser/blob/main/skills/dev-browser/SKILL.md) `skills/dev-browser`
+- [dev-browser](https://github.com/SawyerHood/dev-browser/blob/main/skills/dev-browser/SKILL.md) `skills/dev-browser`: Browser automation with persistent named pages via the dev-browser CLI. Use when users ask to navigate websites, fill f…
 
 ## [lackeyjb/playwright-skill](https://github.com/lackeyjb/playwright-skill)
 
@@ -47,4 +47,4 @@ _A Claude Skill to give your agent the ability to use a web browser_
 
 _General-purpose Playwright automation for coding agents_
 
-- [playwright-skill](https://github.com/lackeyjb/playwright-skill/blob/main/skills/playwright-skill/SKILL.md) `skills/playwright-skill`
+- [playwright-skill](https://github.com/lackeyjb/playwright-skill/blob/main/skills/playwright-skill/SKILL.md) `skills/playwright-skill`: Complete browser automation with Playwright. Auto-detects dev servers, writes reusable test scripts, and supports scree…

@@ -71,6 +71,15 @@ def distinct_count(rows):
     return len({(r["repo"], s["name"].lower()) for r in rows for s in r["skills"]})
 
 
+def distinct_skills(r):
+    """[(skill, copies)] once per name, keeping the copy with the shortest path."""
+    groups = {}
+    for s in r["skills"]:
+        groups.setdefault(s["name"].lower(), []).append(s)
+    out = [(min(g, key=lambda s: (len(s["path"]), s["path"])), len(g)) for g in groups.values()]
+    return sorted(out, key=lambda x: x[0]["path"].lower())
+
+
 def sh(*args):
     subprocess.run(args, cwd=ROOT, check=True)
 
@@ -90,7 +99,7 @@ def stars(n):
 
 
 def count(r):
-    n = len(r["skills"])
+    n = distinct_count([r])
     return f"{n}+" if r["tree_truncated"] else str(n)
 
 
@@ -243,7 +252,8 @@ def write_index():
     toc = [
         "# Skill Index",
         "",
-        "Every `SKILL.md` in the sub-repositories, one page per category.",
+        "Every skill in the sub-repositories, one page per category. Copies of the same skill",
+        "inside one repo (one per agent, or per translation) are listed once.",
         "Install any of them with `python scripts/skills.py install <repo-name>:<skill-name>`,",
         "or search them all with `python scripts/skills.py search <words>`.",
         "",
@@ -254,7 +264,7 @@ def write_index():
         rows = sorted([r for r in DATA if r["category"] == cat], key=lambda r: -r["stars"])
         if not rows:
             continue
-        n = sum(len(r["skills"]) for r in rows)
+        n = distinct_count(rows)
         toc.append(f"| [{cat}: {title}](index/{cat}.md) | {len(rows)} | {n:,} |")
         blocks = []
         for r in rows:
@@ -268,10 +278,16 @@ def write_index():
                 b.append("_No installable SKILL.md files: see the repo README._")
             else:
                 base = f"https://github.com/{r['repo']}/blob/{r['branch']}/"
-                for s in r["skills"][:PER_REPO_CAP]:
+                skills = distinct_skills(r)
+                for s, copies in skills[:PER_REPO_CAP]:
                     folder = s["path"].rsplit("/", 1)[0] if "/" in s["path"] else "."
-                    b.append(f"- [{s['name']}]({base}{s['path']}) `{folder}`")
-                extra = len(r["skills"]) - PER_REPO_CAP
+                    line = f"- [{s['name']}]({base}{s['path']}) `{folder}`"
+                    if copies > 1:
+                        line += f" ({copies} copies)"
+                    if s.get("description"):
+                        line += f": {clean(s['description'], 120)}"
+                    b.append(line)
+                extra = len(skills) - PER_REPO_CAP
                 if extra > 0:
                     b.append(f"- ...and {extra} more: browse {r['url']} or use `scripts/skills.py search`")
             b.append("")

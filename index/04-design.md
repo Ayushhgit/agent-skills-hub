@@ -6,27 +6,21 @@ Taste, UI/UX, anti-slop interfaces and design systems.
 
 ## [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 
-166.4k stars, 13 skills, MIT
+167.9k stars, 7 skills, MIT
 
 _An AI skill that provides design intelligence for building professional UI/UX across multiple platforms._
 
-- [banner-design](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/banner-design/SKILL.md) `.claude/skills/banner-design`
-- [brand](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/brand/SKILL.md) `.claude/skills/brand`
-- [design-system](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/design-system/SKILL.md) `.claude/skills/design-system`
-- [design](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/design/SKILL.md) `.claude/skills/design`
-- [slides](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/slides/SKILL.md) `.claude/skills/slides`
-- [ui-styling](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-styling/SKILL.md) `.claude/skills/ui-styling`
-- [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-ux-pro-max/SKILL.md) `.claude/skills/ui-ux-pro-max`
-- [banner-design](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/cli/assets/skills/banner-design/SKILL.md) `cli/assets/skills/banner-design`
-- [brand](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/cli/assets/skills/brand/SKILL.md) `cli/assets/skills/brand`
-- [design-system](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/cli/assets/skills/design-system/SKILL.md) `cli/assets/skills/design-system`
-- [design](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/cli/assets/skills/design/SKILL.md) `cli/assets/skills/design`
-- [slides](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/cli/assets/skills/slides/SKILL.md) `cli/assets/skills/slides`
-- [ui-styling](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/cli/assets/skills/ui-styling/SKILL.md) `cli/assets/skills/ui-styling`
+- [banner-design](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/banner-design/SKILL.md) `.claude/skills/banner-design` (2 copies): Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with o…
+- [brand](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/brand/SKILL.md) `.claude/skills/brand` (2 copies): Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content,…
+- [design-system](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/design-system/SKILL.md) `.claude/skills/design-system` (2 copies): Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component),…
+- [design](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/design/SKILL.md) `.claude/skills/design` (2 copies): Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud,…
+- [slides](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/slides/SKILL.md) `.claude/skills/slides` (2 copies): Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and context…
+- [ui-styling](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-styling/SKILL.md) `.claude/skills/ui-styling` (2 copies): Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS uti…
+- [ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-ux-pro-max/SKILL.md) `.claude/skills/ui-ux-pro-max`: UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing,…
 
 ## [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
 
-143.7k stars, 0 skills, MIT
+144.7k stars, 0 skills, MIT
 
 _DESIGN.md files extracted from popular brand design systems: drop one in and the agent matches that look._
 
@@ -34,376 +28,352 @@ _No installable SKILL.md files: see the repo README._
 
 ## [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
 
-132.0k stars, 17 skills, MIT
+132.7k stars, 17 skills, MIT
 
 _Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages_
 
-- [taste-copywriting](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-copywriting/SKILL.md) `skills/taste-copywriting`
-- [taste-skill](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/SKILL.md) `skills/taste-skill`
-- [brand-mark](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/brand-mark/SKILL.md) `skills/taste-skill/subskills/brand-mark`
-- [character](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/character/SKILL.md) `skills/taste-skill/subskills/character`
-- [data-picture](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/data-picture/SKILL.md) `skills/taste-skill/subskills/data-picture`
-- [illustrate](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/illustrate/SKILL.md) `skills/taste-skill/subskills/illustrate`
-- [image-direction](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/image-direction/SKILL.md) `skills/taste-skill/subskills/image-direction`
-- [index](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/index/SKILL.md) `skills/taste-skill/subskills/index`
-- [mascot](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/mascot/SKILL.md) `skills/taste-skill/subskills/mascot`
-- [objects](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/objects/SKILL.md) `skills/taste-skill/subskills/objects`
-- [operations](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/operations/SKILL.md) `skills/taste-skill/subskills/operations`
-- [photographic](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/photographic/SKILL.md) `skills/taste-skill/subskills/photographic`
-- [print](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/print/SKILL.md) `skills/taste-skill/subskills/print`
-- [signal](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/signal/SKILL.md) `skills/taste-skill/subskills/signal`
-- [space](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/space/SKILL.md) `skills/taste-skill/subskills/space`
-- [type](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/type/SKILL.md) `skills/taste-skill/subskills/type`
-- [workspace](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/workspace/SKILL.md) `skills/taste-skill/subskills/workspace`
+- [taste-copywriting](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-copywriting/SKILL.md) `skills/taste-copywriting`: Write or edit website and interface copy in ordinary language. Use for landing pages, portfolios, product descriptions,…
+- [design-taste-frontend](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/SKILL.md) `skills/taste-skill`: Design, build or critique distinctive websites, landing pages, product pages, portfolios and working web dashboards. Us…
+- [taste-brand-mark](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/brand-mark/SKILL.md) `skills/taste-skill/subskills/brand-mark`: Construct a one-colour logo, wordmark, lockups and favicon for a client whose page has no existing identity.
+- [taste-style-character](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/character/SKILL.md) `skills/taste-skill/subskills/character`: Use with character directions in Taste Skill for original figures that teach an interaction or react to state.
+- [taste-data-picture](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/data-picture/SKILL.md) `skills/taste-skill/subskills/data-picture`: Make a page claim visible as a time trace, comparison, range, schedule or meter. Use it when the reader needs to see a…
+- [taste-illustrate](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/illustrate/SKILL.md) `skills/taste-skill/subskills/illustrate`: Draw a product, its output or a game's world for a drawn page (a game, a mascot app, an illustrated brand) when suitabl…
+- [taste-image-direction](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/image-direction/SKILL.md) `skills/taste-skill/subskills/image-direction`: Compose local photographs into an editorial sequence for a place, project or product. Use it when crop, scale and the r…
+- [taste-style-index](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/index/SKILL.md) `skills/taste-skill/subskills/index`: Use with index directions in Taste Skill for a portfolio, catalogue, publication or schedule.
+- [taste-mascot](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/mascot/SKILL.md) `skills/taste-skill/subskills/mascot`: Draw an original SVG brand character and a small family of poses when a landing page has a recurring role for a host or…
+- [taste-style-objects](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/objects/SKILL.md) `skills/taste-skill/subskills/objects`: Use with object directions in Taste Skill for a product, material sample or still life.
+- [taste-style-operations](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/operations/SKILL.md) `skills/taste-skill/subskills/operations`: Use with Taste Skill operations directions for scheduling, reconciliation, allocation, monitoring or review.
+- [taste-style-photographic](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/photographic/SKILL.md) `skills/taste-skill/subskills/photographic`: Frame photos or film for Taste Skill on phones and desktops.
+- [taste-style-print](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/print/SKILL.md) `skills/taste-skill/subskills/print`: Use with print directions in Taste Skill for posters, publications and invitations.
+- [taste-style-signal](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/signal/SKILL.md) `skills/taste-skill/subskills/signal`: Use with signal directions in Taste Skill for software marketing, sound and data examples.
+- [taste-style-space](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/space/SKILL.md) `skills/taste-skill/subskills/space`: Frame architecture, venues and routes in Taste Skill.
+- [taste-style-type](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/type/SKILL.md) `skills/taste-skill/subskills/type`: Use for type directions in Taste Skill and pages led by lettering.
+- [taste-style-workspace](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/subskills/workspace/SKILL.md) `skills/taste-skill/subskills/workspace`: Use with workspace directions in Taste Skill for editors, settings, dashboards and queues.
 
 ## [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
 
-129.2k stars, 26 skills, Apache-2.0
+129.9k stars, 2 skills, Apache-2.0
 
 _The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships._
 
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/.agent/skills/impeccable/SKILL.md) `.agent/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/.agents/skills/impeccable/SKILL.md) `.agents/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/.claude/skills/impeccable/SKILL.md) `.claude/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/.cursor/skills/impeccable/SKILL.md) `.cursor/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/.devin/skills/impeccable/SKILL.md) `.devin/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/.dsh/skills/impeccable/SKILL.md) `.dsh/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/.gemini/skills/impeccable/SKILL.md) `.gemini/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/.github/skills/impeccable/SKILL.md) `.github/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/.hermes/skills/impeccable/SKILL.md) `.hermes/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/.kiro/skills/impeccable/SKILL.md) `.kiro/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/.omp/skills/impeccable/SKILL.md) `.omp/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/.opencode/skills/impeccable/SKILL.md) `.opencode/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/.pi/skills/impeccable/SKILL.md) `.pi/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/.qoder/skills/impeccable/SKILL.md) `.qoder/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/.rovodev/skills/impeccable/SKILL.md) `.rovodev/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/.trae-cn/skills/impeccable/SKILL.md) `.trae-cn/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/.trae/skills/impeccable/SKILL.md) `.trae/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/.veto/skills/impeccable/SKILL.md) `.veto/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/.vibe/skills/impeccable/SKILL.md) `.vibe/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/cursor-plugin/skills/impeccable/SKILL.md) `cursor-plugin/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/plugin/skills/impeccable/SKILL.md) `plugin/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/tests/oracle/workspaces/ctx-pin/.agents/skills/impeccable/SKILL.md) `tests/oracle/workspaces/ctx-pin/.agents/skills/impeccable`
-- [audit](https://github.com/pbakaus/impeccable/blob/main/tests/oracle/workspaces/ctx-pin/.claude/skills/audit/SKILL.md) `tests/oracle/workspaces/ctx-pin/.claude/skills/audit`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/tests/oracle/workspaces/ctx-pin/.claude/skills/impeccable/SKILL.md) `tests/oracle/workspaces/ctx-pin/.claude/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/tests/oracle/workspaces/ctx-pin/.cursor/skills/impeccable/SKILL.md) `tests/oracle/workspaces/ctx-pin/.cursor/skills/impeccable`
-- [impeccable](https://github.com/pbakaus/impeccable/blob/main/workspace/custom-skills/impeccable/SKILL.md) `workspace/custom-skills/impeccable`
+- [impeccable](https://github.com/pbakaus/impeccable/blob/main/.pi/skills/impeccable/SKILL.md) `.pi/skills/impeccable` (25 copies): Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise im…
+- [audit](https://github.com/pbakaus/impeccable/blob/main/tests/oracle/workspaces/ctx-pin/.claude/skills/audit/SKILL.md) `tests/oracle/workspaces/ctx-pin/.claude/skills/audit`: a user-authored audit skill
 
 ## [nexu-io/open-design](https://github.com/nexu-io/open-design)
 
-113.0k stars, 562 skills, Apache-2.0
+113.2k stars, 419 skills, Apache-2.0
 
 _The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sh…_
 
-- [od-contribute](https://github.com/nexu-io/open-design/blob/main/.claude/skills/od-contribute/SKILL.md) `.claude/skills/od-contribute`
-- [sample-plugin](https://github.com/nexu-io/open-design/blob/main/apps/daemon/tests/fixtures/plugin-fixtures/sample-plugin/SKILL.md) `apps/daemon/tests/fixtures/plugin-fixtures/sample-plugin`
-- [aster-atelier](https://github.com/nexu-io/open-design/blob/main/design-templates/aster-atelier/SKILL.md) `design-templates/aster-atelier`
-- [audio-jingle](https://github.com/nexu-io/open-design/blob/main/design-templates/audio-jingle/SKILL.md) `design-templates/audio-jingle`
-- [blog-post](https://github.com/nexu-io/open-design/blob/main/design-templates/blog-post/SKILL.md) `design-templates/blog-post`
-- [clinical-case-report](https://github.com/nexu-io/open-design/blob/main/design-templates/clinical-case-report/SKILL.md) `design-templates/clinical-case-report`
-- [contact-widget](https://github.com/nexu-io/open-design/blob/main/design-templates/contact-widget/SKILL.md) `design-templates/contact-widget`
-- [critique](https://github.com/nexu-io/open-design/blob/main/design-templates/critique/SKILL.md) `design-templates/critique`
-- [dashboard](https://github.com/nexu-io/open-design/blob/main/design-templates/dashboard/SKILL.md) `design-templates/dashboard`
-- [dating-web](https://github.com/nexu-io/open-design/blob/main/design-templates/dating-web/SKILL.md) `design-templates/dating-web`
-- [dcf-valuation](https://github.com/nexu-io/open-design/blob/main/design-templates/dcf-valuation/SKILL.md) `design-templates/dcf-valuation`
-- [digital-eguide](https://github.com/nexu-io/open-design/blob/main/design-templates/digital-eguide/SKILL.md) `design-templates/digital-eguide`
-- [docs-page](https://github.com/nexu-io/open-design/blob/main/design-templates/docs-page/SKILL.md) `design-templates/docs-page`
-- [email-marketing](https://github.com/nexu-io/open-design/blob/main/design-templates/email-marketing/SKILL.md) `design-templates/email-marketing`
-- [eng-runbook](https://github.com/nexu-io/open-design/blob/main/design-templates/eng-runbook/SKILL.md) `design-templates/eng-runbook`
-- [finance-report](https://github.com/nexu-io/open-design/blob/main/design-templates/finance-report/SKILL.md) `design-templates/finance-report`
-- [flowai-live-dashboard-template](https://github.com/nexu-io/open-design/blob/main/design-templates/flowai-live-dashboard-template/SKILL.md) `design-templates/flowai-live-dashboard-template`
-- [gamified-app](https://github.com/nexu-io/open-design/blob/main/design-templates/gamified-app/SKILL.md) `design-templates/gamified-app`
-- [github-dashboard](https://github.com/nexu-io/open-design/blob/main/design-templates/github-dashboard/SKILL.md) `design-templates/github-dashboard`
-- [guizang-ppt](https://github.com/nexu-io/open-design/blob/main/design-templates/guizang-ppt/SKILL.md) `design-templates/guizang-ppt`
-- [hr-onboarding](https://github.com/nexu-io/open-design/blob/main/design-templates/hr-onboarding/SKILL.md) `design-templates/hr-onboarding`
-- [html-ppt-course-module](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-course-module/SKILL.md) `design-templates/html-ppt-course-module`
-- [html-ppt-graphify-dark-graph](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-graphify-dark-graph/SKILL.md) `design-templates/html-ppt-graphify-dark-graph`
-- [html-ppt-hermes-cyber-terminal](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-hermes-cyber-terminal/SKILL.md) `design-templates/html-ppt-hermes-cyber-terminal`
-- [html-ppt-knowledge-arch-blueprint](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-knowledge-arch-blueprint/SKILL.md) `design-templates/html-ppt-knowledge-arch-blueprint`
-- [html-ppt-obsidian-claude-gradient](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-obsidian-claude-gradient/SKILL.md) `design-templates/html-ppt-obsidian-claude-gradient`
-- [html-ppt-pitch-deck](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-pitch-deck/SKILL.md) `design-templates/html-ppt-pitch-deck`
-- [html-ppt-presenter-mode-reveal](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-presenter-mode-reveal/SKILL.md) `design-templates/html-ppt-presenter-mode-reveal`
-- [html-ppt-product-launch](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-product-launch/SKILL.md) `design-templates/html-ppt-product-launch`
-- [html-ppt-taste-brutalist](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-taste-brutalist/SKILL.md) `design-templates/html-ppt-taste-brutalist`
-- [html-ppt-taste-editorial](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-taste-editorial/SKILL.md) `design-templates/html-ppt-taste-editorial`
-- [html-ppt-tech-sharing](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-tech-sharing/SKILL.md) `design-templates/html-ppt-tech-sharing`
-- [html-ppt-testing-safety-alert](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-testing-safety-alert/SKILL.md) `design-templates/html-ppt-testing-safety-alert`
-- [html-ppt-weekly-report](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-weekly-report/SKILL.md) `design-templates/html-ppt-weekly-report`
-- [html-ppt-xhs-pastel-card](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-xhs-pastel-card/SKILL.md) `design-templates/html-ppt-xhs-pastel-card`
-- [html-ppt-xhs-white-editorial](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-xhs-white-editorial/SKILL.md) `design-templates/html-ppt-xhs-white-editorial`
-- [html-ppt-zhangzara-8-bit-orbit](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-8-bit-orbit/SKILL.md) `design-templates/html-ppt-zhangzara-8-bit-orbit`
-- [html-ppt-zhangzara-biennale-yellow](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-biennale-yellow/SKILL.md) `design-templates/html-ppt-zhangzara-biennale-yellow`
-- [html-ppt-zhangzara-block-frame](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-block-frame/SKILL.md) `design-templates/html-ppt-zhangzara-block-frame`
-- [html-ppt-zhangzara-blue-professional](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-blue-professional/SKILL.md) `design-templates/html-ppt-zhangzara-blue-professional`
-- [html-ppt-zhangzara-bold-poster](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-bold-poster/SKILL.md) `design-templates/html-ppt-zhangzara-bold-poster`
-- [html-ppt-zhangzara-broadside](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-broadside/SKILL.md) `design-templates/html-ppt-zhangzara-broadside`
-- [html-ppt-zhangzara-capsule](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-capsule/SKILL.md) `design-templates/html-ppt-zhangzara-capsule`
-- [html-ppt-zhangzara-cartesian](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-cartesian/SKILL.md) `design-templates/html-ppt-zhangzara-cartesian`
-- [html-ppt-zhangzara-cobalt-grid](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-cobalt-grid/SKILL.md) `design-templates/html-ppt-zhangzara-cobalt-grid`
-- [html-ppt-zhangzara-coral](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-coral/SKILL.md) `design-templates/html-ppt-zhangzara-coral`
-- [html-ppt-zhangzara-creative-mode](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-creative-mode/SKILL.md) `design-templates/html-ppt-zhangzara-creative-mode`
-- [html-ppt-zhangzara-daisy-days](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-daisy-days/SKILL.md) `design-templates/html-ppt-zhangzara-daisy-days`
-- [html-ppt-zhangzara-editorial-tri-tone](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-editorial-tri-tone/SKILL.md) `design-templates/html-ppt-zhangzara-editorial-tri-tone`
-- [html-ppt-zhangzara-grove](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-grove/SKILL.md) `design-templates/html-ppt-zhangzara-grove`
-- [html-ppt-zhangzara-long-table](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-long-table/SKILL.md) `design-templates/html-ppt-zhangzara-long-table`
-- [html-ppt-zhangzara-mat](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-mat/SKILL.md) `design-templates/html-ppt-zhangzara-mat`
-- [html-ppt-zhangzara-monochrome](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-monochrome/SKILL.md) `design-templates/html-ppt-zhangzara-monochrome`
-- [html-ppt-zhangzara-neo-grid-bold](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-neo-grid-bold/SKILL.md) `design-templates/html-ppt-zhangzara-neo-grid-bold`
-- [html-ppt-zhangzara-peoples-platform](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-peoples-platform/SKILL.md) `design-templates/html-ppt-zhangzara-peoples-platform`
-- [html-ppt-zhangzara-pin-and-paper](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-pin-and-paper/SKILL.md) `design-templates/html-ppt-zhangzara-pin-and-paper`
-- [html-ppt-zhangzara-pink-script](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-pink-script/SKILL.md) `design-templates/html-ppt-zhangzara-pink-script`
-- [html-ppt-zhangzara-playful](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-playful/SKILL.md) `design-templates/html-ppt-zhangzara-playful`
-- [html-ppt-zhangzara-raw-grid](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-raw-grid/SKILL.md) `design-templates/html-ppt-zhangzara-raw-grid`
-- [html-ppt-zhangzara-retro-windows](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-retro-windows/SKILL.md) `design-templates/html-ppt-zhangzara-retro-windows`
-- [html-ppt-zhangzara-retro-zine](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-retro-zine/SKILL.md) `design-templates/html-ppt-zhangzara-retro-zine`
-- [html-ppt-zhangzara-sakura-chroma](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-sakura-chroma/SKILL.md) `design-templates/html-ppt-zhangzara-sakura-chroma`
-- [html-ppt-zhangzara-scatterbrain](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-scatterbrain/SKILL.md) `design-templates/html-ppt-zhangzara-scatterbrain`
-- [html-ppt-zhangzara-signal](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-signal/SKILL.md) `design-templates/html-ppt-zhangzara-signal`
-- [html-ppt-zhangzara-soft-editorial](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-soft-editorial/SKILL.md) `design-templates/html-ppt-zhangzara-soft-editorial`
-- [html-ppt-zhangzara-stencil-tablet](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-stencil-tablet/SKILL.md) `design-templates/html-ppt-zhangzara-stencil-tablet`
-- [html-ppt-zhangzara-studio](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-studio/SKILL.md) `design-templates/html-ppt-zhangzara-studio`
-- [html-ppt-zhangzara-vellum](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-vellum/SKILL.md) `design-templates/html-ppt-zhangzara-vellum`
-- [html-ppt](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt/SKILL.md) `design-templates/html-ppt`
-- [hyperframes](https://github.com/nexu-io/open-design/blob/main/design-templates/hyperframes/SKILL.md) `design-templates/hyperframes`
-- [ib-pitch-book](https://github.com/nexu-io/open-design/blob/main/design-templates/ib-pitch-book/SKILL.md) `design-templates/ib-pitch-book`
-- [image-poster](https://github.com/nexu-io/open-design/blob/main/design-templates/image-poster/SKILL.md) `design-templates/image-poster`
-- [invoice](https://github.com/nexu-io/open-design/blob/main/design-templates/invoice/SKILL.md) `design-templates/invoice`
-- [kami-deck](https://github.com/nexu-io/open-design/blob/main/design-templates/kami-deck/SKILL.md) `design-templates/kami-deck`
-- [kami-landing](https://github.com/nexu-io/open-design/blob/main/design-templates/kami-landing/SKILL.md) `design-templates/kami-landing`
-- [kanban-board](https://github.com/nexu-io/open-design/blob/main/design-templates/kanban-board/SKILL.md) `design-templates/kanban-board`
-- [last30days](https://github.com/nexu-io/open-design/blob/main/design-templates/last30days/SKILL.md) `design-templates/last30days`
-- [live-artifact](https://github.com/nexu-io/open-design/blob/main/design-templates/live-artifact/SKILL.md) `design-templates/live-artifact`
-- [live-dashboard](https://github.com/nexu-io/open-design/blob/main/design-templates/live-dashboard/SKILL.md) `design-templates/live-dashboard`
-- [magazine-poster](https://github.com/nexu-io/open-design/blob/main/design-templates/magazine-poster/SKILL.md) `design-templates/magazine-poster`
-- [meeting-notes](https://github.com/nexu-io/open-design/blob/main/design-templates/meeting-notes/SKILL.md) `design-templates/meeting-notes`
-- [mobile-app](https://github.com/nexu-io/open-design/blob/main/design-templates/mobile-app/SKILL.md) `design-templates/mobile-app`
-- [mobile-onboarding](https://github.com/nexu-io/open-design/blob/main/design-templates/mobile-onboarding/SKILL.md) `design-templates/mobile-onboarding`
-- [motion-frames](https://github.com/nexu-io/open-design/blob/main/design-templates/motion-frames/SKILL.md) `design-templates/motion-frames`
-- [open-design-landing-deck](https://github.com/nexu-io/open-design/blob/main/design-templates/open-design-landing-deck/SKILL.md) `design-templates/open-design-landing-deck`
-- [open-design-landing](https://github.com/nexu-io/open-design/blob/main/design-templates/open-design-landing/SKILL.md) `design-templates/open-design-landing`
-- [orbit-general](https://github.com/nexu-io/open-design/blob/main/design-templates/orbit-general/SKILL.md) `design-templates/orbit-general`
-- [orbit-github](https://github.com/nexu-io/open-design/blob/main/design-templates/orbit-github/SKILL.md) `design-templates/orbit-github`
-- [orbit-gmail](https://github.com/nexu-io/open-design/blob/main/design-templates/orbit-gmail/SKILL.md) `design-templates/orbit-gmail`
-- [orbit-linear](https://github.com/nexu-io/open-design/blob/main/design-templates/orbit-linear/SKILL.md) `design-templates/orbit-linear`
-- [orbit-notion](https://github.com/nexu-io/open-design/blob/main/design-templates/orbit-notion/SKILL.md) `design-templates/orbit-notion`
-- [pm-spec](https://github.com/nexu-io/open-design/blob/main/design-templates/pm-spec/SKILL.md) `design-templates/pm-spec`
-- [pricing-page](https://github.com/nexu-io/open-design/blob/main/design-templates/pricing-page/SKILL.md) `design-templates/pricing-page`
-- [replit-deck](https://github.com/nexu-io/open-design/blob/main/design-templates/replit-deck/SKILL.md) `design-templates/replit-deck`
-- [saas-landing](https://github.com/nexu-io/open-design/blob/main/design-templates/saas-landing/SKILL.md) `design-templates/saas-landing`
-- [simple-deck](https://github.com/nexu-io/open-design/blob/main/design-templates/simple-deck/SKILL.md) `design-templates/simple-deck`
-- [social-carousel](https://github.com/nexu-io/open-design/blob/main/design-templates/social-carousel/SKILL.md) `design-templates/social-carousel`
-- [social-media-dashboard](https://github.com/nexu-io/open-design/blob/main/design-templates/social-media-dashboard/SKILL.md) `design-templates/social-media-dashboard`
-- [social-media-matrix-tracker-template](https://github.com/nexu-io/open-design/blob/main/design-templates/social-media-matrix-tracker-template/SKILL.md) `design-templates/social-media-matrix-tracker-template`
-- [sprite-animation](https://github.com/nexu-io/open-design/blob/main/design-templates/sprite-animation/SKILL.md) `design-templates/sprite-animation`
-- [team-okrs](https://github.com/nexu-io/open-design/blob/main/design-templates/team-okrs/SKILL.md) `design-templates/team-okrs`
-- [trading-analysis-dashboard-template](https://github.com/nexu-io/open-design/blob/main/design-templates/trading-analysis-dashboard-template/SKILL.md) `design-templates/trading-analysis-dashboard-template`
-- [tweaks](https://github.com/nexu-io/open-design/blob/main/design-templates/tweaks/SKILL.md) `design-templates/tweaks`
-- [video-shortform](https://github.com/nexu-io/open-design/blob/main/design-templates/video-shortform/SKILL.md) `design-templates/video-shortform`
-- [waitlist-page](https://github.com/nexu-io/open-design/blob/main/design-templates/waitlist-page/SKILL.md) `design-templates/waitlist-page`
-- [web-prototype-taste-brutalist](https://github.com/nexu-io/open-design/blob/main/design-templates/web-prototype-taste-brutalist/SKILL.md) `design-templates/web-prototype-taste-brutalist`
-- [web-prototype-taste-editorial](https://github.com/nexu-io/open-design/blob/main/design-templates/web-prototype-taste-editorial/SKILL.md) `design-templates/web-prototype-taste-editorial`
-- [web-prototype-taste-soft](https://github.com/nexu-io/open-design/blob/main/design-templates/web-prototype-taste-soft/SKILL.md) `design-templates/web-prototype-taste-soft`
-- [web-prototype](https://github.com/nexu-io/open-design/blob/main/design-templates/web-prototype/SKILL.md) `design-templates/web-prototype`
-- [webgl-experience](https://github.com/nexu-io/open-design/blob/main/design-templates/webgl-experience/SKILL.md) `design-templates/webgl-experience`
-- [weekly-update](https://github.com/nexu-io/open-design/blob/main/design-templates/weekly-update/SKILL.md) `design-templates/weekly-update`
-- [wireframe-annotated](https://github.com/nexu-io/open-design/blob/main/design-templates/wireframe-annotated/SKILL.md) `design-templates/wireframe-annotated`
-- [wireframe-greybox](https://github.com/nexu-io/open-design/blob/main/design-templates/wireframe-greybox/SKILL.md) `design-templates/wireframe-greybox`
-- [wireframe-mobile-flow](https://github.com/nexu-io/open-design/blob/main/design-templates/wireframe-mobile-flow/SKILL.md) `design-templates/wireframe-mobile-flow`
-- [wireframe-sketch](https://github.com/nexu-io/open-design/blob/main/design-templates/wireframe-sketch/SKILL.md) `design-templates/wireframe-sketch`
-- [worker-visualizer](https://github.com/nexu-io/open-design/blob/main/design-templates/worker-visualizer/SKILL.md) `design-templates/worker-visualizer`
-- [x-research](https://github.com/nexu-io/open-design/blob/main/design-templates/x-research/SKILL.md) `design-templates/x-research`
-- [saas-landing-skill](https://github.com/nexu-io/open-design/blob/main/docs/examples/saas-landing-skill/SKILL.md) `docs/examples/saas-landing-skill`
-- [build-test](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/build-test/SKILL.md) `plugins/_official/atoms/build-test`
-- [code-import](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/code-import/SKILL.md) `plugins/_official/atoms/code-import`
-- [critique-theater](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/critique-theater/SKILL.md) `plugins/_official/atoms/critique-theater`
-- [design-extract](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/design-extract/SKILL.md) `plugins/_official/atoms/design-extract`
-- [diff-review](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/diff-review/SKILL.md) `plugins/_official/atoms/diff-review`
-- [direction-picker](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/direction-picker/SKILL.md) `plugins/_official/atoms/direction-picker`
-- [discovery-question-form](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/discovery-question-form/SKILL.md) `plugins/_official/atoms/discovery-question-form`
-- [figma-extract](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/figma-extract/SKILL.md) `plugins/_official/atoms/figma-extract`
-- [handoff](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/handoff/SKILL.md) `plugins/_official/atoms/handoff`
-- [patch-edit](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/patch-edit/SKILL.md) `plugins/_official/atoms/patch-edit`
-- [rewrite-plan](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/rewrite-plan/SKILL.md) `plugins/_official/atoms/rewrite-plan`
-- [todo-write](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/todo-write/SKILL.md) `plugins/_official/atoms/todo-write`
-- [token-map](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/token-map/SKILL.md) `plugins/_official/atoms/token-map`
-- [article-magazine](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/article-magazine/SKILL.md) `plugins/_official/examples/article-magazine`
-- [audio-jingle](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/audio-jingle/SKILL.md) `plugins/_official/examples/audio-jingle`
-- [blog-post](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/blog-post/SKILL.md) `plugins/_official/examples/blog-post`
-- [card-twitter](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/card-twitter/SKILL.md) `plugins/_official/examples/card-twitter`
-- [card-xiaohongshu](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/card-xiaohongshu/SKILL.md) `plugins/_official/examples/card-xiaohongshu`
-- [clinical-case-report](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/clinical-case-report/SKILL.md) `plugins/_official/examples/clinical-case-report`
-- [codex-interactive-capability-map](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/codex-interactive-capability-map/SKILL.md) `plugins/_official/examples/codex-interactive-capability-map`
-- [critique](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/critique/SKILL.md) `plugins/_official/examples/critique`
-- [dashboard](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/dashboard/SKILL.md) `plugins/_official/examples/dashboard`
-- [data-report](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/data-report/SKILL.md) `plugins/_official/examples/data-report`
-- [dating-web](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/dating-web/SKILL.md) `plugins/_official/examples/dating-web`
-- [dcf-valuation](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/dcf-valuation/SKILL.md) `plugins/_official/examples/dcf-valuation`
-- [deck-guizang-editorial](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/deck-guizang-editorial/SKILL.md) `plugins/_official/examples/deck-guizang-editorial`
-- [deck-open-slide-canvas](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/deck-open-slide-canvas/SKILL.md) `plugins/_official/examples/deck-open-slide-canvas`
-- [deck-swiss-international](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/deck-swiss-international/SKILL.md) `plugins/_official/examples/deck-swiss-international`
-- [design-brief](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/design-brief/SKILL.md) `plugins/_official/examples/design-brief`
-- [digital-eguide](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/digital-eguide/SKILL.md) `plugins/_official/examples/digital-eguide`
-- [doc-kami-parchment](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/doc-kami-parchment/SKILL.md) `plugins/_official/examples/doc-kami-parchment`
-- [docs-page](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/docs-page/SKILL.md) `plugins/_official/examples/docs-page`
-- [email-marketing](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/email-marketing/SKILL.md) `plugins/_official/examples/email-marketing`
-- [eng-runbook](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/eng-runbook/SKILL.md) `plugins/_official/examples/eng-runbook`
-- [finance-report](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/finance-report/SKILL.md) `plugins/_official/examples/finance-report`
-- [flowai-live-dashboard-template](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/flowai-live-dashboard-template/SKILL.md) `plugins/_official/examples/flowai-live-dashboard-template`
-- [frame-data-chart-nyt](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/frame-data-chart-nyt/SKILL.md) `plugins/_official/examples/frame-data-chart-nyt`
-- [frame-flowchart-sticky](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/frame-flowchart-sticky/SKILL.md) `plugins/_official/examples/frame-flowchart-sticky`
-- [frame-glitch-title](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/frame-glitch-title/SKILL.md) `plugins/_official/examples/frame-glitch-title`
-- [frame-light-leak-cinema](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/frame-light-leak-cinema/SKILL.md) `plugins/_official/examples/frame-light-leak-cinema`
-- [frame-liquid-bg-hero](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/frame-liquid-bg-hero/SKILL.md) `plugins/_official/examples/frame-liquid-bg-hero`
-- [frame-logo-outro](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/frame-logo-outro/SKILL.md) `plugins/_official/examples/frame-logo-outro`
-- [frame-macos-notification](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/frame-macos-notification/SKILL.md) `plugins/_official/examples/frame-macos-notification`
-- [frontend-slides](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/frontend-slides/SKILL.md) `plugins/_official/examples/frontend-slides`
-- [fs-creative-voltage](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/fs-creative-voltage/SKILL.md) `plugins/_official/examples/fs-creative-voltage`
-- [fs-editorial-forest](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/fs-editorial-forest/SKILL.md) `plugins/_official/examples/fs-editorial-forest`
-- [fs-electric-studio](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/fs-electric-studio/SKILL.md) `plugins/_official/examples/fs-electric-studio`
-- [fs-emerald-editorial](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/fs-emerald-editorial/SKILL.md) `plugins/_official/examples/fs-emerald-editorial`
-- [fs-notebook-tabs](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/fs-notebook-tabs/SKILL.md) `plugins/_official/examples/fs-notebook-tabs`
-- [gamified-app](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/gamified-app/SKILL.md) `plugins/_official/examples/gamified-app`
-- [github-dashboard](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/github-dashboard/SKILL.md) `plugins/_official/examples/github-dashboard`
-- [guizang-ppt](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/guizang-ppt/SKILL.md) `plugins/_official/examples/guizang-ppt`
-- [hatch-pet](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/hatch-pet/SKILL.md) `plugins/_official/examples/hatch-pet`
-- [hps-academic-paper](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/hps-academic-paper/SKILL.md) `plugins/_official/examples/hps-academic-paper`
-- [hps-bauhaus](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/hps-bauhaus/SKILL.md) `plugins/_official/examples/hps-bauhaus`
-- [hps-memphis-pop](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/hps-memphis-pop/SKILL.md) `plugins/_official/examples/hps-memphis-pop`
-- [hps-retro-tv](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/hps-retro-tv/SKILL.md) `plugins/_official/examples/hps-retro-tv`
-- [hps-true-blueprint](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/hps-true-blueprint/SKILL.md) `plugins/_official/examples/hps-true-blueprint`
-- [hps-y2k-chrome](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/hps-y2k-chrome/SKILL.md) `plugins/_official/examples/hps-y2k-chrome`
-- [hr-onboarding](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/hr-onboarding/SKILL.md) `plugins/_official/examples/hr-onboarding`
-- [html-ppt-course-module](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-course-module/SKILL.md) `plugins/_official/examples/html-ppt-course-module`
-- [html-ppt-graphify-dark-graph](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-graphify-dark-graph/SKILL.md) `plugins/_official/examples/html-ppt-graphify-dark-graph`
-- [html-ppt-hermes-cyber-terminal](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-hermes-cyber-terminal/SKILL.md) `plugins/_official/examples/html-ppt-hermes-cyber-terminal`
-- [html-ppt-knowledge-arch-blueprint](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-knowledge-arch-blueprint/SKILL.md) `plugins/_official/examples/html-ppt-knowledge-arch-blueprint`
-- [html-ppt-obsidian-claude-gradient](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-obsidian-claude-gradient/SKILL.md) `plugins/_official/examples/html-ppt-obsidian-claude-gradient`
-- [html-ppt-pitch-deck](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-pitch-deck/SKILL.md) `plugins/_official/examples/html-ppt-pitch-deck`
-- [html-ppt-presenter-mode-reveal](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-presenter-mode-reveal/SKILL.md) `plugins/_official/examples/html-ppt-presenter-mode-reveal`
-- [html-ppt-product-launch](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-product-launch/SKILL.md) `plugins/_official/examples/html-ppt-product-launch`
-- [html-ppt-taste-brutalist](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-taste-brutalist/SKILL.md) `plugins/_official/examples/html-ppt-taste-brutalist`
-- [html-ppt-taste-editorial](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-taste-editorial/SKILL.md) `plugins/_official/examples/html-ppt-taste-editorial`
-- [html-ppt-tech-sharing](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-tech-sharing/SKILL.md) `plugins/_official/examples/html-ppt-tech-sharing`
-- [html-ppt-testing-safety-alert](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-testing-safety-alert/SKILL.md) `plugins/_official/examples/html-ppt-testing-safety-alert`
-- [html-ppt-weekly-report](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-weekly-report/SKILL.md) `plugins/_official/examples/html-ppt-weekly-report`
-- [html-ppt-xhs-pastel-card](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-xhs-pastel-card/SKILL.md) `plugins/_official/examples/html-ppt-xhs-pastel-card`
-- [html-ppt-xhs-white-editorial](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-xhs-white-editorial/SKILL.md) `plugins/_official/examples/html-ppt-xhs-white-editorial`
-- [html-ppt-zhangzara-8-bit-orbit](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-8-bit-orbit/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-8-bit-orbit`
-- [html-ppt-zhangzara-biennale-yellow](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-biennale-yellow/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-biennale-yellow`
-- [html-ppt-zhangzara-block-frame](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-block-frame/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-block-frame`
-- [html-ppt-zhangzara-blue-professional](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-blue-professional/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-blue-professional`
-- [html-ppt-zhangzara-bold-poster](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-bold-poster/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-bold-poster`
-- [html-ppt-zhangzara-broadside](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-broadside/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-broadside`
-- [html-ppt-zhangzara-capsule](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-capsule/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-capsule`
-- [html-ppt-zhangzara-cartesian](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-cartesian/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-cartesian`
-- [html-ppt-zhangzara-cobalt-grid](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-cobalt-grid/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-cobalt-grid`
-- [html-ppt-zhangzara-coral](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-coral/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-coral`
-- [html-ppt-zhangzara-creative-mode](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-creative-mode/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-creative-mode`
-- [html-ppt-zhangzara-daisy-days](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-daisy-days/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-daisy-days`
-- [html-ppt-zhangzara-editorial-tri-tone](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-editorial-tri-tone/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-editorial-tri-tone`
-- [html-ppt-zhangzara-grove](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-grove/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-grove`
-- [html-ppt-zhangzara-long-table](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-long-table/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-long-table`
-- [html-ppt-zhangzara-mat](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-mat/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-mat`
-- [html-ppt-zhangzara-monochrome](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-monochrome/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-monochrome`
-- [html-ppt-zhangzara-neo-grid-bold](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-neo-grid-bold/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-neo-grid-bold`
-- [html-ppt-zhangzara-peoples-platform](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-peoples-platform/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-peoples-platform`
-- [html-ppt-zhangzara-pin-and-paper](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-pin-and-paper/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-pin-and-paper`
-- [html-ppt-zhangzara-pink-script](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-pink-script/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-pink-script`
-- [html-ppt-zhangzara-playful](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-playful/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-playful`
-- [html-ppt-zhangzara-raw-grid](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-raw-grid/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-raw-grid`
-- [html-ppt-zhangzara-retro-windows](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-retro-windows/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-retro-windows`
-- [html-ppt-zhangzara-retro-zine](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-retro-zine/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-retro-zine`
-- [html-ppt-zhangzara-sakura-chroma](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-sakura-chroma/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-sakura-chroma`
-- [html-ppt-zhangzara-scatterbrain](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-scatterbrain/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-scatterbrain`
-- [html-ppt-zhangzara-signal](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-signal/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-signal`
-- [html-ppt-zhangzara-soft-editorial](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-soft-editorial/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-soft-editorial`
-- [html-ppt-zhangzara-stencil-tablet](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-stencil-tablet/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-stencil-tablet`
-- [html-ppt-zhangzara-studio](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-studio/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-studio`
-- [html-ppt-zhangzara-vellum](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt-zhangzara-vellum/SKILL.md) `plugins/_official/examples/html-ppt-zhangzara-vellum`
-- [html-ppt](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/html-ppt/SKILL.md) `plugins/_official/examples/html-ppt`
-- [huashu-annual-letter](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/huashu-annual-letter/SKILL.md) `plugins/_official/examples/huashu-annual-letter`
-- [huashu-bento-insight](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/huashu-bento-insight/SKILL.md) `plugins/_official/examples/huashu-bento-insight`
-- [huashu-golden-circle](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/huashu-golden-circle/SKILL.md) `plugins/_official/examples/huashu-golden-circle`
-- [huashu-keynote-black](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/huashu-keynote-black/SKILL.md) `plugins/_official/examples/huashu-keynote-black`
-- [huashu-luxe-whitespace](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/huashu-luxe-whitespace/SKILL.md) `plugins/_official/examples/huashu-luxe-whitespace`
-- [huashu-pentagram-grid](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/huashu-pentagram-grid/SKILL.md) `plugins/_official/examples/huashu-pentagram-grid`
-- [huashu-slides](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/huashu-slides/SKILL.md) `plugins/_official/examples/huashu-slides`
-- [huashu-sparkline-arc](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/huashu-sparkline-arc/SKILL.md) `plugins/_official/examples/huashu-sparkline-arc`
-- [huashu-takram-soft-tech](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/huashu-takram-soft-tech/SKILL.md) `plugins/_official/examples/huashu-takram-soft-tech`
-- [hyperframes](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/hyperframes/SKILL.md) `plugins/_official/examples/hyperframes`
-- [ib-pitch-book](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/ib-pitch-book/SKILL.md) `plugins/_official/examples/ib-pitch-book`
-- [image-poster](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/image-poster/SKILL.md) `plugins/_official/examples/image-poster`
-- [invoice](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/invoice/SKILL.md) `plugins/_official/examples/invoice`
-- [kami-deck](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/kami-deck/SKILL.md) `plugins/_official/examples/kami-deck`
-- [kami-landing](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/kami-landing/SKILL.md) `plugins/_official/examples/kami-landing`
-- [kanban-board](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/kanban-board/SKILL.md) `plugins/_official/examples/kanban-board`
-- [last30days](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/last30days/SKILL.md) `plugins/_official/examples/last30days`
-- [live-artifact](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/live-artifact/SKILL.md) `plugins/_official/examples/live-artifact`
-- [live-dashboard](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/live-dashboard/SKILL.md) `plugins/_official/examples/live-dashboard`
-- [magazine-poster](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/magazine-poster/SKILL.md) `plugins/_official/examples/magazine-poster`
-- [meeting-notes](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/meeting-notes/SKILL.md) `plugins/_official/examples/meeting-notes`
-- [mobile-app](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/mobile-app/SKILL.md) `plugins/_official/examples/mobile-app`
-- [mobile-onboarding](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/mobile-onboarding/SKILL.md) `plugins/_official/examples/mobile-onboarding`
-- [mockup-device-3d](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/mockup-device-3d/SKILL.md) `plugins/_official/examples/mockup-device-3d`
-- [motion-claude-agent-lab](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-claude-agent-lab/SKILL.md) `plugins/_official/examples/motion-claude-agent-lab`
+- [od-contribute](https://github.com/nexu-io/open-design/blob/main/.claude/skills/od-contribute/SKILL.md) `.claude/skills/od-contribute`: One-click contribution flow for OpenDesign (nexu-io/open-design) — even for non-coders. Pick one of four cards (ship a…
+- [sample-plugin](https://github.com/nexu-io/open-design/blob/main/apps/daemon/tests/fixtures/plugin-fixtures/sample-plugin/SKILL.md) `apps/daemon/tests/fixtures/plugin-fixtures/sample-plugin`: Phase 1 sample plugin synthesizing a SKILL.md frontmatter for backwards-compat tests.
+- [aster-atelier](https://github.com/nexu-io/open-design/blob/main/design-templates/aster-atelier/SKILL.md) `design-templates/aster-atelier`: Use this template when the user wants an artistic creative-studio website with classical imagery, cobalt skies, elegant…
+- [audio-jingle](https://github.com/nexu-io/open-design/blob/main/design-templates/audio-jingle/SKILL.md) `design-templates/audio-jingle` (2 copies): Audio generation skill — jingles, beds, voiceover, and sound effects. Routes music requests to Suno V5 / Udio / Lyria,…
+- [blog-post](https://github.com/nexu-io/open-design/blob/main/design-templates/blog-post/SKILL.md) `design-templates/blog-post` (2 copies): A long-form article / blog post — masthead, hero image placeholder, article body with figures and pull quotes, author b…
+- [clinical-case-report](https://github.com/nexu-io/open-design/blob/main/design-templates/clinical-case-report/SKILL.md) `design-templates/clinical-case-report` (2 copies): Structured medical case presentation for clinical rounds, conferences, and documentation. Generates SOAP-format or narr…
+- [contact-widget](https://github.com/nexu-io/open-design/blob/main/design-templates/contact-widget/SKILL.md) `design-templates/contact-widget`: Self-contained floating chat widget with welcome screen, social links, meeting button, and message input. Single HTML f…
+- [critique](https://github.com/nexu-io/open-design/blob/main/design-templates/critique/SKILL.md) `design-templates/critique` (2 copies): Run a 5-dimension expert design review on any HTML artifact in the project — Philosophy / Visual hierarchy / Detail / F…
+- [dashboard](https://github.com/nexu-io/open-design/blob/main/design-templates/dashboard/SKILL.md) `design-templates/dashboard` (2 copies): Admin / analytics dashboard in a single HTML file. Fixed left sidebar, top bar with user/search, main grid of KPI cards…
+- [dating-web](https://github.com/nexu-io/open-design/blob/main/design-templates/dating-web/SKILL.md) `design-templates/dating-web` (2 copies): A consumer-feeling dating / matchmaking dashboard — left rail navigation, ticker bar of community signals, headline KPI…
+- [dcf-valuation](https://github.com/nexu-io/open-design/blob/main/design-templates/dcf-valuation/SKILL.md) `design-templates/dcf-valuation` (2 copies): Discounted cash flow valuation and intrinsic value analysis for public companies. Use when the brief asks for DCF, fair…
+- [digital-eguide](https://github.com/nexu-io/open-design/blob/main/design-templates/digital-eguide/SKILL.md) `design-templates/digital-eguide` (2 copies): A two-spread digital e-guide preview — page 1 is a cover (display title, author, "What's inside" stats, table of conten…
+- [docs-page](https://github.com/nexu-io/open-design/blob/main/design-templates/docs-page/SKILL.md) `design-templates/docs-page` (2 copies): A documentation page — inline-start nav, scrollable article body, inline-end table of contents. Use when the brief ment…
+- [email-marketing](https://github.com/nexu-io/open-design/blob/main/design-templates/email-marketing/SKILL.md) `design-templates/email-marketing` (2 copies): A brand product-launch email — masthead with wordmark, hero image block, headline lockup with skewed-italic accent, bod…
+- [eng-runbook](https://github.com/nexu-io/open-design/blob/main/design-templates/eng-runbook/SKILL.md) `design-templates/eng-runbook` (2 copies): An engineering runbook — service overview, alerts table, dashboards links, common procedures with copy-pasteable comman…
+- [finance-report](https://github.com/nexu-io/open-design/blob/main/design-templates/finance-report/SKILL.md) `design-templates/finance-report` (2 copies): Quarterly / monthly financial report — masthead with KPIs, revenue and burn charts, P&L summary table, top-line highlig…
+- [flowai-live-dashboard-template](https://github.com/nexu-io/open-design/blob/main/design-templates/flowai-live-dashboard-template/SKILL.md) `design-templates/flowai-live-dashboard-template` (2 copies): Team-management dashboard skill in the FlowAI aesthetic — three tabs (Team Members, Team Details, Activity Log), KPI st…
+- [gamified-app](https://github.com/nexu-io/open-design/blob/main/design-templates/gamified-app/SKILL.md) `design-templates/gamified-app` (2 copies): A multi-frame gamified mobile-app prototype — three phone frames on a dark showcase stage. Frame 1: cover / poster, Fra…
+- [github-dashboard](https://github.com/nexu-io/open-design/blob/main/design-templates/github-dashboard/SKILL.md) `design-templates/github-dashboard` (2 copies): GitHub repository analytics dashboard — stars, forks, contributors, issues, pull requests, recent activity, and top con…
+- [magazine-web-ppt](https://github.com/nexu-io/open-design/blob/main/design-templates/guizang-ppt/SKILL.md) `design-templates/guizang-ppt` (2 copies): For marketing and gtm work: bind launches, campaigns, events, and brand plans to growth and pipeline outcomes. Built ar…
+- [hr-onboarding](https://github.com/nexu-io/open-design/blob/main/design-templates/hr-onboarding/SKILL.md) `design-templates/hr-onboarding` (2 copies): A new-hire onboarding plan as a single page — first week schedule, buddy + manager intro, learning track, equipment che…
+- [html-ppt-course-module](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-course-module/SKILL.md) `design-templates/html-ppt-course-module` (2 copies): A first-30-days onboarding module for new hospitality hires — the behaviors, the practice, the checks, and the manager…
+- [html-ppt-graphify-dark-graph](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-graphify-dark-graph/SKILL.md) `design-templates/html-ppt-graphify-dark-graph` (2 copies): OpenDesign's feature business case for the plugin marketplace: the user pain, options, tradeoffs, and the measure of su…
+- [html-ppt-hermes-cyber-terminal](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-hermes-cyber-terminal/SKILL.md) `design-templates/html-ppt-hermes-cyber-terminal` (2 copies): OpenDesign + BYOK: choosing and wiring your own model, hands-on — cost, quality, and the routing decision. Built as a d…
+- [html-ppt-knowledge-arch-blueprint](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-knowledge-arch-blueprint/SKILL.md) `design-templates/html-ppt-knowledge-arch-blueprint` (2 copies): OpenDesign's incident retro: the daemon-restart data bug, the root cause, the fix, and the systemic follow-ups. Built a…
+- [html-ppt-obsidian-claude-gradient](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-obsidian-claude-gradient/SKILL.md) `design-templates/html-ppt-obsidian-claude-gradient` (2 copies): OpenDesign's enterprise AI-adoption brief: local-first agents at work, the risk controls, the ROI, and the rollout plan…
+- [html-ppt-pitch-deck](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-pitch-deck/SKILL.md) `design-templates/html-ppt-pitch-deck` (2 copies): OpenDesign's demo-day pitch: hook, traction, moat, and the raise — built to make a partner sit up by page three. Built…
+- [html-ppt-presenter-mode](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-presenter-mode-reveal/SKILL.md) `design-templates/html-ppt-presenter-mode-reveal` (2 copies): OpenDesign live demo: from a one-line prompt to runnable design in a single session — the flow, live. Built as a decisi…
+- [html-ppt-product-launch](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-product-launch/SKILL.md) `design-templates/html-ppt-product-launch` (2 copies): OpenDesign Teams: a launch-and-adoption proposal for a mid-market design team weighing a switch from closed cloud tools…
+- [html-ppt-taste-brutalist](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-taste-brutalist/SKILL.md) `design-templates/html-ppt-taste-brutalist` (2 copies): 16:9 HTML deck in tactical-telemetry / CRT-terminal taste. Deactivated-CRT charcoal slides, white-phosphor monospace, h…
+- [html-ppt-taste-editorial](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-taste-editorial/SKILL.md) `design-templates/html-ppt-taste-editorial` (2 copies): 16:9 HTML deck in editorial-minimalist taste. Warm cream slides, serif display + grotesque body, hairline rules, monosp…
+- [html-ppt-tech-sharing](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-tech-sharing/SKILL.md) `design-templates/html-ppt-tech-sharing` (2 copies): OpenDesign internals: how the agent stream, sandbox, and artifacts work — an engineering deep-dive talk. Built as a dec…
+- [html-ppt-testing-safety-alert](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-testing-safety-alert/SKILL.md) `design-templates/html-ppt-testing-safety-alert` (2 copies): A hospital data-governance briefing: patient-data risk, the control framework, accountability, and the approval the boa…
+- [html-ppt-weekly-report](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-weekly-report/SKILL.md) `design-templates/html-ppt-weekly-report` (2 copies): OpenDesign's weekly growth review: stars, installs, activation — the number, the driver, and the recommended move. Buil…
+- [html-ppt-xhs-pastel-card](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-xhs-pastel-card/SKILL.md) `design-templates/html-ppt-xhs-pastel-card` (2 copies): A personal manifesto: a year of saying yes — the premise, the scenes, the turn, and the meaning that lands. Built as a…
+- [html-ppt-xhs-white-editorial](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-xhs-white-editorial/SKILL.md) `design-templates/html-ppt-xhs-white-editorial` (2 copies): A staff-engineer promotion packet — scope, the proof moments, the artifacts, and the impact that clears the bar. Built…
+- [html-ppt-zhangzara-8-bit-orbit](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-8-bit-orbit/SKILL.md) `design-templates/html-ppt-zhangzara-8-bit-orbit` (2 copies): A gamer's journey building a retro-arcade collection — the obsession, the hunt, and what the machines came to mean. Bui…
+- [html-ppt-zhangzara-biennale-yellow](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-biennale-yellow/SKILL.md) `design-templates/html-ppt-zhangzara-biennale-yellow` (2 copies): A curatorial deck for a contemporary art biennale — the thesis, the rooms, the works, and the visitor journey. Built as…
+- [html-ppt-zhangzara-block-frame](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-block-frame/SKILL.md) `design-templates/html-ppt-zhangzara-block-frame` (2 copies): Rescuing a messy startup deck into a board-grade system — the diagnosis, the page grammar, and the rebuilt proof pages.…
+- [html-ppt-zhangzara-blue-professional](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-blue-professional/SKILL.md) `design-templates/html-ppt-zhangzara-blue-professional` (2 copies): OpenDesign's QBR for the executive committee: what moved, what stalled, and the resource reallocation ask. Built as a d…
+- [html-ppt-zhangzara-bold-poster](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-bold-poster/SKILL.md) `design-templates/html-ppt-zhangzara-bold-poster` (2 copies): OpenDesign's Series A growth story: the traction curve, the expansion motion, and why it's venture-scale. Built as a de…
+- [html-ppt-zhangzara-broadside](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-broadside/SKILL.md) `design-templates/html-ppt-zhangzara-broadside` (2 copies): OpenDesign's product-launch announcement and press narrative — the headline, the proof points, and the call to action.…
+- [html-ppt-zhangzara-capsule](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-capsule/SKILL.md) `design-templates/html-ppt-zhangzara-capsule` (2 copies): A year-end self-review for a product manager — the role, the outcomes, the learning, and the ask, all evidence-backed.…
+- [html-ppt-zhangzara-cartesian](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-cartesian/SKILL.md) `design-templates/html-ppt-zhangzara-cartesian` (2 copies): An economics senior thesis on the employment effects of local minimum-wage increases — identification strategy, evidenc…
+- [html-ppt-zhangzara-cobalt-grid](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-cobalt-grid/SKILL.md) `design-templates/html-ppt-zhangzara-cobalt-grid` (2 copies): OpenDesign renewal + seat-expansion business case for a growing customer: realized value, usage proof, and the expansio…
+- [html-ppt-zhangzara-coral](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-coral/SKILL.md) `design-templates/html-ppt-zhangzara-coral` (2 copies): OpenDesign's community-growth campaign across GitHub, Discord, and X: the loops, the content calendar, and the pipeline…
+- [html-ppt-zhangzara-creative-mode](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-creative-mode/SKILL.md) `design-templates/html-ppt-zhangzara-creative-mode` (2 copies): A brand visual-identity system reveal for an outdoor label — logo, color, type, and the rules that keep it consistent.…
+- [html-ppt-zhangzara-daisy-days](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-daisy-days/SKILL.md) `design-templates/html-ppt-zhangzara-daisy-days` (2 copies): A customer-success workshop onboarding users to a project-management app — the first-value path and the habits that ret…
+- [html-ppt-zhangzara-editorial-tri-tone](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-editorial-tri-tone/SKILL.md) `design-templates/html-ppt-zhangzara-editorial-tri-tone` (2 copies): A type-and-color system for a culture magazine relaunch — the grid, the tri-tone palette, and the layout kit. Built as…
+- [html-ppt-zhangzara-grove](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-grove/SKILL.md) `design-templates/html-ppt-zhangzara-grove` (2 copies): A municipal urban-tree-canopy policy proposal — the public need, the evidence, the options, and the funding decision. B…
+- [html-ppt-zhangzara-long-table](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-long-table/SKILL.md) `design-templates/html-ppt-zhangzara-long-table` (2 copies): OpenDesign's unit-economics and BYOK cost model: the assumptions, the sensitivity, and why it scales. Built as a decisi…
+- [html-ppt-zhangzara-mat](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-mat/SKILL.md) `design-templates/html-ppt-zhangzara-mat` (2 copies): A margin-recovery diagnosis for a regional grocery chain — the governing thought, the driver tree, the priorities, and…
+- [html-ppt-zhangzara-monochrome](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-monochrome/SKILL.md) `design-templates/html-ppt-zhangzara-monochrome` (2 copies): A grant proposal on CRISPR base-editing for sickle-cell disease — the hypothesis, the approach, the milestones, and the…
+- [html-ppt-zhangzara-neo-grid-bold](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-neo-grid-bold/SKILL.md) `design-templates/html-ppt-zhangzara-neo-grid-bold` (2 copies): A designer's portfolio narrative for a senior interview — three case studies, the craft, and the judgment behind each.…
+- [html-ppt-zhangzara-peoples-platform](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-peoples-platform/SKILL.md) `design-templates/html-ppt-zhangzara-peoples-platform` (2 copies): A public-transit funding proposal for a city council — ridership need, the plan, the risk controls, and the ask. Built…
+- [html-ppt-zhangzara-pin-and-paper](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-pin-and-paper/SKILL.md) `design-templates/html-ppt-zhangzara-pin-and-paper` (2 copies): A field-biology capstone on urban pollinator decline — the survey design, the data, the contribution, and the caveats.…
+- [html-ppt-zhangzara-pink-script](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-pink-script/SKILL.md) `design-templates/html-ppt-zhangzara-pink-script` (2 copies): A wedding-anniversary tribute photo essay — a decade in scenes, the turning points, and the quiet meaning of staying. B…
+- [html-ppt-zhangzara-playful](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-playful/SKILL.md) `design-templates/html-ppt-zhangzara-playful` (2 copies): A retail sales-floor training on consultative selling — the flow, the role-plays, and the daily habit that lifts conver…
+- [html-ppt-zhangzara-raw-grid](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-raw-grid/SKILL.md) `design-templates/html-ppt-zhangzara-raw-grid` (2 copies): A brutalist poster-series case study for a music festival — the concept, the system, and how it scaled across formats.…
+- [html-ppt-zhangzara-retro-windows](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-retro-windows/SKILL.md) `design-templates/html-ppt-zhangzara-retro-windows` (2 copies): An IT security-awareness training on spotting phishing — the tells, the drill, and what to do in the first 60 seconds.…
+- [html-ppt-zhangzara-retro-zine](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-retro-zine/SKILL.md) `design-templates/html-ppt-zhangzara-retro-zine` (2 copies): A neighborhood zine on the disappearing corner shops — portraits, voices, and what a block loses when they close. Built…
+- [html-ppt-zhangzara-sakura-chroma](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-sakura-chroma/SKILL.md) `design-templates/html-ppt-zhangzara-sakura-chroma` (2 copies): A cherry-blossom-season travel photo essay through Kyoto — the arrival, the peak bloom, and the moment that made the tr…
+- [html-ppt-zhangzara-scatterbrain](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-scatterbrain/SKILL.md) `design-templates/html-ppt-zhangzara-scatterbrain` (2 copies): A design-school graduation project: a civic wayfinding system for a transit hub — the brief, the process, and the outco…
+- [html-ppt-zhangzara-signal](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-signal/SKILL.md) `design-templates/html-ppt-zhangzara-signal` (2 copies): OpenDesign's strategy memo: should it monetize the plugin registry now or hold — options, risks, and the recommendation…
+- [html-ppt-zhangzara-soft-editorial](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-soft-editorial/SKILL.md) `design-templates/html-ppt-zhangzara-soft-editorial` (2 copies): A digital-transformation roadmap for a legacy insurer — the diagnosis, the sequenced bets, and the operating rhythm to…
+- [html-ppt-zhangzara-stencil-tablet](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-stencil-tablet/SKILL.md) `design-templates/html-ppt-zhangzara-stencil-tablet` (2 copies): A workplace-safety compliance review for a manufacturing regulator — findings, the evidence chain, and the corrective m…
+- [html-ppt-zhangzara-studio](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-studio/SKILL.md) `design-templates/html-ppt-zhangzara-studio` (2 copies): A photography studio's portfolio-and-rate deck — the signature work, the process, and the packages that win the brief.…
+- [html-ppt-zhangzara-vellum](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt-zhangzara-vellum/SKILL.md) `design-templates/html-ppt-zhangzara-vellum` (2 copies): A humanities lecture: how Renaissance linear perspective reshaped early cartography — sources, argument, and evidence.…
+- [html-ppt](https://github.com/nexu-io/open-design/blob/main/design-templates/html-ppt/SKILL.md) `design-templates/html-ppt` (2 copies): For consulting delivery work: turn diagnosis, frameworks, and project work into a client-adoptable action plan. Built a…
+- [hyperframes](https://github.com/nexu-io/open-design/blob/main/design-templates/hyperframes/SKILL.md) `design-templates/hyperframes` (2 copies): Create video compositions, animations, title cards, overlays, captions, voiceovers, audio-reactive visuals, and scene t…
+- [ib-pitch-book](https://github.com/nexu-io/open-design/blob/main/design-templates/ib-pitch-book/SKILL.md) `design-templates/ib-pitch-book` (2 copies): OpenDesign's investor pitch book: market map, moat, unit economics, and the ask — analyst-grade and diligence-ready. Bu…
+- [image-poster](https://github.com/nexu-io/open-design/blob/main/design-templates/image-poster/SKILL.md) `design-templates/image-poster` (2 copies): Single-image generation skill for posters, key art, and editorial illustrations. Defaults to gpt-image-2 but is provide…
+- [invoice](https://github.com/nexu-io/open-design/blob/main/design-templates/invoice/SKILL.md) `design-templates/invoice` (2 copies): A printable invoice page — sender + recipient block, line items table, tax breakdown, totals, and payment instructions.…
+- [kami-deck](https://github.com/nexu-io/open-design/blob/main/design-templates/kami-deck/SKILL.md) `design-templates/kami-deck` (2 copies): A lab-meeting deck on gut-microbiome links to sleep quality — the design, the results, the caveats, and the next experi…
+- [kami-landing](https://github.com/nexu-io/open-design/blob/main/design-templates/kami-landing/SKILL.md) `design-templates/kami-landing` (2 copies): Produce a print-grade single-page kami (紙 / 纸) document — warm parchment canvas, ink-blue accent, serif at one weight,…
+- [kanban-board](https://github.com/nexu-io/open-design/blob/main/design-templates/kanban-board/SKILL.md) `design-templates/kanban-board` (2 copies): Kanban / task board with columns (To do / In progress / In review / Done), draggable-looking cards, assignee avatars, s…
+- [last30days](https://github.com/nexu-io/open-design/blob/main/design-templates/last30days/SKILL.md) `design-templates/last30days` (2 copies): Recent community and social trend research over the last 30 days. Use when the brief asks what people are saying now, r…
+- [live-artifact](https://github.com/nexu-io/open-design/blob/main/design-templates/live-artifact/SKILL.md) `design-templates/live-artifact` (2 copies): Create refreshable, auditable OpenDesign artifacts backed by connector or local data. Trigger when the user asks for li…
+- [live-dashboard](https://github.com/nexu-io/open-design/blob/main/design-templates/live-dashboard/SKILL.md) `design-templates/live-dashboard` (2 copies): Notion-style team dashboard rendered as a Live Artifact. A single-page, self-contained HTML dashboard with KPIs, a 7-da…
+- [magazine-poster](https://github.com/nexu-io/open-design/blob/main/design-templates/magazine-poster/SKILL.md) `design-templates/magazine-poster` (2 copies): An editorial-style poster — newsprint paper, dateline, oversized serif headline with a struck-through word and italic a…
+- [meeting-notes](https://github.com/nexu-io/open-design/blob/main/design-templates/meeting-notes/SKILL.md) `design-templates/meeting-notes` (2 copies): Meeting notes page — title bar with attendees, agenda checklist, decisions block, action items table with owners + date…
+- [mobile-app](https://github.com/nexu-io/open-design/blob/main/design-templates/mobile-app/SKILL.md) `design-templates/mobile-app` (2 copies): A mobile-app screen rendered inside a pixel-accurate iPhone 15 Pro frame on the page. Built by copying the seed `assets…
+- [mobile-onboarding](https://github.com/nexu-io/open-design/blob/main/design-templates/mobile-onboarding/SKILL.md) `design-templates/mobile-onboarding` (2 copies): A multi-screen mobile onboarding flow rendered as three phone frames side by side — splash, value-prop, sign-in. Status…
+- [motion-frames](https://github.com/nexu-io/open-design/blob/main/design-templates/motion-frames/SKILL.md) `design-templates/motion-frames` (2 copies): A single-frame motion-design composition with looping CSS animations — rotating type ring, animated globe, ticking time…
+- [open-design-landing-deck](https://github.com/nexu-io/open-design/blob/main/design-templates/open-design-landing-deck/SKILL.md) `design-templates/open-design-landing-deck` (2 copies): OpenDesign's brand-story deck for partners and press: why it exists, what it believes, and where design is going. Built…
+- [open-design-landing](https://github.com/nexu-io/open-design/blob/main/design-templates/open-design-landing/SKILL.md) `design-templates/open-design-landing` (2 copies): Produce a world-class single-page editorial landing site in the Atelier Zero visual language (Monocle / Apartamento / É…
+- [orbit-general](https://github.com/nexu-io/open-design/blob/main/design-templates/orbit-general/SKILL.md) `design-templates/orbit-general` (2 copies): Open Orbit briefing skill — selected by the Orbit pipeline when the user has two or more connectors connected. Pulls th…
+- [orbit-github](https://github.com/nexu-io/open-design/blob/main/design-templates/orbit-github/SKILL.md) `design-templates/orbit-github` (2 copies): Open Orbit briefing skill — selected by the Orbit pipeline when GitHub is the user's only connected connector, or when…
+- [orbit-gmail](https://github.com/nexu-io/open-design/blob/main/design-templates/orbit-gmail/SKILL.md) `design-templates/orbit-gmail` (2 copies): Open Orbit briefing skill — selected by the Orbit pipeline when Gmail is the user's only connected connector, or when t…
+- [orbit-linear](https://github.com/nexu-io/open-design/blob/main/design-templates/orbit-linear/SKILL.md) `design-templates/orbit-linear` (2 copies): Open Orbit briefing skill — selected by the Orbit pipeline when Linear is the user's only connected connector, or when…
+- [orbit-notion](https://github.com/nexu-io/open-design/blob/main/design-templates/orbit-notion/SKILL.md) `design-templates/orbit-notion` (2 copies): Open Orbit briefing skill — selected by the Orbit pipeline when Notion is the user's only connected connector, or when…
+- [pm-spec](https://github.com/nexu-io/open-design/blob/main/design-templates/pm-spec/SKILL.md) `design-templates/pm-spec` (2 copies): Product spec / PRD as a single page — problem, success metrics, scope, user stories, design notes, rollout plan, open q…
+- [pricing-page](https://github.com/nexu-io/open-design/blob/main/design-templates/pricing-page/SKILL.md) `design-templates/pricing-page` (2 copies): A standalone pricing page — header, plan tiers, feature comparison table, and an FAQ. Use when the brief asks for "pric…
+- [replit-deck](https://github.com/nexu-io/open-design/blob/main/design-templates/replit-deck/SKILL.md) `design-templates/replit-deck` (2 copies): For product and technical management work: turn PRDs, roadmaps, RFCs, architecture reviews, and retros into decision do…
+- [saas-landing](https://github.com/nexu-io/open-design/blob/main/design-templates/saas-landing/SKILL.md) `design-templates/saas-landing` (3 copies): Single-page SaaS landing with hero, features, social proof, pricing, and CTA. Respects the active DESIGN.md color/typog…
+- [simple-deck](https://github.com/nexu-io/open-design/blob/main/design-templates/simple-deck/SKILL.md) `design-templates/simple-deck` (2 copies): OpenDesign's operating review: growth, burn, and the concrete path to sustainability without losing the open ethos. Bui…
+- [social-carousel](https://github.com/nexu-io/open-design/blob/main/design-templates/social-carousel/SKILL.md) `design-templates/social-carousel` (2 copies): A three-card social-media carousel laid out as 1080×1080 squares — three cinematic, on-brand panels with display headli…
+- [social-media-dashboard](https://github.com/nexu-io/open-design/blob/main/design-templates/social-media-dashboard/SKILL.md) `design-templates/social-media-dashboard` (2 copies): Creator-facing social media analytics dashboard in a single HTML file. A platform switcher (X / LinkedIn / YouTube / In…
+- [social-media-matrix-tracker-template](https://github.com/nexu-io/open-design/blob/main/design-templates/social-media-matrix-tracker-template/SKILL.md) `design-templates/social-media-matrix-tracker-template` (2 copies): 社媒矩阵数据追踪面板模板（Social Media Matrix Tracker）。 Use when users ask for a cinematic, data-dense social media analytics dashbo…
+- [sprite-animation](https://github.com/nexu-io/open-design/blob/main/design-templates/sprite-animation/SKILL.md) `design-templates/sprite-animation` (2 copies): A pixel / sprite-style animated explainer slide — full-bleed cream stage, bold display year, animated pixel-art mascot…
+- [team-okrs](https://github.com/nexu-io/open-design/blob/main/design-templates/team-okrs/SKILL.md) `design-templates/team-okrs` (2 copies): OKR tracker page — quarter banner, three objectives with their key results as progress bars, owner avatars, status pill…
+- [trading-analysis-dashboard-template](https://github.com/nexu-io/open-design/blob/main/design-templates/trading-analysis-dashboard-template/SKILL.md) `design-templates/trading-analysis-dashboard-template` (2 copies): Professional trading analysis dashboard template (single-file HTML) with light/dark theme switch, dense market panels,…
+- [tweaks](https://github.com/nexu-io/open-design/blob/main/design-templates/tweaks/SKILL.md) `design-templates/tweaks` (2 copies): Wrap any HTML artifact with a side panel of live, parameterized controls — accent color, type scale, density, motion, t…
+- [video-shortform](https://github.com/nexu-io/open-design/blob/main/design-templates/video-shortform/SKILL.md) `design-templates/video-shortform` (2 copies): Short-form video generation skill — 3-10 second clips for product reveals, motion teasers, ambient loops. Defaults to S…
+- [waitlist-page](https://github.com/nexu-io/open-design/blob/main/design-templates/waitlist-page/SKILL.md) `design-templates/waitlist-page` (2 copies): Minimal pre-launch landing with email capture, brand logo, and optional decorative layer. Reads DESIGN.md for colors, t…
+- [web-prototype-taste-brutalist](https://github.com/nexu-io/open-design/blob/main/design-templates/web-prototype-taste-brutalist/SKILL.md) `design-templates/web-prototype-taste-brutalist` (2 copies): Swiss industrial-print web prototype. Newsprint canvas, monolithic black grotesque, viewport-bleeding numerals, hairlin…
+- [web-prototype-taste-editorial](https://github.com/nexu-io/open-design/blob/main/design-templates/web-prototype-taste-editorial/SKILL.md) `design-templates/web-prototype-taste-editorial` (2 copies): Editorial-minimalist web prototype. Warm monochrome canvas, serif display + grotesque body, 1px hairline borders, muted…
+- [web-prototype-taste-soft](https://github.com/nexu-io/open-design/blob/main/design-templates/web-prototype-taste-soft/SKILL.md) `design-templates/web-prototype-taste-soft` (2 copies): Apple-tier soft web prototype. Silver/cream canvas, double-bezel cards, button-in-button CTAs, generous squircle radii,…
+- [web-prototype](https://github.com/nexu-io/open-design/blob/main/design-templates/web-prototype/SKILL.md) `design-templates/web-prototype` (2 copies): General-purpose desktop web prototype. Single self-contained HTML file built by copying the seed `assets/template.html`…
+- [webgl-experience](https://github.com/nexu-io/open-design/blob/main/design-templates/webgl-experience/SKILL.md) `design-templates/webgl-experience` (2 copies): A full-screen, real-time WebGL/WebGL2 experience — animated shaders, 3D scenes, generative visuals, particle fields — r…
+- [weekly-update](https://github.com/nexu-io/open-design/blob/main/design-templates/weekly-update/SKILL.md) `design-templates/weekly-update` (2 copies): OpenDesign's weekly metrics standup: this week's numbers, the one anomaly, and the single decision it forces. Built as…
+- [wireframe-annotated](https://github.com/nexu-io/open-design/blob/main/design-templates/wireframe-annotated/SKILL.md) `design-templates/wireframe-annotated` (2 copies): An annotated / redline lo-fi wireframe — a desktop landing/marketing page drawn as flat greyboxes inside a browser chro…
+- [wireframe-greybox](https://github.com/nexu-io/open-design/blob/main/design-templates/wireframe-greybox/SKILL.md) `design-templates/wireframe-greybox` (2 copies): A crisp greybox / blueprint lo-fi wireframe — neutral grey blocks on a pale page, image placeholders drawn as a rectang…
+- [wireframe-mobile-flow](https://github.com/nexu-io/open-design/blob/main/design-templates/wireframe-mobile-flow/SKILL.md) `design-templates/wireframe-mobile-flow` (2 copies): A lo-fi multi-screen MOBILE flow wireframe — three or four phone frames laid out in a row on a board, showing a connect…
+- [wireframe-sketch](https://github.com/nexu-io/open-design/blob/main/design-templates/wireframe-sketch/SKILL.md) `design-templates/wireframe-sketch` (2 copies): A hand-drawn wireframe exploration — graph-paper background, marker / pencil tone, multiple tab labels for variants, st…
+- [worker-visualizer](https://github.com/nexu-io/open-design/blob/main/design-templates/worker-visualizer/SKILL.md) `design-templates/worker-visualizer` (2 copies): A real-time data/particle/simulation visualizer whose heavy compute runs in a Web Worker (off the main thread), optiona…
+- [x-research](https://github.com/nexu-io/open-design/blob/main/design-templates/x-research/SKILL.md) `design-templates/x-research` (2 copies): X/Twitter public sentiment research for recent market, company, product, or community discourse. Use when the brief ask…
+- [build-test](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/build-test/SKILL.md) `plugins/_official/atoms/build-test`: Run the project's build / typecheck / lint / test commands and emit the build.passing + tests.passing signals devloop c…
+- [code-import](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/code-import/SKILL.md) `plugins/_official/atoms/code-import`: Read an existing repository's structure into the project cwd as a normalised snapshot the agent can analyse without re-…
+- [critique-theater](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/critique-theater/SKILL.md) `plugins/_official/atoms/critique-theater`: Five-dimension design quality review — score the artifact against craft, brand, accessibility, and copy, then fix what…
+- [design-extract](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/design-extract/SKILL.md) `plugins/_official/atoms/design-extract`: Extract design tokens (color / typography / spacing) from imported source code, screenshots, or Figma exports into the…
+- [diff-review](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/diff-review/SKILL.md) `plugins/_official/atoms/diff-review`: Render the patch-edit run's accumulated changes as a reviewable diff, surface it through a GenUI choice surface, and pe…
+- [direction-picker](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/direction-picker/SKILL.md) `plugins/_official/atoms/direction-picker`: Resolves the visual direction at the plan stage from the brief and design system, without asking the user.
+- [discovery-question-form](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/discovery-question-form/SKILL.md) `plugins/_official/atoms/discovery-question-form`: Structured clarification form for unresolved material requirements.
+- [figma-extract](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/figma-extract/SKILL.md) `plugins/_official/atoms/figma-extract`: Pull a Figma file's node tree, design tokens, and embedded assets into the project cwd as a structured snapshot.
+- [handoff](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/handoff/SKILL.md) `plugins/_official/atoms/handoff`: Push the run's accepted artifact to a downstream collaboration surface (cli, other code agents, cloud, desktop) and sta…
+- [patch-edit](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/patch-edit/SKILL.md) `plugins/_official/atoms/patch-edit`: Apply one rewrite-plan step at a time as small reviewable file edits, never rewriting whole files when a localised chan…
+- [rewrite-plan](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/rewrite-plan/SKILL.md) `plugins/_official/atoms/rewrite-plan`: Author a long-running multi-file rewrite plan that subsequent patch-edit + diff-review + build-test stages will execute…
+- [todo-write](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/todo-write/SKILL.md) `plugins/_official/atoms/todo-write`: TodoWrite-driven plan that the agent commits to before generation.
+- [token-map](https://github.com/nexu-io/open-design/blob/main/plugins/_official/atoms/token-map/SKILL.md) `plugins/_official/atoms/token-map`: Map an extracted Figma / source-code token bag onto the active OD design system, producing a deterministic mapping the…
+- [codex-interactive-capability-map](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/codex-interactive-capability-map/SKILL.md) `plugins/_official/examples/codex-interactive-capability-map`: Turn a long-form article, thread, memo, or product narrative into a compact clickable capability map with a workflow lo…
+- [fs-creative-voltage](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/fs-creative-voltage/SKILL.md) `plugins/_official/examples/fs-creative-voltage`: OpenDesign's seed pitch: the open, local alternative to closed AI design — why now, the wedge, and the ask. Built as a…
+- [fs-editorial-forest](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/fs-editorial-forest/SKILL.md) `plugins/_official/examples/fs-editorial-forest`: Art-directing a fashion house's annual report — the editorial system, the photography rhythm, and the data spreads. Bui…
+- [fs-electric-studio](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/fs-electric-studio/SKILL.md) `plugins/_official/examples/fs-electric-studio`: OpenDesign as an enterprise design platform: a buyer-forwardable proposal for a design-org's economic buyer — pain, val…
+- [fs-emerald-editorial](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/fs-emerald-editorial/SKILL.md) `plugins/_official/examples/fs-emerald-editorial`: OpenDesign's 'design on your desk' brand-launch narrative: the market moment, the story, and the proof that converts. B…
+- [fs-notebook-tabs](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/fs-notebook-tabs/SKILL.md) `plugins/_official/examples/fs-notebook-tabs`: A computer-science capstone: an on-device ML keyboard that predicts next words privately — problem, method, evaluation,…
+- [hps-academic-paper](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/hps-academic-paper/SKILL.md) `plugins/_official/examples/hps-academic-paper`: A review deck on compositional generalization in large language models — the field map, the gap, the evidence, and open…
+- [hps-bauhaus](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/hps-bauhaus/SKILL.md) `plugins/_official/examples/hps-bauhaus`: A visual-design fundamentals course for new brand designers — grid, type, color, and the exercises that build the eye.…
+- [hps-memphis-pop](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/hps-memphis-pop/SKILL.md) `plugins/_official/examples/hps-memphis-pop`: A pop-culture retrospective on how 1980s design language shaped today's apps — the scenes, the turning point, and the t…
+- [hps-retro-tv](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/hps-retro-tv/SKILL.md) `plugins/_official/examples/hps-retro-tv`: A family history told through five decades of home movies — the opening question, the eras, and what the footage reveal…
+- [hps-true-blueprint](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/hps-true-blueprint/SKILL.md) `plugins/_official/examples/hps-true-blueprint`: OpenDesign's engineering blueprint: how the sandbox, sidecar, and daemon fit — the system diagram and the invariants. B…
+- [hps-y2k-chrome](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/hps-y2k-chrome/SKILL.md) `plugins/_official/examples/hps-y2k-chrome`: OpenDesign's KPI decision brief: activation and retention drivers, what's working, and the one metric to move next. Bui…
+- [huashu-annual-letter](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/huashu-annual-letter/SKILL.md) `plugins/_official/examples/huashu-annual-letter`: OpenDesign's annual letter to its community: the year's story, what it learned, and where it's going next. Built as a d…
+- [huashu-bento-insight](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/huashu-bento-insight/SKILL.md) `plugins/_official/examples/huashu-bento-insight`: OpenDesign vs closed cloud design tools: a side-by-side displacement case on control, cost (BYOK), and lock-in. Built a…
+- [huashu-golden-circle](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/huashu-golden-circle/SKILL.md) `plugins/_official/examples/huashu-golden-circle`: A brand-repositioning strategy for a heritage coffee chain — why, how, what — the governing idea and the moves to prove…
+- [huashu-keynote-black](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/huashu-keynote-black/SKILL.md) `plugins/_official/examples/huashu-keynote-black`: OpenDesign's all-hands: the year in review, the three priorities, and what every team owns next quarter. Built as a dec…
+- [huashu-luxe-whitespace](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/huashu-luxe-whitespace/SKILL.md) `plugins/_official/examples/huashu-luxe-whitespace`: A market-entry study for a luxury skincare brand entering Asia — segmentation, positioning, channel, and the phased pla…
+- [huashu-pentagram-grid](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/huashu-pentagram-grid/SKILL.md) `plugins/_official/examples/huashu-pentagram-grid`: OpenDesign's positioning & messaging system: the one-line promise, the pillars, and the proof — the source of truth for…
+- [huashu-slides](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/huashu-slides/SKILL.md) `plugins/_official/examples/huashu-slides`: A career-pivot story from consultant to product leader — the arc, the proof, and why the next role is the right bet. Bu…
+- [huashu-sparkline-arc](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/huashu-sparkline-arc/SKILL.md) `plugins/_official/examples/huashu-sparkline-arc`: OpenDesign's revenue-driver narrative: what actually moves ARR, the leverage points, and the forecast. Built as a decis…
+- [huashu-takram-soft-tech](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/huashu-takram-soft-tech/SKILL.md) `plugins/_official/examples/huashu-takram-soft-tech`: OpenDesign procurement & security leave-behind: the one-pager-plus a buying committee can forward and approve internall…
+- [claude-agent-lab](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-claude-agent-lab/SKILL.md) `plugins/_official/examples/motion-claude-agent-lab`: Claude 代理实验室的连续数据界面动效模板。
 - [motion-claude-design-team](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-claude-design-team/SKILL.md) `plugins/_official/examples/motion-claude-design-team`
-- [motion-distilbook-explainer](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-distilbook-explainer/SKILL.md) `plugins/_official/examples/motion-distilbook-explainer`
+- [distilbook-explainer](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-distilbook-explainer/SKILL.md) `plugins/_official/examples/motion-distilbook-explainer`: DistilBook 手绘讲解产品演示模板。
 - [motion-flowdrive-motion-reel](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-flowdrive-motion-reel/SKILL.md) `plugins/_official/examples/motion-flowdrive-motion-reel`
-- [motion-frames](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-frames/SKILL.md) `plugins/_official/examples/motion-frames`
-- [motion-future](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-future/SKILL.md) `plugins/_official/examples/motion-future`
+- [motion-future](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-future/SKILL.md) `plugins/_official/examples/motion-future`: The Future Is Already Here — motion design template. A 20-second electric-blue tech reel, rebuilt from the viral origin…
 - [motion-kinetic-motion-designer](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-kinetic-motion-designer/SKILL.md) `plugins/_official/examples/motion-kinetic-motion-designer`
-- [motion-mind-clarity-journey](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-mind-clarity-journey/SKILL.md) `plugins/_official/examples/motion-mind-clarity-journey`
+- [mind-clarity-journey](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-mind-clarity-journey/SKILL.md) `plugins/_official/examples/motion-mind-clarity-journey`: 清晰心智主题的黑红剪影动效模板。
 - [motion-opus-design-lab](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-opus-design-lab/SKILL.md) `plugins/_official/examples/motion-opus-design-lab`
-- [motion-product-promo](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-product-promo/SKILL.md) `plugins/_official/examples/motion-product-promo`
-- [motion-prompt-motion-gallery](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-prompt-motion-gallery/SKILL.md) `plugins/_official/examples/motion-prompt-motion-gallery`
+- [motion-product-promo](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-product-promo/SKILL.md) `plugins/_official/examples/motion-product-promo`: Product Promo — motion design template. A 15-second product promo rebuilt from the viral original with a fictional bran…
+- [prompt-motion-gallery](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-prompt-motion-gallery/SKILL.md) `plugins/_official/examples/motion-prompt-motion-gallery`: Prompt Motion 网页作品浏览与形态变换演示。
 - [motion-semantic-color-stripes](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-semantic-color-stripes/SKILL.md) `plugins/_official/examples/motion-semantic-color-stripes`
-- [motion-showreel](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-showreel/SKILL.md) `plugins/_official/examples/motion-showreel`
-- [motion-sky-water-tessellation](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-sky-water-tessellation/SKILL.md) `plugins/_official/examples/motion-sky-water-tessellation`
-- [motion-superx-audience-growth](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-superx-audience-growth/SKILL.md) `plugins/_official/examples/motion-superx-audience-growth`
+- [motion-showreel](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-showreel/SKILL.md) `plugins/_official/examples/motion-showreel`: Motion Designer Showreel — motion design template. A 15-second motion designer showreel at 128 BPM, rebuilt from the vi…
+- [sky-water-tessellation](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-sky-water-tessellation/SKILL.md) `plugins/_official/examples/motion-sky-water-tessellation`: 鸟群与鱼群交错的黑白版画循环模板。
+- [superx-audience-growth](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-superx-audience-growth/SKILL.md) `plugins/_official/examples/motion-superx-audience-growth`: SuperX 受众增长产品宣传模板：火焰点燃品牌，产品操作连续转为增长数据。
 - [motion-tixfox-ticket-promo](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-tixfox-ticket-promo/SKILL.md) `plugins/_official/examples/motion-tixfox-ticket-promo`
-- [motion-ui-morph](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-ui-morph/SKILL.md) `plugins/_official/examples/motion-ui-morph`
-- [motion-visual-lesson](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-visual-lesson/SKILL.md) `plugins/_official/examples/motion-visual-lesson`
+- [motion-ui-morph](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-ui-morph/SKILL.md) `plugins/_official/examples/motion-ui-morph`: One-Shape UI Motion — motion design template. A 14-second code-only UI motion piece, rebuilt from the viral original: o…
+- [motion-visual-lesson](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-visual-lesson/SKILL.md) `plugins/_official/examples/motion-visual-lesson`: Bring Ideas to Life (让灵感成真) — a 20-second OpenDesign paper story, with interactive prototypes, websites, PPT, posters a…
 - [motion-windows-studio-launch](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/motion-windows-studio-launch/SKILL.md) `plugins/_official/examples/motion-windows-studio-launch`
-- [od-plugin-contribute-open-design](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/od-plugin-contribute-open-design/SKILL.md) `plugins/_official/examples/od-plugin-contribute-open-design`
-- [od-plugin-publish-github](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/od-plugin-publish-github/SKILL.md) `plugins/_official/examples/od-plugin-publish-github`
-- [open-design-homepage](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/open-design-homepage/SKILL.md) `plugins/_official/examples/open-design-homepage`
-- [open-design-landing-deck](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/open-design-landing-deck/SKILL.md) `plugins/_official/examples/open-design-landing-deck`
-- [open-design-landing](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/open-design-landing/SKILL.md) `plugins/_official/examples/open-design-landing`
-- [orbit-general](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/orbit-general/SKILL.md) `plugins/_official/examples/orbit-general`
-- [orbit-github](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/orbit-github/SKILL.md) `plugins/_official/examples/orbit-github`
-- [orbit-gmail](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/orbit-gmail/SKILL.md) `plugins/_official/examples/orbit-gmail`
-- [orbit-linear](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/orbit-linear/SKILL.md) `plugins/_official/examples/orbit-linear`
-- [orbit-notion](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/orbit-notion/SKILL.md) `plugins/_official/examples/orbit-notion`
-- [pm-spec](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/pm-spec/SKILL.md) `plugins/_official/examples/pm-spec`
-- [poster-hero](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/poster-hero/SKILL.md) `plugins/_official/examples/poster-hero`
-- [ppt-keynote](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/ppt-keynote/SKILL.md) `plugins/_official/examples/ppt-keynote`
-- [pptx-html-fidelity-audit](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/pptx-html-fidelity-audit/SKILL.md) `plugins/_official/examples/pptx-html-fidelity-audit`
-- [pricing-page](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/pricing-page/SKILL.md) `plugins/_official/examples/pricing-page`
-- [replit-deck](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/replit-deck/SKILL.md) `plugins/_official/examples/replit-deck`
-- [resume-modern](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/resume-modern/SKILL.md) `plugins/_official/examples/resume-modern`
-- [saas-landing](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/saas-landing/SKILL.md) `plugins/_official/examples/saas-landing`
-- [simple-deck](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/simple-deck/SKILL.md) `plugins/_official/examples/simple-deck`
-- [social-carousel](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/social-carousel/SKILL.md) `plugins/_official/examples/social-carousel`
-- [social-media-dashboard](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/social-media-dashboard/SKILL.md) `plugins/_official/examples/social-media-dashboard`
-- [social-media-matrix-tracker-template](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/social-media-matrix-tracker-template/SKILL.md) `plugins/_official/examples/social-media-matrix-tracker-template`
-- [social-reddit-card](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/social-reddit-card/SKILL.md) `plugins/_official/examples/social-reddit-card`
-- [social-spotify-card](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/social-spotify-card/SKILL.md) `plugins/_official/examples/social-spotify-card`
-- [social-x-post-card](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/social-x-post-card/SKILL.md) `plugins/_official/examples/social-x-post-card`
-- [sprite-animation](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/sprite-animation/SKILL.md) `plugins/_official/examples/sprite-animation`
-- [team-okrs](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/team-okrs/SKILL.md) `plugins/_official/examples/team-okrs`
-- [trading-analysis-dashboard-template](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/trading-analysis-dashboard-template/SKILL.md) `plugins/_official/examples/trading-analysis-dashboard-template`
-- [tweaks](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/tweaks/SKILL.md) `plugins/_official/examples/tweaks`
-- [ve-midnight-editorial](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/ve-midnight-editorial/SKILL.md) `plugins/_official/examples/ve-midnight-editorial`
-- [ve-terminal-mono](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/ve-terminal-mono/SKILL.md) `plugins/_official/examples/ve-terminal-mono`
-- ...and 262 more: browse https://github.com/nexu-io/open-design or use `scripts/skills.py search`
+- [od-plugin-contribute-open-design](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/od-plugin-contribute-open-design/SKILL.md) `plugins/_official/examples/od-plugin-contribute-open-design`: Open a pull request adding a local OpenDesign plugin to the OpenDesign community catalog using gh CLI.
+- [od-plugin-publish-github](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/od-plugin-publish-github/SKILL.md) `plugins/_official/examples/od-plugin-publish-github`: Publish a local OpenDesign plugin to a new public GitHub repository using gh CLI.
+- [open-design-homepage](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/open-design-homepage/SKILL.md) `plugins/_official/examples/open-design-homepage`: A pixel-faithful, self-contained mirror of the live open-design.ai homepage — an interactive React Three Fiber / Next.j…
+- [ve-midnight-editorial](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/ve-midnight-editorial/SKILL.md) `plugins/_official/examples/ve-midnight-editorial`: OpenDesign's financial review: runway, burn, and the sustainability plan that keeps the project independent. Built as a…
+- [ve-terminal-mono](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/ve-terminal-mono/SKILL.md) `plugins/_official/examples/ve-terminal-mono`: OpenDesign from the CLI: driving the full design workflow with the `od` command — scripted, composable, agent-ready. Bu…
+- [velar-luxury-real-estate](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/velar-luxury-real-estate/SKILL.md) `plugins/_official/examples/velar-luxury-real-estate`: Use this plugin when the user wants a high-end luxury real-estate / architecture landing page with cinematic scroll cho…
+- [webgl-aurora-veil](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/webgl-aurora-veil/SKILL.md) `plugins/_official/examples/webgl-aurora-veil`: A self-contained WebGL2 hero: layered aurora light curtains warped over a night sky scattered with stars; move the curs…
+- [webgl-caustic-pool](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/webgl-caustic-pool/SKILL.md) `plugins/_official/examples/webgl-caustic-pool`: A self-contained WebGL2 hero: animated water caustics woven from domain-warped ripples; click the water to drop a rippl…
+- [webgl-depth-gallery](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/webgl-depth-gallery/SKILL.md) `plugins/_official/examples/webgl-depth-gallery`: A scroll-reactive 3D image gallery in Three.js: Z-stacked images crossfade over per-image mood backgrounds with velocit…
+- [webgl-distortion-grain](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/webgl-distortion-grain/SKILL.md) `plugins/_official/examples/webgl-distortion-grain`: A vertical gallery (Three.js) where planes bend with scroll velocity, ripple under the cursor via simplex noise, and ca…
+- [webgl-halftone-drift](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/webgl-halftone-drift/SKILL.md) `plugins/_official/examples/webgl-halftone-drift`: A self-contained WebGL2 hero: a flowing field screened through a rotated halftone dot grid into a duotone print aesthet…
+- [webgl-holographic-foil](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/webgl-holographic-foil/SKILL.md) `plugins/_official/examples/webgl-holographic-foil`: A self-contained WebGL2 hero: thin-film interference over a crushed-foil surface whose palette shifts with the viewing…
+- [webgl-horizontal-parallax](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/webgl-horizontal-parallax/SKILL.md) `plugins/_official/examples/webgl-horizontal-parallax`: A horizontal-scroll WebGL gallery (Three.js): frames glide sideways with lerp smoothing and each image parallaxes its t…
+- [webgl-liquid-iridescence](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/webgl-liquid-iridescence/SKILL.md) `plugins/_official/examples/webgl-liquid-iridescence`: A self-contained WebGL2 hero: a living oil-on-water field brightened into iridescent caustic filaments; move the cursor…
+- [webgl-liquid-metal](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/webgl-liquid-metal/SKILL.md) `plugins/_official/examples/webgl-liquid-metal`: A real-time liquid-metal shader — a domain-warped noise field shaded as molten chrome, with a sweeping specular highlig…
+- [webgl-neon-grid](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/webgl-neon-grid/SKILL.md) `plugins/_official/examples/webgl-neon-grid`: A real-time synthwave scene — a perspective floor grid scrolling toward a banded retro sun under a neon starfield, all…
+- [webgl-particle-galaxy](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/webgl-particle-galaxy/SKILL.md) `plugins/_official/examples/webgl-particle-galaxy`: A real-time particle galaxy — tens of thousands of additive-blended GPU points spiraling around a bright core, their or…
+- [webgl-pixel-reveal-gallery](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/webgl-pixel-reveal-gallery/SKILL.md) `plugins/_official/examples/webgl-pixel-reveal-gallery`: A scroll-reactive masonry gallery (Three.js + GSAP) where each image develops from a pixel/grid dissolve on viewport en…
+- [webgl-raymarched-hero](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/webgl-raymarched-hero/SKILL.md) `plugins/_official/examples/webgl-raymarched-hero`: A real-time raymarched 3D hero — soft-shadowed morphing metaballs with a fresnel rim light, sphere-traced per pixel in…
+- [webgl-voronoi-cells](https://github.com/nexu-io/open-design/blob/main/plugins/_official/examples/webgl-voronoi-cells/SKILL.md) `plugins/_official/examples/webgl-voronoi-cells`: A self-contained WebGL2 hero: a living Voronoi network with drifting feature points, palette-keyed cells and glowing bo…
+- [od-code-migration](https://github.com/nexu-io/open-design/blob/main/plugins/_official/scenarios/od-code-migration/SKILL.md) `plugins/_official/scenarios/od-code-migration`: Default reference pipeline for the code-migration taskKind — code-import → design-extract → token-map → rewrite-plan →…
+- [od-default](https://github.com/nexu-io/open-design/blob/main/plugins/_official/scenarios/od-default/SKILL.md) `plugins/_official/scenarios/od-default`: Hidden fallback scenario for free-form Home prompts. Infer the task type and ask only when routing is materially ambigu…
+- [od-design-refine](https://github.com/nexu-io/open-design/blob/main/plugins/_official/scenarios/od-design-refine/SKILL.md) `plugins/_official/scenarios/od-design-refine`
+- [od-figma-migration](https://github.com/nexu-io/open-design/blob/main/plugins/_official/scenarios/od-figma-migration/SKILL.md) `plugins/_official/scenarios/od-figma-migration`: Default reference pipeline for the figma-migration taskKind — figma-extract → token-map → generate → critique.
+- [od-media-generation](https://github.com/nexu-io/open-design/blob/main/plugins/_official/scenarios/od-media-generation/SKILL.md) `plugins/_official/scenarios/od-media-generation`: Default reference pipeline for image, video, and audio projects — routes through media-image / media-video / media-audi…
+- [od-new-generation](https://github.com/nexu-io/open-design/blob/main/plugins/_official/scenarios/od-new-generation/SKILL.md) `plugins/_official/scenarios/od-new-generation`: Default reference pipeline for the new-generation taskKind — discovery → plan → generate → critique with a critique-the…
+- [od-next-strategy](https://github.com/nexu-io/open-design/blob/main/plugins/_official/scenarios/od-next-strategy/SKILL.md) `plugins/_official/scenarios/od-next-strategy`: Bundled OD Next V2 strategy entrypoint for request-led planning and Build execution.
+- [od-nextjs-export](https://github.com/nexu-io/open-design/blob/main/plugins/_official/scenarios/od-nextjs-export/SKILL.md) `plugins/_official/scenarios/od-nextjs-export`
+- [od-plugin-authoring](https://github.com/nexu-io/open-design/blob/main/plugins/_official/scenarios/od-plugin-authoring/SKILL.md) `plugins/_official/scenarios/od-plugin-authoring`: Guided scenario for creating an OpenDesign plugin folder that can be installed into My plugins.
+- [od-react-export](https://github.com/nexu-io/open-design/blob/main/plugins/_official/scenarios/od-react-export/SKILL.md) `plugins/_official/scenarios/od-react-export`
+- [od-share-to-community](https://github.com/nexu-io/open-design/blob/main/plugins/_official/scenarios/od-share-to-community/SKILL.md) `plugins/_official/scenarios/od-share-to-community`: Package the user's just-finished work as an OpenDesign plugin without asking for fields the project files already answe…
+- [od-tune-collab](https://github.com/nexu-io/open-design/blob/main/plugins/_official/scenarios/od-tune-collab/SKILL.md) `plugins/_official/scenarios/od-tune-collab`: Default reference pipeline for the tune-collab taskKind — pick a direction, patch-edit the existing artifact, critique,…
+- [od-vue-export](https://github.com/nexu-io/open-design/blob/main/plugins/_official/scenarios/od-vue-export/SKILL.md) `plugins/_official/scenarios/od-vue-export`
+- [od-web-effect-extractor](https://github.com/nexu-io/open-design/blob/main/plugins/_official/scenarios/od-web-effect-extractor/SKILL.md) `plugins/_official/scenarios/od-web-effect-extractor`: Extract visual effects, animation systems, Canvas/WebGL/Shader behavior, and interaction details from a reference websi…
+- [video-template-frame-bold-poster](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-bold-poster/SKILL.md) `plugins/_official/video-templates/frame-bold-poster`: Use this plugin when the user wants a "Bold Poster Frame" HyperFrames motion video — A 1970s European editorial poster…
+- [video-template-frame-bold-signal](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-bold-signal/SKILL.md) `plugins/_official/video-templates/frame-bold-signal`: Use this plugin when the user wants a "Bold Signal Frame" HyperFrames motion video — Bold colored card on a dark gradie…
+- [video-template-frame-build-minimal](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-build-minimal/SKILL.md) `plugins/_official/video-templates/frame-build-minimal`: Use this plugin when the user wants a "Build Minimal Frame" HyperFrames motion video — Luxury-minimal whitespace hero —…
+- [video-template-frame-creative-voltage](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-creative-voltage/SKILL.md) `plugins/_official/video-templates/frame-creative-voltage`: Use this plugin when the user wants a "Creative Voltage Frame" HyperFrames motion video — Electric split with hand-draw…
+- [video-template-frame-data-chart-nyt](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-data-chart-nyt/SKILL.md) `plugins/_official/video-templates/frame-data-chart-nyt`: Use this plugin when the user wants a "NYT-Style Data Chart Frame" HyperFrames motion video — NYT-newsroom typography,…
+- [video-template-frame-data-rollup](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-data-rollup/SKILL.md) `plugins/_official/video-templates/frame-data-rollup`: Use this plugin when the user wants a "Data Rollup Frame" HyperFrames motion video — A native Remotion data frame — bar…
+- [video-template-frame-decision-tree](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-decision-tree/SKILL.md) `plugins/_official/video-templates/frame-decision-tree`: Use this plugin when the user wants a "Decision Tree" HyperFrames motion video — Animated flowchart with branching paths
+- [video-template-frame-electric-studio](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-electric-studio/SKILL.md) `plugins/_official/video-templates/frame-electric-studio`: Use this plugin when the user wants a "Electric Studio Frame" HyperFrames motion video — Two-panel split with quote as…
+- [video-template-frame-glitch-title](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-glitch-title/SKILL.md) `plugins/_official/video-templates/frame-glitch-title`: Use this plugin when the user wants a "Glitch Title Frame" HyperFrames motion video — Digital glitch, chromatic offset,…
+- [video-template-frame-kinetic-type](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-kinetic-type/SKILL.md) `plugins/_official/video-templates/frame-kinetic-type`: Use this plugin when the user wants a "Kinetic Type" HyperFrames motion video — Bold kinetic typography promo
+- [video-template-frame-light-leak-cinema](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-light-leak-cinema/SKILL.md) `plugins/_official/video-templates/frame-light-leak-cinema`: Use this plugin when the user wants a "Light-Leak Cinematic Frame" HyperFrames motion video — Film light leaks, grain,…
+- [video-template-frame-liquid-bg-hero](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-liquid-bg-hero/SKILL.md) `plugins/_official/video-templates/frame-liquid-bg-hero`: Use this plugin when the user wants a "Liquid Background Hero" HyperFrames motion video — WebGL-style fluid displacemen…
+- [video-template-frame-logo-outro](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-logo-outro/SKILL.md) `plugins/_official/video-templates/frame-logo-outro`: Use this plugin when the user wants a "Logo Outro Frame" HyperFrames motion video — Segmented logo assembly, glow bloom…
+- [video-template-frame-nyt-graph](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-nyt-graph/SKILL.md) `plugins/_official/video-templates/frame-nyt-graph`: Use this plugin when the user wants a "NYT Graph" HyperFrames motion video — Animated data chart in print editorial sty…
+- [video-template-frame-pentagram-stat](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-pentagram-stat/SKILL.md) `plugins/_official/video-templates/frame-pentagram-stat`: Use this plugin when the user wants a "Pentagram Stat Frame" HyperFrames motion video — Swiss-grid statistic anchor — g…
+- [video-template-frame-play-mode](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-play-mode/SKILL.md) `plugins/_official/video-templates/frame-play-mode`: Use this plugin when the user wants a "Play Mode" HyperFrames motion video — Playful elastic animations
+- [video-template-frame-product-promo-30s](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-product-promo-30s/SKILL.md) `plugins/_official/video-templates/frame-product-promo-30s`: Use this plugin when the user wants a "Product Promo · 30s" HyperFrames motion video — Multi-scene 30-second product pr…
+- [video-template-frame-product-promo](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-product-promo/SKILL.md) `plugins/_official/video-templates/frame-product-promo`: Use this plugin when the user wants a "Product Promo" HyperFrames motion video — Multi-scene product showcase with SVG…
+- [video-template-frame-swiss-grid](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-swiss-grid/SKILL.md) `plugins/_official/video-templates/frame-swiss-grid`: Use this plugin when the user wants a "Swiss Grid" HyperFrames motion video — Structured grid layout
+- [video-template-frame-takram-organic](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-takram-organic/SKILL.md) `plugins/_official/video-templates/frame-takram-organic`: Use this plugin when the user wants a "Takram Organic Frame" HyperFrames motion video — Soft-tech radial node graph as…
+- [video-template-frame-vignelli](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-vignelli/SKILL.md) `plugins/_official/video-templates/frame-vignelli`: Use this plugin when the user wants a "Vignelli" HyperFrames motion video — Bold typography with red accents
+- [video-template-frame-warm-grain](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/frame-warm-grain/SKILL.md) `plugins/_official/video-templates/frame-warm-grain`: Use this plugin when the user wants a "Warm Grain" HyperFrames motion video — Cream aesthetic with grain texture
+- [video-template-vfx-text-cursor](https://github.com/nexu-io/open-design/blob/main/plugins/_official/video-templates/vfx-text-cursor/SKILL.md) `plugins/_official/video-templates/vfx-text-cursor`: Use this plugin when the user wants a "VFX Text Cursor" HyperFrames motion video — Cursor light trail, chromatic rays,…
+- [atelier-zero-image-generation-prompt-pack-mrrxpegw](https://github.com/nexu-io/open-design/blob/main/plugins/community/atelier-zero-image-generation-prompt-pack-mrrxpegw/SKILL.md) `plugins/community/atelier-zero-image-generation-prompt-pack-mrrxpegw`
+- [clone-audit-mrlv3nl4](https://github.com/nexu-io/open-design/blob/main/plugins/community/clone-audit-mrlv3nl4/SKILL.md) `plugins/community/clone-audit-mrlv3nl4`: Audit cloned or reimplemented websites for fidelity gaps, tracking scripts, source-brand and language residue, placehol…
+- [deep-think-maximum-cognitive-effort-protocol-mq8kvw92](https://github.com/nexu-io/open-design/blob/main/plugins/community/deep-think-maximum-cognitive-effort-protocol-mq8kvw92/SKILL.md) `plugins/community/deep-think-maximum-cognitive-effort-protocol-mq8kvw92`: Use this plugin when the user wants a maximum-effort reasoning workflow for a complex, high-stakes, or ambiguous task.
+- [design-system-source-context-mr0bb87z](https://github.com/nexu-io/open-design/blob/main/plugins/community/design-system-source-context-mr0bb87z/SKILL.md) `plugins/community/design-system-source-context-mr0bb87z`
+- [g2-design-system-ui-kit-mqgbmh2w](https://github.com/nexu-io/open-design/blob/main/plugins/community/g2-design-system-ui-kit-mqgbmh2w/SKILL.md) `plugins/community/g2-design-system-ui-kit-mqgbmh2w`
+- [hallmark](https://github.com/nexu-io/open-design/blob/main/plugins/community/hallmark/SKILL.md) `plugins/community/hallmark`: Anti-AI-slop design skill for greenfield pages, audits, redesigns, and design extraction from URLs or screenshots. Use…
+- [humanize-ppt](https://github.com/nexu-io/open-design/blob/main/plugins/community/humanize-ppt/SKILL.md) `plugins/community/humanize-ppt`: A presentation system for agent-made PPTs — born for the talk, not just the template. It turns raw material into an AST…
+- [community-import-smoke-test](https://github.com/nexu-io/open-design/blob/main/plugins/community/import-smoke-test/SKILL.md) `plugins/community/import-smoke-test`: A portable community plugin for validating OpenDesign plugin import flows.
+- [community-registry-starter](https://github.com/nexu-io/open-design/blob/main/plugins/community/registry-starter/SKILL.md) `plugins/community/registry-starter`: A small community registry starter plugin used to verify OpenDesign marketplace install flows.
+- [create-hyperframes-launch](https://github.com/nexu-io/open-design/blob/main/plugins/spec/examples/create-hyperframes-launch/SKILL.md) `plugins/spec/examples/create-hyperframes-launch`: Use this plugin when the user wants a HyperFrames-ready HTML motion composition, launch animation, kinetic typography c…
+- [create-image-campaign](https://github.com/nexu-io/open-design/blob/main/plugins/spec/examples/create-image-campaign/SKILL.md) `plugins/spec/examples/create-image-campaign`: Use this plugin when the user wants image assets, posters, social visuals, ad concepts, or a small campaign image syste…
+- [create-live-artifact-ops](https://github.com/nexu-io/open-design/blob/main/plugins/spec/examples/create-live-artifact-ops/SKILL.md) `plugins/spec/examples/create-live-artifact-ops`: Create a refreshable live operations artifact for customer success, support, or launch review workflows.
+- [create-prototype-dashboard](https://github.com/nexu-io/open-design/blob/main/plugins/spec/examples/create-prototype-dashboard/SKILL.md) `plugins/spec/examples/create-prototype-dashboard`: Create a polished operations dashboard prototype with dense KPIs, status tables, and a focused command-center layout.
+- [create-slides-pitch](https://github.com/nexu-io/open-design/blob/main/plugins/spec/examples/create-slides-pitch/SKILL.md) `plugins/spec/examples/create-slides-pitch`: Create a concise HTML pitch deck for an early-stage product, with a strong narrative arc and finance-ready slide struct…
+- [create-video-storyboard](https://github.com/nexu-io/open-design/blob/main/plugins/spec/examples/create-video-storyboard/SKILL.md) `plugins/spec/examples/create-video-storyboard`: Use this plugin when the user wants a video concept, storyboard, shot list, prompt pack, or render-ready motion brief f…
+- [deploy-vercel-static](https://github.com/nexu-io/open-design/blob/main/plugins/spec/examples/deploy-vercel-static/SKILL.md) `plugins/spec/examples/deploy-vercel-static`: Use this plugin when the user wants to deploy an accepted static web artifact to Vercel or prepare an equivalent deploy…
+- [export-nextjs-handoff](https://github.com/nexu-io/open-design/blob/main/plugins/spec/examples/export-nextjs-handoff/SKILL.md) `plugins/spec/examples/export-nextjs-handoff`: Use this plugin when the user wants an accepted OpenDesign artifact converted into a Next.js App Router handoff with cl…
+- [extend-plugin-author](https://github.com/nexu-io/open-design/blob/main/plugins/spec/examples/extend-plugin-author/SKILL.md) `plugins/spec/examples/extend-plugin-author`: Use this plugin when the user wants to create, improve, validate, publish, or submit an OpenDesign plugin using the plu…
+- [import-screenshot-to-prototype](https://github.com/nexu-io/open-design/blob/main/plugins/spec/examples/import-screenshot-to-prototype/SKILL.md) `plugins/spec/examples/import-screenshot-to-prototype`: Use this plugin when the user provides a screenshot or image reference and wants it reconstructed as an editable OpenDe…
+- [refine-critique-loop](https://github.com/nexu-io/open-design/blob/main/plugins/spec/examples/refine-critique-loop/SKILL.md) `plugins/spec/examples/refine-critique-loop`: Use this plugin when the user has an existing OpenDesign artifact and wants targeted critique, patching, brand tighteni…
+- [share-github-pr](https://github.com/nexu-io/open-design/blob/main/plugins/spec/examples/share-github-pr/SKILL.md) `plugins/spec/examples/share-github-pr`: Use this plugin when the user wants to package an accepted plugin or artifact as a GitHub pull request for OpenDesign o…
+- [8-bit-orbit-video-template](https://github.com/nexu-io/open-design/blob/main/skills/8-bit-orbit-video-template/SKILL.md) `skills/8-bit-orbit-video-template`: Hyperframes-based video template for retro pixel deck motion design. Use when users want a high-fidelity, multi-scene H…
+- [ad-creative](https://github.com/nexu-io/open-design/blob/main/skills/ad-creative/SKILL.md) `skills/ad-creative`: Generate and iterate ad creative including headlines, descriptions, and primary text. Useful for paid social and search…
+- [after-hours-editorial-template](https://github.com/nexu-io/open-design/blob/main/skills/after-hours-editorial-template/SKILL.md) `skills/after-hours-editorial-template`: Luxury dark-editorial HyperFrames template for three-page cinematic storyboards, inspired by haute couture title cards…
+- [agent-browser](https://github.com/nexu-io/open-design/blob/main/skills/agent-browser/SKILL.md) `skills/agent-browser`: Browser automation CLI for AI agents. Use when the user needs to inspect, test, or automate browser behavior: navigatin…
+- [ai-music-album](https://github.com/nexu-io/open-design/blob/main/skills/ai-music-album/SKILL.md) `skills/ai-music-album`: Full-lifecycle AI music album production — concept, lyric drafting, track sequencing, and export. Useful for indie albu…
+- [algorithmic-art](https://github.com/nexu-io/open-design/blob/main/skills/algorithmic-art/SKILL.md) `skills/algorithmic-art`: Create generative art using p5.js with seeded randomness so every render is reproducible. Useful for procedural posters…
+- [animate](https://github.com/nexu-io/open-design/blob/main/skills/animate/SKILL.md) `skills/animate`: Implement purposeful interface animations: easing, springs, interruption, exits, and reduced motion. Use on existing co…
+- [apple-hig](https://github.com/nexu-io/open-design/blob/main/skills/apple-hig/SKILL.md) `skills/apple-hig`: Apple Human Interface Guidelines as 14 agent skills covering platforms, foundations, components, patterns, inputs, and…
+- [article-magazine](https://github.com/nexu-io/open-design/blob/main/skills/article-magazine/SKILL.md) `skills/article-magazine` (2 copies): Huashu / huashu-md-html-inspired magazine article layout for turning Markdown or notes into a polished long-form HTML e…
+- [artifacts-builder](https://github.com/nexu-io/open-design/blob/main/skills/artifacts-builder/SKILL.md) `skills/artifacts-builder`: Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies…
+- [brainstorming](https://github.com/nexu-io/open-design/blob/main/skills/brainstorming/SKILL.md) `skills/brainstorming`: Transform rough ideas into fully-formed designs through structured questioning and alternative exploration. Useful earl…
+- [brand-extract](https://github.com/nexu-io/open-design/blob/main/skills/brand-extract/SKILL.md) `skills/brand-extract`: Extract a complete Brand Kit from a live website by driving the in-app browser. Use when a brand-extraction project ope…
+- [brand-guidelines](https://github.com/nexu-io/open-design/blob/main/skills/brand-guidelines/SKILL.md) `skills/brand-guidelines`: Apply Anthropic's official brand colors and typography to artifacts for consistent visual identity and professional des…
+- [brandkit](https://github.com/nexu-io/open-design/blob/main/skills/brandkit/SKILL.md) `skills/brandkit`: Premium brand-kit image generation skill for creating high-end brand-guidelines boards, logo systems, identity decks, a…
+- [industrial-brutalist-ui](https://github.com/nexu-io/open-design/blob/main/skills/brutalist-skill/SKILL.md) `skills/brutalist-skill`: Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type s…
+- [canvas-design](https://github.com/nexu-io/open-design/blob/main/skills/canvas-design/SKILL.md) `skills/canvas-design`: Create beautiful visual art in PNG and PDF documents using design philosophy and aesthetic principles for posters, illu…
+- [card-twitter](https://github.com/nexu-io/open-design/blob/main/skills/card-twitter/SKILL.md) `skills/card-twitter` (2 copies): Twitter quote or data card designed to pair with a post.
+- [card-xiaohongshu](https://github.com/nexu-io/open-design/blob/main/skills/card-xiaohongshu/SKILL.md) `skills/card-xiaohongshu` (2 copies): Xiaohongshu-style knowledge cards, arranged as a swipeable multi-card carousel.
+- [chat-motion-overlay](https://github.com/nexu-io/open-design/blob/main/skills/chat-motion-overlay/SKILL.md) `skills/chat-motion-overlay`: Generate configurable chat motion overlays from a transcript or screenshot, including plain bubble scenes, app-style ch…
+- [color-expert](https://github.com/nexu-io/open-design/blob/main/skills/color-expert/SKILL.md) `skills/color-expert`: Color science expert skill with 286K words of reference material covering OKLCH/OKLAB, palette generation, accessibilit…
+- [competitive-ads-extractor](https://github.com/nexu-io/open-design/blob/main/skills/competitive-ads-extractor/SKILL.md) `skills/competitive-ads-extractor`: Extract and analyze competitors' ads from ad libraries to understand messaging and creative approaches that resonate.
+- [copywriting](https://github.com/nexu-io/open-design/blob/main/skills/copywriting/SKILL.md) `skills/copywriting`: Write and rewrite marketing copy for landing pages, homepages, and ads. Useful as a copy chief partner during launches.
+- [creative-director](https://github.com/nexu-io/open-design/blob/main/skills/creative-director/SKILL.md) `skills/creative-director`: AI creative director with recursive self-assessment: 20+ methodologies (SIT, TRIZ, Bisociation, SCAMPER, Synectics), 3-…
+- [d3-visualization](https://github.com/nexu-io/open-design/blob/main/skills/d3-visualization/SKILL.md) `skills/d3-visualization`: Teaches the agent to produce D3 charts and interactive data visualizations. A comprehensive D3.js skill with examples a…
+- [data-report](https://github.com/nexu-io/open-design/blob/main/skills/data-report/SKILL.md) `skills/data-report` (2 copies): Turns CSV, Excel, or JSON data into a polished visual report page.
+- [deck-guizang-editorial](https://github.com/nexu-io/open-design/blob/main/skills/deck-guizang-editorial/SKILL.md) `skills/deck-guizang-editorial` (2 copies): Editorial magazine meets e-ink: 10 layouts and 5 palettes (Ink, Indigo Porcelain, Forest Ink, Kraft Paper, Dune).
+- [deck-open-slide-canvas](https://github.com/nexu-io/open-design/blob/main/skills/deck-open-slide-canvas/SKILL.md) `skills/deck-open-slide-canvas` (2 copies): Locked 1920x1080 canvas deck with React component-level free composition, not bound to a fixed template.
+- [deck-swiss-international](https://github.com/nexu-io/open-design/blob/main/skills/deck-swiss-international/SKILL.md) `skills/deck-swiss-international` (2 copies): 16-column grid, one saturated accent, and 22 locked layouts (Klein Blue, Lemon, Mint, Safety Orange).
+- [design-brief](https://github.com/nexu-io/open-design/blob/main/skills/design-brief/SKILL.md) `skills/design-brief` (2 copies): Parse a structured design brief written in I-Lang protocol format into a concrete design spec. Eliminates ambiguity fro…
+- [design-consultation](https://github.com/nexu-io/open-design/blob/main/skills/design-consultation/SKILL.md) `skills/design-consultation`: Build a complete design system from scratch with creative risks and realistic product mockups. Useful for kickoff works…
+- [design-md](https://github.com/nexu-io/open-design/blob/main/skills/design-md/SKILL.md) `skills/design-md`: Create and manage DESIGN.md files. Useful for capturing design direction, tokens, and visual rules in a single source o…
+- [design-review](https://github.com/nexu-io/open-design/blob/main/skills/design-review/SKILL.md) `skills/design-review`: Designer Who Codes: visual audit then fixes with atomic commits and before/after screenshots. Useful for tightening shi…
+- [digits-fintech-swiss-template](https://github.com/nexu-io/open-design/blob/main/skills/digits-fintech-swiss-template/SKILL.md) `skills/digits-fintech-swiss-template`: Swiss-grid fintech deck template in black / warm paper / neon-lime contrast. Use when users ask for premium data-story…
+- [doc-kami-parchment](https://github.com/nexu-io/open-design/blob/main/skills/doc-kami-parchment/SKILL.md) `skills/doc-kami-parchment` (2 copies): Warm parchment canvas (#f5f4ed), monochrome ink-blue accent (#1B365D), one serif family, and editorial-grade typography.
+- [doc](https://github.com/nexu-io/open-design/blob/main/skills/doc/SKILL.md) `skills/doc`: Read, create, and edit .docx documents with formatting and layout fidelity via OpenAI's document skill.
+- [docx](https://github.com/nexu-io/open-design/blob/main/skills/docx/SKILL.md) `skills/docx`: Create, edit, and analyze Word documents with tracked changes, comments, and formatting. Useful for design briefs, copy…
+- [domain-name-brainstormer](https://github.com/nexu-io/open-design/blob/main/skills/domain-name-brainstormer/SKILL.md) `skills/domain-name-brainstormer`: Generate creative domain name ideas and check availability across multiple TLDs including .com, .io, .dev, and .ai.
+- [ecommerce-image-workflow](https://github.com/nexu-io/open-design/blob/main/skills/ecommerce-image-workflow/SKILL.md) `skills/ecommerce-image-workflow`: Reference-product ecommerce image workflow for generating a compact set of product-faithful main, feature, and lifestyl…
+- [editorial-burgundy-principles-template](https://github.com/nexu-io/open-design/blob/main/skills/editorial-burgundy-principles-template/SKILL.md) `skills/editorial-burgundy-principles-template`: Editorial studio deck template in burgundy / blush / muted-gold palette. Use when users ask for premium manifesto or cu…
+- [emil-design-eng](https://github.com/nexu-io/open-design/blob/main/skills/emil-design-eng/SKILL.md) `skills/emil-design-eng`: This skill encodes Emil Kowalski's philosophy on UI polish, component design, animation decisions, and the invisible de…
+- [emilkowalski-motion](https://github.com/nexu-io/open-design/blob/main/skills/emilkowalski-motion/SKILL.md) `skills/emilkowalski-motion`: Motion-design follow-up skill inspired by Emil Kowalski's animation guidance. Use after an interface exists to add tast…
+- [enhance-prompt](https://github.com/nexu-io/open-design/blob/main/skills/enhance-prompt/SKILL.md) `skills/enhance-prompt`: Improve prompts with design specs and UI/UX vocabulary. Useful for design-to-code workflows and clarifying requests for…
+- [export-download-debugging](https://github.com/nexu-io/open-design/blob/main/skills/export-download-debugging/SKILL.md) `skills/export-download-debugging`: Diagnose and fix browser, preview, or Electron export/download failures, especially image export issues involving Save…
+- [fal-3d](https://github.com/nexu-io/open-design/blob/main/skills/fal-3d/SKILL.md) `skills/fal-3d`: Generate 3D models from text or images via fal.ai. Useful for game assets, AR previews, product mockups, and concept sc…
+- [fal-generate](https://github.com/nexu-io/open-design/blob/main/skills/fal-generate/SKILL.md) `skills/fal-generate`: Generate images and videos using fal.ai AI models. Production-grade catalogue covering Flux, SDXL, ideogram, and other…
+- [fal-image-edit](https://github.com/nexu-io/open-design/blob/main/skills/fal-image-edit/SKILL.md) `skills/fal-image-edit`: AI-powered image editing with style transfer, background removal, object removal, and inpainting via fal.ai hosted mode…
+- [fal-kling-o3](https://github.com/nexu-io/open-design/blob/main/skills/fal-kling-o3/SKILL.md) `skills/fal-kling-o3`: Generate images and videos with Kling O3 — Kling's most powerful model family — via fal.ai.
+- [fal-lip-sync](https://github.com/nexu-io/open-design/blob/main/skills/fal-lip-sync/SKILL.md) `skills/fal-lip-sync`: Create talking head videos and lip sync audio to video via fal.ai. Useful for explainer avatars, multilingual dubbing p…
+- [fal-realtime](https://github.com/nexu-io/open-design/blob/main/skills/fal-realtime/SKILL.md) `skills/fal-realtime`: Real-time and streaming AI image generation via fal.ai. Suited for moodboard exploration, draft variations, and rapid c…
+- [fal-restore](https://github.com/nexu-io/open-design/blob/main/skills/fal-restore/SKILL.md) `skills/fal-restore`: Restore and fix image quality — deblur, denoise, fix faces, and restore old documents using fal.ai's hosted restoration…
+- [fal-train](https://github.com/nexu-io/open-design/blob/main/skills/fal-train/SKILL.md) `skills/fal-train`: Train custom AI models (LoRA) on fal.ai for personalized image generation tailored to a brand, character, or style.
+- [fal-tryon](https://github.com/nexu-io/open-design/blob/main/skills/fal-tryon/SKILL.md) `skills/fal-tryon`: Virtual try-on — see how clothes look on a person via fal.ai's hosted try-on models. Useful for ecommerce, lookbooks, a…
+- [fal-upscale](https://github.com/nexu-io/open-design/blob/main/skills/fal-upscale/SKILL.md) `skills/fal-upscale`: Upscale and enhance image and video resolution using AI super-resolution models hosted on fal.ai.
+- ...and 119 more: browse https://github.com/nexu-io/open-design or use `scripts/skills.py search`
 
 ## [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master)
 
-86.0k stars, 1 skills, MIT
+86.4k stars, 1 skills, MIT
 
 _AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and suppor…_
 
-- [ppt-master](https://github.com/hugohe3/ppt-master/blob/main/skills/ppt-master/SKILL.md) `skills/ppt-master`
+- [ppt-master](https://github.com/hugohe3/ppt-master/blob/main/skills/ppt-master/SKILL.md) `skills/ppt-master`: AI-driven presentation workflow for generating editable PPTX decks and slides, reconstructing page visuals, creating re…
 
 ## [slidevjs/slidev](https://github.com/slidevjs/slidev)
 
@@ -411,7 +381,7 @@ _AI turns documents or topics into real, native PowerPoint decks—with native s
 
 _Presentation Slides for Developers_
 
-- [slidev](https://github.com/slidevjs/slidev/blob/main/skills/slidev/SKILL.md) `skills/slidev`
+- [slidev](https://github.com/slidevjs/slidev/blob/main/skills/slidev/SKILL.md) `skills/slidev`: Create and present web-based slidedecks for developers using Slidev with Markdown, Vue components, code highlighting, a…
 
 ## [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
 
@@ -419,32 +389,31 @@ _Presentation Slides for Developers_
 
 _Prompt as Code \| GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。_
 
-- [gpt-image-2-style-library](https://github.com/freestylefly/awesome-gpt-image-2/blob/main/agents/skills/gpt-image-2-style-library/SKILL.md) `agents/skills/gpt-image-2-style-library`
+- [gpt-image-2-style-library](https://github.com/freestylefly/awesome-gpt-image-2/blob/main/agents/skills/gpt-image-2-style-library/SKILL.md) `agents/skills/gpt-image-2-style-library`: Choose GPT-Image2 / gpt-image-2 visual styles and industrial prompt templates from the awesome-gpt-image-2 style librar…
 
 ## [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides)
 
-34.9k stars, 2 skills, MIT
+35.0k stars, 1 skills, MIT
 
 _Create beautiful slides on the web using a coding agent's frontend skills_
 
-- [frontend-slides](https://github.com/zarazhangrui/frontend-slides/blob/main/plugins/frontend-slides/skills/frontend-slides/SKILL.md) `plugins/frontend-slides/skills/frontend-slides`
-- [frontend-slides](https://github.com/zarazhangrui/frontend-slides/blob/main/SKILL.md) `.`
-
-## [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design)
-
-32.6k stars, 1 skills, MIT
-
-_Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor &…_
-
-- [huashu-design](https://github.com/alchaincyf/huashu-design/blob/master/SKILL.md) `.`
+- [frontend-slides](https://github.com/zarazhangrui/frontend-slides/blob/main/SKILL.md) `.` (2 copies): Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wa…
 
 ## [heydamir/unslop](https://github.com/heydamir/unslop)
 
-32.5k stars, 1 skills, CC-BY-4.0
+33.1k stars, 1 skills, CC-BY-4.0
 
 _A Claude skill that turns vibecoded, AI-looking UI into a designed interface_
 
-- [unslop](https://github.com/heydamir/unslop/blob/main/skills/unslop/SKILL.md) `skills/unslop`
+- [unslop](https://github.com/heydamir/unslop/blob/main/skills/unslop/SKILL.md) `skills/unslop`: Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product its…
+
+## [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design)
+
+32.7k stars, 1 skills, MIT
+
+_Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor &…_
+
+- [huashu-design](https://github.com/alchaincyf/huashu-design/blob/master/SKILL.md) `.`: 花叔Design——用HTML做高保真原型、幻灯片、动画、可视化与专家评审。任何新设计100%先出三个方向初稿给用户选（指定风格/品牌也不豁免），选定后才执行。触发词：做原型、App原型、微信小程序、App Store宣传图/商店截图、P…
 
 ## [google-labs-code/design.md](https://github.com/google-labs-code/design.md)
 
@@ -452,390 +421,389 @@ _A Claude skill that turns vibecoded, AI-looking UI into a designed interface_
 
 _A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system._
 
-- [agent-dx-cli-scale](https://github.com/google-labs-code/design.md/blob/main/.agents/skills/agent-dx-cli-scale/SKILL.md) `.agents/skills/agent-dx-cli-scale`
-- [ink](https://github.com/google-labs-code/design.md/blob/main/.agents/skills/ink/SKILL.md) `.agents/skills/ink`
-- [tdd](https://github.com/google-labs-code/design.md/blob/main/.agents/skills/tdd/SKILL.md) `.agents/skills/tdd`
-- [typed-service-contracts](https://github.com/google-labs-code/design.md/blob/main/.agents/skills/typed-service-contracts/SKILL.md) `.agents/skills/typed-service-contracts`
+- [agent-dx-cli-scale](https://github.com/google-labs-code/design.md/blob/main/.agents/skills/agent-dx-cli-scale/SKILL.md) `.agents/skills/agent-dx-cli-scale`: A scoring scale for evaluating how well a CLI is designed for AI agents, based on the "Rewrite Your CLI for AI Agents"…
+- [ink](https://github.com/google-labs-code/design.md/blob/main/.agents/skills/ink/SKILL.md) `.agents/skills/ink`: Ink terminal renderer for json-render that turns JSON specs into interactive terminal UIs. Use when working with @json-…
+- [tdd-red-green-refactor](https://github.com/google-labs-code/design.md/blob/main/.agents/skills/tdd/SKILL.md) `.agents/skills/tdd`: Enforces a disciplined Red-Green-Refactor (TDD) workflow in TypeScript/Node.js. Use this whenever creating new features…
+- [typed-service-contracts](https://github.com/google-labs-code/design.md/blob/main/.agents/skills/typed-service-contracts/SKILL.md) `.agents/skills/typed-service-contracts`: Architecture standard for building robust, type-safe TypeScript services using the "Spec and Handler" pattern. Use when…
 
 ## [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad)
 
-29.2k stars, 9 skills, MIT
+29.3k stars, 9 skills, MIT
 
 _Design physical products with AI_
 
-- [cad](https://github.com/earthtojake/text-to-cad/blob/main/skills/cad/SKILL.md) `skills/cad`
-- [engineering-drawing](https://github.com/earthtojake/text-to-cad/blob/main/skills/engineering-drawing/SKILL.md) `skills/engineering-drawing`
-- [fea](https://github.com/earthtojake/text-to-cad/blob/main/skills/fea/SKILL.md) `skills/fea`
-- [implicits](https://github.com/earthtojake/text-to-cad/blob/main/skills/implicits/SKILL.md) `skills/implicits`
-- [pcb](https://github.com/earthtojake/text-to-cad/blob/main/skills/pcb/SKILL.md) `skills/pcb`
-- [print3d](https://github.com/earthtojake/text-to-cad/blob/main/skills/print3d/SKILL.md) `skills/print3d`
-- [render](https://github.com/earthtojake/text-to-cad/blob/main/skills/render/SKILL.md) `skills/render`
-- [robot-simulation](https://github.com/earthtojake/text-to-cad/blob/main/skills/robot-simulation/SKILL.md) `skills/robot-simulation`
-- [sendcutsend](https://github.com/earthtojake/text-to-cad/blob/main/skills/sendcutsend/SKILL.md) `skills/sendcutsend`
+- [cad](https://github.com/earthtojake/text-to-cad/blob/main/skills/cad/SKILL.md) `skills/cad`: Designs and edits 3D CAD - parametric parts, assemblies, mechanisms and 2D cut profiles, written as build123d Python an…
+- [engineering-drawing](https://github.com/earthtojake/text-to-cad/blob/main/skills/engineering-drawing/SKILL.md) `skills/engineering-drawing`: Makes an engineering drawing of a part as a PDF, projected from its 3D geometry so the drawing follows the model, with…
+- [fea](https://github.com/earthtojake/text-to-cad/blob/main/skills/fea/SKILL.md) `skills/fea`: Checks whether a part, or an assembly of bonded parts, is strong enough under its loads, as a linear static stress stud…
+- [implicits](https://github.com/earthtojake/text-to-cad/blob/main/skills/implicits/SKILL.md) `skills/implicits`: Designs implicit models - shapes defined by a signed-distance field - and shows them live in the text-to-cad viewer, wi…
+- [pcb](https://github.com/earthtojake/text-to-cad/blob/main/skills/pcb/SKILL.md) `skills/pcb`: Designs, edits and reviews KiCad circuit boards and schematics (.kicad_pcb, .kicad_sch). Use for any request about a PC…
+- [print3d](https://github.com/earthtojake/text-to-cad/blob/main/skills/print3d/SKILL.md) `skills/print3d`: Gets a part 3D printed - slices an .stl, .3mf or .obj into G-code with OrcaSlicer and, for a Bambu Lab printer, hands i…
+- [render](https://github.com/earthtojake/text-to-cad/blob/main/skills/render/SKILL.md) `skills/render`: Renders photoreal images and videos of a text-to-cad model, a STEP or an xbf with Blender - a hero shot, a product or R…
+- [robot-simulation](https://github.com/earthtojake/text-to-cad/blob/main/skills/robot-simulation/SKILL.md) `skills/robot-simulation`: Writes and reviews robot and world descriptions (URDF, SRDF, MJCF) for ROS, MoveIt and MuJoCo. Use to generate a robot…
+- [sendcutsend](https://github.com/earthtojake/text-to-cad/blob/main/skills/sendcutsend/SKILL.md) `skills/sendcutsend`: Checks DXF and STEP files against SendCutSend.com's ordering guide, catalog and specs before an order. Use when the per…
 
 ## [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills)
 
-17.0k stars, 8 skills, MIT
+17.1k stars, 8 skills, MIT
 
 _ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more._
 
-- [beautiful-article](https://github.com/ConardLi/garden-skills/blob/main/skills/beautiful-article/SKILL.md) `skills/beautiful-article`
-- [figure-studio](https://github.com/ConardLi/garden-skills/blob/main/skills/figure-studio/SKILL.md) `skills/figure-studio`
-- [gpt-image-2](https://github.com/ConardLi/garden-skills/blob/main/skills/gpt-image-2/SKILL.md) `skills/gpt-image-2`
-- [kb-retriever](https://github.com/ConardLi/garden-skills/blob/main/skills/kb-retriever/SKILL.md) `skills/kb-retriever`
-- [motion-showreel](https://github.com/ConardLi/garden-skills/blob/main/skills/motion-showreel/SKILL.md) `skills/motion-showreel`
-- [sound-studio](https://github.com/ConardLi/garden-skills/blob/main/skills/sound-studio/SKILL.md) `skills/sound-studio`
-- [web-design-engineer](https://github.com/ConardLi/garden-skills/blob/main/skills/web-design-engineer/SKILL.md) `skills/web-design-engineer`
-- [web-video-presentation](https://github.com/ConardLi/garden-skills/blob/main/skills/web-video-presentation/SKILL.md) `skills/web-video-presentation`
+- [beautiful-article](https://github.com/ConardLi/garden-skills/blob/main/skills/beautiful-article/SKILL.md) `skills/beautiful-article`: 把用户提供的素材（网页 URL / PDF / DOCX / Markdown / 纯文本 / 截图 / 粘贴材料）编辑、设计成一篇美丽的、可离线打开和分享的**单文件 HTML 网页文章**。基于 reacticle 组件协议：不手写裸…
+- [figure-studio](https://github.com/ConardLi/garden-skills/blob/main/skills/figure-studio/SKILL.md) `skills/figure-studio`: 用代码画图，一份结构文件出三种交付物：可点击探索的单文件交互 HTML、按期刊栏宽/幻灯片/小红书排好版的出版图（SVG、PDF、PNG），以及连线吸附在形状上、能直接改的 PPTX、draw.io、Excalidraw。覆盖系统架构图、…
+- [gpt-image-2](https://github.com/ConardLi/garden-skills/blob/main/skills/gpt-image-2/SKILL.md) `skills/gpt-image-2`: 面向 GPT Image 2 的图像生成 / 编辑技能。可在 3 种环境下使用：(A) Garden 本地模式，通过 OpenAI 兼容接口直接出图并落盘；(B) Host-Native 模式，把本 Skill 当作提示词工程指引，把渲染…
+- [kb-retriever](https://github.com/ConardLi/garden-skills/blob/main/skills/kb-retriever/SKILL.md) `skills/kb-retriever`: 面向本地知识库目录的检索和问答助手。核心流程：(1)分层索引导航 (2)遇到PDF/Excel时必须先读取references学习处理方法 (3)处理文件后再检索。按文件类型组合使用 grep、Read、pdfplumber、pandas…
+- [motion-showreel](https://github.com/ConardLi/garden-skills/blob/main/skills/motion-showreel/SKILL.md) `skills/motion-showreel`: 用代码制作图形、文字或界面动画视频，输出 MP4 和可编辑源码，最长 20 分钟。适用于动效作品集、产品片、UI 动效、动态排版、Logo 片头、生成艺术与讲解视频；支持独立选择 BGM/音效来源、用户口播，以及用用户提供的口播稿通过 T…
+- [sound-studio](https://github.com/ConardLi/garden-skills/blob/main/skills/sound-studio/SKILL.md) `skills/sound-studio`: 生成、查找、混音和交付音频文件：离线合成音效、UI 提示音、游戏音效包、转场 whoosh/riser/impact、片头 stinger、可无缝循环的环境声和短配乐；从 Pixabay、Freesound、Mixkit、Kenney 搜…
+- [web-design-engineer](https://github.com/ConardLi/garden-skills/blob/main/skills/web-design-engineer/SKILL.md) `skills/web-design-engineer`: Build or redesign polished browser-rendered visual artifacts with HTML/CSS/JavaScript/React: pages, dashboards, prototy…
+- [web-video-presentation](https://github.com/ConardLi/garden-skills/blob/main/skills/web-video-presentation/SKILL.md) `skills/web-video-presentation`: 把一篇文章或口播稿，做成"看起来像视频"的点击驱动 16:9 网页演示，可选合成口播音频。流程：原始文章 → **一次产出**口播稿 + outline 开发计划 → 用户**一次对齐** 5 件事（稿子 / outline / 主题 /…
 
 ## [Anionex/banana-slides](https://github.com/Anionex/banana-slides)
 
-16.2k stars, 1 skills, AGPL-3.0
+16.3k stars, 1 skills, AGPL-3.0
 
 _一站式原生AI PPT生成应用，几分钟内生成一套幻灯片; 支持上传任意模板图片，上传任意素材&智能解析，一句话/大纲/页面描述自动生成PPT，口头修改指定区域、一键导出可编辑ppt、视频等 - An AI-native slides generator based on nano banana/gpt-image🏞️_
 
-- [banana-cli](https://github.com/Anionex/banana-slides/blob/main/skills/banana-cli/SKILL.md) `skills/banana-cli`
+- [banana-cli](https://github.com/Anionex/banana-slides/blob/main/skills/banana-cli/SKILL.md) `skills/banana-cli`: CLI tool for creating, managing, and exporting AI-generated presentations via the Banana Slides API. Use when the user…
 
 ## [jakubkrehel/skills](https://github.com/jakubkrehel/skills)
 
-14.4k stars, 17 skills, MIT
+14.5k stars, 17 skills, MIT
 
 _A collection of agent skills that help you build great interfaces._
 
-- [afk](https://github.com/jakubkrehel/skills/blob/main/skills/afk/SKILL.md) `skills/afk`
-- [better-accessibility](https://github.com/jakubkrehel/skills/blob/main/skills/better-accessibility/SKILL.md) `skills/better-accessibility`
-- [better-colors](https://github.com/jakubkrehel/skills/blob/main/skills/better-colors/SKILL.md) `skills/better-colors`
-- [better-interface](https://github.com/jakubkrehel/skills/blob/main/skills/better-interface/SKILL.md) `skills/better-interface`
-- [better-layout](https://github.com/jakubkrehel/skills/blob/main/skills/better-layout/SKILL.md) `skills/better-layout`
-- [better-motion](https://github.com/jakubkrehel/skills/blob/main/skills/better-motion/SKILL.md) `skills/better-motion`
-- [better-typography](https://github.com/jakubkrehel/skills/blob/main/skills/better-typography/SKILL.md) `skills/better-typography`
-- [better-ui](https://github.com/jakubkrehel/skills/blob/main/skills/better-ui/SKILL.md) `skills/better-ui`
-- [better-writing](https://github.com/jakubkrehel/skills/blob/main/skills/better-writing/SKILL.md) `skills/better-writing`
-- [break](https://github.com/jakubkrehel/skills/blob/main/skills/break/SKILL.md) `skills/break`
-- [build-design](https://github.com/jakubkrehel/skills/blob/main/skills/build-design/SKILL.md) `skills/build-design`
-- [explain-interface](https://github.com/jakubkrehel/skills/blob/main/skills/explain-interface/SKILL.md) `skills/explain-interface`
-- [interface-review](https://github.com/jakubkrehel/skills/blob/main/skills/interface-review/SKILL.md) `skills/interface-review`
-- [state-machine](https://github.com/jakubkrehel/skills/blob/main/skills/state-machine/SKILL.md) `skills/state-machine`
-- [upskill](https://github.com/jakubkrehel/skills/blob/main/skills/upskill/SKILL.md) `skills/upskill`
-- [variant](https://github.com/jakubkrehel/skills/blob/main/skills/variant/SKILL.md) `skills/variant`
-- [viewport-audit](https://github.com/jakubkrehel/skills/blob/main/skills/viewport-audit/SKILL.md) `skills/viewport-audit`
-
-## [yizhiyanhua-ai/fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph)
-
-12.2k stars, 2 skills, MIT
-
-_Generate production-quality SVG+PNG technical diagrams from natural language. 7 styles, UML support, and AI/Agent workflow patterns._
-
-- [fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph/blob/main/SKILL.md) `.`
-- [fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph/blob/main/skills/fireworks-tech-graph/SKILL.md) `skills/fireworks-tech-graph`
+- [afk](https://github.com/jakubkrehel/skills/blob/main/skills/afk/SKILL.md) `skills/afk`: Works through a project while you're away, finding improvements and new ideas, building the best of them on a local bra…
+- [better-accessibility](https://github.com/jakubkrehel/skills/blob/main/skills/better-accessibility/SKILL.md) `skills/better-accessibility`: Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and z…
+- [better-colors](https://github.com/jakubkrehel/skills/blob/main/skills/better-colors/SKILL.md) `skills/better-colors`: Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measurin…
+- [better-interface](https://github.com/jakubkrehel/skills/blob/main/skills/better-interface/SKILL.md) `skills/better-interface`: Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color, UI polish and motio…
+- [better-layout](https://github.com/jakubkrehel/skills/blob/main/skills/better-layout/SKILL.md) `skills/better-layout`: Sets grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when i…
+- [better-motion](https://github.com/jakubkrehel/skills/blob/main/skills/better-motion/SKILL.md) `skills/better-motion`: Decides what should animate and builds it, with exact values for duration, easing, scale and distance and recipes for e…
+- [better-typography](https://github.com/jakubkrehel/skills/blob/main/skills/better-typography/SKILL.md) `skills/better-typography`: Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuati…
+- [better-ui](https://github.com/jakubkrehel/skills/blob/main/skills/better-ui/SKILL.md) `skills/better-ui`: Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states.
+- [better-writing](https://github.com/jakubkrehel/skills/blob/main/skills/better-writing/SKILL.md) `skills/better-writing`: Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the product'…
+- [break](https://github.com/jakubkrehel/skills/blob/main/skills/break/SKILL.md) `skills/break`: Renders a component you choose under every scenario that can reach it on a temporary page and stress tests it.
+- [build-design](https://github.com/jakubkrehel/skills/blob/main/skills/build-design/SKILL.md) `skills/build-design`: Builds UI from a Figma file or a design image so it matches the design, using the project's existing tokens and compone…
+- [explain-interface](https://github.com/jakubkrehel/skills/blob/main/skills/explain-interface/SKILL.md) `skills/explain-interface`: Explains how a website, a visual effect or an animation was built, from a live URL or a screenshot.
+- [interface-review](https://github.com/jakubkrehel/skills/blob/main/skills/interface-review/SKILL.md) `skills/interface-review`: Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across acce…
+- [state-machine](https://github.com/jakubkrehel/skills/blob/main/skills/state-machine/SKILL.md) `skills/state-machine`: Renders every state of a component you choose on a throwaway page, with mock data and a switcher, so you can work on ea…
+- [upskill](https://github.com/jakubkrehel/skills/blob/main/skills/upskill/SKILL.md) `skills/upskill`: Studies a project and your past agent sessions on it, proposes the skills, hooks and automations that would have saved…
+- [variant](https://github.com/jakubkrehel/skills/blob/main/skills/variant/SKILL.md) `skills/variant`: Builds multiple variants of a component you're working on and helps you iterate and pick one.
+- [viewport-audit](https://github.com/jakubkrehel/skills/blob/main/skills/viewport-audit/SKILL.md) `skills/viewport-audit`: Audits your app at every width from phone to desktop, fixes what breaks or looks awkward and saves annotated before and…
 
 ## [MengTo/Skills](https://github.com/MengTo/Skills)
 
-12.1k stars, 310 skills, MIT
+13.4k stars, 310 skills, MIT
 
 _Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games._
 
-- [3d-cloth-material](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-cloth-material/SKILL.md) `agent-skills/3d/3d-cloth-material`
-- [3d-construction-sequence](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-construction-sequence/SKILL.md) `agent-skills/3d/3d-construction-sequence`
-- [3d-falling-leaves](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-falling-leaves/SKILL.md) `agent-skills/3d/3d-falling-leaves`
-- [3d-feature-objects](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-feature-objects/SKILL.md) `agent-skills/3d/3d-feature-objects`
-- [3d-floorplan-intro](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-floorplan-intro/SKILL.md) `agent-skills/3d/3d-floorplan-intro`
-- [3d-four-seasons](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-four-seasons/SKILL.md) `agent-skills/3d/3d-four-seasons`
-- [3d-harbour-water](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-harbour-water/SKILL.md) `agent-skills/3d/3d-harbour-water`
-- [3d-high-poly-models](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-high-poly-models/SKILL.md) `agent-skills/3d/3d-high-poly-models`
-- [3d-high-resolution-textures](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-high-resolution-textures/SKILL.md) `agent-skills/3d/3d-high-resolution-textures`
-- [3d-kasumidera-ultra-realism](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-kasumidera-ultra-realism/SKILL.md) `agent-skills/3d/3d-kasumidera-ultra-realism`
-- [3d-metal-material](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-metal-material/SKILL.md) `agent-skills/3d/3d-metal-material`
-- [3d-modular-buildings](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-modular-buildings/SKILL.md) `agent-skills/3d/3d-modular-buildings`
-- [3d-orbit-inspect-demo](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-orbit-inspect-demo/SKILL.md) `agent-skills/3d/3d-orbit-inspect-demo`
-- [3d-paper-material](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-paper-material/SKILL.md) `agent-skills/3d/3d-paper-material`
-- [3d-retina-resolution](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-retina-resolution/SKILL.md) `agent-skills/3d/3d-retina-resolution`
-- [3d-sky-background](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-sky-background/SKILL.md) `agent-skills/3d/3d-sky-background`
-- [3d-sky-rays](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-sky-rays/SKILL.md) `agent-skills/3d/3d-sky-rays`
-- [3d-survey-scan](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-survey-scan/SKILL.md) `agent-skills/3d/3d-survey-scan`
-- [3d-ultra-realistic-water](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-ultra-realistic-water/SKILL.md) `agent-skills/3d/3d-ultra-realistic-water`
-- [3d-underwater-god-rays](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-underwater-god-rays/SKILL.md) `agent-skills/3d/3d-underwater-god-rays`
-- [3d-virtual-tour](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-virtual-tour/SKILL.md) `agent-skills/3d/3d-virtual-tour`
-- [3d-wood-lighting-scorecard](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-wood-lighting-scorecard/SKILL.md) `agent-skills/3d/3d-wood-lighting-scorecard`
-- [3d-wood-material](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-wood-material/SKILL.md) `agent-skills/3d/3d-wood-material`
-- [animate-a-station-sign](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/animate-a-station-sign/SKILL.md) `agent-skills/3d/animate-a-station-sign`
-- [animate-ashwyrm-moves](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/animate-ashwyrm-moves/SKILL.md) `agent-skills/3d/animate-ashwyrm-moves`
-- [animate-procedural-birds](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/animate-procedural-birds/SKILL.md) `agent-skills/3d/animate-procedural-birds`
-- [build-a-cyberpunk-room](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/build-a-cyberpunk-room/SKILL.md) `agent-skills/3d/build-a-cyberpunk-room`
-- [build-ashwyrm-character](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/build-ashwyrm-character/SKILL.md) `agent-skills/3d/build-ashwyrm-character`
-- [build-readable-3d-books](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/build-readable-3d-books/SKILL.md) `agent-skills/3d/build-readable-3d-books`
-- [control-camera-lenses](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/control-camera-lenses/SKILL.md) `agent-skills/3d/control-camera-lenses`
-- [endless-riding-parallax](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/endless-riding-parallax/SKILL.md) `agent-skills/3d/endless-riding-parallax`
-- [forest-floor-specimen](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/forest-floor-specimen/SKILL.md) `agent-skills/3d/forest-floor-specimen`
-- [hover-particle-dissolve](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/hover-particle-dissolve/SKILL.md) `agent-skills/3d/hover-particle-dissolve`
-- [inspect-game-cartridges](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/inspect-game-cartridges/SKILL.md) `agent-skills/3d/inspect-game-cartridges`
-- [interactive-topography](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/interactive-topography/SKILL.md) `agent-skills/3d/interactive-topography`
-- [light-a-threejs-workspace](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/light-a-threejs-workspace/SKILL.md) `agent-skills/3d/light-a-threejs-workspace`
-- [light-shallow-focus-groves](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/light-shallow-focus-groves/SKILL.md) `agent-skills/3d/light-shallow-focus-groves`
-- [model-retro-consoles](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/model-retro-consoles/SKILL.md) `agent-skills/3d/model-retro-consoles`
-- [model-threejs-control-icons](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/model-threejs-control-icons/SKILL.md) `agent-skills/3d/model-threejs-control-icons`
-- [perching-butterfly](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/perching-butterfly/SKILL.md) `agent-skills/3d/perching-butterfly`
-- [project-depth-mapped-layers](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/project-depth-mapped-layers/SKILL.md) `agent-skills/3d/project-depth-mapped-layers`
-- [relight-layers-in-blender](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/relight-layers-in-blender/SKILL.md) `agent-skills/3d/relight-layers-in-blender`
-- [relight-painted-surfaces](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/relight-painted-surfaces/SKILL.md) `agent-skills/3d/relight-painted-surfaces`
-- [ride-particles-and-clouds](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/ride-particles-and-clouds/SKILL.md) `agent-skills/3d/ride-particles-and-clouds`
-- [rig-modular-characters](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/rig-modular-characters/SKILL.md) `agent-skills/3d/rig-modular-characters`
-- [scroll-3d-scene-tour](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/scroll-3d-scene-tour/SKILL.md) `agent-skills/3d/scroll-3d-scene-tour`
-- [scroll-fisheye-dolly-zoom](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/scroll-fisheye-dolly-zoom/SKILL.md) `agent-skills/3d/scroll-fisheye-dolly-zoom`
-- [sculpt-wax-seals](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/sculpt-wax-seals/SKILL.md) `agent-skills/3d/sculpt-wax-seals`
-- [simulate-character-cloth](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/simulate-character-cloth/SKILL.md) `agent-skills/3d/simulate-character-cloth`
-- [stage-3d-portraits](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/stage-3d-portraits/SKILL.md) `agent-skills/3d/stage-3d-portraits`
-- [woodland-chapter-cameras](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/woodland-chapter-cameras/SKILL.md) `agent-skills/3d/woodland-chapter-cameras`
-- [article-prompts-to-skills](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/article-prompts-to-skills/SKILL.md) `agent-skills/codex/article-prompts-to-skills`
-- [audit-reference-originality](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/audit-reference-originality/SKILL.md) `agent-skills/codex/audit-reference-originality`
-- [audit-verify-explain-grade-5](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/audit-verify-explain-grade-5/SKILL.md) `agent-skills/codex/audit-verify-explain-grade-5`
-- [browser-video-recording](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/browser-video-recording/SKILL.md) `agent-skills/codex/browser-video-recording`
-- [build-daily-inspiration-sites](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/build-daily-inspiration-sites/SKILL.md) `agent-skills/codex/build-daily-inspiration-sites`
-- [codex-gpt-image-2-5-flare](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/codex-gpt-image-2-5-flare/SKILL.md) `agent-skills/codex/codex-gpt-image-2-5-flare`
-- [daily-ui-inspiration-capture](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/daily-ui-inspiration-capture/SKILL.md) `agent-skills/codex/daily-ui-inspiration-capture`
-- [elevenlabs-tts](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/elevenlabs-tts/SKILL.md) `agent-skills/codex/elevenlabs-tts`
-- [generate-reference-inspired-brand-worlds](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/generate-reference-inspired-brand-worlds/SKILL.md) `agent-skills/codex/generate-reference-inspired-brand-worlds`
-- [html-to-interaction-prompts](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/html-to-interaction-prompts/SKILL.md) `agent-skills/codex/html-to-interaction-prompts`
-- [implement-fog-of-war](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/implement-fog-of-war/SKILL.md) `agent-skills/codex/implement-fog-of-war`
-- [iterate-until-verified](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/iterate-until-verified/SKILL.md) `agent-skills/codex/iterate-until-verified`
-- [optimize-web-animations](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/optimize-web-animations/SKILL.md) `agent-skills/codex/optimize-web-animations`
-- [performance-profiling](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/performance-profiling/SKILL.md) `agent-skills/codex/performance-profiling`
-- [publish-project-to-github](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/publish-project-to-github/SKILL.md) `agent-skills/codex/publish-project-to-github`
-- [stitched-full-page-capture](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/stitched-full-page-capture/SKILL.md) `agent-skills/codex/stitched-full-page-capture`
-- [video-to-superprompt](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/video-to-superprompt/SKILL.md) `agent-skills/codex/video-to-superprompt`
-- [web-technique-to-skill](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/web-technique-to-skill/SKILL.md) `agent-skills/codex/web-technique-to-skill`
-- [write-like-meng-on-x](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/write-like-meng-on-x/SKILL.md) `agent-skills/codex/write-like-meng-on-x`
-- [x-bookmark-quote-posts](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/x-bookmark-quote-posts/SKILL.md) `agent-skills/codex/x-bookmark-quote-posts`
-- [build-elemental-spells](https://github.com/MengTo/Skills/blob/main/agent-skills/game-combat/build-elemental-spells/SKILL.md) `agent-skills/game-combat/build-elemental-spells`
-- [fire-smoke-skill-vfx](https://github.com/MengTo/Skills/blob/main/agent-skills/game-combat/fire-smoke-skill-vfx/SKILL.md) `agent-skills/game-combat/fire-smoke-skill-vfx`
-- [game-dev-combat-animation](https://github.com/MengTo/Skills/blob/main/agent-skills/game-combat/game-dev-combat-animation/SKILL.md) `agent-skills/game-combat/game-dev-combat-animation`
-- [game-dev-combat-skill-polish](https://github.com/MengTo/Skills/blob/main/agent-skills/game-combat/game-dev-combat-skill-polish/SKILL.md) `agent-skills/game-combat/game-dev-combat-skill-polish`
-- [ice-frost-skill-vfx](https://github.com/MengTo/Skills/blob/main/agent-skills/game-combat/ice-frost-skill-vfx/SKILL.md) `agent-skills/game-combat/ice-frost-skill-vfx`
-- [lightning-energy-skill-vfx](https://github.com/MengTo/Skills/blob/main/agent-skills/game-combat/lightning-energy-skill-vfx/SKILL.md) `agent-skills/game-combat/lightning-energy-skill-vfx`
-- [water-crystal-skill-vfx](https://github.com/MengTo/Skills/blob/main/agent-skills/game-combat/water-crystal-skill-vfx/SKILL.md) `agent-skills/game-combat/water-crystal-skill-vfx`
-- [aaa-realism-persistence](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/aaa-realism-persistence/SKILL.md) `agent-skills/game-development/aaa-realism-persistence`
-- [animate-3d-construction](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/animate-3d-construction/SKILL.md) `agent-skills/game-development/animate-3d-construction`
-- [animated-pixel-backgrounds](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/animated-pixel-backgrounds/SKILL.md) `agent-skills/game-development/animated-pixel-backgrounds`
-- [author-game-foley](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/author-game-foley/SKILL.md) `agent-skills/game-development/author-game-foley`
-- [author-game-levels](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/author-game-levels/SKILL.md) `agent-skills/game-development/author-game-levels`
-- [build-3d-character-selector](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-3d-character-selector/SKILL.md) `agent-skills/game-development/build-3d-character-selector`
-- [build-custom-car-garages](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-custom-car-garages/SKILL.md) `agent-skills/game-development/build-custom-car-garages`
-- [build-first-person-spellblade](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-first-person-spellblade/SKILL.md) `agent-skills/game-development/build-first-person-spellblade`
-- [build-game-audio-feedback](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-audio-feedback/SKILL.md) `agent-skills/game-development/build-game-audio-feedback`
-- [build-game-camera-controls](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-camera-controls/SKILL.md) `agent-skills/game-development/build-game-camera-controls`
-- [build-game-changelog](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-changelog/SKILL.md) `agent-skills/game-development/build-game-changelog`
-- [build-game-cooking](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-cooking/SKILL.md) `agent-skills/game-development/build-game-cooking`
-- [build-game-farming](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-farming/SKILL.md) `agent-skills/game-development/build-game-farming`
-- [build-game-fishing](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-fishing/SKILL.md) `agent-skills/game-development/build-game-fishing`
-- [build-game-inventory](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-inventory/SKILL.md) `agent-skills/game-development/build-game-inventory`
-- [build-game-map-editor](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-map-editor/SKILL.md) `agent-skills/game-development/build-game-map-editor`
-- [build-game-monster-system](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-monster-system/SKILL.md) `agent-skills/game-development/build-game-monster-system`
-- [build-hybrid-game-assets](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-hybrid-game-assets/SKILL.md) `agent-skills/game-development/build-hybrid-game-assets`
-- [build-isometric-arpg](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-isometric-arpg/SKILL.md) `agent-skills/game-development/build-isometric-arpg`
-- [build-japanese-driving-towns](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-japanese-driving-towns/SKILL.md) `agent-skills/game-development/build-japanese-driving-towns`
-- [build-lens-raindrops](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-lens-raindrops/SKILL.md) `agent-skills/game-development/build-lens-raindrops`
-- [build-mobile-threejs-games](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-mobile-threejs-games/SKILL.md) `agent-skills/game-development/build-mobile-threejs-games`
-- [build-point-cloud-scan](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-point-cloud-scan/SKILL.md) `agent-skills/game-development/build-point-cloud-scan`
-- [build-retrofuturistic-3d-worlds](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-retrofuturistic-3d-worlds/SKILL.md) `agent-skills/game-development/build-retrofuturistic-3d-worlds`
-- [build-rigged-game-assets](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-rigged-game-assets/SKILL.md) `agent-skills/game-development/build-rigged-game-assets`
-- [build-threejs-enemy-systems](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-threejs-enemy-systems/SKILL.md) `agent-skills/game-development/build-threejs-enemy-systems`
-- [build-ultra-realistic-game-interiors](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-ultra-realistic-game-interiors/SKILL.md) `agent-skills/game-development/build-ultra-realistic-game-interiors`
-- [build-vesperfall-review-assets](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-vesperfall-review-assets/SKILL.md) `agent-skills/game-development/build-vesperfall-review-assets`
-- [build-wayfinder-hud](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-wayfinder-hud/SKILL.md) `agent-skills/game-development/build-wayfinder-hud`
-- [character-rig](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/character-rig/SKILL.md) `agent-skills/game-development/character-rig`
-- [character-turnaround-sheet](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/character-turnaround-sheet/SKILL.md) `agent-skills/game-development/character-turnaround-sheet`
-- [create-game-vfx](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/create-game-vfx/SKILL.md) `agent-skills/game-development/create-game-vfx`
-- [design-action-combat](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/design-action-combat/SKILL.md) `agent-skills/game-development/design-action-combat`
-- [design-an-environmental-mystery](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/design-an-environmental-mystery/SKILL.md) `agent-skills/game-development/design-an-environmental-mystery`
-- [design-game-encounters](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/design-game-encounters/SKILL.md) `agent-skills/game-development/design-game-encounters`
-- [design-glass-game-hud](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/design-glass-game-hud/SKILL.md) `agent-skills/game-development/design-glass-game-hud`
-- [game-bosses](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/game-bosses/SKILL.md) `agent-skills/game-development/game-bosses`
-- [game-dev-character-model](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/game-dev-character-model/SKILL.md) `agent-skills/game-development/game-dev-character-model`
-- [game-vfx](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/game-vfx/SKILL.md) `agent-skills/game-development/game-vfx`
-- [image-to-3d-character](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/image-to-3d-character/SKILL.md) `agent-skills/game-development/image-to-3d-character`
-- [image-to-rigged-character](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/image-to-rigged-character/SKILL.md) `agent-skills/game-development/image-to-rigged-character`
-- [model-procedural-3d-cars](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/model-procedural-3d-cars/SKILL.md) `agent-skills/game-development/model-procedural-3d-cars`
-- [optimize-threejs-games](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/optimize-threejs-games/SKILL.md) `agent-skills/game-development/optimize-threejs-games`
-- [pixel-game-shaders](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/pixel-game-shaders/SKILL.md) `agent-skills/game-development/pixel-game-shaders`
-- [pixel-game](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/pixel-game/SKILL.md) `agent-skills/game-development/pixel-game`
-- [procedural-dungeons](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/procedural-dungeons/SKILL.md) `agent-skills/game-development/procedural-dungeons`
-- [ship-web-games](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/ship-web-games/SKILL.md) `agent-skills/game-development/ship-web-games`
-- [site-3d-game-structures](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/site-3d-game-structures/SKILL.md) `agent-skills/game-development/site-3d-game-structures`
-- [test-playable-web-games](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/test-playable-web-games/SKILL.md) `agent-skills/game-development/test-playable-web-games`
-- [texture-3d-game-landscapes](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/texture-3d-game-landscapes/SKILL.md) `agent-skills/game-development/texture-3d-game-landscapes`
-- [tune-enemy-ai](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/tune-enemy-ai/SKILL.md) `agent-skills/game-development/tune-enemy-ai`
-- [video-to-animations](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/video-to-animations/SKILL.md) `agent-skills/game-development/video-to-animations`
-- [illustration-bold-pop](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-bold-pop/SKILL.md) `agent-skills/illustration/illustration-bold-pop`
-- [illustration-flat-with-black](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-flat-with-black/SKILL.md) `agent-skills/illustration/illustration-flat-with-black`
-- [illustration-flat](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-flat/SKILL.md) `agent-skills/illustration/illustration-flat`
-- [illustration-framed-panel](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-framed-panel/SKILL.md) `agent-skills/illustration/illustration-framed-panel`
-- [illustration-grainy-gouache](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-grainy-gouache/SKILL.md) `agent-skills/illustration/illustration-grainy-gouache`
-- [illustration-halftone-line](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-halftone-line/SKILL.md) `agent-skills/illustration/illustration-halftone-line`
-- [illustration-ink-sketch](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-ink-sketch/SKILL.md) `agent-skills/illustration/illustration-ink-sketch`
-- [illustration-isometric-mono](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-isometric-mono/SKILL.md) `agent-skills/illustration/illustration-isometric-mono`
-- [illustration-isometric-v2](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-isometric-v2/SKILL.md) `agent-skills/illustration/illustration-isometric-v2`
-- [illustration-line-interior](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-line-interior/SKILL.md) `agent-skills/illustration/illustration-line-interior`
-- [illustration-one-line](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-one-line/SKILL.md) `agent-skills/illustration/illustration-one-line`
-- [illustration-outlined-cartoon](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-outlined-cartoon/SKILL.md) `agent-skills/illustration/illustration-outlined-cartoon`
-- [illustration-teal-spot](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-teal-spot/SKILL.md) `agent-skills/illustration/illustration-teal-spot`
-- [illustration-two-colour-brush](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-two-colour-brush/SKILL.md) `agent-skills/illustration/illustration-two-colour-brush`
-- [illustration-vintage-emblem](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-vintage-emblem/SKILL.md) `agent-skills/illustration/illustration-vintage-emblem`
-- [3d-realism-with-dream-loop](https://github.com/MengTo/Skills/blob/main/agent-skills/mac-development/3d-realism-with-dream-loop/SKILL.md) `agent-skills/mac-development/3d-realism-with-dream-loop`
-- [build-mac-app-with-threejs](https://github.com/MengTo/Skills/blob/main/agent-skills/mac-development/build-mac-app-with-threejs/SKILL.md) `agent-skills/mac-development/build-mac-app-with-threejs`
-- [reverse-engineer-devices-and-apps](https://github.com/MengTo/Skills/blob/main/agent-skills/mac-development/reverse-engineer-devices-and-apps/SKILL.md) `agent-skills/mac-development/reverse-engineer-devices-and-apps`
-- [aura-asset-images](https://github.com/MengTo/Skills/blob/main/agent-skills/media/aura-asset-images/SKILL.md) `agent-skills/media/aura-asset-images`
-- [create-ai-avatar](https://github.com/MengTo/Skills/blob/main/agent-skills/media/create-ai-avatar/SKILL.md) `agent-skills/media/create-ai-avatar`
-- [digital-twin](https://github.com/MengTo/Skills/blob/main/agent-skills/media/digital-twin/SKILL.md) `agent-skills/media/digital-twin`
-- [html-explainer-video](https://github.com/MengTo/Skills/blob/main/agent-skills/media/html-explainer-video/SKILL.md) `agent-skills/media/html-explainer-video`
-- [html-reel](https://github.com/MengTo/Skills/blob/main/agent-skills/media/html-reel/SKILL.md) `agent-skills/media/html-reel`
-- [unsplash-asset-images](https://github.com/MengTo/Skills/blob/main/agent-skills/media/unsplash-asset-images/SKILL.md) `agent-skills/media/unsplash-asset-images`
-- [url-to-motion-design](https://github.com/MengTo/Skills/blob/main/agent-skills/media/url-to-motion-design/SKILL.md) `agent-skills/media/url-to-motion-design`
-- [animate-chrome-wordmarks](https://github.com/MengTo/Skills/blob/main/agent-skills/procedural-film/animate-chrome-wordmarks/SKILL.md) `agent-skills/procedural-film/animate-chrome-wordmarks`
-- [animate-human-and-robot-hands](https://github.com/MengTo/Skills/blob/main/agent-skills/procedural-film/animate-human-and-robot-hands/SKILL.md) `agent-skills/procedural-film/animate-human-and-robot-hands`
-- [block-first-person-camera-motion](https://github.com/MengTo/Skills/blob/main/agent-skills/procedural-film/block-first-person-camera-motion/SKILL.md) `agent-skills/procedural-film/block-first-person-camera-motion`
-- [design-motion-for-shot-transitions](https://github.com/MengTo/Skills/blob/main/agent-skills/procedural-film/design-motion-for-shot-transitions/SKILL.md) `agent-skills/procedural-film/design-motion-for-shot-transitions`
-- [design-spatial-ar-readouts](https://github.com/MengTo/Skills/blob/main/agent-skills/procedural-film/design-spatial-ar-readouts/SKILL.md) `agent-skills/procedural-film/design-spatial-ar-readouts`
-- [direct-procedural-short-films](https://github.com/MengTo/Skills/blob/main/agent-skills/procedural-film/direct-procedural-short-films/SKILL.md) `agent-skills/procedural-film/direct-procedural-short-films`
-- [light-photorealistic-threejs-sets](https://github.com/MengTo/Skills/blob/main/agent-skills/procedural-film/light-photorealistic-threejs-sets/SKILL.md) `agent-skills/procedural-film/light-photorealistic-threejs-sets`
-- [project-surface-dot-grids](https://github.com/MengTo/Skills/blob/main/agent-skills/procedural-film/project-surface-dot-grids/SKILL.md) `agent-skills/procedural-film/project-surface-dot-grids`
-- [render-eyewear-and-lens-distortion](https://github.com/MengTo/Skills/blob/main/agent-skills/procedural-film/render-eyewear-and-lens-distortion/SKILL.md) `agent-skills/procedural-film/render-eyewear-and-lens-distortion`
-- [audit-ai-design-slop](https://github.com/MengTo/Skills/blob/main/agent-skills/ui/audit-ai-design-slop/SKILL.md) `agent-skills/ui/audit-ai-design-slop`
-- [black-liquid-glass](https://github.com/MengTo/Skills/blob/main/agent-skills/ui/black-liquid-glass/SKILL.md) `agent-skills/ui/black-liquid-glass`
-- [design-first-ui-prompting](https://github.com/MengTo/Skills/blob/main/agent-skills/ui/design-first-ui-prompting/SKILL.md) `agent-skills/ui/design-first-ui-prompting`
-- [moss-glass-controls](https://github.com/MengTo/Skills/blob/main/agent-skills/ui/moss-glass-controls/SKILL.md) `agent-skills/ui/moss-glass-controls`
-- [no-ai-design-slop](https://github.com/MengTo/Skills/blob/main/agent-skills/ui/no-ai-design-slop/SKILL.md) `agent-skills/ui/no-ai-design-slop`
-- [refract-liquid-glass](https://github.com/MengTo/Skills/blob/main/agent-skills/ui/refract-liquid-glass/SKILL.md) `agent-skills/ui/refract-liquid-glass`
-- [segmented-field-menu](https://github.com/MengTo/Skills/blob/main/agent-skills/ui/segmented-field-menu/SKILL.md) `agent-skills/ui/segmented-field-menu`
-- [shade-glass-button-press](https://github.com/MengTo/Skills/blob/main/agent-skills/ui/shade-glass-button-press/SKILL.md) `agent-skills/ui/shade-glass-button-press`
-- [slipstream-captions](https://github.com/MengTo/Skills/blob/main/agent-skills/ui/slipstream-captions/SKILL.md) `agent-skills/ui/slipstream-captions`
-- [genjutsu-scene](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/genjutsu-scene/SKILL.md) `agent-skills/video-editing/genjutsu-scene`
-- [landing-page-to-tutorial](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/landing-page-to-tutorial/SKILL.md) `agent-skills/video-editing/landing-page-to-tutorial`
-- [long-video-to-short](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/long-video-to-short/SKILL.md) `agent-skills/video-editing/long-video-to-short`
-- [making-of-film](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/making-of-film/SKILL.md) `agent-skills/video-editing/making-of-film`
-- [plan-youtube-tutorial](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/plan-youtube-tutorial/SKILL.md) `agent-skills/video-editing/plan-youtube-tutorial`
-- [project-to-tutorial-film](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/project-to-tutorial-film/SKILL.md) `agent-skills/video-editing/project-to-tutorial-film`
-- [review-video-scenes](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/review-video-scenes/SKILL.md) `agent-skills/video-editing/review-video-scenes`
-- [room-short-9x16](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/room-short-9x16/SKILL.md) `agent-skills/video-editing/room-short-9x16`
-- [short-release](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/short-release/SKILL.md) `agent-skills/video-editing/short-release`
-- [short-twin-camera](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/short-twin-camera/SKILL.md) `agent-skills/video-editing/short-twin-camera`
-- [sponsored-tutorial-film](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/sponsored-tutorial-film/SKILL.md) `agent-skills/video-editing/sponsored-tutorial-film`
-- [techniques-short](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/techniques-short/SKILL.md) `agent-skills/video-editing/techniques-short`
-- [tiktok-post](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/tiktok-post/SKILL.md) `agent-skills/video-editing/tiktok-post`
-- [weekly-project-roundup](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/weekly-project-roundup/SKILL.md) `agent-skills/video-editing/weekly-project-roundup`
-- [add-mouse-driven-orbit](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/add-mouse-driven-orbit/SKILL.md) `agent-skills/web-design/add-mouse-driven-orbit`
-- [add-shader-cursor-trail](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/add-shader-cursor-trail/SKILL.md) `agent-skills/web-design/add-shader-cursor-trail`
-- [agency-grid-layout-minimal](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/agency-grid-layout-minimal/SKILL.md) `agent-skills/web-design/agency-grid-layout-minimal`
-- [align-diagonal-guides](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/align-diagonal-guides/SKILL.md) `agent-skills/web-design/align-diagonal-guides`
-- [ambient-section-particles](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/ambient-section-particles/SKILL.md) `agent-skills/web-design/ambient-section-particles`
-- [animate-ink-landscapes](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/animate-ink-landscapes/SKILL.md) `agent-skills/web-design/animate-ink-landscapes`
-- [animation-on-scroll](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/animation-on-scroll/SKILL.md) `agent-skills/web-design/animation-on-scroll`
-- [animation-systems](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/animation-systems/SKILL.md) `agent-skills/web-design/animation-systems`
-- [atmosphere-background](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/atmosphere-background/SKILL.md) `agent-skills/web-design/atmosphere-background`
-- [background-grid-webgl](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/background-grid-webgl/SKILL.md) `agent-skills/web-design/background-grid-webgl`
-- [beam-glow-states](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/beam-glow-states/SKILL.md) `agent-skills/web-design/beam-glow-states`
-- [beautiful-shadows](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/beautiful-shadows/SKILL.md) `agent-skills/web-design/beautiful-shadows`
-- [blue-cloudy-clean-modern](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/blue-cloudy-clean-modern/SKILL.md) `agent-skills/web-design/blue-cloudy-clean-modern`
-- [blue-laser-clean-glass-layout](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/blue-laser-clean-glass-layout/SKILL.md) `agent-skills/web-design/blue-laser-clean-glass-layout`
-- [book-serif-index](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/book-serif-index/SKILL.md) `agent-skills/web-design/book-serif-index`
-- [bright-green-tech-system-webgl](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/bright-green-tech-system-webgl/SKILL.md) `agent-skills/web-design/bright-green-tech-system-webgl`
-- [build-awwwards-quality-sites](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/build-awwwards-quality-sites/SKILL.md) `agent-skills/web-design/build-awwwards-quality-sites`
-- [build-interactive-particle-trail](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/build-interactive-particle-trail/SKILL.md) `agent-skills/web-design/build-interactive-particle-trail`
-- [build-threejs-scroll-worlds](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/build-threejs-scroll-worlds/SKILL.md) `agent-skills/web-design/build-threejs-scroll-worlds`
-- [build-wireframe-scan-reveal](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/build-wireframe-scan-reveal/SKILL.md) `agent-skills/web-design/build-wireframe-scan-reveal`
-- [cinematic-gsap-lenis-motion-system](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/cinematic-gsap-lenis-motion-system/SKILL.md) `agent-skills/web-design/cinematic-gsap-lenis-motion-system`
-- [cinematic-scroll-storytelling](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/cinematic-scroll-storytelling/SKILL.md) `agent-skills/web-design/cinematic-scroll-storytelling`
-- [clean-minimal-beige-light-mode](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/clean-minimal-beige-light-mode/SKILL.md) `agent-skills/web-design/clean-minimal-beige-light-mode`
-- [cobejs](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/cobejs/SKILL.md) `agent-skills/web-design/cobejs`
-- [company-logos](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/company-logos/SKILL.md) `agent-skills/web-design/company-logos`
-- [compose-a-woodland-landing-page](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/compose-a-woodland-landing-page/SKILL.md) `agent-skills/web-design/compose-a-woodland-landing-page`
-- [container-lines](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/container-lines/SKILL.md) `agent-skills/web-design/container-lines`
-- [corner-diagonals](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/corner-diagonals/SKILL.md) `agent-skills/web-design/corner-diagonals`
-- [corner-lasers](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/corner-lasers/SKILL.md) `agent-skills/web-design/corner-lasers`
-- [create-photo-grid-ripples](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/create-photo-grid-ripples/SKILL.md) `agent-skills/web-design/create-photo-grid-ripples`
-- [css-alpha-masking](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/css-alpha-masking/SKILL.md) `agent-skills/web-design/css-alpha-masking`
-- [css-border-gradient](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/css-border-gradient/SKILL.md) `agent-skills/web-design/css-border-gradient`
-- [dark-blue-contrasting-clean](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/dark-blue-contrasting-clean/SKILL.md) `agent-skills/web-design/dark-blue-contrasting-clean`
-- [dark-glass-clean-layout](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/dark-glass-clean-layout/SKILL.md) `agent-skills/web-design/dark-glass-clean-layout`
-- [design-neoclassical-pages](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/design-neoclassical-pages/SKILL.md) `agent-skills/web-design/design-neoclassical-pages`
-- [dither-ascii-ink-hover](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/dither-ascii-ink-hover/SKILL.md) `agent-skills/web-design/dither-ascii-ink-hover`
-- [dither-background](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/dither-background/SKILL.md) `agent-skills/web-design/dither-background`
-- [dither-laser-dark-mode](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/dither-laser-dark-mode/SKILL.md) `agent-skills/web-design/dither-laser-dark-mode`
-- [documentary-brutalist-agency](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/documentary-brutalist-agency/SKILL.md) `agent-skills/web-design/documentary-brutalist-agency`
-- [editorial-portfolio-chapters](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/editorial-portfolio-chapters/SKILL.md) `agent-skills/web-design/editorial-portfolio-chapters`
-- [editorial-service-booking](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/editorial-service-booking/SKILL.md) `agent-skills/web-design/editorial-service-booking`
-- [editorial-tech](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/editorial-tech/SKILL.md) `agent-skills/web-design/editorial-tech`
-- [falling-leaves](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/falling-leaves/SKILL.md) `agent-skills/web-design/falling-leaves`
-- [fire-paper-loader](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/fire-paper-loader/SKILL.md) `agent-skills/web-design/fire-paper-loader`
-- [fold-origami-lettering](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/fold-origami-lettering/SKILL.md) `agent-skills/web-design/fold-origami-lettering`
-- [framed-grid-layout](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/framed-grid-layout/SKILL.md) `agent-skills/web-design/framed-grid-layout`
-- [framed-tech-dark-border-gradient](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/framed-tech-dark-border-gradient/SKILL.md) `agent-skills/web-design/framed-tech-dark-border-gradient`
-- [funky-purple-container-tech](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/funky-purple-container-tech/SKILL.md) `agent-skills/web-design/funky-purple-container-tech`
-- [generate-ledger-logo-register](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/generate-ledger-logo-register/SKILL.md) `agent-skills/web-design/generate-ledger-logo-register`
-- [glass-dark-mode-clock](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/glass-dark-mode-clock/SKILL.md) `agent-skills/web-design/glass-dark-mode-clock`
-- [glass-dark-ui](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/glass-dark-ui/SKILL.md) `agent-skills/web-design/glass-dark-ui`
-- [globe-gl](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/globe-gl/SKILL.md) `agent-skills/web-design/globe-gl`
-- [globe-particles](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/globe-particles/SKILL.md) `agent-skills/web-design/globe-particles`
-- [gooey-blob-system](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/gooey-blob-system/SKILL.md) `agent-skills/web-design/gooey-blob-system`
-- [gradient-border-flashlight](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/gradient-border-flashlight/SKILL.md) `agent-skills/web-design/gradient-border-flashlight`
-- [gsap-scrolltrigger-storytelling](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/gsap-scrolltrigger-storytelling/SKILL.md) `agent-skills/web-design/gsap-scrolltrigger-storytelling`
-- [gsap](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/gsap/SKILL.md) `agent-skills/web-design/gsap`
-- [high-contrast-skeuomorphic-clean](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/high-contrast-skeuomorphic-clean/SKILL.md) `agent-skills/web-design/high-contrast-skeuomorphic-clean`
-- [horizontal-scroll-scenes](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/horizontal-scroll-scenes/SKILL.md) `agent-skills/web-design/horizontal-scroll-scenes`
-- [html-demo](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/html-demo/SKILL.md) `agent-skills/web-design/html-demo`
-- [image-first-grid-layout](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/image-first-grid-layout/SKILL.md) `agent-skills/web-design/image-first-grid-layout`
-- [image-to-code](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/image-to-code/SKILL.md) `agent-skills/web-design/image-to-code`
-- [ink-brush-heading](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/ink-brush-heading/SKILL.md) `agent-skills/web-design/ink-brush-heading`
-- [landing-page](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/landing-page/SKILL.md) `agent-skills/web-design/landing-page`
-- [light-mode-paper-technical](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/light-mode-paper-technical/SKILL.md) `agent-skills/web-design/light-mode-paper-technical`
-- [light-threejs-backgrounds](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/light-threejs-backgrounds/SKILL.md) `agent-skills/web-design/light-threejs-backgrounds`
-- [liquid-metal-border](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/liquid-metal-border/SKILL.md) `agent-skills/web-design/liquid-metal-border`
-- [marquee-loop](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/marquee-loop/SKILL.md) `agent-skills/web-design/marquee-loop`
-- [masked-reveal](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/masked-reveal/SKILL.md) `agent-skills/web-design/masked-reveal`
-- [matterjs](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/matterjs/SKILL.md) `agent-skills/web-design/matterjs`
-- [mesh-gradient-dark-blue-clean](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/mesh-gradient-dark-blue-clean/SKILL.md) `agent-skills/web-design/mesh-gradient-dark-blue-clean`
-- [neoclassical-ledger-ui](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/neoclassical-ledger-ui/SKILL.md) `agent-skills/web-design/neoclassical-ledger-ui`
-- [nested-container-clean-agency](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/nested-container-clean-agency/SKILL.md) `agent-skills/web-design/nested-container-clean-agency`
-- [nested-container-frames](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/nested-container-frames/SKILL.md) `agent-skills/web-design/nested-container-frames`
-- [number-details](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/number-details/SKILL.md) `agent-skills/web-design/number-details`
-- [operational-enterprise-ai](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/operational-enterprise-ai/SKILL.md) `agent-skills/web-design/operational-enterprise-ai`
-- [orange-clean-paper-saas](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/orange-clean-paper-saas/SKILL.md) `agent-skills/web-design/orange-clean-paper-saas`
-- [paint-ink-on-scroll](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/paint-ink-on-scroll/SKILL.md) `agent-skills/web-design/paint-ink-on-scroll`
-- [painted-product-showcase](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/painted-product-showcase/SKILL.md) `agent-skills/web-design/painted-product-showcase`
-- [paper-cinder-transition](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/paper-cinder-transition/SKILL.md) `agent-skills/web-design/paper-cinder-transition`
-- [pointer-trail-emitter](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/pointer-trail-emitter/SKILL.md) `agent-skills/web-design/pointer-trail-emitter`
-- [pollen-pointer-trail](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/pollen-pointer-trail/SKILL.md) `agent-skills/web-design/pollen-pointer-trail`
-- [pricing-page](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/pricing-page/SKILL.md) `agent-skills/web-design/pricing-page`
-- [product-proof-saas](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/product-proof-saas/SKILL.md) `agent-skills/web-design/product-proof-saas`
-- [progressive-blur](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/progressive-blur/SKILL.md) `agent-skills/web-design/progressive-blur`
-- [project-scan-ui](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/project-scan-ui/SKILL.md) `agent-skills/web-design/project-scan-ui`
-- [rain-on-controls](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/rain-on-controls/SKILL.md) `agent-skills/web-design/rain-on-controls`
-- [refract-rain-glass](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/refract-rain-glass/SKILL.md) `agent-skills/web-design/refract-rain-glass`
-- [relight-windblown-portraits](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/relight-windblown-portraits/SKILL.md) `agent-skills/web-design/relight-windblown-portraits`
-- [render-depth-snow](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/render-depth-snow/SKILL.md) `agent-skills/web-design/render-depth-snow`
-- [reveal-hover-effect](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/reveal-hover-effect/SKILL.md) `agent-skills/web-design/reveal-hover-effect`
-- [reveal-ink-on-hover](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/reveal-ink-on-hover/SKILL.md) `agent-skills/web-design/reveal-ink-on-hover`
-- [scroll-mesh-survey](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/scroll-mesh-survey/SKILL.md) `agent-skills/web-design/scroll-mesh-survey`
-- [scroll-progress-timeline](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/scroll-progress-timeline/SKILL.md) `agent-skills/web-design/scroll-progress-timeline`
-- [scroll-scrubbed-object-handoff](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/scroll-scrubbed-object-handoff/SKILL.md) `agent-skills/web-design/scroll-scrubbed-object-handoff`
-- [scroll-scrubbed-visual-sequence](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/scroll-scrubbed-visual-sequence/SKILL.md) `agent-skills/web-design/scroll-scrubbed-visual-sequence`
-- [scroll-scrubbed-word-reveal](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/scroll-scrubbed-word-reveal/SKILL.md) `agent-skills/web-design/scroll-scrubbed-word-reveal`
-- [scroll-world-storytelling](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/scroll-world-storytelling/SKILL.md) `agent-skills/web-design/scroll-world-storytelling`
-- [shaders-cursor-ripples](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/shaders-cursor-ripples/SKILL.md) `agent-skills/web-design/shaders-cursor-ripples`
-- [skeuomorphic-ui](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/skeuomorphic-ui/SKILL.md) `agent-skills/web-design/skeuomorphic-ui`
-- [solar-duotone-bold](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/solar-duotone-bold/SKILL.md) `agent-skills/web-design/solar-duotone-bold`
-- [split-layout-technical](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/split-layout-technical/SKILL.md) `agent-skills/web-design/split-layout-technical`
-- [staggered-word-reveal](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/staggered-word-reveal/SKILL.md) `agent-skills/web-design/staggered-word-reveal`
-- [sylva-field-guide-layout](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/sylva-field-guide-layout/SKILL.md) `agent-skills/web-design/sylva-field-guide-layout`
-- [tailwindcss](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/tailwindcss/SKILL.md) `agent-skills/web-design/tailwindcss`
-- [tech-green-dark-mode-modern](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/tech-green-dark-mode-modern/SKILL.md) `agent-skills/web-design/tech-green-dark-mode-modern`
-- [technical-wireframe-info-layout](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/technical-wireframe-info-layout/SKILL.md) `agent-skills/web-design/technical-wireframe-info-layout`
-- [thinking-orbs](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/thinking-orbs/SKILL.md) `agent-skills/web-design/thinking-orbs`
-- [threejs-landscape](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/threejs-landscape/SKILL.md) `agent-skills/web-design/threejs-landscape`
-- [threejs-towers](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/threejs-towers/SKILL.md) `agent-skills/web-design/threejs-towers`
-- [threejs-weather](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/threejs-weather/SKILL.md) `agent-skills/web-design/threejs-weather`
-- [threejs](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/threejs/SKILL.md) `agent-skills/web-design/threejs`
-- [unicorn-studio](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/unicorn-studio/SKILL.md) `agent-skills/web-design/unicorn-studio`
+- [3d-cloth-material](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-cloth-material/SKILL.md) `agent-skills/3d/3d-cloth-material`: Build convincing woven cloth in Three.js, with a thread-level weave normal map, sheen and anisotropic highlights, folds…
+- [3d-construction-sequence](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-construction-sequence/SKILL.md) `agent-skills/3d/3d-construction-sequence`: Animate existing Three.js architecture or equipment assembling from a structural wireframe into finished solids. Use fo…
+- [3d-falling-leaves](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-falling-leaves/SKILL.md) `agent-skills/3d/3d-falling-leaves`: Build recognizable falling leaves in world space using instanced geometry, independent tumble, coupled sideways drift,…
+- [3d-feature-objects](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-feature-objects/SKILL.md) `agent-skills/3d/3d-feature-objects`: Build a responsive feature grid with individual lit 3D objects that turn on hover and ease back into their composed pos…
+- [3d-floorplan-intro](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-floorplan-intro/SKILL.md) `agent-skills/3d/3d-floorplan-intro`: Turn any Three.js 3D architectural or spatial scene into a floorplan-first loading intro that begins as a 1:1 drafted a…
+- [3d-four-seasons](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-four-seasons/SKILL.md) `agent-skills/3d/3d-four-seasons`: Add coordinated spring, summer, fall, and winter states to a 3D scene, blending foliage, sunlight, sky, ground material…
+- [3d-harbour-water](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-harbour-water/SKILL.md) `agent-skills/3d/3d-harbour-water`: Build sheltered waterfronts in Three.js with depth-aware reflections of docks and signs, rain rings, boats that ride th…
+- [3d-high-poly-models](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-high-poly-models/SKILL.md) `agent-skills/3d/3d-high-poly-models`: Create or integrate highly detailed 3D models with smooth silhouettes, shaped surfaces, believable bevels, and close-up…
+- [3d-high-resolution-textures](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-high-resolution-textures/SKILL.md) `agent-skills/3d/3d-high-resolution-textures`: Build sharp, physically coherent high-resolution materials for 3D rendering with appropriate PBR maps, texel density, U…
+- [3d-kasumidera-ultra-realism](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-kasumidera-ultra-realism/SKILL.md) `agent-skills/3d/3d-kasumidera-ultra-realism`: Build or art-direct walkable Three.js environments in Kasumidera’s painterly ultra-realism style. Use for warm weathere…
+- [3d-metal-material](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-metal-material/SKILL.md) `agent-skills/3d/3d-metal-material`: Build hyperrealistic PBR metal in Three.js: steel, brass, gold, copper and iron as true conductors (metalness 1, measur…
+- [3d-modular-buildings](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-modular-buildings/SKILL.md) `agent-skills/3d/3d-modular-buildings`: Model human-scale buildings for a real-time 3D environment. Use for believable streets, waterfront districts, modular f…
+- [3d-orbit-inspect-demo](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-orbit-inspect-demo/SKILL.md) `agent-skills/3d/3d-orbit-inspect-demo`: Make a 3D object lean around on hover and open a full inspect view on click. Hover is a damped, bounded camera lean; cl…
+- [3d-paper-material](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-paper-material/SKILL.md) `agent-skills/3d/3d-paper-material`: Build a paper sheet in Three.js that reads as paper up close — washi, cotton rag or kraft with baked fibre and tooth re…
+- [3d-retina-resolution](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-retina-resolution/SKILL.md) `agent-skills/3d/3d-retina-resolution`: Render a 3D canvas sharply on Retina and HiDPI displays, including explicit 200 percent resolution, synchronized render…
+- [3d-sky-background](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-sky-background/SKILL.md) `agent-skills/3d/3d-sky-background`: Create a camera-correct sky background for a 3D scene with a procedural atmosphere or panorama, horizon haze, aligned s…
+- [3d-sky-rays](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-sky-rays/SKILL.md) `agent-skills/3d/3d-sky-rays`: Add sun shafts and crepuscular rays to a Three.js or equivalent 3D scene, using scene occlusion, a projected sun positi…
+- [3d-survey-scan](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-survey-scan/SKILL.md) `agent-skills/3d/3d-survey-scan`: Add a replayable world-space survey pulse to an existing Three.js scene. Use for a cyan scanner that briefly traces mes…
+- [3d-ultra-realistic-water](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-ultra-realistic-water/SKILL.md) `agent-skills/3d/3d-ultra-realistic-water`: Build an ultra-realistic open ocean in Three.js with a deep-water Gerstner spectrum shaded per pixel from analytic deri…
+- [3d-underwater-god-rays](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-underwater-god-rays/SKILL.md) `agent-skills/3d/3d-underwater-god-rays`: Add volumetric underwater god rays to a Three.js scene, marching one drifting swell field along every view ray at half…
+- [3d-virtual-tour](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-virtual-tour/SKILL.md) `agent-skills/3d/3d-virtual-tour`: Build guided and interactive virtual tours through a 3D environment with authored camera paths, room and floor-plan nav…
+- [3d-wood-lighting-scorecard](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-wood-lighting-scorecard/SKILL.md) `agent-skills/3d/3d-wood-lighting-scorecard`: Light carved wood in a dark room in three.js, with procedural grain and pores, one warm key through a window, soft shad…
+- [3d-wood-material](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-wood-material/SKILL.md) `agent-skills/3d/3d-wood-material`: Build convincing timber for Three.js as one procedural MeshPhysicalMaterial with growth rings, cathedral figure, pores,…
+- [animate-a-station-sign](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/animate-a-station-sign/SKILL.md) `agent-skills/3d/animate-a-station-sign`: Build an illuminated station sign in a Three.js room with a Japanese title, sweeping text changes, cached weather and a…
+- [animate-ashwyrm-moves](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/animate-ashwyrm-moves/SKILL.md) `agent-skills/3d/animate-ashwyrm-moves`: Retarget, bake and audit the 25-action Ashwyrm or Ivory Knight motion library on another HumGen character in Blender. U…
+- [animate-procedural-birds](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/animate-procedural-birds/SKILL.md) `agent-skills/3d/animate-procedural-birds`: Build and animate a small bird in Three.js with a recognizable species silhouette, folding wings, independent head and…
+- [build-a-cyberpunk-room](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/build-a-cyberpunk-room/SKILL.md) `agent-skills/3d/build-a-cyberpunk-room`: Build a compact, explorable cyberpunk room in Three.js with practical lighting, a lived-in workbench, a moving exterior…
+- [build-ashwyrm-character](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/build-ashwyrm-character/SKILL.md) `agent-skills/3d/build-ashwyrm-character`: Build or repair an Ashwyrm-style modular fantasy character from approved art, separate Tripo meshes and a HumGen or Rig…
+- [build-readable-3d-books](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/build-readable-3d-books/SKILL.md) `agent-skills/3d/build-readable-3d-books`: Build an interactive bookshelf in a 3D scene. Use when a visitor should be able to lift a physical book, read illustrat…
+- [control-camera-lenses](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/control-camera-lenses/SKILL.md) `agent-skills/3d/control-camera-lenses`: Add photographic focal length, sensor fit, subject tracking and depth-aware shallow focus to a Three.js scene. Use for…
+- [endless-riding-parallax](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/endless-riding-parallax/SKILL.md) `agent-skills/3d/endless-riding-parallax`: Use for motorcycle rides and endless runners that need nearby ground to pass quickly while a distant castle or mountain…
+- [forest-floor-specimen](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/forest-floor-specimen/SKILL.md) `agent-skills/3d/forest-floor-specimen`: Model an animated 3D botanical study with fern fronds, folded pinnae, a moss cushion and grounded stones for a light ed…
+- [hover-particle-dissolve](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/hover-particle-dissolve/SKILL.md) `agent-skills/3d/hover-particle-dissolve`: Make a hovered 3D surface break into grains around the actual pointer hit and reassemble when the pointer leaves. Use f…
+- [inspect-game-cartridges](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/inspect-game-cartridges/SKILL.md) `agent-skills/3d/inspect-game-cartridges`: Build a collectible game cartridge in Three.js that lifts from a shelf, turns through 360 degrees and returns to its sl…
+- [interactive-topography](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/interactive-topography/SKILL.md) `agent-skills/3d/interactive-topography`: Create thin elevation contours for a historical map and a raised relief view with interactive years, localized hover hi…
+- [light-a-threejs-workspace](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/light-a-threejs-workspace/SKILL.md) `agent-skills/3d/light-a-threejs-workspace`: Construct a procedural Three.js desk interior with textured furniture, a window and blinds, shadowed volumetric dayligh…
+- [light-shallow-focus-groves](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/light-shallow-focus-groves/SKILL.md) `agent-skills/3d/light-shallow-focus-groves`: Compose a three-dimensional woodland behind a portrait or product hero. Use for sunlit leaves, canopy-cut god rays in m…
+- [model-retro-consoles](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/model-retro-consoles/SKILL.md) `agent-skills/3d/model-retro-consoles`: Model a display of vintage consoles, wired controllers and a beige CRT computer in Three.js. Use for close inspection o…
+- [model-threejs-control-icons](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/model-threejs-control-icons/SKILL.md) `agent-skills/3d/model-threejs-control-icons`: Model and light detailed Three.js icons for small interface controls. Use for miniature objects, physically based mater…
+- [perching-butterfly](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/perching-butterfly/SKILL.md) `agent-skills/3d/perching-butterfly`: Animate a small 3D butterfly that banks in flight, approaches an actual plant surface, settles with hinged wings and ta…
+- [project-depth-mapped-layers](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/project-depth-mapped-layers/SKILL.md) `agent-skills/3d/project-depth-mapped-layers`: Build a camera-projected 2.5D scene from a still and registered depth, normals, roughness and subject mattes. Use for i…
+- [relight-layers-in-blender](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/relight-layers-in-blender/SKILL.md) `agent-skills/3d/relight-layers-in-blender`: Light and animate camera-projected scene layers in Blender with a moving raking key, mouse-driven cast shadows, wet ref…
+- [relight-painted-surfaces](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/relight-painted-surfaces/SKILL.md) `agent-skills/3d/relight-painted-surfaces`: Add pointer-driven lighting to a 2D painting, sprite, or holographic card using separate depth, normal, and roughness m…
+- [ride-particles-and-clouds](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/ride-particles-and-clouds/SKILL.md) `agent-skills/3d/ride-particles-and-clouds`: Use for forward motion through pollen, seeds or rain below moving 3D cloud layers. Tie the atmosphere to the terrain an…
+- [rig-modular-characters](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/rig-modular-characters/SKILL.md) `agent-skills/3d/rig-modular-characters`: Turn an existing character design into a modular, animated 3D character with separate face and hair, fitted armor, a Bl…
+- [scroll-3d-scene-tour](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/scroll-3d-scene-tour/SKILL.md) `agent-skills/3d/scroll-3d-scene-tour`: Turn any Three.js 3D scene into an editorial scroll-driven multi-chapter tour where scrolling smoothly glides the camer…
+- [scroll-fisheye-dolly-zoom](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/scroll-fisheye-dolly-zoom/SKILL.md) `agent-skills/3d/scroll-fisheye-dolly-zoom`: Use for a scroll or pinch camera that widens from a normal lens into a mild fisheye while the rider, vehicle or portrai…
+- [sculpt-wax-seals](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/sculpt-wax-seals/SKILL.md) `agent-skills/3d/sculpt-wax-seals`: Make a floating, hand-pressed wax logo in Three.js with an incised mark, rolled edges, subtle morphs and thickness-depe…
+- [simulate-character-cloth](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/simulate-character-cloth/SKILL.md) `agent-skills/3d/simulate-character-cloth`: Make a character's sash, scarf, cape or layered clothing feel like fabric in Blender and in a GLB viewer. Use for Ashwy…
+- [stage-3d-portraits](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/stage-3d-portraits/SKILL.md) `agent-skills/3d/stage-3d-portraits`: Fit and light an interactive, shoulder-cropped 3D portrait in Blender and Three.js. Use when eyes, separate fingers and…
+- [woodland-chapter-cameras](https://github.com/MengTo/Skills/blob/main/agent-skills/3d/woodland-chapter-cameras/SKILL.md) `agent-skills/3d/woodland-chapter-cameras`: Stage a live Three.js valley with a creek, instanced trees and layered fog across a hero, story chapter and footer usin…
+- [article-prompts-to-skills](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/article-prompts-to-skills/SKILL.md) `agent-skills/codex/article-prompts-to-skills`: Convert an article, tutorial, or prompt pack into focused reusable AgentSkills, one independent capability per skill, w…
+- [audit-reference-originality](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/audit-reference-originality/SKILL.md) `agent-skills/codex/audit-reference-originality`: Audit a website or digital experience against its supplied source references for originality and plagiarism risk. Use w…
+- [audit-verify-explain-grade-5](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/audit-verify-explain-grade-5/SKILL.md) `agent-skills/codex/audit-verify-explain-grade-5`: Audit work, verify claims with concrete evidence, and explain the result in simple grade-5 language. Use when the user…
+- [browser-video-recording](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/browser-video-recording/SKILL.md) `agent-skills/codex/browser-video-recording`: Create polished 60 fps 4:3 4K browser screen-recording style videos from Codex in-app browser captures, with browser-on…
+- [build-daily-inspiration-sites](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/build-daily-inspiration-sites/SKILL.md) `agent-skills/codex/build-daily-inspiration-sites`: Turn a completed daily UI inspiration capture into exactly five original landing-page builds, one per separate Codex ta…
+- [codex-gpt-image-2-5-flare](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/codex-gpt-image-2-5-flare/SKILL.md) `agent-skills/codex/codex-gpt-image-2-5-flare`: Generate or edit artwork with built-in Codex image gen, especially transparent PNG ornaments, game sprites, emblems, an…
+- [daily-ui-inspiration-capture](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/daily-ui-inspiration-capture/SKILL.md) `agent-skills/codex/daily-ui-inspiration-capture`: Create a recurring daily UI inspiration capture. Use when the user asks to run, refresh, package, or validate dated UI…
+- [elevenlabs-tts](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/elevenlabs-tts/SKILL.md) `agent-skills/codex/elevenlabs-tts`: Generate ElevenLabs text-to-speech audio from scripts or inline text using local voice profiles. Use when the user asks…
+- [generate-reference-inspired-brand-worlds](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/generate-reference-inspired-brand-worlds/SKILL.md) `agent-skills/codex/generate-reference-inspired-brand-worlds`: Generate multiple original brand campaign worlds from a supplied visual reference while controlling how close the new w…
+- [html-to-interaction-prompts](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/html-to-interaction-prompts/SKILL.md) `agent-skills/codex/html-to-interaction-prompts`: Convert a supplied HTML page or generated HTML reference into a screenshot-backed article containing multiple reusable…
+- [implement-fog-of-war](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/implement-fog-of-war/SKILL.md) `agent-skills/codex/implement-fog-of-war`: Implement, tune, debug, or validate soft wall-aware fog of war and gameplay perception in Three.js action games. Use fo…
+- [iterate-until-verified](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/iterate-until-verified/SKILL.md) `agent-skills/codex/iterate-until-verified`: Apply a prompt-agnostic execution and verification loop to any substantial task while preserving the original request.…
+- [optimize-web-animations](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/optimize-web-animations/SKILL.md) `agent-skills/codex/optimize-web-animations`: Profile, audit, and optimize frontend page performance with emphasis on animation work, memory-leak risks, long-session…
+- [performance-profiling](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/performance-profiling/SKILL.md) `agent-skills/codex/performance-profiling`: Guide performance profiling for Apple platform apps with Instruments, Xcode diagnostics, and MetricKit. Use when invest…
+- [publish-project-to-github](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/publish-project-to-github/SKILL.md) `agent-skills/codex/publish-project-to-github`: Package a finished local project into an intentional GitHub repository, create a strong README and visual preview, push…
+- [stitched-full-page-capture](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/stitched-full-page-capture/SKILL.md) `agent-skills/codex/stitched-full-page-capture`: Capture or repair reliable full-page screenshots for lazy-loaded, scroll-animated, Framer, WebGL/canvas, or reveal-heav…
+- [video-to-superprompt](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/video-to-superprompt/SKILL.md) `agent-skills/codex/video-to-superprompt`: Turn a reference video into a super detailed recreation or inspiration prompt. Use when the user provides, mentions, up…
+- [web-technique-to-skill](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/web-technique-to-skill/SKILL.md) `agent-skills/codex/web-technique-to-skill`: Turn a visual or interaction technique you already built into a reusable web-design skill, by isolating the one mechani…
+- [write-like-meng-on-x](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/write-like-meng-on-x/SKILL.md) `agent-skills/codex/write-like-meng-on-x`: Write, rewrite or review Meng To’s X posts, replies, quote posts and threads, or script long-form YouTube tutorials, we…
+- [x-bookmark-quote-posts](https://github.com/MengTo/Skills/blob/main/agent-skills/codex/x-bookmark-quote-posts/SKILL.md) `agent-skills/codex/x-bookmark-quote-posts`: Check a user's latest X/Twitter bookmarks and turn recent saved posts into source-backed quote-post drafts calibrated a…
+- [build-elemental-spells](https://github.com/MengTo/Skills/blob/main/agent-skills/game-combat/build-elemental-spells/SKILL.md) `agent-skills/game-combat/build-elemental-spells`: Implement fireballs, chain lightning and frost bolts that hit enemies and react to the world. Use when a playable spell…
+- [fire-smoke-skill-vfx](https://github.com/MengTo/Skills/blob/main/agent-skills/game-combat/fire-smoke-skill-vfx/SKILL.md) `agent-skills/game-combat/fire-smoke-skill-vfx`: Build the effects of a fire skill as one visual language in Three.js. Flames that read as fire, not as orange fog or co…
+- [game-dev-combat-animation](https://github.com/MengTo/Skills/blob/main/agent-skills/game-combat/game-dev-combat-animation/SKILL.md) `agent-skills/game-combat/game-dev-combat-animation`: Build, fix and review character combat animations (melee strikes, bow shots, spell casts, skills, monster attacks, whol…
+- [game-dev-combat-skill-polish](https://github.com/MengTo/Skills/blob/main/agent-skills/game-combat/game-dev-combat-skill-polish/SKILL.md) `agent-skills/game-combat/game-dev-combat-skill-polish`: Score a game's combat skills and spells out of 10 with blind judges, then raise the weakest to a bar, for timing and re…
+- [ice-frost-skill-vfx](https://github.com/MengTo/Skills/blob/main/agent-skills/game-combat/ice-frost-skill-vfx/SKILL.md) `agent-skills/game-combat/ice-frost-skill-vfx`: Build the effects of an ice and frost skill as one visual language in Three.js. Frost that grows like real frost, not a…
+- [lightning-energy-skill-vfx](https://github.com/MengTo/Skills/blob/main/agent-skills/game-combat/lightning-energy-skill-vfx/SKILL.md) `agent-skills/game-combat/lightning-energy-skill-vfx`: Build the effects of a close-combat energy skill as one visual language in Three.js. Lightning that reads as lightning,…
+- [water-crystal-skill-vfx](https://github.com/MengTo/Skills/blob/main/agent-skills/game-combat/water-crystal-skill-vfx/SKILL.md) `agent-skills/game-combat/water-crystal-skill-vfx`: Build the effects of a water and crystal skill as one visual language in Three.js. Water that reads as clear water, nev…
+- [aaa-realism-persistence](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/aaa-realism-persistence/SKILL.md) `agent-skills/game-development/aaa-realism-persistence`: Keep improving a playable 3D game or interactive scene until its camera, characters, lighting, weather, water, foliage…
+- [animate-3d-construction](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/animate-3d-construction/SKILL.md) `agent-skills/game-development/animate-3d-construction`: Animate the assembly of placeable structures and upgrades in a 3D game. Use for construction sequences, scaffolding, st…
+- [animated-pixel-backgrounds](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/animated-pixel-backgrounds/SKILL.md) `agent-skills/game-development/animated-pixel-backgrounds`: Make a painted, pixel-art or procedural 2D background come alive: parallax depth with a slow camera drift, clouds movin…
+- [author-game-foley](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/author-game-foley/SKILL.md) `agent-skills/game-development/author-game-foley`: Design and integrate short, synchronized gameplay sound effects for actions such as building, harvesting and mining. Us…
+- [author-game-levels](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/author-game-levels/SKILL.md) `agent-skills/game-development/author-game-levels`: Author or revise readable, flat-world Three.js game levels. Use for movement and camera routes, collision and navigatio…
+- [build-3d-character-selector](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-3d-character-selector/SKILL.md) `agent-skills/game-development/build-3d-character-selector`: Make an original 3D cast from identity and full-body references, prepare textured GLBs for the browser, and build a ful…
+- [build-custom-car-garages](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-custom-car-garages/SKILL.md) `agent-skills/game-development/build-custom-car-garages`: Build an in-game garage with real-time car customization. Use for per-car paint finishes, interchangeable wheels and fi…
+- [build-first-person-spellblade](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-first-person-spellblade/SKILL.md) `agent-skills/game-development/build-first-person-spellblade`: Build or repair first-person sword and spell controls in a Three.js game. Use for mouse look, camera-relative arms, a s…
+- [build-game-audio-feedback](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-audio-feedback/SKILL.md) `agent-skills/game-development/build-game-audio-feedback`: Design or implement responsive audio feedback for a Three.js or web game. Use for action sounds, combat layers, music s…
+- [build-game-camera-controls](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-camera-controls/SKILL.md) `agent-skills/game-development/build-game-camera-controls`: Implement or tune Three.js game cameras. Use for isometric framing, follow behavior, orbit/zoom limits, occlusion, lock…
+- [build-game-changelog](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-changelog/SKILL.md) `agent-skills/game-development/build-game-changelog`: Design, implement, backfill, audit, and release in-game changelogs with contiguous versioning, deployment provenance, m…
+- [build-game-cooking](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-cooking/SKILL.md) `agent-skills/game-development/build-game-cooking`: Build a cooking system for a village builder, survival game or RPG. Use for campfires, hanging pots, ovens, recipes, in…
+- [build-game-farming](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-farming/SKILL.md) `agent-skills/game-development/build-game-farming`: Build or improve farming in a village builder or life simulation game. Use for crop selection, vegetable plots, rice pa…
+- [build-game-fishing](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-fishing/SKILL.md) `agent-skills/game-development/build-game-fishing`: Build or improve fishing in a video game. Use for shore casting, believable bites, fish species, rod upgrades, catch jo…
+- [build-game-inventory](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-inventory/SKILL.md) `agent-skills/game-development/build-game-inventory`: Build or repair game inventory, loot, equipment, tooltips, drag-and-drop, persistence, and progression systems. Use for…
+- [build-game-map-editor](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-map-editor/SKILL.md) `agent-skills/game-development/build-game-map-editor`: Build, extend, or audit production-linked browser map editors for Three.js and isometric games. Use when Codex needs to…
+- [build-game-monster-system](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-game-monster-system/SKILL.md) `agent-skills/game-development/build-game-monster-system`: Build, integrate, audit, or refactor rigged monsters for Three.js and web action games. Use for monster asset contracts…
+- [build-hybrid-game-assets](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-hybrid-game-assets/SKILL.md) `agent-skills/game-development/build-hybrid-game-assets`: Plan, create, integrate, or audit a hybrid asset pipeline for a Three.js or web game. Use when choosing among imported…
+- [build-isometric-arpg](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-isometric-arpg/SKILL.md) `agent-skills/game-development/build-isometric-arpg`: Build or extend a playable isometric action RPG in Three.js, React, or similar web technology. Use for game-loop archit…
+- [build-japanese-driving-towns](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-japanese-driving-towns/SKILL.md) `agent-skills/game-development/build-japanese-driving-towns`: Build a driveable Japanese town in a 3D game. Use when laying out port streets, a shopping district, tram frontage or a…
+- [build-lens-raindrops](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-lens-raindrops/SKILL.md) `agent-skills/game-development/build-lens-raindrops`: Add camera-space water drops, rain on glass and windshield beads that bend the live scene. Use for a rain-soaked drivin…
+- [build-mobile-threejs-games](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-mobile-threejs-games/SKILL.md) `agent-skills/game-development/build-mobile-threejs-games`: Build, tune, or test a Three.js game for mobile web. Use for touch movement, action controls, target selection, touch i…
+- [build-point-cloud-scan](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-point-cloud-scan/SKILL.md) `agent-skills/game-development/build-point-cloud-scan`: Build animated 3D scans from actual mesh topology in Three.js or WebGL. Use for a city survey pulse, a staged construct…
+- [build-retrofuturistic-3d-worlds](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-retrofuturistic-3d-worlds/SKILL.md) `agent-skills/game-development/build-retrofuturistic-3d-worlds`: Build a realistic retrofuturistic Three.js district from code, from reference and road layout to period architecture, w…
+- [build-rigged-game-assets](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-rigged-game-assets/SKILL.md) `agent-skills/game-development/build-rigged-game-assets`: Create, integrate, or audit production-ready rigged 3D characters and monsters with a main model, skeleton, animation l…
+- [build-threejs-enemy-systems](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-threejs-enemy-systems/SKILL.md) `agent-skills/game-development/build-threejs-enemy-systems`: Build or refactor reusable, data-driven enemy archetype and moveset systems for Three.js action games. Use for enemy co…
+- [build-ultra-realistic-game-interiors](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-ultra-realistic-game-interiors/SKILL.md) `agent-skills/game-development/build-ultra-realistic-game-interiors`: Build or refine photoreal, walkable first-person interiors in Three.js. Use for the worn cyberpunk look of Nocturne Hot…
+- [build-vesperfall-review-assets](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-vesperfall-review-assets/SKILL.md) `agent-skills/game-development/build-vesperfall-review-assets`: Build truthful Vesperfall asset-library review pairs from transparent PNG references and live Three.js, FBX, or img2thr…
+- [build-wayfinder-hud](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/build-wayfinder-hud/SKILL.md) `agent-skills/game-development/build-wayfinder-hud`: Design and implement a responsive fantasy game HUD with a compass minimap, character portrait and vitals, equipped skil…
+- [character-rig](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/character-rig/SKILL.md) `agent-skills/game-development/character-rig`: Assemble, repair and validate multipart Tripo3D, glTF or GLB game characters in three.js. Use for skin weights, retarge…
+- [character-turnaround-sheet](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/character-turnaround-sheet/SKILL.md) `agent-skills/game-development/character-turnaround-sheet`: Design an original game or web character and make the pictures a 3D model is built from - a written brief, a mood board…
+- [create-game-vfx](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/create-game-vfx/SKILL.md) `agent-skills/game-development/create-game-vfx`: Create readable, performance-safe Three.js game visual effects. Use for attacks, impacts, damage feedback, status effec…
+- [design-action-combat](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/design-action-combat/SKILL.md) `agent-skills/game-development/design-action-combat`: Design, implement, tune, or test readable tactical action combat for web games. Use for attack timing, guard and dodge…
+- [design-an-environmental-mystery](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/design-an-environmental-mystery/SKILL.md) `agent-skills/game-development/design-an-environmental-mystery`: Design and implement a fair exploration puzzle whose physical clues lead to a deduction, a final input and an optional…
+- [design-game-encounters](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/design-game-encounters/SKILL.md) `agent-skills/game-development/design-game-encounters`: Design, implement, tune, or test Three.js action-game encounters. Use for arena layout, enemy composition, spawn pacing…
+- [design-glass-game-hud](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/design-glass-game-hud/SKILL.md) `agent-skills/game-development/design-glass-game-hud`: Design translucent toolbars, anchored inspectors and upgrade menus over moving 3D gameplay. Use when controls need to f…
+- [game-bosses](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/game-bosses/SKILL.md) `agent-skills/game-development/game-bosses`: Design, implement or debug a playable boss fight with readable tells, committed attacks, phase changes, counterplay and…
+- [game-dev-character-model](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/game-dev-character-model/SKILL.md) `agent-skills/game-development/game-dev-character-model`: Create a realistic, AAA-looking 3D character model for a game or web scene, from a description or a reference video/ima…
+- [game-vfx](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/game-vfx/SKILL.md) `agent-skills/game-development/game-vfx`: Build realistic, interacting spells and combat effects in three.js, including translating Muse Video 2 motion studies i…
+- [image-to-3d-character](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/image-to-3d-character/SKILL.md) `agent-skills/game-development/image-to-3d-character`: Turn an approved character image into a consistent multiview reference, a textured Tripo master, and a grounded, rigged…
+- [image-to-rigged-character](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/image-to-rigged-character/SKILL.md) `agent-skills/game-development/image-to-rigged-character`: Turn a character's front (and back) view into a textured, rigged, animated 3D model that plays idle, walk and run in th…
+- [model-procedural-3d-cars](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/model-procedural-3d-cars/SKILL.md) `agent-skills/game-development/model-procedural-3d-cars`: Model a playable fleet directly in Three.js from front, side and rear references. Fit body panels, wheel arches, glazin…
+- [optimize-threejs-games](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/optimize-threejs-games/SKILL.md) `agent-skills/game-development/optimize-threejs-games`: Profile, diagnose, and improve Three.js or WebGL game performance without regressing gameplay. Use for frame-time drops…
+- [pixel-game-shaders](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/pixel-game-shaders/SKILL.md) `agent-skills/game-development/pixel-game-shaders`: Build a WebGL2 post-processing chain for 2D canvas games and pixel-art UIs: shockwave ripples from a hit or a menu choi…
+- [pixel-game](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/pixel-game/SKILL.md) `agent-skills/game-development/pixel-game`: Build a 2D pixel-art action game in the browser that feels like a shipped indie: layered canvases on a snapped pixel gr…
+- [procedural-dungeons](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/procedural-dungeons/SKILL.md) `agent-skills/game-development/procedural-dungeons`: Generate or repair seeded dungeon floors, cave networks, crypts, cathedrals and catacombs with loops, bridges, boss roo…
+- [ship-web-games](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/ship-web-games/SKILL.md) `agent-skills/game-development/ship-web-games`: Package, deploy, and verify a playable Three.js or web game. Use for release builds, asset delivery, private/public dep…
+- [site-3d-game-structures](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/site-3d-game-structures/SKILL.md) `agent-skills/game-development/site-3d-game-structures`: Build placeable houses, castles, walls and bridges for a 3D game. Use for a modular building kit, terrain fitting, upgr…
+- [test-playable-web-games](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/test-playable-web-games/SKILL.md) `agent-skills/game-development/test-playable-web-games`: Test a playable browser game end to end with deterministic fixtures and real browser evidence. Use for gameplay QA, reg…
+- [texture-3d-game-landscapes](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/texture-3d-game-landscapes/SKILL.md) `agent-skills/game-development/texture-3d-game-landscapes`: Texture navigable 3D landscapes with grounded transitions between meadow, gravel, rock, water margins and snow. Use whe…
+- [tune-enemy-ai](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/tune-enemy-ai/SKILL.md) `agent-skills/game-development/tune-enemy-ai`: Build, debug, balance, or test combat enemy AI for playable action games. Use for aggro, target selection, navigation,…
+- [video-to-animations](https://github.com/MengTo/Skills/blob/main/agent-skills/game-development/video-to-animations/SKILL.md) `agent-skills/game-development/video-to-animations`: Translate motion from a reference clip such as Muse Video 2 into a playable skeletal animation with timed contacts, fol…
+- [illustration-bold-pop](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-bold-pop/SKILL.md) `agent-skills/illustration/illustration-bold-pop`: Draws hand-authored SVG spot illustrations in a bold pop-geometric style for design and coding scenes. Identifying trai…
+- [illustration-flat-with-black](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-flat-with-black/SKILL.md) `agent-skills/illustration/illustration-flat-with-black`: Draws flat vector spot illustrations of tall, long-legged people doing design and coding things, with solid black as a…
+- [illustration-flat](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-flat/SKILL.md) `agent-skills/illustration/illustration-flat`: Draws flat vector illustrations as SVG cards (480x360): slim, long-limbed people acting out one design or coding moment…
+- [illustration-framed-panel](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-framed-panel/SKILL.md) `agent-skills/illustration/illustration-framed-panel`: Draws original design-and-coding scenes as SVG cards (480x360) in a framed-panel cartoon style. Identifying traits are…
+- [illustration-grainy-gouache](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-grainy-gouache/SKILL.md) `agent-skills/illustration/illustration-grainy-gouache`: Draws original cosy animal scenes as hand-authored SVG cards (480x360) in a grainy gouache, risograph-like style. Ident…
+- [illustration-halftone-line](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-halftone-line/SKILL.md) `agent-skills/illustration/illustration-halftone-line`: Draws hand-authored SVG spot illustrations in a halftone line style for design and coding scenes. Identifying traits ar…
+- [illustration-ink-sketch](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-ink-sketch/SKILL.md) `agent-skills/illustration/illustration-ink-sketch`: Draws hand-inked cartoon critters and living objects as SVG cards (480x360), each acting out a coding or design idea. I…
+- [illustration-isometric-mono](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-isometric-mono/SKILL.md) `agent-skills/illustration/illustration-isometric-mono`: Draws true-isometric diorama illustrations of developer and design workspaces in one green ramp, generated as SVG with…
+- [illustration-isometric-v2](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-isometric-v2/SKILL.md) `agent-skills/illustration/illustration-isometric-v2`: Draw original isometric technical cutaways of real mechanisms for articles, documentation and product explainers. Use p…
+- [illustration-line-interior](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-line-interior/SKILL.md) `agent-skills/illustration/illustration-line-interior`: Draws original hand-written SVG spot scenes in the Line interior style, wide airy rooms or terraces where slim, realist…
+- [illustration-one-line](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-one-line/SKILL.md) `agent-skills/illustration/illustration-one-line`: Draws original hand-written SVG spot illustrations in the One-line style, joyful action figures doing design and coding…
+- [illustration-outlined-cartoon](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-outlined-cartoon/SKILL.md) `agent-skills/illustration/illustration-outlined-cartoon`: Draws original hand-authored SVG spot illustrations in an outlined cartoon style for design and coding subjects. Identi…
+- [illustration-teal-spot](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-teal-spot/SKILL.md) `agent-skills/illustration/illustration-teal-spot`: Draws original spot illustrations of one hero object as SVG cards (480x360) in a teal-on-white style. Identifying trait…
+- [illustration-two-colour-brush](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-two-colour-brush/SKILL.md) `agent-skills/illustration/illustration-two-colour-brush`: Draws original design and coding scenes as hand-authored SVG cards (480x360) in a two-colour brush-marker style. Identi…
+- [illustration-vintage-emblem](https://github.com/MengTo/Skills/blob/main/agent-skills/illustration/illustration-vintage-emblem/SKILL.md) `agent-skills/illustration/illustration-vintage-emblem`: Draws original hand-authored SVG badge illustrations in a vintage emblem style for design and coding subjects. Identify…
+- [3d-realism-with-dream-loop](https://github.com/MengTo/Skills/blob/main/agent-skills/mac-development/3d-realism-with-dream-loop/SKILL.md) `agent-skills/mac-development/3d-realism-with-dream-loop`: Raise a three.js scene toward a realism target with a scored loop, the way Andon's 3D home was pushed toward "8 out of…
+- [build-mac-app-with-threejs](https://github.com/MengTo/Skills/blob/main/agent-skills/mac-development/build-mac-app-with-threejs/SKILL.md) `agent-skills/mac-development/build-mac-app-with-threejs`: Build a native SwiftUI Mac app that hosts a three.js scene in a WKWebView, the way Andon (a Mac smart-home app that sho…
+- [reverse-engineer-devices-and-apps](https://github.com/MengTo/Skills/blob/main/agent-skills/mac-development/reverse-engineer-devices-and-apps/SKILL.md) `agent-skills/mac-development/reverse-engineer-devices-and-apps`: Find out how a real device or app talks before writing an integration for it, the way Andon wired a HomePod mini over A…
+- [aura-asset-images](https://github.com/MengTo/Skills/blob/main/agent-skills/media/aura-asset-images/SKILL.md) `agent-skills/media/aura-asset-images`: Use when you need high-quality stock-style images from Aura Assets (aura.build/assets) similar to Unsplash for design m…
+- [create-ai-avatar](https://github.com/MengTo/Skills/blob/main/agent-skills/media/create-ai-avatar/SKILL.md) `agent-skills/media/create-ai-avatar`: Make an AI avatar of yourself that looks and sounds like you. A HeyGen digital twin trained on a couple of minutes of y…
+- [digital-twin](https://github.com/MengTo/Skills/blob/main/agent-skills/media/digital-twin/SKILL.md) `agent-skills/media/digital-twin`: Build a digital twin of yourself, meaning photoreal stills of you in your own real room, talking video clips of you, an…
+- [html-explainer-video](https://github.com/MengTo/Skills/blob/main/agent-skills/media/html-explainer-video/SKILL.md) `agent-skills/media/html-explainer-video`: Turn a product, a feature or an idea into a finished one-minute explainer video in any look: a script (hook, benefit, q…
+- [html-reel](https://github.com/MengTo/Skills/blob/main/agent-skills/media/html-reel/SKILL.md) `agent-skills/media/html-reel`: Turn a tweet, a video, a YouTube video or a landing page into a 9:16 reel (Instagram Reels, TikTok, Shorts) that says w…
+- [unsplash-asset-images](https://github.com/MengTo/Skills/blob/main/agent-skills/media/unsplash-asset-images/SKILL.md) `agent-skills/media/unsplash-asset-images`: Use when you need to pick high-quality Unsplash images for product/design assets (avatars, headshots, portraits, large…
+- [url-to-motion-design](https://github.com/MengTo/Skills/blob/main/agent-skills/media/url-to-motion-design/SKILL.md) `agent-skills/media/url-to-motion-design`: Turn a launch film, product video or post at a URL (an X or Twitter post, YouTube, Vimeo, a direct video link) into Fil…
+- [animate-chrome-wordmarks](https://github.com/MengTo/Skills/blob/main/agent-skills/procedural-film/animate-chrome-wordmarks/SKILL.md) `agent-skills/procedural-film/animate-chrome-wordmarks`: Animate a retro liquid-chrome logo or game trailer end card with shaders. Use when a supplied transparent wordmark shou…
+- [animate-human-and-robot-hands](https://github.com/MengTo/Skills/blob/main/agent-skills/procedural-film/animate-human-and-robot-hands/SKILL.md) `agent-skills/procedural-film/animate-human-and-robot-hands`: Rig and repair believable first-person human, gloved and mechanical hand performances. Use for grip contact, thumb oppo…
+- [block-first-person-camera-motion](https://github.com/MengTo/Skills/blob/main/agent-skills/procedural-film/block-first-person-camera-motion/SKILL.md) `agent-skills/procedural-film/block-first-person-camera-motion`: Animate a first-person Three.js camera for motivated head turns, tabletop push-ins and precise landings. Use when the v…
+- [design-motion-for-shot-transitions](https://github.com/MengTo/Skills/blob/main/agent-skills/procedural-film/design-motion-for-shot-transitions/SKILL.md) `agent-skills/procedural-film/design-motion-for-shot-transitions`: Design motion graphics and shot transitions driven by a prop, reflection, silhouette or gesture. Use for match cuts, di…
+- [design-spatial-ar-readouts](https://github.com/MengTo/Skills/blob/main/agent-skills/procedural-film/design-spatial-ar-readouts/SKILL.md) `agent-skills/procedural-film/design-spatial-ar-readouts`: Design augmented-reality typography, measurement brackets, reticles and status shapes for moving first-person footage.…
+- [direct-procedural-short-films](https://github.com/MengTo/Skills/blob/main/agent-skills/procedural-film/direct-procedural-short-films/SKILL.md) `agent-skills/procedural-film/direct-procedural-short-films`: Plan and edit a code-rendered 3D short around character intent, visual motifs, shot order and sound. Use when individua…
+- [light-photorealistic-threejs-sets](https://github.com/MengTo/Skills/blob/main/agent-skills/procedural-film/light-photorealistic-threejs-sets/SKILL.md) `agent-skills/procedural-film/light-photorealistic-threejs-sets`: Bring a Three.js film set toward photographic realism through scale, geometry, material wear, grounding and lighting. U…
+- [project-surface-dot-grids](https://github.com/MengTo/Skills/blob/main/agent-skills/procedural-film/project-surface-dot-grids/SKILL.md) `agent-skills/procedural-film/project-surface-dot-grids`: Create perspective-correct dotted scans on windows, walls and floors in Three.js or tracked footage. Use for an AR reve…
+- [render-eyewear-and-lens-distortion](https://github.com/MengTo/Skills/blob/main/agent-skills/procedural-film/render-eyewear-and-lens-distortion/SKILL.md) `agent-skills/procedural-film/render-eyewear-and-lens-distortion`: Build and animate first-person spectacles, refractive glass and peripheral vision effects. Use when putting on glasses…
+- [audit-ai-design-slop](https://github.com/MengTo/Skills/blob/main/agent-skills/ui/audit-ai-design-slop/SKILL.md) `agent-skills/ui/audit-ai-design-slop`: Audit websites, apps, screenshots, mockups, and design code for harmful AI-design clichés, generic generated defaults,…
+- [black-liquid-glass](https://github.com/MengTo/Skills/blob/main/agent-skills/ui/black-liquid-glass/SKILL.md) `agent-skills/ui/black-liquid-glass`: Build near-black, scene-refracting buttons and popovers over a live WebGL hero. Use for white-label glass controls with…
+- [design-first-ui-prompting](https://github.com/MengTo/Skills/blob/main/agent-skills/ui/design-first-ui-prompting/SKILL.md) `agent-skills/ui/design-first-ui-prompting`: Use when you need design-first, spec-driven, skimmable prompts for UI generation. Covers prompt structure, constraints,…
+- [moss-glass-controls](https://github.com/MengTo/Skills/blob/main/agent-skills/ui/moss-glass-controls/SKILL.md) `agent-skills/ui/moss-glass-controls`: Build Sylva-style dark glass action pills and woodland cards with an inset rim, pale icon well and a gradient that trav…
+- [no-ai-design-slop](https://github.com/MengTo/Skills/blob/main/agent-skills/ui/no-ai-design-slop/SKILL.md) `agent-skills/ui/no-ai-design-slop`: Prevent and remove generic AI-generated design defaults, incoherent visual choices, and established UI defects while cr…
+- [refract-liquid-glass](https://github.com/MengTo/Skills/blob/main/agent-skills/ui/refract-liquid-glass/SKILL.md) `agent-skills/ui/refract-liquid-glass`: Build sharp, draggable liquid-glass panels that bend a live backdrop through a rounded glass lip. Use for scene-aware r…
+- [segmented-field-menu](https://github.com/MengTo/Skills/blob/main/agent-skills/ui/segmented-field-menu/SKILL.md) `agent-skills/ui/segmented-field-menu`: Create an inset upper-right navigation dock with compact icon-and-label segments, a pale selected segment and a matchin…
+- [shade-glass-button-press](https://github.com/MengTo/Skills/blob/main/agent-skills/ui/shade-glass-button-press/SKILL.md) `agent-skills/ui/shade-glass-button-press`: Add fingertip-local press deformation and a refractive release wave to a glass button. Use for taps, held presses, rim…
+- [slipstream-captions](https://github.com/MengTo/Skills/blob/main/agent-skills/ui/slipstream-captions/SKILL.md) `agent-skills/ui/slipstream-captions`: Recreate the Slipstream cyberpunk caption UI for video lower thirds, Blender breakdowns, or compact web annotations. Us…
+- [genjutsu-scene](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/genjutsu-scene/SKILL.md) `agent-skills/video-editing/genjutsu-scene`: Make a scene of Meng To himself inside any world, saying his line with his own face, voice and mouth, from his HeyGen A…
+- [landing-page-to-tutorial](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/landing-page-to-tutorial/SKILL.md) `agent-skills/video-editing/landing-page-to-tutorial`: Run the whole chain for a long YouTube tutorial (15 to 25 minutes) that starts by designing and building landing pages…
+- [long-video-to-short](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/long-video-to-short/SKILL.md) `agent-skills/video-editing/long-video-to-short`: Turn a finished long video (a tutorial, a making-of, a first impression) into a 60-second 9:16 short for Instagram Reel…
+- [making-of-film](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/making-of-film/SKILL.md) `agent-skills/video-editing/making-of-film`: Make Meng To's 4–5 minute "how I made X" YouTube film from a finished project or a brief, as the Greymourn Castle tutor…
+- [plan-youtube-tutorial](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/plan-youtube-tutorial/SKILL.md) `agent-skills/video-editing/plan-youtube-tutorial`: Plan or update a hands-on YouTube tutorial in Tutorial.MD from the real project, its first prompts, audience questions…
+- [project-to-tutorial-film](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/project-to-tutorial-film/SKILL.md) `agent-skills/video-editing/project-to-tutorial-film`: Turn a finished project (a landing page, game, app, 3D piece, plugin or any demo) and its history of prompts, commits,…
+- [review-video-scenes](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/review-video-scenes/SKILL.md) `agent-skills/video-editing/review-video-scenes`: Use for video editing QA, rough cuts, tutorials and shot reviews. Find filler, AI slop, invented claims, accent drift,…
+- [room-short-9x16](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/room-short-9x16/SKILL.md) `agent-skills/video-editing/room-short-9x16`: Make a 60-second 9:16 short from a finished long video, set in the creator's own 3D room. About 60% is the product demo…
+- [short-release](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/short-release/SKILL.md) `agent-skills/video-editing/short-release`: Release a finished 9:16 short on Instagram, YouTube Shorts and TikTok and close the release out. One Fil post node with…
+- [short-twin-camera](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/short-twin-camera/SKILL.md) `agent-skills/video-editing/short-twin-camera`: Recut a finished vertical short with the creator’s trained HeyGen Avatar 6 twin below the demo. Use when replacing on-c…
+- [sponsored-tutorial-film](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/sponsored-tutorial-film/SKILL.md) `agent-skills/video-editing/sponsored-tutorial-film`: Make a long-form sponsored YouTube tutorial (20 to 30 minutes, 4K60) the way Meng To made one for a sponsor. The film i…
+- [techniques-short](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/techniques-short/SKILL.md) `agent-skills/video-editing/techniques-short`: Make a 9:16 "how I made this" short that shares the techniques behind something you built (a landing page, an app, a 3D…
+- [tiktok-post](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/tiktok-post/SKILL.md) `agent-skills/video-editing/tiktok-post`: Post or schedule a video on TikTok through TikTok Studio on the web, in the built-in browser pane, so it goes out publi…
+- [weekly-project-roundup](https://github.com/MengTo/Skills/blob/main/agent-skills/video-editing/weekly-project-roundup/SKILL.md) `agent-skills/video-editing/weekly-project-roundup`: Turn four projects from the past week into a single social post and a 2×2 demo video. Use the original launch posts to…
+- [add-mouse-driven-orbit](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/add-mouse-driven-orbit/SKILL.md) `agent-skills/web-design/add-mouse-driven-orbit`: Add restrained mouse-driven orbit and parallax depth to a Three.js hero by damping one pointer target and splitting it…
+- [add-shader-cursor-trail](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/add-shader-cursor-trail/SKILL.md) `agent-skills/web-design/add-shader-cursor-trail`: Add the Shaders WebGPU mouse effect used for the Tidal Commons hero: a white twinkling halftone cursor trail driven by…
+- [agency-grid-layout-minimal](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/agency-grid-layout-minimal/SKILL.md) `agent-skills/web-design/agency-grid-layout-minimal`: Create a minimal agency design system with a disciplined editorial grid, oversized typography, quiet uppercase utility…
+- [align-diagonal-guides](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/align-diagonal-guides/SKILL.md) `agent-skills/web-design/align-diagonal-guides`: Align vertical guide lines to responsive content edges. Join them with mirrored SVG diagonals, precisely centered outli…
+- [ambient-section-particles](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/ambient-section-particles/SKILL.md) `agent-skills/web-design/ambient-section-particles`: Add a restrained particle atmosphere inside one section with configurable shapes, density, gravity, wind, sway, rotatio…
+- [animate-ink-landscapes](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/animate-ink-landscapes/SKILL.md) `agent-skills/web-design/animate-ink-landscapes`: Reveal a landscape drawing in irregular brush passes on scroll, then settle into the finished wash. Use for illustrated…
+- [animation-on-scroll](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/animation-on-scroll/SKILL.md) `agent-skills/web-design/animation-on-scroll`: Create an on-scroll animation trigger using IntersectionObserver with Tailwind-friendly animation classes and keyframes…
+- [animation-systems](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/animation-systems/SKILL.md) `agent-skills/web-design/animation-systems`: Use when designing or implementing product-grade web motion like Stripe, Linear, Apple, and Vercel. Covers motion princ…
+- [atmosphere-background](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/atmosphere-background/SKILL.md) `agent-skills/web-design/atmosphere-background`: Create a dark atmospheric background with drifting vertical light folds, screen-blended glow, and a concentrated lumino…
+- [background-grid-webgl](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/background-grid-webgl/SKILL.md) `agent-skills/web-design/background-grid-webgl`: Create a perspective WebGL background grid with fading lines, subtle particle haze, slow forward drift, and gentle came…
+- [beam-glow-states](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/beam-glow-states/SKILL.md) `agent-skills/web-design/beam-glow-states`: Create React loading, processing, selected, current, focus, and pressed states with the border-beam package's animated…
+- [beautiful-shadows](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/beautiful-shadows/SKILL.md) `agent-skills/web-design/beautiful-shadows`: Apply exact Tailwind arbitrary shadow utilities for polished, layered neutral elevation. Use when compact cards, contro…
+- [blue-cloudy-clean-modern](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/blue-cloudy-clean-modern/SKILL.md) `agent-skills/web-design/blue-cloudy-clean-modern`: Create a clean modern design system with a luminous blue sky atmosphere, soft drifting cloud light, minimal white frami…
+- [blue-laser-clean-glass-layout](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/blue-laser-clean-glass-layout/SKILL.md) `agent-skills/web-design/blue-laser-clean-glass-layout`: Create a clean dark glass layout system with a thin blue laser atmosphere, frosted premium shells, and polished dashboa…
+- [book-serif-index](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/book-serif-index/SKILL.md) `agent-skills/web-design/book-serif-index`: Create an archival book-reader design system with serif-led pages, mono index navigation, aged paper surfaces, margin n…
+- [bright-green-tech-system-webgl](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/bright-green-tech-system-webgl/SKILL.md) `agent-skills/web-design/bright-green-tech-system-webgl`: Create a bright-green technical design system with structured split layouts, hard-framed dark surfaces, mono utility la…
+- [build-awwwards-quality-sites](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/build-awwwards-quality-sites/SKILL.md) `agent-skills/web-design/build-awwwards-quality-sites`: Art-direct and implement distinctive, motion-rich marketing, editorial, portfolio, and landing websites with original r…
+- [build-interactive-particle-trail](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/build-interactive-particle-trail/SKILL.md) `agent-skills/web-design/build-interactive-particle-trail`: Build a cursor or touch particle interaction that emits by distance along the traveled segment into a recycled GPU poin…
+- [build-threejs-scroll-worlds](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/build-threejs-scroll-worlds/SKILL.md) `agent-skills/web-design/build-threejs-scroll-worlds`: Build rich, scroll-controlled real-time Three.js experiences as one persistent 3D world whose camera, lighting, atmosph…
+- [build-wireframe-scan-reveal](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/build-wireframe-scan-reveal/SKILL.md) `agent-skills/web-design/build-wireframe-scan-reveal`: Reveal Three.js geometry with an expanding world-space scan whose wire cage leads the solid surface, then burns away. U…
+- [cinematic-gsap-lenis-motion-system](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/cinematic-gsap-lenis-motion-system/SKILL.md) `agent-skills/web-design/cinematic-gsap-lenis-motion-system`: Create premium cinematic web motion systems with GSAP, ScrollTrigger, and Lenis. Use for luxury editorial websites, cre…
+- [cinematic-scroll-storytelling](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/cinematic-scroll-storytelling/SKILL.md) `agent-skills/web-design/cinematic-scroll-storytelling`: Create cinematic scroll-driven landing pages with Lenis smooth scrolling, GSAP ScrollTrigger, scroll-linked progression…
+- [clean-minimal-beige-light-mode](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/clean-minimal-beige-light-mode/SKILL.md) `agent-skills/web-design/clean-minimal-beige-light-mode`: Create a clean minimal beige light-mode design system with warm neutral shells, quiet process grids, restrained accent…
+- [cobejs](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/cobejs/SKILL.md) `agent-skills/web-design/cobejs`: Use when adding a lightweight interactive globe with cobe (canvas setup, markers, interaction, performance, integration…
+- [company-logos](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/company-logos/SKILL.md) `agent-skills/web-design/company-logos`: Use Iconify Simple Icons logos (64x64) instead of text logos.
+- [compose-a-woodland-landing-page](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/compose-a-woodland-landing-page/SKILL.md) `agent-skills/web-design/compose-a-woodland-landing-page`: Compose a Sylva-style botanical landing page as a six-chapter field guide, alternating light editorial spreads, dark pa…
+- [container-lines](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/container-lines/SKILL.md) `agent-skills/web-design/container-lines`: Add vertical container-size guide lines with mini corner squares for precise, structured web layouts. Use when asked fo…
+- [corner-diagonals](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/corner-diagonals/SKILL.md) `agent-skills/web-design/corner-diagonals`: Apply diagonal-cut corners and chamfered edges to buttons, cards, panels, and container shells. Use when a design needs…
+- [corner-lasers](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/corner-lasers/SKILL.md) `agent-skills/web-design/corner-lasers`: Create a corner-anchored laser composition with thin beams, a bright emitter node, bloom, and atmospheric glow or fog.
+- [create-photo-grid-ripples](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/create-photo-grid-ripples/SKILL.md) `agent-skills/web-design/create-photo-grid-ripples`: Give a flat photograph a 3D appearance using a depth-warped triangular grid, hover highlights and a click or tap that s…
+- [css-alpha-masking](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/css-alpha-masking/SKILL.md) `agent-skills/web-design/css-alpha-masking`: Apply CSS alpha masking with linear-gradient for horizontal or vertical edge fades (mask-image and -webkit-mask-image).…
+- [css-border-gradient](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/css-border-gradient/SKILL.md) `agent-skills/web-design/css-border-gradient`: Apply subtle gradient-border treatments for premium web surfaces. Use when cards, pricing panels, nav bars, modals, but…
+- [dark-blue-contrasting-clean](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/dark-blue-contrasting-clean/SKILL.md) `agent-skills/web-design/dark-blue-contrasting-clean`: Create a dark-blue clean design system with strong contrast, cobalt gradient feature blocks, crisp framed structure, an…
+- [dark-glass-clean-layout](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/dark-glass-clean-layout/SKILL.md) `agent-skills/web-design/dark-glass-clean-layout`: Create a dark glass layout system with frosted premium shells, clean multi-column workspace structure, floating data ca…
+- [design-neoclassical-pages](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/design-neoclassical-pages/SKILL.md) `agent-skills/web-design/design-neoclassical-pages`: Translate painted and engraved references into responsive neoclassical landing pages with paper surfaces, editorial typ…
+- [dither-ascii-ink-hover](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/dither-ascii-ink-hover/SKILL.md) `agent-skills/web-design/dither-ascii-ink-hover`: Reveal warm dither dots and ASCII marks beneath the pointer on an illustration using intersecting CSS masks. Use for a…
+- [dither-background](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/dither-background/SKILL.md) `agent-skills/web-design/dither-background`: Create a dark monochrome procedural background with enlarged square pixels and visible Bayer-style ordered dithering. U…
+- [dither-laser-dark-mode](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/dither-laser-dark-mode/SKILL.md) `agent-skills/web-design/dither-laser-dark-mode`: Create a dark premium design system that combines near-black surfaces, subtle ordered-dither texture, and a thin accent…
+- [documentary-brutalist-agency](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/documentary-brutalist-agency/SKILL.md) `agent-skills/web-design/documentary-brutalist-agency`: Create or redesign creative agency, production studio, architecture, culture, and portfolio websites with billboard typ…
+- [editorial-portfolio-chapters](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/editorial-portfolio-chapters/SKILL.md) `agent-skills/web-design/editorial-portfolio-chapters`: Create or redesign creative-studio, agency, photographer, artist, and portfolio websites where project work leads the s…
+- [editorial-service-booking](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/editorial-service-booking/SKILL.md) `agent-skills/web-design/editorial-service-booking`: Create or redesign appointment-based service websites for salons, barbers, spas, wellness studios, clinics, and hospita…
+- [editorial-tech](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/editorial-tech/SKILL.md) `agent-skills/web-design/editorial-tech`: Blend editorial magazine composition with precision product-tech detailing using asymmetrical grids, cinematic media ba…
+- [falling-leaves](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/falling-leaves/SKILL.md) `agent-skills/web-design/falling-leaves`: Build falling leaves that read as leaves, with each one tumbling on its own axis so it presents a face, thins to an edg…
+- [fire-paper-loader](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/fire-paper-loader/SKILL.md) `agent-skills/web-design/fire-paper-loader`: Build a burning-paper ring loader whose GLSL flame is drawn by a Worker on an OffscreenCanvas started from the head, so…
+- [fold-origami-lettering](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/fold-origami-lettering/SKILL.md) `agent-skills/web-design/fold-origami-lettering`: Turn a supplied hero title into folded-paper lettering and animate selected facets around real creases. Use for a custo…
+- [framed-grid-layout](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/framed-grid-layout/SKILL.md) `agent-skills/web-design/framed-grid-layout`: Create minimal framed grid layouts with thin visible boundary lines, L-shaped corner brackets, subtle diagonal line tex…
+- [framed-tech-dark-border-gradient](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/framed-tech-dark-border-gradient/SKILL.md) `agent-skills/web-design/framed-tech-dark-border-gradient`: Create a framed dark technical design system with border-gradient shells, asymmetrical grid panels, mono utility labeli…
+- [funky-purple-container-tech](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/funky-purple-container-tech/SKILL.md) `agent-skills/web-design/funky-purple-container-tech`: Create a dark container-led technical design system with fuchsia-purple accents, layered rounded shells, crisp frame li…
+- [generate-ledger-logo-register](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/generate-ledger-logo-register/SKILL.md) `agent-skills/web-design/generate-ledger-logo-register`: Generate a family of original fictional wordmarks on a Seedream contact sheet, extract transparent assets, and present…
+- [glass-dark-mode-clock](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/glass-dark-mode-clock/SKILL.md) `agent-skills/web-design/glass-dark-mode-clock`: Create a dark glass design system with frosted shells, soft beam grids, circular clock-like calibration dials, and prec…
+- [glass-dark-ui](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/glass-dark-ui/SKILL.md) `agent-skills/web-design/glass-dark-ui`: Build dark-mode glassmorphism interfaces with readable contrast, frosted surfaces, and gradient borders using a pseudo-…
+- [globe-gl](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/globe-gl/SKILL.md) `agent-skills/web-design/globe-gl`: Use when implementing globe.gl (Globe.GL) for 3D globe data visualization with WebGL/ThreeJS, including setup, data lay…
+- [globe-particles](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/globe-particles/SKILL.md) `agent-skills/web-design/globe-particles`: Create a globe-like 3D particle visualization with a dense luminous spherical core and thinner orbital ring or flattene…
+- [gooey-blob-system](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/gooey-blob-system/SKILL.md) `agent-skills/web-design/gooey-blob-system`: Create a gooey blob system using SVG filters where multiple shapes merge into a single fluid form. Use overlapping circ…
+- [gradient-border-flashlight](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/gradient-border-flashlight/SKILL.md) `agent-skills/web-design/gradient-border-flashlight`: Add a pointer-driven flashlight across card groups that lights both the surface and the nearest segment of each gradien…
+- [gsap-scrolltrigger-storytelling](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/gsap-scrolltrigger-storytelling/SKILL.md) `agent-skills/web-design/gsap-scrolltrigger-storytelling`: Build cinematic sticky product storytelling with GSAP ScrollTrigger, progressive UI reveals, scroll-synced animation, s…
+- [gsap](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/gsap/SKILL.md) `agent-skills/web-design/gsap`: Use when you need to add or debug professional web animations with GSAP (timelines, ScrollTrigger, stagger, transforms)…
+- [high-contrast-skeuomorphic-clean](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/high-contrast-skeuomorphic-clean/SKILL.md) `agent-skills/web-design/high-contrast-skeuomorphic-clean`: Create a high-contrast clean skeuomorphic design system with molded dark surfaces, crisp light separation, tactile inse…
+- [horizontal-scroll-scenes](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/horizontal-scroll-scenes/SKILL.md) `agent-skills/web-design/horizontal-scroll-scenes`: Build scene-by-scene chapters that advance left to right on one fixed stage while the user scrolls vertically, with nat…
+- [html-demo](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/html-demo/SKILL.md) `agent-skills/web-design/html-demo`: Show an app working on a web page by drawing it live in HTML instead of recording it. A Mac-style window plays the app…
+- [image-first-grid-layout](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/image-first-grid-layout/SKILL.md) `agent-skills/web-design/image-first-grid-layout`: Create an image-led grid design system with full-bleed photography, structural guide lines, anchored content blocks, an…
+- [image-to-code](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/image-to-code/SKILL.md) `agent-skills/web-design/image-to-code`: Elite website image-to-code skill for Codex. For visually important web tasks, it must first generate the design image(…
+- [ink-brush-heading](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/ink-brush-heading/SKILL.md) `agent-skills/web-design/ink-brush-heading`: Create authentic hand-painted dry-brush ink and calligraphy headings for websites, combining bespoke generated horsehai…
+- [landing-page](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/landing-page/SKILL.md) `agent-skills/web-design/landing-page`: Use when designing or rewriting a high-converting landing page (single-offer page) for SaaS/apps/services. Covers struc…
+- [light-mode-paper-technical](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/light-mode-paper-technical/SKILL.md) `agent-skills/web-design/light-mode-paper-technical`: Create a light-mode technical design system with warm paper surfaces, dark outer framing, subtle diagonal texture, prec…
+- [light-threejs-backgrounds](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/light-threejs-backgrounds/SKILL.md) `agent-skills/web-design/light-threejs-backgrounds`: Build a real Three.js background with directional light, atmospheric depth and restrained pointer parallax while keepin…
+- [liquid-metal-border](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/liquid-metal-border/SKILL.md) `agent-skills/web-design/liquid-metal-border`: Add and tune animated liquid-metal WebGL borders with the React `metal-fx` package. Use when buttons, icon controls, ch…
+- [marquee-loop](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/marquee-loop/SKILL.md) `agent-skills/web-design/marquee-loop`: Apply seamless infinite marquee loops using duplicated items.
+- [masked-reveal](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/masked-reveal/SKILL.md) `agent-skills/web-design/masked-reveal`: Create masked staggered word reveals on scroll with GSAP ScrollTrigger. Use when headings, hero copy, section titles, o…
+- [matterjs](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/matterjs/SKILL.md) `agent-skills/web-design/matterjs`: Use when implementing 2D physics interactions with Matter.js, including Engine/World setup, Render/Runner configuration…
+- [mesh-gradient-dark-blue-clean](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/mesh-gradient-dark-blue-clean/SKILL.md) `agent-skills/web-design/mesh-gradient-dark-blue-clean`: Create a futuristic, premium, clean dark-blue mesh-gradient design system across background rendering, hero shell, navi…
+- [neoclassical-ledger-ui](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/neoclassical-ledger-ui/SKILL.md) `agent-skills/web-design/neoclassical-ledger-ui`: Design parchment editorial interfaces with neoclassical object paintings, ledger typography and printed rules. Use for…
+- [nested-container-clean-agency](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/nested-container-clean-agency/SKILL.md) `agent-skills/web-design/nested-container-clean-agency`: Create a clean agency design system built from nested containers, with an outer editorial shell, inset dark feature blo…
+- [nested-container-frames](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/nested-container-frames/SKILL.md) `agent-skills/web-design/nested-container-frames`: Create a container-in-container layout system using nested frames. Use an outer centered container with visible vertica…
+- [number-details](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/number-details/SKILL.md) `agent-skills/web-design/number-details`: Add decorative 01, 02, 03 numeric detail markers.
+- [operational-enterprise-ai](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/operational-enterprise-ai/SKILL.md) `agent-skills/web-design/operational-enterprise-ai`: Create or redesign enterprise AI, automation, security, and operations product pages that explain system boundaries, ap…
+- [orange-clean-paper-saas](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/orange-clean-paper-saas/SKILL.md) `agent-skills/web-design/orange-clean-paper-saas`: Create a clean paper-toned SaaS design system with warm neutrals, orange accent signals, rounded premium forms, and pol…
+- [paint-ink-on-scroll](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/paint-ink-on-scroll/SKILL.md) `agent-skills/web-design/paint-ink-on-scroll`: Animate a transparent background drawing as it first enters the viewport. Use a subject-specific brush path, irregular…
+- [painted-product-showcase](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/painted-product-showcase/SKILL.md) `agent-skills/web-design/painted-product-showcase`: Build interactive HTML product demos over expansive painted landscapes, with translucent neutral panels, sample data, a…
+- [paper-cinder-transition](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/paper-cinder-transition/SKILL.md) `agent-skills/web-design/paper-cinder-transition`: Change between pages, chapters or scenes with a paper-burn transition, a ragged ember line that sweeps across the frame…
+- [pointer-trail-emitter](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/pointer-trail-emitter/SKILL.md) `agent-skills/web-design/pointer-trail-emitter`: Build a cursor trail whose spacing stays constant at any hand speed, by emitting motes per unit of distance travelled r…
+- [pollen-pointer-trail](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/pollen-pointer-trail/SKILL.md) `agent-skills/web-design/pollen-pointer-trail`: Emit a sparse, distance-spaced trail of airborne pollen from the pointer over a woodland scene, with depth drift, short…
+- [pricing-page](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/pricing-page/SKILL.md) `agent-skills/web-design/pricing-page`: Use when designing or rewriting a high-converting SaaS pricing page (structure, plan design, copywriting, SEO/AEO, FAQs…
+- [product-proof-saas](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/product-proof-saas/SKILL.md) `agent-skills/web-design/product-proof-saas`: Create or redesign SaaS and AI product landing pages where a real workflow, interface, or deterministic demo is the cen…
+- [progressive-blur](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/progressive-blur/SKILL.md) `agent-skills/web-design/progressive-blur`: Create a layered CSS progressive blur (top or bottom) using multiple backdrop-filter masks for depth and softness. Use…
+- [project-scan-ui](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/project-scan-ui/SKILL.md) `agent-skills/web-design/project-scan-ui`: Animate a laser-like optical scan from a Three.js subject into a glass UI, with a shared reveal edge, directional motio…
+- [rain-on-controls](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/rain-on-controls/SKILL.md) `agent-skills/web-design/rain-on-controls`: Make rain visibly hit buttons, pills and navigation, gather on curved edges and release as moving drops. Use for contac…
+- [refract-rain-glass](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/refract-rain-glass/SKILL.md) `agent-skills/web-design/refract-rain-glass`: Build liquid glass buttons and panels over a moving scene with wet edges, chromatic refraction, press response and legi…
+- [relight-windblown-portraits](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/relight-windblown-portraits/SKILL.md) `agent-skills/web-design/relight-windblown-portraits`: Create a portrait with Seedream 5.5, isolate a true transparent PNG, relight it on pointer movement and animate windblo…
+- [render-depth-snow](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/render-depth-snow/SKILL.md) `agent-skills/web-design/render-depth-snow`: Build small, windblown Three.js snow with optical depth, irregular translucent ice, bokeh and shutter trails. Use for s…
+- [reveal-hover-effect](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/reveal-hover-effect/SKILL.md) `agent-skills/web-design/reveal-hover-effect`: Build cursor-following spotlight reveals that expose a second aligned image through a soft radial mask. Use for hover-t…
+- [reveal-ink-on-hover](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/reveal-ink-on-hover/SKILL.md) `agent-skills/web-design/reveal-ink-on-hover`: Build a local ink-proof reveal under the pointer on a painting or transparent cutout, with aligned artwork, soft brush…
+- [scroll-mesh-survey](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/scroll-mesh-survey/SKILL.md) `agent-skills/web-design/scroll-mesh-survey`: Scrub a narrow topology scan across a visible 3D object and its companion editorial figures. Use when a scroll gesture…
+- [scroll-progress-timeline](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/scroll-progress-timeline/SKILL.md) `agent-skills/web-design/scroll-progress-timeline`: Turn any ordered process into a data-driven vertical or horizontal scroll story with a base line, progress fill, active…
+- [scroll-scrubbed-object-handoff](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/scroll-scrubbed-object-handoff/SKILL.md) `agent-skills/web-design/scroll-scrubbed-object-handoff`: Choreograph a reversible scroll handoff between layered illustrations, transforming a held object into multiple moving…
+- [scroll-scrubbed-visual-sequence](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/scroll-scrubbed-visual-sequence/SKILL.md) `agent-skills/web-design/scroll-scrubbed-visual-sequence`: Build reversible scroll-controlled visual transformations with a pinned or sticky stage, normalized progress, and video…
+- [scroll-scrubbed-word-reveal](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/scroll-scrubbed-word-reveal/SKILL.md) `agent-skills/web-design/scroll-scrubbed-word-reveal`: Reveal marked-up text word by word as scroll progress advances, while preserving semantic inline links, emphasis, respo…
+- [scroll-world-storytelling](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/scroll-world-storytelling/SKILL.md) `agent-skills/web-design/scroll-world-storytelling`: Turn an article, case study, brand narrative, product journey, or long-form story into a cinematic scroll-driven landin…
+- [shaders-cursor-ripples](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/shaders-cursor-ripples/SKILL.md) `agent-skills/web-design/shaders-cursor-ripples`: Add cursor-following fluid WebGPU distortion over an existing image with the Shaders library's ImageTexture and CursorR…
+- [skeuomorphic-ui](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/skeuomorphic-ui/SKILL.md) `agent-skills/web-design/skeuomorphic-ui`: Create skeuomorphic web UI surfaces with layered gradients, stacked inner and outer shadows, reflective gradient border…
+- [solar-duotone-bold](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/solar-duotone-bold/SKILL.md) `agent-skills/web-design/solar-duotone-bold`: Use Iconify Solar Duotone Bold icon style.
+- [split-layout-technical](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/split-layout-technical/SKILL.md) `agent-skills/web-design/split-layout-technical`: Create a technical split-screen design system with dual panels, fine frame lines, mono metadata, quiet editorial typogr…
+- [staggered-word-reveal](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/staggered-word-reveal/SKILL.md) `agent-skills/web-design/staggered-word-reveal`: Create subtle editorial word-by-word text reveal animations where each word fades and rises into place once it enters t…
+- [sylva-field-guide-layout](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/sylva-field-guide-layout/SKILL.md) `agent-skills/web-design/sylva-field-guide-layout`: Lay out a botanical editorial UI with continuous vertical rules, sparse diagonal guides, large lightweight typography a…
+- [tailwindcss](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/tailwindcss/SKILL.md) `agent-skills/web-design/tailwindcss`: Use when designing/implementing UI with Tailwind CSS (layout, typography, responsive, theming, component patterns). Inc…
+- [tech-green-dark-mode-modern](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/tech-green-dark-mode-modern/SKILL.md) `agent-skills/web-design/tech-green-dark-mode-modern`: Create a modern dark-mode technical design system with matte-black surfaces, emerald signal accents, mono system labeli…
+- [technical-wireframe-info-layout](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/technical-wireframe-info-layout/SKILL.md) `agent-skills/web-design/technical-wireframe-info-layout`: Create a monochrome technical wireframe design system with exploded 3D structure, connector annotations, sparse informa…
+- [thinking-orbs](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/thinking-orbs/SKILL.md) `agent-skills/web-design/thinking-orbs`: Add accessible animated AI loading and agent-status indicators with the React thinking-orbs library. Use when a chat, c…
+- [threejs-landscape](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/threejs-landscape/SKILL.md) `agent-skills/web-design/threejs-landscape`: Build a live Three.js landscape that stays quiet behind a subject — a noise heightfield on a polar grid so resolution f…
+- [threejs-towers](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/threejs-towers/SKILL.md) `agent-skills/web-design/threejs-towers`: Generate architecture procedurally in Three.js and film it assembling — a small geometry vocabulary that builds pagodas…
+- [threejs-weather](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/threejs-weather/SKILL.md) `agent-skills/web-design/threejs-weather`: Put weather into a Three.js scene that reads as weather — rain anchored inside the frustum, a storm that is the rain le…
+- [threejs](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/threejs/SKILL.md) `agent-skills/web-design/threejs`: Use when building or debugging interactive 3D scenes on the web with Three.js (scene/camera/renderer, lights/materials,…
+- [unicorn-studio](https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/unicorn-studio/SKILL.md) `agent-skills/web-design/unicorn-studio`: Use when embedding and customizing Unicorn Studio interactive animations on the web (embed, responsive sizing, performa…
 - ...and 10 more: browse https://github.com/MengTo/Skills or use `scripts/skills.py search`
+
+## [yizhiyanhua-ai/fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph)
+
+12.2k stars, 1 skills, MIT
+
+_Generate production-quality SVG+PNG technical diagrams from natural language. 7 styles, UML support, and AI/Agent workflow patterns._
+
+- [fireworks-tech-graph](https://github.com/yizhiyanhua-ai/fireworks-tech-graph/blob/main/SKILL.md) `.` (2 copies): Create precise SVG technical diagrams, export PNG or offline HTML, and animate supported semantic SVGs to GIF. Import a…
 
 ## [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill)
 
@@ -843,15 +811,15 @@ _Agent skills for designers and builders using Codex, Claude, Cursor, and other 
 
 _An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX._
 
-- [dashi-ppt](https://github.com/chuspeeism/dashi-ppt-skill/blob/main/skills/dashi-ppt/SKILL.md) `skills/dashi-ppt`
+- [dashi-ppt](https://github.com/chuspeeism/dashi-ppt-skill/blob/main/skills/dashi-ppt/SKILL.md) `skills/dashi-ppt`: 制作 PPT、演示文稿、幻灯片、汇报材料时使用。Dashi PPT 基于预置视觉主题组合页面,生成可离线打开、可在浏览器编辑的 HTML 演示,支持导出 PPTX / PDF 文件。
 
 ## [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill)
 
-9.8k stars, 1 skills, MIT
+9.9k stars, 1 skills, MIT
 
 _A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library._
 
-- [logo-design](https://github.com/kaankiziltug/logo-design-skill/blob/main/skills/logo-design/SKILL.md) `skills/logo-design`
+- [logo-design](https://github.com/kaankiziltug/logo-design-skill/blob/main/skills/logo-design/SKILL.md) `skills/logo-design`: Professional logo and brand-mark design, from brief to production files. Guides discovery and the design brief, concept…
 
 ## [lewislulu/html-ppt-skill](https://github.com/lewislulu/html-ppt-skill)
 
@@ -859,15 +827,15 @@ _A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI ag
 
 _HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for building professional HTML presentations_
 
-- [html-ppt-skill](https://github.com/lewislulu/html-ppt-skill/blob/main/SKILL.md) `.`
+- [html-ppt](https://github.com/lewislulu/html-ppt-skill/blob/main/SKILL.md) `.`: HTML PPT Studio — author professional static HTML presentations in many styles, layouts, and animations, all driven by…
 
 ## [ningzimu/codex-ppt-skill](https://github.com/ningzimu/codex-ppt-skill)
 
-8.6k stars, 1 skills, MIT
+8.7k stars, 1 skills, MIT
 
 _GPT-Image-2 PPT Generator Skill for Creating Image-Based PowerPoint Presentations in Codex and Other Skill-Compatible Agents_
 
-- [codex-ppt](https://github.com/ningzimu/codex-ppt-skill/blob/main/skills/codex-ppt/SKILL.md) `skills/codex-ppt`
+- [codex-ppt](https://github.com/ningzimu/codex-ppt-skill/blob/main/skills/codex-ppt/SKILL.md) `skills/codex-ppt`: Generate visually unified image-based PPT/PPTX decks from articles, reports, papers, notes, or outlines.
 
 ## [op7418/guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill)
 
@@ -875,7 +843,7 @@ _GPT-Image-2 PPT Generator Skill for Creating Image-Based PowerPoint Presentatio
 
 _🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对_
 
-- [guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill/blob/main/SKILL.md) `.`
+- [guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill/blob/main/SKILL.md) `.`: Generate Guizang-style social card image sets, Live Photo motion cards, material-first Live Photo puzzle layouts, tripl…
 
 ## [larashero3-dotcom/lieflat-charts](https://github.com/larashero3-dotcom/lieflat-charts)
 
@@ -883,7 +851,7 @@ _🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9
 
 _Data visualization Skill for AI Agents, turning data into polished, interactive HTML charts. 面向 AI Agents 的数据可视化 Skill，将数据快速生成精致、可交互的 HTML 图表。_
 
-- [lieflat-charts](https://github.com/larashero3-dotcom/lieflat-charts/blob/main/SKILL.md) `.`
+- [lieflat-charts](https://github.com/larashero3-dotcom/lieflat-charts/blob/main/SKILL.md) `.`: 一套模板驱动的数据可视化、PPT 演示与整页报告生成 skill，既能严格从 Lupi、Basics、Glance、Maps 与 Interactive gallery 的真实实现生成 HTML 图表，也能从 Presentation M…
 
 ## [s1dashu/ip-as-logo-skill](https://github.com/s1dashu/ip-as-logo-skill)
 
@@ -891,15 +859,15 @@ _Data visualization Skill for AI Agents, turning data into polished, interactive
 
 _A compact Agent Skill for highly simplified, rounded, subtly neo-skeuomorphic IP mascot logos._
 
-- [ip-as-logo-skill](https://github.com/s1dashu/ip-as-logo-skill/blob/main/SKILL.md) `.`
+- [ip-as-logo](https://github.com/s1dashu/ip-as-logo-skill/blob/main/SKILL.md) `.`: Generate extremely simple, cute, personified square character images with rounded heavy forms, two purposeful character…
 
 ## [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft)
 
-6.6k stars, 1 skills, MIT
+6.7k stars, 1 skills, MIT
 
 _An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin._
 
-- [scroll-craft](https://github.com/nateherkai/scroll-craft/blob/main/plugins/nateherk-design/skills/scroll-craft/SKILL.md) `plugins/nateherk-design/skills/scroll-craft`
+- [scroll-craft](https://github.com/nateherkai/scroll-craft/blob/main/plugins/nateherk-design/skills/scroll-craft/SKILL.md) `plugins/nateherk-design/skills/scroll-craft`: Build premium scroll-driven landing pages for service, product, food, and drink brands. Plan the visitor journey, page…
 
 ## [wuyoscar/GPT-Image2-Skill](https://github.com/wuyoscar/GPT-Image2-Skill)
 
@@ -907,222 +875,222 @@ _An agent skill for building premium, immersive, scroll-driven websites. Works w
 
 _GPT Image 2/2.5/2.6 prompt gallery, image prompt library, agentic skill, and CLI for OpenAI image generation/editing_
 
-- [get-prompt-from-image](https://github.com/wuyoscar/GPT-Image2-Skill/blob/main/skills/get-prompt-from-image/SKILL.md) `skills/get-prompt-from-image`
-- [gpt-image](https://github.com/wuyoscar/GPT-Image2-Skill/blob/main/skills/gpt-image/SKILL.md) `skills/gpt-image`
+- [get-prompt-from-image](https://github.com/wuyoscar/GPT-Image2-Skill/blob/main/skills/get-prompt-from-image/SKILL.md) `skills/get-prompt-from-image`: Extract image-generation prompts from reference images to recreate a whole image, borrow its style or composition for a…
+- [gpt-image](https://github.com/wuyoscar/GPT-Image2-Skill/blob/main/skills/gpt-image/SKILL.md) `skills/gpt-image`: Find a gallery style and generate or edit images with GPT Image. Also generates stills via OpenRouter with Nano Banana…
 
 ## [scenario-labs/skills](https://github.com/scenario-labs/skills)
 
-5.5k stars, 207 skills, MIT
+6.0k stars, 207 skills, MIT
 
 _Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus…_
 
-- [pr-handle-comments](https://github.com/scenario-labs/skills/blob/main/.agents/skills/pr-handle-comments/SKILL.md) `.agents/skills/pr-handle-comments`
-- [pr-squash-message](https://github.com/scenario-labs/skills/blob/main/.agents/skills/pr-squash-message/SKILL.md) `.agents/skills/pr-squash-message`
-- [pr-summary](https://github.com/scenario-labs/skills/blob/main/.agents/skills/pr-summary/SKILL.md) `.agents/skills/pr-summary`
-- [skill-creator](https://github.com/scenario-labs/skills/blob/main/.agents/skills/skill-creator/SKILL.md) `.agents/skills/skill-creator`
-- [skill-development](https://github.com/scenario-labs/skills/blob/main/.agents/skills/skill-development/SKILL.md) `.agents/skills/skill-development`
-- [skills-pr-handle](https://github.com/scenario-labs/skills/blob/main/.agents/skills/skills-pr-handle/SKILL.md) `.agents/skills/skills-pr-handle`
-- [skills-validate](https://github.com/scenario-labs/skills/blob/main/.agents/skills/skills-validate/SKILL.md) `.agents/skills/skills-validate`
-- [scenario-3dsmax-animation-rigging](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-animation-rigging/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-animation-rigging`
-- [scenario-3dsmax-archviz](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-archviz/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-archviz`
-- [scenario-3dsmax-expert](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-expert/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-expert`
-- [scenario-3dsmax-fx](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-fx/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-fx`
-- [scenario-3dsmax-game-assets](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-game-assets/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-game-assets`
-- [scenario-3dsmax-generation](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-generation/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-generation`
-- [scenario-3dsmax-lighting-rendering](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-lighting-rendering/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-lighting-rendering`
-- [scenario-3dsmax-materials](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-materials/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-materials`
-- [scenario-3dsmax-modeling](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-modeling/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-modeling`
-- [scenario-3dsmax-scene](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-scene/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-scene`
-- [scenario-3dsmax-scripting](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-scripting/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-scripting`
-- [scenario-3dsmax-uv-baking](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-uv-baking/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-uv-baking`
-- [scenario-after-effects-3d](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-3d/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-3d`
-- [scenario-after-effects-animation](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-animation/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-animation`
-- [scenario-after-effects-character-rigging](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-character-rigging/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-character-rigging`
-- [scenario-after-effects-color-delivery](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-color-delivery/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-color-delivery`
-- [scenario-after-effects-compositing](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-compositing/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-compositing`
-- [scenario-after-effects-expert](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-expert/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-expert`
-- [scenario-after-effects-expressions](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-expressions/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-expressions`
-- [scenario-after-effects-motion-production](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-motion-production/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-motion-production`
-- [scenario-after-effects-project](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-project/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-project`
-- [scenario-after-effects-scripting](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-scripting/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-scripting`
-- [scenario-after-effects-shape-layers](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-shape-layers/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-shape-layers`
-- [scenario-after-effects-tracking](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-tracking/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-tracking`
-- [scenario-after-effects-typography](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-typography/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-typography`
-- [scenario-after-effects-vfx](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-vfx/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-vfx`
-- [scenario-blender-animation](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-animation/SKILL.md) `skills/dcc/blender/scenario-blender-animation`
-- [scenario-blender-blockout](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-blockout/SKILL.md) `skills/dcc/blender/scenario-blender-blockout`
-- [scenario-blender-expert](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-expert/SKILL.md) `skills/dcc/blender/scenario-blender-expert`
-- [scenario-blender-export](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-export/SKILL.md) `skills/dcc/blender/scenario-blender-export`
-- [scenario-blender-geometry-nodes](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-geometry-nodes/SKILL.md) `skills/dcc/blender/scenario-blender-geometry-nodes`
-- [scenario-blender-grease-pencil](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-grease-pencil/SKILL.md) `skills/dcc/blender/scenario-blender-grease-pencil`
-- [scenario-blender-hair](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-hair/SKILL.md) `skills/dcc/blender/scenario-blender-hair`
-- [scenario-blender-hard-surface](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-hard-surface/SKILL.md) `skills/dcc/blender/scenario-blender-hard-surface`
-- [scenario-blender-lighting-rendering](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-lighting-rendering/SKILL.md) `skills/dcc/blender/scenario-blender-lighting-rendering`
-- [scenario-blender-previs-storyboard](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-previs-storyboard/SKILL.md) `skills/dcc/blender/scenario-blender-previs-storyboard`
-- [scenario-blender-retopology](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-retopology/SKILL.md) `skills/dcc/blender/scenario-blender-retopology`
-- [scenario-blender-rigging](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-rigging/SKILL.md) `skills/dcc/blender/scenario-blender-rigging`
-- [scenario-blender-sculpting](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-sculpting/SKILL.md) `skills/dcc/blender/scenario-blender-sculpting`
-- [scenario-blender-texturing-shading](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-texturing-shading/SKILL.md) `skills/dcc/blender/scenario-blender-texturing-shading`
-- [scenario-blender-uv-baking](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-uv-baking/SKILL.md) `skills/dcc/blender/scenario-blender-uv-baking`
-- [scenario-maya-animation](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-animation/SKILL.md) `skills/dcc/maya/scenario-maya-animation`
-- [scenario-maya-deformation](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-deformation/SKILL.md) `skills/dcc/maya/scenario-maya-deformation`
-- [scenario-maya-expert](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-expert/SKILL.md) `skills/dcc/maya/scenario-maya-expert`
-- [scenario-maya-fx](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-fx/SKILL.md) `skills/dcc/maya/scenario-maya-fx`
-- [scenario-maya-groom](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-groom/SKILL.md) `skills/dcc/maya/scenario-maya-groom`
-- [scenario-maya-lighting-rendering](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-lighting-rendering/SKILL.md) `skills/dcc/maya/scenario-maya-lighting-rendering`
-- [scenario-maya-lookdev](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-lookdev/SKILL.md) `skills/dcc/maya/scenario-maya-lookdev`
-- [scenario-maya-modeling](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-modeling/SKILL.md) `skills/dcc/maya/scenario-maya-modeling`
-- [scenario-maya-pipeline-scripting](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-pipeline-scripting/SKILL.md) `skills/dcc/maya/scenario-maya-pipeline-scripting`
-- [scenario-maya-retopology-uv](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-retopology-uv/SKILL.md) `skills/dcc/maya/scenario-maya-retopology-uv`
-- [scenario-maya-rigging](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-rigging/SKILL.md) `skills/dcc/maya/scenario-maya-rigging`
-- [scenario-zbrush-automation](https://github.com/scenario-labs/skills/blob/main/skills/dcc/zbrush/scenario-zbrush-automation/SKILL.md) `skills/dcc/zbrush/scenario-zbrush-automation`
-- [scenario-zbrush-character-creature](https://github.com/scenario-labs/skills/blob/main/skills/dcc/zbrush/scenario-zbrush-character-creature/SKILL.md) `skills/dcc/zbrush/scenario-zbrush-character-creature`
-- [scenario-zbrush-expert](https://github.com/scenario-labs/skills/blob/main/skills/dcc/zbrush/scenario-zbrush-expert/SKILL.md) `skills/dcc/zbrush/scenario-zbrush-expert`
-- [scenario-zbrush-hard-surface](https://github.com/scenario-labs/skills/blob/main/skills/dcc/zbrush/scenario-zbrush-hard-surface/SKILL.md) `skills/dcc/zbrush/scenario-zbrush-hard-surface`
-- [scenario-zbrush-paint-render](https://github.com/scenario-labs/skills/blob/main/skills/dcc/zbrush/scenario-zbrush-paint-render/SKILL.md) `skills/dcc/zbrush/scenario-zbrush-paint-render`
-- [scenario-zbrush-pose-print](https://github.com/scenario-labs/skills/blob/main/skills/dcc/zbrush/scenario-zbrush-pose-print/SKILL.md) `skills/dcc/zbrush/scenario-zbrush-pose-print`
-- [scenario-zbrush-retopology-export](https://github.com/scenario-labs/skills/blob/main/skills/dcc/zbrush/scenario-zbrush-retopology-export/SKILL.md) `skills/dcc/zbrush/scenario-zbrush-retopology-export`
-- [scenario-zbrush-sculpting](https://github.com/scenario-labs/skills/blob/main/skills/dcc/zbrush/scenario-zbrush-sculpting/SKILL.md) `skills/dcc/zbrush/scenario-zbrush-sculpting`
-- [scenario-zbrush-stylized](https://github.com/scenario-labs/skills/blob/main/skills/dcc/zbrush/scenario-zbrush-stylized/SKILL.md) `skills/dcc/zbrush/scenario-zbrush-stylized`
-- [scenario-godot-2d](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-2d/SKILL.md) `skills/game-engines/godot/scenario-godot-2d`
-- [scenario-godot-3d-world](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-3d-world/SKILL.md) `skills/game-engines/godot/scenario-godot-3d-world`
-- [scenario-godot-animation](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-animation/SKILL.md) `skills/game-engines/godot/scenario-godot-animation`
-- [scenario-godot-architecture](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-architecture/SKILL.md) `skills/game-engines/godot/scenario-godot-architecture`
-- [scenario-godot-audio](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-audio/SKILL.md) `skills/game-engines/godot/scenario-godot-audio`
-- [scenario-godot-expert](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-expert/SKILL.md) `skills/game-engines/godot/scenario-godot-expert`
-- [scenario-godot-gameplay](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-gameplay/SKILL.md) `skills/game-engines/godot/scenario-godot-gameplay`
-- [scenario-godot-multiplayer](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-multiplayer/SKILL.md) `skills/game-engines/godot/scenario-godot-multiplayer`
-- [scenario-godot-performance-export](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-performance-export/SKILL.md) `skills/game-engines/godot/scenario-godot-performance-export`
-- [scenario-godot-pipeline-automation](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-pipeline-automation/SKILL.md) `skills/game-engines/godot/scenario-godot-pipeline-automation`
-- [scenario-godot-rendering-lighting](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-rendering-lighting/SKILL.md) `skills/game-engines/godot/scenario-godot-rendering-lighting`
-- [scenario-godot-shaders](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-shaders/SKILL.md) `skills/game-engines/godot/scenario-godot-shaders`
-- [scenario-godot-ui](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-ui/SKILL.md) `skills/game-engines/godot/scenario-godot-ui`
-- [scenario-godot-vfx](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-vfx/SKILL.md) `skills/game-engines/godot/scenario-godot-vfx`
-- [scenario-roblox-animation](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-animation/SKILL.md) `skills/game-engines/roblox/scenario-roblox-animation`
-- [scenario-roblox-architecture](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-architecture/SKILL.md) `skills/game-engines/roblox/scenario-roblox-architecture`
-- [scenario-roblox-assets](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-assets/SKILL.md) `skills/game-engines/roblox/scenario-roblox-assets`
-- [scenario-roblox-data](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-data/SKILL.md) `skills/game-engines/roblox/scenario-roblox-data`
-- [scenario-roblox-environment](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-environment/SKILL.md) `skills/game-engines/roblox/scenario-roblox-environment`
-- [scenario-roblox-expert](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-expert/SKILL.md) `skills/game-engines/roblox/scenario-roblox-expert`
-- [scenario-roblox-gameplay](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-gameplay/SKILL.md) `skills/game-engines/roblox/scenario-roblox-gameplay`
-- [scenario-roblox-luau](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-luau/SKILL.md) `skills/game-engines/roblox/scenario-roblox-luau`
-- [scenario-roblox-monetization](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-monetization/SKILL.md) `skills/game-engines/roblox/scenario-roblox-monetization`
-- [scenario-roblox-networking](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-networking/SKILL.md) `skills/game-engines/roblox/scenario-roblox-networking`
-- [scenario-roblox-performance](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-performance/SKILL.md) `skills/game-engines/roblox/scenario-roblox-performance`
-- [scenario-roblox-tooling](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-tooling/SKILL.md) `skills/game-engines/roblox/scenario-roblox-tooling`
-- [scenario-roblox-ui](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-ui/SKILL.md) `skills/game-engines/roblox/scenario-roblox-ui`
-- [scenario-roblox-vfx-audio](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-vfx-audio/SKILL.md) `skills/game-engines/roblox/scenario-roblox-vfx-audio`
-- [scenario-unity-2d](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-2d/SKILL.md) `skills/game-engines/unity/scenario-unity-2d`
-- [scenario-unity-animation](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-animation/SKILL.md) `skills/game-engines/unity/scenario-unity-animation`
-- [scenario-unity-architecture](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-architecture/SKILL.md) `skills/game-engines/unity/scenario-unity-architecture`
-- [scenario-unity-expert](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-expert/SKILL.md) `skills/game-engines/unity/scenario-unity-expert`
-- [scenario-unity-gameplay](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-gameplay/SKILL.md) `skills/game-engines/unity/scenario-unity-gameplay`
-- [scenario-unity-mobile](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-mobile/SKILL.md) `skills/game-engines/unity/scenario-unity-mobile`
-- [scenario-unity-performance](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-performance/SKILL.md) `skills/game-engines/unity/scenario-unity-performance`
-- [scenario-unity-pipeline-automation](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-pipeline-automation/SKILL.md) `skills/game-engines/unity/scenario-unity-pipeline-automation`
-- [scenario-unity-rendering-lighting](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-rendering-lighting/SKILL.md) `skills/game-engines/unity/scenario-unity-rendering-lighting`
-- [scenario-unity-shaders](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-shaders/SKILL.md) `skills/game-engines/unity/scenario-unity-shaders`
-- [scenario-unity-ui](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-ui/SKILL.md) `skills/game-engines/unity/scenario-unity-ui`
-- [scenario-unity-vfx](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-vfx/SKILL.md) `skills/game-engines/unity/scenario-unity-vfx`
-- [scenario-unity-web](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-web/SKILL.md) `skills/game-engines/unity/scenario-unity-web`
-- [scenario-unity-world-building](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-world-building/SKILL.md) `skills/game-engines/unity/scenario-unity-world-building`
-- [scenario-unreal-animation](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unreal/scenario-unreal-animation/SKILL.md) `skills/game-engines/unreal/scenario-unreal-animation`
-- [scenario-unreal-cinematics](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unreal/scenario-unreal-cinematics/SKILL.md) `skills/game-engines/unreal/scenario-unreal-cinematics`
-- [scenario-unreal-expert](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unreal/scenario-unreal-expert/SKILL.md) `skills/game-engines/unreal/scenario-unreal-expert`
-- [scenario-unreal-gameplay](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unreal/scenario-unreal-gameplay/SKILL.md) `skills/game-engines/unreal/scenario-unreal-gameplay`
-- [scenario-unreal-lighting-rendering](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unreal/scenario-unreal-lighting-rendering/SKILL.md) `skills/game-engines/unreal/scenario-unreal-lighting-rendering`
-- [scenario-unreal-materials](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unreal/scenario-unreal-materials/SKILL.md) `skills/game-engines/unreal/scenario-unreal-materials`
-- [scenario-unreal-performance](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unreal/scenario-unreal-performance/SKILL.md) `skills/game-engines/unreal/scenario-unreal-performance`
-- [scenario-unreal-pipeline-automation](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unreal/scenario-unreal-pipeline-automation/SKILL.md) `skills/game-engines/unreal/scenario-unreal-pipeline-automation`
-- [scenario-unreal-vfx](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unreal/scenario-unreal-vfx/SKILL.md) `skills/game-engines/unreal/scenario-unreal-vfx`
-- [scenario-unreal-world-building](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unreal/scenario-unreal-world-building/SKILL.md) `skills/game-engines/unreal/scenario-unreal-world-building`
-- [scenario-3d-worlds](https://github.com/scenario-labs/skills/blob/main/skills/scenario-3d-worlds/SKILL.md) `skills/scenario-3d-worlds`
-- [scenario-3d](https://github.com/scenario-labs/skills/blob/main/skills/scenario-3d/SKILL.md) `skills/scenario-3d`
-- [scenario-ace-step](https://github.com/scenario-labs/skills/blob/main/skills/scenario-ace-step/SKILL.md) `skills/scenario-ace-step`
-- [scenario-ad-variants](https://github.com/scenario-labs/skills/blob/main/skills/scenario-ad-variants/SKILL.md) `skills/scenario-ad-variants`
-- [scenario-admin-analytics](https://github.com/scenario-labs/skills/blob/main/skills/scenario-admin-analytics/SKILL.md) `skills/scenario-admin-analytics`
-- [scenario-asset-analysis](https://github.com/scenario-labs/skills/blob/main/skills/scenario-asset-analysis/SKILL.md) `skills/scenario-asset-analysis`
-- [scenario-audio](https://github.com/scenario-labs/skills/blob/main/skills/scenario-audio/SKILL.md) `skills/scenario-audio`
-- [scenario-blender-2d-animation](https://github.com/scenario-labs/skills/blob/main/skills/scenario-blender-2d-animation/SKILL.md) `skills/scenario-blender-2d-animation`
-- [scenario-brand-kit](https://github.com/scenario-labs/skills/blob/main/skills/scenario-brand-kit/SKILL.md) `skills/scenario-brand-kit`
-- [scenario-caption-studio](https://github.com/scenario-labs/skills/blob/main/skills/scenario-caption-studio/SKILL.md) `skills/scenario-caption-studio`
-- [scenario-chatgpt-pet-create](https://github.com/scenario-labs/skills/blob/main/skills/scenario-chatgpt-pet-create/SKILL.md) `skills/scenario-chatgpt-pet-create`
-- [scenario-chatgpt-pet-update](https://github.com/scenario-labs/skills/blob/main/skills/scenario-chatgpt-pet-update/SKILL.md) `skills/scenario-chatgpt-pet-update`
-- [scenario-comic-creator](https://github.com/scenario-labs/skills/blob/main/skills/scenario-comic-creator/SKILL.md) `skills/scenario-comic-creator`
-- [scenario-consistency](https://github.com/scenario-labs/skills/blob/main/skills/scenario-consistency/SKILL.md) `skills/scenario-consistency`
-- [scenario-delete-restore](https://github.com/scenario-labs/skills/blob/main/skills/scenario-delete-restore/SKILL.md) `skills/scenario-delete-restore`
-- [scenario-elevenlabs](https://github.com/scenario-labs/skills/blob/main/skills/scenario-elevenlabs/SKILL.md) `skills/scenario-elevenlabs`
-- [scenario-fan-cam](https://github.com/scenario-labs/skills/blob/main/skills/scenario-fan-cam/SKILL.md) `skills/scenario-fan-cam`
-- [scenario-formats](https://github.com/scenario-labs/skills/blob/main/skills/scenario-formats/SKILL.md) `skills/scenario-formats`
-- [scenario-game-assets](https://github.com/scenario-labs/skills/blob/main/skills/scenario-game-assets/SKILL.md) `skills/scenario-game-assets`
-- [scenario-game-ua-ads](https://github.com/scenario-labs/skills/blob/main/skills/scenario-game-ua-ads/SKILL.md) `skills/scenario-game-ua-ads`
-- [scenario-gemini-image](https://github.com/scenario-labs/skills/blob/main/skills/scenario-gemini-image/SKILL.md) `skills/scenario-gemini-image`
-- [scenario-gemini-omni](https://github.com/scenario-labs/skills/blob/main/skills/scenario-gemini-omni/SKILL.md) `skills/scenario-gemini-omni`
-- [scenario-gpt-image](https://github.com/scenario-labs/skills/blob/main/skills/scenario-gpt-image/SKILL.md) `skills/scenario-gpt-image`
-- [scenario-grok-imagine-image](https://github.com/scenario-labs/skills/blob/main/skills/scenario-grok-imagine-image/SKILL.md) `skills/scenario-grok-imagine-image`
-- [scenario-grok-imagine-video](https://github.com/scenario-labs/skills/blob/main/skills/scenario-grok-imagine-video/SKILL.md) `skills/scenario-grok-imagine-video`
-- [scenario-happywan-films](https://github.com/scenario-labs/skills/blob/main/skills/scenario-happywan-films/SKILL.md) `skills/scenario-happywan-films`
-- [scenario-identity-library](https://github.com/scenario-labs/skills/blob/main/skills/scenario-identity-library/SKILL.md) `skills/scenario-identity-library`
-- [scenario-ideogram](https://github.com/scenario-labs/skills/blob/main/skills/scenario-ideogram/SKILL.md) `skills/scenario-ideogram`
-- [scenario-image-editing](https://github.com/scenario-labs/skills/blob/main/skills/scenario-image-editing/SKILL.md) `skills/scenario-image-editing`
-- [scenario-image](https://github.com/scenario-labs/skills/blob/main/skills/scenario-image/SKILL.md) `skills/scenario-image`
-- [scenario-inspiration](https://github.com/scenario-labs/skills/blob/main/skills/scenario-inspiration/SKILL.md) `skills/scenario-inspiration`
-- [scenario-kinetic-film](https://github.com/scenario-labs/skills/blob/main/skills/scenario-kinetic-film/SKILL.md) `skills/scenario-kinetic-film`
-- [scenario-kinetic-music-video](https://github.com/scenario-labs/skills/blob/main/skills/scenario-kinetic-music-video/SKILL.md) `skills/scenario-kinetic-music-video`
-- [scenario-kling](https://github.com/scenario-labs/skills/blob/main/skills/scenario-kling/SKILL.md) `skills/scenario-kling`
-- [scenario-luma-image](https://github.com/scenario-labs/skills/blob/main/skills/scenario-luma-image/SKILL.md) `skills/scenario-luma-image`
-- [scenario-luma-video](https://github.com/scenario-labs/skills/blob/main/skills/scenario-luma-video/SKILL.md) `skills/scenario-luma-video`
-- [scenario-mai-image](https://github.com/scenario-labs/skills/blob/main/skills/scenario-mai-image/SKILL.md) `skills/scenario-mai-image`
-- [scenario-mangaka](https://github.com/scenario-labs/skills/blob/main/skills/scenario-mangaka/SKILL.md) `skills/scenario-mangaka`
-- [scenario-meshy](https://github.com/scenario-labs/skills/blob/main/skills/scenario-meshy/SKILL.md) `skills/scenario-meshy`
-- [scenario-minimax-music](https://github.com/scenario-labs/skills/blob/main/skills/scenario-minimax-music/SKILL.md) `skills/scenario-minimax-music`
-- [scenario-minimax-video](https://github.com/scenario-labs/skills/blob/main/skills/scenario-minimax-video/SKILL.md) `skills/scenario-minimax-video`
-- [scenario-model-comparison](https://github.com/scenario-labs/skills/blob/main/skills/scenario-model-comparison/SKILL.md) `skills/scenario-model-comparison`
-- [scenario-model-training](https://github.com/scenario-labs/skills/blob/main/skills/scenario-model-training/SKILL.md) `skills/scenario-model-training`
-- [scenario-moderation](https://github.com/scenario-labs/skills/blob/main/skills/scenario-moderation/SKILL.md) `skills/scenario-moderation`
-- [scenario-motion-loops](https://github.com/scenario-labs/skills/blob/main/skills/scenario-motion-loops/SKILL.md) `skills/scenario-motion-loops`
-- [scenario-multi-reference](https://github.com/scenario-labs/skills/blob/main/skills/scenario-multi-reference/SKILL.md) `skills/scenario-multi-reference`
-- [scenario-orbit-views](https://github.com/scenario-labs/skills/blob/main/skills/scenario-orbit-views/SKILL.md) `skills/scenario-orbit-views`
-- [scenario-patina-retexture](https://github.com/scenario-labs/skills/blob/main/skills/scenario-patina-retexture/SKILL.md) `skills/scenario-patina-retexture`
-- [scenario-playable-ads](https://github.com/scenario-labs/skills/blob/main/skills/scenario-playable-ads/SKILL.md) `skills/scenario-playable-ads`
-- [scenario-product-shots](https://github.com/scenario-labs/skills/blob/main/skills/scenario-product-shots/SKILL.md) `skills/scenario-product-shots`
-- [scenario-quality-gate](https://github.com/scenario-labs/skills/blob/main/skills/scenario-quality-gate/SKILL.md) `skills/scenario-quality-gate`
-- [scenario-reel-recast](https://github.com/scenario-labs/skills/blob/main/skills/scenario-reel-recast/SKILL.md) `skills/scenario-reel-recast`
-- [scenario-refine-loop](https://github.com/scenario-labs/skills/blob/main/skills/scenario-refine-loop/SKILL.md) `skills/scenario-refine-loop`
-- [scenario-report](https://github.com/scenario-labs/skills/blob/main/skills/scenario-report/SKILL.md) `skills/scenario-report`
-- [scenario-reve](https://github.com/scenario-labs/skills/blob/main/skills/scenario-reve/SKILL.md) `skills/scenario-reve`
-- [scenario-rodin](https://github.com/scenario-labs/skills/blob/main/skills/scenario-rodin/SKILL.md) `skills/scenario-rodin`
-- [scenario-runway](https://github.com/scenario-labs/skills/blob/main/skills/scenario-runway/SKILL.md) `skills/scenario-runway`
-- [scenario-seedance-drafts](https://github.com/scenario-labs/skills/blob/main/skills/scenario-seedance-drafts/SKILL.md) `skills/scenario-seedance-drafts`
-- [scenario-seedance-music-video](https://github.com/scenario-labs/skills/blob/main/skills/scenario-seedance-music-video/SKILL.md) `skills/scenario-seedance-music-video`
-- [scenario-seedance-storyboard](https://github.com/scenario-labs/skills/blob/main/skills/scenario-seedance-storyboard/SKILL.md) `skills/scenario-seedance-storyboard`
-- [scenario-seedance](https://github.com/scenario-labs/skills/blob/main/skills/scenario-seedance/SKILL.md) `skills/scenario-seedance`
-- [scenario-seedream](https://github.com/scenario-labs/skills/blob/main/skills/scenario-seedream/SKILL.md) `skills/scenario-seedream`
-- [scenario-side-view-game-kit](https://github.com/scenario-labs/skills/blob/main/skills/scenario-side-view-game-kit/SKILL.md) `skills/scenario-side-view-game-kit`
-- [scenario-skyboxes](https://github.com/scenario-labs/skills/blob/main/skills/scenario-skyboxes/SKILL.md) `skills/scenario-skyboxes`
-- [scenario-sonilo](https://github.com/scenario-labs/skills/blob/main/skills/scenario-sonilo/SKILL.md) `skills/scenario-sonilo`
-- [scenario-sparc3d](https://github.com/scenario-labs/skills/blob/main/skills/scenario-sparc3d/SKILL.md) `skills/scenario-sparc3d`
-- [scenario-sprite-animation](https://github.com/scenario-labs/skills/blob/main/skills/scenario-sprite-animation/SKILL.md) `skills/scenario-sprite-animation`
-- [scenario-storyboards](https://github.com/scenario-labs/skills/blob/main/skills/scenario-storyboards/SKILL.md) `skills/scenario-storyboards`
-- [scenario-task-tracking](https://github.com/scenario-labs/skills/blob/main/skills/scenario-task-tracking/SKILL.md) `skills/scenario-task-tracking`
-- [scenario-team-admin](https://github.com/scenario-labs/skills/blob/main/skills/scenario-team-admin/SKILL.md) `skills/scenario-team-admin`
-- [scenario-text-overlay](https://github.com/scenario-labs/skills/blob/main/skills/scenario-text-overlay/SKILL.md) `skills/scenario-text-overlay`
-- [scenario-textures](https://github.com/scenario-labs/skills/blob/main/skills/scenario-textures/SKILL.md) `skills/scenario-textures`
-- [scenario-thumbnails](https://github.com/scenario-labs/skills/blob/main/skills/scenario-thumbnails/SKILL.md) `skills/scenario-thumbnails`
-- [scenario-ugc](https://github.com/scenario-labs/skills/blob/main/skills/scenario-ugc/SKILL.md) `skills/scenario-ugc`
-- [scenario-veo](https://github.com/scenario-labs/skills/blob/main/skills/scenario-veo/SKILL.md) `skills/scenario-veo`
-- [scenario-video-ads](https://github.com/scenario-labs/skills/blob/main/skills/scenario-video-ads/SKILL.md) `skills/scenario-video-ads`
-- [scenario-video-assembly](https://github.com/scenario-labs/skills/blob/main/skills/scenario-video-assembly/SKILL.md) `skills/scenario-video-assembly`
-- [scenario-video-color-grade](https://github.com/scenario-labs/skills/blob/main/skills/scenario-video-color-grade/SKILL.md) `skills/scenario-video-color-grade`
-- [scenario-video-editing](https://github.com/scenario-labs/skills/blob/main/skills/scenario-video-editing/SKILL.md) `skills/scenario-video-editing`
-- [scenario-video-to-motion](https://github.com/scenario-labs/skills/blob/main/skills/scenario-video-to-motion/SKILL.md) `skills/scenario-video-to-motion`
-- [scenario-video](https://github.com/scenario-labs/skills/blob/main/skills/scenario-video/SKILL.md) `skills/scenario-video`
-- [scenario-vidu](https://github.com/scenario-labs/skills/blob/main/skills/scenario-vidu/SKILL.md) `skills/scenario-vidu`
-- [scenario-walkable-room](https://github.com/scenario-labs/skills/blob/main/skills/scenario-walkable-room/SKILL.md) `skills/scenario-walkable-room`
-- [scenario-wan](https://github.com/scenario-labs/skills/blob/main/skills/scenario-wan/SKILL.md) `skills/scenario-wan`
-- [scenario-workflow-authoring](https://github.com/scenario-labs/skills/blob/main/skills/scenario-workflow-authoring/SKILL.md) `skills/scenario-workflow-authoring`
-- [scenario-workflows](https://github.com/scenario-labs/skills/blob/main/skills/scenario-workflows/SKILL.md) `skills/scenario-workflows`
-- [scenario](https://github.com/scenario-labs/skills/blob/main/skills/scenario/SKILL.md) `skills/scenario`
+- [pr-handle-comments](https://github.com/scenario-labs/skills/blob/main/.agents/skills/pr-handle-comments/SKILL.md) `.agents/skills/pr-handle-comments`: Handle review comments received on GitHub for the current branch's PR or a given PR number or URL, by triaging each unr…
+- [pr-squash-message](https://github.com/scenario-labs/skills/blob/main/.agents/skills/pr-squash-message/SKILL.md) `.agents/skills/pr-squash-message`: Generate one short Conventional Commits squash message describing only the net diff between the PR's base and head, set…
+- [pr-summary](https://github.com/scenario-labs/skills/blob/main/.agents/skills/pr-summary/SKILL.md) `.agents/skills/pr-summary`: Refresh the current pull request description from its net changes, following the repository's PR template, when asked t…
+- [skill-creator](https://github.com/scenario-labs/skills/blob/main/.agents/skills/skill-creator/SKILL.md) `.agents/skills/skill-creator`: Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a s…
+- [skill-development](https://github.com/scenario-labs/skills/blob/main/.agents/skills/skill-development/SKILL.md) `.agents/skills/skill-development`: This skill should be used when the user wants to "create a skill", "add a skill to plugin", "write a new skill", "impro…
+- [skills-pr-handle](https://github.com/scenario-labs/skills/blob/main/.agents/skills/skills-pr-handle/SKILL.md) `.agents/skills/skills-pr-handle`: Use when explicitly asked to handle a pull request in the Scenario skills repository, including review comments, script…
+- [skills-validate](https://github.com/scenario-labs/skills/blob/main/.agents/skills/skills-validate/SKILL.md) `.agents/skills/skills-validate`: Use when explicitly asked to run a live or plan-only application test for a published Scenario skill.
+- [scenario-3dsmax-animation-rigging](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-animation-rigging/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-animation-rigging`: Use when animating or rigging in 3ds Max: keyframes by script, tangents, Curve Editor, camera walkthrough on a path, ch…
+- [scenario-3dsmax-archviz](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-archviz/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-archviz`: Use when producing an architectural visualization in 3ds Max from an architect's model to delivered stills or animation…
+- [scenario-3dsmax-expert](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-expert/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-expert`: Use when an agent must drive, inspect or change Autodesk 3ds Max (2027.3) through a script, the Autodesk 3ds Max MCP se…
+- [scenario-3dsmax-fx](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-fx/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-fx`: Use when doing FX or simulation in 3ds Max: tyFlow destruction, breaking a wall, fracture by impact, Voronoi debris, Ph…
+- [scenario-3dsmax-game-assets](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-game-assets/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-game-assets`: Use when a 3ds Max model must become a game or real-time engine asset: high to low or mid-poly hard-surface props, smoo…
+- [scenario-3dsmax-generation](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-generation/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-generation`: Use when generated AI assets must land in a 3ds Max scene or a 3ds Max scene must feed a generator: import a GLB or FBX…
+- [scenario-3dsmax-lighting-rendering](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-lighting-rendering/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-lighting-rendering`: Use when lighting or rendering in 3ds Max with Arnold, V-Ray 7 or Corona: "my render is noisy", fireflies, blotches, fl…
+- [scenario-3dsmax-materials](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-materials/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-materials`: Use when creating, fixing or judging materials in 3ds Max: OpenPBR, Physical, glTF Material, VRayMtl or Corona Physical…
+- [scenario-3dsmax-modeling](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-modeling/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-modeling`: Use when modeling in 3ds Max: Editable Poly, the modifier stack, hard-surface cuts with the Boolean modifier, chamfer o…
+- [scenario-3dsmax-scene](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-scene/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-scene`: Use when setting up, cleaning or organizing a 3ds Max scene: system units and scale, wrong scale after import or merge,…
+- [scenario-3dsmax-scripting](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-scripting/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-scripting`: Use when writing, fixing or shipping pymxs or MAXScript code for 3ds Max: a script fails with "runtime object has no at…
+- [scenario-3dsmax-uv-baking](https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-uv-baking/SKILL.md) `skills/dcc/3dsmax/scenario-3dsmax-uv-baking`: Use when UVs, mapping or baking in 3ds Max are the task or the problem: unwrap a model, Unwrap UVW seams, Peel, Quick P…
+- [scenario-after-effects-3d](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-3d/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-3d`: Use when building 3D in After Effects: importing a GLB or FBX model, fitting it, product orbits, HDRI environment light…
+- [scenario-after-effects-animation](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-animation/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-animation`: Use when keyframing in After Effects: slide-ins, pops, product and UI moves, overshoot, bounce, anticipation, overlap,…
+- [scenario-after-effects-character-rigging](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-character-rigging/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-character-rigging`: Use when rigging or animating a 2D cut-out character in After Effects: layered art, anchor points, parenting, IK, contr…
+- [scenario-after-effects-color-delivery](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-color-delivery/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-color-delivery`: Use when finishing or delivering from After Effects: color management, OCIO or ACES, log footage, LUTs, grade order, bi…
+- [scenario-after-effects-compositing](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-compositing/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-compositing`: Use when keying a green or blue screen, cleaning a matte, roto or Object Matte, a cutout with no screen, removing a log…
+- [scenario-after-effects-expert](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-expert/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-expert`: Use when an agent must connect to, inspect, change or render from Adobe After Effects (27.0, 2026) by script, or route…
+- [scenario-after-effects-expressions](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-expressions/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-expressions`: Use when writing, fixing or speeding up After Effects expressions or rigs: a box that fits its text, delay from one con…
+- [scenario-after-effects-motion-production](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-motion-production/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-motion-production`: Use when an After Effects job is a commercial piece with a brief: a game UA ad, social cut, trailer, promo, store previ…
+- [scenario-after-effects-project](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-project/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-project`: Use when an After Effects project must be set up, inherited, cleaned or handed over: comps named Comp 1, missing footag…
+- [scenario-after-effects-scripting](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-scripting/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-scripting`: Use when an After Effects task needs a script or a pipeline: versions from a CSV, JSON or sheet, localized end cards in…
+- [scenario-after-effects-shape-layers](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-shape-layers/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-shape-layers`: Use when building or fixing shape layers in After Effects: line icons, logo reveals from Illustrator or SVG, Trim Paths…
+- [scenario-after-effects-tracking](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-tracking/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-tracking`: Use when footage in After Effects must be tracked, stabilized or matchmoved: the track slips or drifts, the insert swim…
+- [scenario-after-effects-typography](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-typography/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-typography`: Use when animating text in After Effects: kinetic type, captions or lyrics synced to a voiceover, text animators and ra…
+- [scenario-after-effects-vfx](https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-vfx/SKILL.md) `skills/dcc/after-effects/scenario-after-effects-vfx`: Use when building effects in After Effects with built-in tools: glow, sparks, bursts, embers, dust, smoke, flame, shock…
+- [scenario-blender-animation](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-animation/SKILL.md) `skills/dcc/blender/scenario-blender-animation`: Use when animating characters or objects in Blender through Python, a bouncing ball, walk or run cycle, jump, acting sh…
+- [scenario-blender-blockout](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-blockout/SKILL.md) `skills/dcc/blender/scenario-blender-blockout`: Use when a text brief or a reference image must become a Blender blockout whose playblast guides a render-to-real video…
+- [scenario-blender-expert](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-expert/SKILL.md) `skills/dcc/blender/scenario-blender-expert`: Use when doing any 3D work in Blender through Python or an MCP bridge, headless or in a live session: modeling, sculpti…
+- [scenario-blender-export](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-export/SKILL.md) `skills/dcc/blender/scenario-blender-export`: Use when exporting a model, character or animation from Blender to a game engine, the web or a 3D printer: FBX, glTF/GL…
+- [scenario-blender-geometry-nodes](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-geometry-nodes/SKILL.md) `skills/dcc/blender/scenario-blender-geometry-nodes`: Use when building or debugging Geometry Nodes, headless or live: procedural modeling, scattering objects on a surface,…
+- [scenario-blender-grease-pencil](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-grease-pencil/SKILL.md) `skills/dcc/blender/scenario-blender-grease-pencil`: Use when drawing or animating with Grease Pencil in Blender 5.x from Python: 2D or 2.5D illustration, frame-by-frame an…
+- [scenario-blender-hair](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-hair/SKILL.md) `skills/dcc/blender/scenario-blender-hair`: Use when grooming hair or fur in Blender with hair curves, such as a character hairstyle, animal fur, procedural fur in…
+- [scenario-blender-hard-surface](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-hard-surface/SKILL.md) `skills/dcc/blender/scenario-blender-hard-surface`: Use when modeling hard-surface objects in Blender (sci-fi panels, props, weapons, vehicles, robots, machined or product…
+- [scenario-blender-lighting-rendering](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-lighting-rendering/SKILL.md) `skills/dcc/blender/scenario-blender-lighting-rendering`: Use when lighting, rendering or compositing in Blender: light a character, product or hero shot, interior at dusk or ni…
+- [scenario-blender-previs-storyboard](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-previs-storyboard/SKILL.md) `skills/dcc/blender/scenario-blender-previs-storyboard`: Use when turning a script or story into previs, layout, storyboards or an animatic in Blender: beats to shot list, came…
+- [scenario-blender-retopology](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-retopology/SKILL.md) `skills/dcc/blender/scenario-blender-retopology`: Use when turning a dense sculpt, scan or AI-generated mesh into clean topology in Blender, for animation, subdivision o…
+- [scenario-blender-rigging](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-rigging/SKILL.md) `skills/dcc/blender/scenario-blender-rigging`: Use when rigging a character, creature or prop in Blender through Python: "rig this character", Rigify metarig fitting…
+- [scenario-blender-sculpting](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-sculpting/SKILL.md) `skills/dcc/blender/scenario-blender-sculpting`: Use when sculpting in Blender through Python: sculpt a head, face or bust, a stylized or cartoon character, a creature…
+- [scenario-blender-texturing-shading](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-texturing-shading/SKILL.md) `skills/dcc/blender/scenario-blender-texturing-shading`: Use when texturing, shading or look-developing in Blender: building a PBR material from a texture set, displacement, pr…
+- [scenario-blender-uv-baking](https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-uv-baking/SKILL.md) `skills/dcc/blender/scenario-blender-uv-baking`: Use when UV unwrapping, placing seams, straightening or packing UVs, setting texel density, laying out UDIMs or mirrore…
+- [scenario-maya-animation](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-animation/SKILL.md) `skills/dcc/maya/scenario-maya-animation`: Use when animating a character or prop in Maya through Python: a walk or run cycle, a jump or landing, a heavy lift, th…
+- [scenario-maya-deformation](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-deformation/SKILL.md) `skills/dcc/maya/scenario-maya-deformation`: Use when skinning a character in Maya ("bind skin", "fix the weights", weight painting, Skin Tools or ngSkinTools layer…
+- [scenario-maya-expert](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-expert/SKILL.md) `skills/dcc/maya/scenario-maya-expert`: Use when doing any Autodesk Maya task through Python or a bridge, headless or live: maya.cmds or OpenMaya 2.0 scripts,…
+- [scenario-maya-fx](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-fx/SKILL.md) `skills/dcc/maya/scenario-maya-fx`: Use when a Maya task involves simulation or procedural effects: nCloth or Nucleus (a cape, skirt, flag or garment on an…
+- [scenario-maya-groom](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-groom/SKILL.md) `skills/dcc/maya/scenario-maya-groom`: Use when grooming hair or fur in Maya with XGen (Interactive Groom splines or legacy descriptions): scalp hair, eyebrow…
+- [scenario-maya-lighting-rendering](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-lighting-rendering/SKILL.md) `skills/dcc/maya/scenario-maya-lighting-rendering`: Use when lighting or rendering in Maya with Arnold: a product hero shot, a character close-up or a sequence (master and…
+- [scenario-maya-lookdev](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-lookdev/SKILL.md) `skills/dcc/maya/scenario-maya-lookdev`: Use when shading an asset in Maya with Arnold: OpenPBR or aiStandardSurface materials, hooking up Substance Painter or…
+- [scenario-maya-modeling](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-modeling/SKILL.md) `skills/dcc/maya/scenario-maya-modeling`: Use when modeling in Autodesk Maya, such as hard-surface props, weapons, vehicles, a sci-fi crate, a game-ready or SubD…
+- [scenario-maya-pipeline-scripting](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-pipeline-scripting/SKILL.md) `skills/dcc/maya/scenario-maya-pipeline-scripting`: Use when writing or fixing Maya pipeline code in Python: mayapy batch jobs over many scenes, validating and auto-fixing…
+- [scenario-maya-retopology-uv](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-retopology-uv/SKILL.md) `skills/dcc/maya/scenario-maya-retopology-uv`: Use when turning a dense sculpt, scan, ZBrush export or AI-generated mesh into animation-ready or game-ready topology i…
+- [scenario-maya-rigging](https://github.com/scenario-labs/skills/blob/main/skills/dcc/maya/scenario-maya-rigging/SKILL.md) `skills/dcc/maya/scenario-maya-rigging`: Use when rigging a character, creature or prop in Maya: "rig this character", placing or orienting joints, Orient Joint…
+- [scenario-zbrush-automation](https://github.com/scenario-labs/skills/blob/main/skills/dcc/zbrush/scenario-zbrush-automation/SKILL.md) `skills/dcc/zbrush/scenario-zbrush-automation`: Use when automating ZBrush 2026: batch processing a folder of OBJ or ZTL files, a ZBrush Python script or ZScript, reco…
+- [scenario-zbrush-character-creature](https://github.com/scenario-labs/skills/blob/main/skills/dcc/zbrush/scenario-zbrush-character-creature/SKILL.md) `skills/dcc/zbrush/scenario-zbrush-character-creature`: Use when sculpting a realistic head, face, portrait, body or creature in ZBrush (anatomy, landmarks, proportions, "the…
+- [scenario-zbrush-expert](https://github.com/scenario-labs/skills/blob/main/skills/dcc/zbrush/scenario-zbrush-expert/SKILL.md) `skills/dcc/zbrush/scenario-zbrush-expert`: Use when an agent drives Maxon ZBrush 2026 for any task (sculpt in ZBrush, DynaMesh, ZRemesher, UVs, export, polypaint,…
+- [scenario-zbrush-hard-surface](https://github.com/scenario-labs/skills/blob/main/skills/dcc/zbrush/scenario-zbrush-hard-surface/SKILL.md) `skills/dcc/zbrush/scenario-zbrush-hard-surface`: Use when modeling hard surface in ZBrush 2026 (sci-fi helmet, weapon, prop, armor plates, mechanical parts, kitbash, ve…
+- [scenario-zbrush-paint-render](https://github.com/scenario-labs/skills/blob/main/skills/dcc/zbrush/scenario-zbrush-paint-render/SKILL.md) `skills/dcc/zbrush/scenario-zbrush-paint-render`: Use when polypainting in ZBrush (skin color zones, fills, cavity or AO passes, Spotlight), baking polypaint to a textur…
+- [scenario-zbrush-pose-print](https://github.com/scenario-labs/skills/blob/main/skills/dcc/zbrush/scenario-zbrush-pose-print/SKILL.md) `skills/dcc/zbrush/scenario-zbrush-pose-print`: Use when posing a sculpt or preparing it for 3D printing in ZBrush: "pose this character", Transpose Master, TPoseMesh,…
+- [scenario-zbrush-retopology-export](https://github.com/scenario-labs/skills/blob/main/skills/dcc/zbrush/scenario-zbrush-retopology-export/SKILL.md) `skills/dcc/zbrush/scenario-zbrush-retopology-export`: Use when a ZBrush sculpt, scan or AI-generated mesh must become production topology and files (ZRemesher and guides, th…
+- [scenario-zbrush-sculpting](https://github.com/scenario-labs/skills/blob/main/skills/dcc/zbrush/scenario-zbrush-sculpting/SKILL.md) `skills/dcc/zbrush/scenario-zbrush-sculpting`: Use when an agent sculpts organic forms in ZBrush 2026 (sculpt a head, bust or creature in ZBrush from a sphere, ZSpher…
+- [scenario-zbrush-stylized](https://github.com/scenario-labs/skills/blob/main/skills/dcc/zbrush/scenario-zbrush-stylized/SKILL.md) `skills/dcc/zbrush/scenario-zbrush-stylized`: Use when sculpting a stylized or cartoon character, bust, collectible or toy in ZBrush (Overwatch, Fortnite, Disney loo…
+- [scenario-godot-2d](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-2d/SKILL.md) `skills/game-engines/godot/scenario-godot-2d`: Use when building a 2D game in Godot 4.7: make a platformer or top-down controller that feels right (coyote time, jump…
+- [scenario-godot-3d-world](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-3d-world/SKILL.md) `skills/game-engines/godot/scenario-godot-3d-world`: Use when building 3D levels and worlds in Godot 4.7: third-person or FPS controller, player stuck on stairs, spring arm…
+- [scenario-godot-animation](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-animation/SKILL.md) `skills/game-engines/godot/scenario-godot-animation`: Use when animating characters or scenes in Godot 4.7: AnimationPlayer clips and RESET, AnimationTree state machines and…
+- [scenario-godot-architecture](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-architecture/SKILL.md) `skills/game-engines/godot/scenario-godot-architecture`: Use when structuring Godot 4.7 game code: folders, scenes and nodes, signals or an event bus autoload, custom Resources…
+- [scenario-godot-audio](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-audio/SKILL.md) `skills/game-engines/godot/scenario-godot-audio`: Use when adding or fixing sound in Godot 4.7: audio buses and effects, volume sliders, 'too many sounds', combat audio…
+- [scenario-godot-expert](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-expert/SKILL.md) `skills/game-engines/godot/scenario-godot-expert`: Use when an agent drives Godot 4.7 on macOS or Windows for any task: headless --script jobs, --import, --check-only, co…
+- [scenario-godot-gameplay](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-gameplay/SKILL.md) `skills/game-engines/godot/scenario-godot-gameplay`: Use when building gameplay systems in Godot 4.7: enemy AI that patrols, chases and attacks, state machines, behavior tr…
+- [scenario-godot-multiplayer](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-multiplayer/SKILL.md) `skills/game-engines/godot/scenario-godot-multiplayer`: Use when a Godot 4 game goes online or co-op: host and join with ENet, WebSocket for a web build, RPCs (@rpc, rpc_id, a…
+- [scenario-godot-performance-export](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-performance-export/SKILL.md) `skills/game-engines/godot/scenario-godot-performance-export`: Use when a Godot game stutters, drops frames, hitches when entering new areas, overheats a phone, or must ship: profili…
+- [scenario-godot-pipeline-automation](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-pipeline-automation/SKILL.md) `skills/game-engines/godot/scenario-godot-pipeline-automation`: Use when Godot 4.7 work must run without a mouse or at scale: batch import of hundreds of GLB props or an AI image-to-3…
+- [scenario-godot-rendering-lighting](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-rendering-lighting/SKILL.md) `skills/game-engines/godot/scenario-godot-rendering-lighting`: Use when lighting or rendering a Godot 4.7 3D scene: pick a renderer (Forward+, Mobile, Compatibility), choose GI (SDFG…
+- [scenario-godot-shaders](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-shaders/SKILL.md) `skills/game-engines/godot/scenario-godot-shaders`: Use when writing or fixing Godot 4.7 shaders: .gdshader code (spatial, canvas_item, particles, sky, fog), VisualShader…
+- [scenario-godot-ui](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-ui/SKILL.md) `skills/game-engines/godot/scenario-godot-ui`: Use when building or fixing game UI in Godot 4.7: main menu, settings screen, HUD (health bar, ammo, minimap frame), Co…
+- [scenario-godot-vfx](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/godot/scenario-godot-vfx/SKILL.md) `skills/game-engines/godot/scenario-godot-vfx`: Use when making or fixing particle effects and game feel in Godot 4.7: GPUParticles3D or GPUParticles2D explosion, fire…
+- [scenario-roblox-animation](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-animation/SKILL.md) `skills/game-engines/roblox/scenario-roblox-animation`: Use when animating Roblox characters, NPCs or creatures: animation not playing, wrong animation wins, animation priorit…
+- [scenario-roblox-architecture](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-architecture/SKILL.md) `skills/game-engines/roblox/scenario-roblox-architecture`: Use when structuring Roblox game code: where scripts go (ServerScriptService, ReplicatedStorage, StarterPlayerScripts),…
+- [scenario-roblox-assets](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-assets/SKILL.md) `skills/game-engines/roblox/scenario-roblox-assets`: Use when bringing 3D assets into Roblox Studio or preparing avatar items: import from Blender, GLB, FBX or OBJ files, A…
+- [scenario-roblox-data](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-data/SKILL.md) `skills/game-engines/roblox/scenario-roblox-data`: Use when a Roblox game saves or loads player data, or when players report data not saving, lost progress, rollbacks, du…
+- [scenario-roblox-environment](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-environment/SKILL.md) `skills/game-engines/roblox/scenario-roblox-environment`: Use when building or lighting a Roblox map: graybox or blockout, level layout, landmarks, doors and walls, parts versus…
+- [scenario-roblox-expert](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-expert/SKILL.md) `skills/game-engines/roblox/scenario-roblox-expert`: Use when an agent builds, fixes or tests anything in Roblox Studio: "make a Roblox game", "Roblox Studio", a Luau scrip…
+- [scenario-roblox-gameplay](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-gameplay/SKILL.md) `skills/game-engines/roblox/scenario-roblox-gameplay`: Use when building Roblox gameplay systems: NPC or enemy AI that patrols, chases and attacks, state machines or behavior…
+- [scenario-roblox-luau](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-luau/SKILL.md) `skills/game-engines/roblox/scenario-roblox-luau`: Use when writing, reviewing or debugging Luau in a Roblox experience: task.spawn vs task.defer vs task.wait, replacing…
+- [scenario-roblox-monetization](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-monetization/SKILL.md) `skills/game-engines/roblox/scenario-roblox-monetization`: Use when a Roblox game sells something or plans live ops: Developer Products, game passes, experience subscriptions, Ro…
+- [scenario-roblox-networking](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-networking/SKILL.md) `skills/game-engines/roblox/scenario-roblox-networking`: Use when securing a Roblox experience against exploiters or designing its networking: RemoteEvent, RemoteFunction or Un…
+- [scenario-roblox-performance](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-performance/SKILL.md) `skills/game-engines/roblox/scenario-roblox-performance`: Use when a Roblox experience is slow, laggy, stuttering, crashing or out of memory, or before shipping or updating one:…
+- [scenario-roblox-tooling](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-tooling/SKILL.md) `skills/game-engines/roblox/scenario-roblox-tooling`: Use when setting up or repairing a Roblox team project outside Studio: Rojo or Script Sync, Wally packages, Rokit pins,…
+- [scenario-roblox-ui](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-ui/SKILL.md) `skills/game-engines/roblox/scenario-roblox-ui`: Use when building or fixing Roblox game UI or input: HUD (health bar, currency, ability cooldowns), main menu, shop wit…
+- [scenario-roblox-vfx-audio](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/roblox/scenario-roblox-vfx-audio/SKILL.md) `skills/game-engines/roblox/scenario-roblox-vfx-audio`: Use when making or fixing Roblox visual effects or game audio: ParticleEmitter, Beam, Trail, flipbook sprite sheets, sl…
+- [scenario-unity-2d](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-2d/SKILL.md) `skills/game-engines/unity/scenario-unity-2d`: Use when building a 2D game in Unity 6.3 URP: pixel-art or HD sprite import and PPU, sprite atlases, Tilemaps, Rule Til…
+- [scenario-unity-animation](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-animation/SKILL.md) `skills/game-engines/unity/scenario-unity-animation`: Use when a Unity 6.3 task involves character animation or cameras: Mixamo or mocap humanoid import and retargeting, Ani…
+- [scenario-unity-architecture](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-architecture/SKILL.md) `skills/game-engines/unity/scenario-unity-architecture`: Use when structuring Unity 6.3 C# code: ScriptableObject data vs runtime state, events and services, inventory, health,…
+- [scenario-unity-expert](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-expert/SKILL.md) `skills/game-engines/unity/scenario-unity-expert`: Use when an agent drives Unity 6.3 (6000.3) on a Mac for any task: batch mode and -executeMethod jobs, a running editor…
+- [scenario-unity-gameplay](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-gameplay/SKILL.md) `skills/game-engines/unity/scenario-unity-gameplay`: Use when building or debugging Unity gameplay systems: enemy AI that patrols, chases and attacks, NavMesh baking and ag…
+- [scenario-unity-mobile](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-mobile/SKILL.md) `skills/game-engines/unity/scenario-unity-mobile`: Use when a Unity 6.3 game targets Android or iOS: phone frame budget, overheating after 20 minutes, 'my game stutters o…
+- [scenario-unity-performance](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-performance/SKILL.md) `skills/game-engines/unity/scenario-unity-performance`: Use when a Unity 6.3 game is slow or stutters: low fps, frame spikes, hitches when entering areas or on first effects,…
+- [scenario-unity-pipeline-automation](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-pipeline-automation/SKILL.md) `skills/game-engines/unity/scenario-unity-pipeline-automation`: Use when automating a Unity 6.3 content pipeline or build: importing an art drop (FBX, PNG) with AssetPostprocessor rul…
+- [scenario-unity-rendering-lighting](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-rendering-lighting/SKILL.md) `skills/game-engines/unity/scenario-unity-rendering-lighting`: Use when setting up URP (or choosing URP vs HDRP), configuring URP assets and quality tiers for PC and phones, lighting…
+- [scenario-unity-shaders](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-shaders/SKILL.md) `skills/game-engines/unity/scenario-unity-shaders`: Use when a Unity 6.3 URP task involves shaders: hand-written HLSL, Shader Graph water, toon, dissolve or outline, Custo…
+- [scenario-unity-ui](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-ui/SKILL.md) `skills/game-engines/unity/scenario-unity-ui`: Use when building or fixing game UI in Unity 6.3: main menu, settings screen (resolution, quality, volume, key rebindin…
+- [scenario-unity-vfx](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-vfx/SKILL.md) `skills/game-engines/unity/scenario-unity-vfx`: Use when making or fixing real-time VFX in Unity 6.3: explosions, fireballs, projectiles with muzzle, trail and impact,…
+- [scenario-unity-web](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-web/SKILL.md) `skills/game-engines/unity/scenario-unity-web`: Use when a Unity 6.3 game must run in a browser: 'export to WebGL', Web build settings or Build Profiles, gzip or Brotl…
+- [scenario-unity-world-building](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unity/scenario-unity-world-building/SKILL.md) `skills/game-engines/unity/scenario-unity-world-building`: Use when building a Unity 6.3 level or open world: terrain from code or heightmaps, procedural islands, erosion, splat…
+- [scenario-unreal-animation](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unreal/scenario-unreal-animation/SKILL.md) `skills/game-engines/unreal/scenario-unreal-animation`: Use when a UE5 task involves characters in motion: "import FBX from Maya" with a skeleton, "retarget animations", IK Ri…
+- [scenario-unreal-cinematics](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unreal/scenario-unreal-cinematics/SKILL.md) `skills/game-engines/unreal/scenario-unreal-cinematics`: Use when making a trailer, cutscene, cinematic or short film in Unreal Engine 5.8 with Sequencer: shot lists, master an…
+- [scenario-unreal-expert](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unreal/scenario-unreal-expert/SKILL.md) `skills/game-engines/unreal/scenario-unreal-expert`: Use when an agent drives Unreal Engine 5.8 on a Mac for any task: Editor Python (the unreal module), headless UnrealEdi…
+- [scenario-unreal-gameplay](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unreal/scenario-unreal-gameplay/SKILL.md) `skills/game-engines/unreal/scenario-unreal-gameplay`: Use when building or debugging UE5 gameplay: a character with double jump or dash, abilities with cooldowns, enemy AI t…
+- [scenario-unreal-lighting-rendering](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unreal/scenario-unreal-lighting-rendering/SKILL.md) `skills/game-engines/unreal/scenario-unreal-lighting-rendering`: Use when lighting or rendering in Unreal Engine 5.8: physical light units and exposure (EV100, lux, lumens), Lumen GI a…
+- [scenario-unreal-materials](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unreal/scenario-unreal-materials/SKILL.md) `skills/game-engines/unreal/scenario-unreal-materials`: Use when a UE5 task involves materials or textures: a master material and instances for a kit, Substrate or legacy, Ble…
+- [scenario-unreal-performance](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unreal/scenario-unreal-performance/SKILL.md) `skills/game-engines/unreal/scenario-unreal-performance`: Use when an Unreal Engine 5.8 project misses its frame rate or stutters: "optimize to 60 fps", "we run at 38 fps", CPU…
+- [scenario-unreal-pipeline-automation](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unreal/scenario-unreal-pipeline-automation/SKILL.md) `skills/game-engines/unreal/scenario-unreal-pipeline-automation`: Use when importing FBX, USD, OBJ or glTF from Maya, ZBrush or Blender into Unreal Engine 5.8 in bulk or reimporting cha…
+- [scenario-unreal-vfx](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unreal/scenario-unreal-vfx/SKILL.md) `skills/game-engines/unreal/scenario-unreal-vfx`: Use when a UE5 task involves Niagara or Chaos destruction: a Niagara fireball, projectile trail, impact explosion, muzz…
+- [scenario-unreal-world-building](https://github.com/scenario-labs/skills/blob/main/skills/game-engines/unreal/scenario-unreal-world-building/SKILL.md) `skills/game-engines/unreal/scenario-unreal-world-building`: Use when building or fixing an Unreal Engine 5 level or open world: World Partition, OFPA, Data Layers, Level Instances…
+- [scenario-3d-worlds](https://github.com/scenario-labs/skills/blob/main/skills/scenario-3d-worlds/SKILL.md) `skills/scenario-3d-worlds`: Use when generating navigable 3D worlds or Gaussian splat scenes on Scenario via MCP: text-to-world, image-to-world, a…
+- [scenario-3d](https://github.com/scenario-labs/skills/blob/main/skills/scenario-3d/SKILL.md) `skills/scenario-3d`: Use when generating or handling 3D assets through the Scenario MCP server, including text-to-3D or image-to-3D meshes,…
+- [scenario-ace-step](https://github.com/scenario-labs/skills/blob/main/skills/scenario-ace-step/SKILL.md) `skills/scenario-ace-step`: Use when creating or editing music with ACE-Step models on Scenario via MCP: text-to-music songs with sung vocals from…
+- [scenario-ad-variants](https://github.com/scenario-labs/skills/blob/main/skills/scenario-ad-variants/SKILL.md) `skills/scenario-ad-variants`: Use when making multiple independent ad or campaign edits from existing footage with Scenario: hook, CTA, copy, end-car…
+- [scenario-admin-analytics](https://github.com/scenario-labs/skills/blob/main/skills/scenario-admin-analytics/SKILL.md) `skills/scenario-admin-analytics`: Use when answering Scenario admin analytics questions about Creative Unit consumption, most-used models, usage by user…
+- [scenario-asset-analysis](https://github.com/scenario-labs/skills/blob/main/skills/scenario-asset-analysis/SKILL.md) `skills/scenario-asset-analysis`: Use when finished Scenario assets have to give something back: a caption for a dataset or alt text, a reusable style de…
+- [scenario-audio](https://github.com/scenario-labs/skills/blob/main/skills/scenario-audio/SKILL.md) `skills/scenario-audio`: Use when generating or handling audio on Scenario via MCP. Triggers include music tracks, full-length songs with vocals…
+- [scenario-blender-2d-animation](https://github.com/scenario-labs/skills/blob/main/skills/scenario-blender-2d-animation/SKILL.md) `skills/scenario-blender-2d-animation`: Use when a 2D side-scroller shot, platformer cutscene, game trailer or parallax animation has to be built in Blender fr…
+- [scenario-brand-kit](https://github.com/scenario-labs/skills/blob/main/skills/scenario-brand-kit/SKILL.md) `skills/scenario-brand-kit`: Use when building a visual identity or brand kit with Scenario: a logo, wordmark, or icon as editable SVG, a color pale…
+- [scenario-caption-studio](https://github.com/scenario-labs/skills/blob/main/skills/scenario-caption-studio/SKILL.md) `skills/scenario-caption-studio`: Use when a video needs its spoken words on screen through Scenario via MCP: burned-in styled captions for a TikTok, Ree…
+- [scenario-chatgpt-pet-create](https://github.com/scenario-labs/skills/blob/main/skills/scenario-chatgpt-pet-create/SKILL.md) `skills/scenario-chatgpt-pet-create`: Use when creating a ChatGPT pet or Codex pet with Scenario: hatching an animated companion from a text idea, a characte…
+- [scenario-chatgpt-pet-update](https://github.com/scenario-labs/skills/blob/main/skills/scenario-chatgpt-pet-update/SKILL.md) `skills/scenario-chatgpt-pet-update`: Use when changing an existing ChatGPT pet or Codex pet sprite sheet with Scenario: fixing a broken row, frame, jump or…
+- [scenario-comic-creator](https://github.com/scenario-labs/skills/blob/main/skills/scenario-comic-creator/SKILL.md) `skills/scenario-comic-creator`: Use when a user wants to make their own comic, manga, BD, graphic novel or illustrated book with Scenario, from an idea…
+- [scenario-consistency](https://github.com/scenario-labs/skills/blob/main/skills/scenario-consistency/SKILL.md) `skills/scenario-consistency`: Use when one look must hold across Scenario generations: one character across scenes, a turnaround, or a video animated…
+- [scenario-delete-restore](https://github.com/scenario-labs/skills/blob/main/skills/scenario-delete-restore/SKILL.md) `skills/scenario-delete-restore`: Use when deleting Scenario assets, models, or collections through MCP, or undoing a deletion: restoring images, videos,…
+- [scenario-elevenlabs](https://github.com/scenario-labs/skills/blob/main/skills/scenario-elevenlabs/SKILL.md) `skills/scenario-elevenlabs`: Use when generating or transforming audio with ElevenLabs models on Scenario via MCP: text-to-speech with inline emotio…
+- [scenario-fan-cam](https://github.com/scenario-labs/skills/blob/main/skills/scenario-fan-cam/SKILL.md) `skills/scenario-fan-cam`: Use when putting a person from a photo into live-broadcast crowd footage with Scenario: a stadium or arena fan-cam reac…
+- [scenario-formats](https://github.com/scenario-labs/skills/blob/main/skills/scenario-formats/SKILL.md) `skills/scenario-formats`: Use when one approved visual, image or video, must ship at many sizes or placements through Scenario: adapting a master…
+- [scenario-game-assets](https://github.com/scenario-labs/skills/blob/main/skills/scenario-game-assets/SKILL.md) `skills/scenario-game-assets`: Use when creating game art through Scenario MCP: sprites, sprite sheets, icons, props, loot, tilesets and autotile terr…
+- [scenario-game-ua-ads](https://github.com/scenario-labs/skills/blob/main/skills/scenario-game-ua-ads/SKILL.md) `skills/scenario-game-ua-ads`: Use when making a finished mobile game user-acquisition (UA) video ad with Scenario at an exact length for TikTok, Reel…
+- [scenario-gemini-image](https://github.com/scenario-labs/skills/blob/main/skills/scenario-gemini-image/SKILL.md) `skills/scenario-gemini-image`: Use when generating or editing images with Google's Gemini image models (Nano Banana) on Scenario via MCP: text-to-imag…
+- [scenario-gemini-omni](https://github.com/scenario-labs/skills/blob/main/skills/scenario-gemini-omni/SKILL.md) `skills/scenario-gemini-omni`: Use when generating, extending, editing, or upscaling video with Gemini Omni models on Scenario via MCP: text-to-video,…
+- [scenario-gpt-image](https://github.com/scenario-labs/skills/blob/main/skills/scenario-gpt-image/SKILL.md) `skills/scenario-gpt-image`: Use when generating or editing images with OpenAI's GPT Image models on Scenario via MCP: text-to-image, edits from ref…
+- [scenario-grok-imagine-image](https://github.com/scenario-labs/skills/blob/main/skills/scenario-grok-imagine-image/SKILL.md) `skills/scenario-grok-imagine-image`: Use when generating or editing images with Grok Imagine models on Scenario via MCP: text-to-image, instruction editing…
+- [scenario-grok-imagine-video](https://github.com/scenario-labs/skills/blob/main/skills/scenario-grok-imagine-video/SKILL.md) `skills/scenario-grok-imagine-video`: Use when generating or editing video with Grok Imagine models on Scenario via MCP: text-to-video, image-to-video from a…
+- [scenario-happywan-films](https://github.com/scenario-labs/skills/blob/main/skills/scenario-happywan-films/SKILL.md) `skills/scenario-happywan-films`: Use when making a long single-pass video, short film, animation, or music video with Alibaba's HappyWan or HappyWan Pri…
+- [scenario-identity-library](https://github.com/scenario-labs/skills/blob/main/skills/scenario-identity-library/SKILL.md) `skills/scenario-identity-library`: Use when a named character or prop must become a reusable identity in Scenario: creating a character or prop from a bri…
+- [scenario-ideogram](https://github.com/scenario-labs/skills/blob/main/skills/scenario-ideogram/SKILL.md) `skills/scenario-ideogram`: Use when generating or editing images with Ideogram models on Scenario via MCP: posters, logos, menus, packaging, or si…
+- [scenario-image-editing](https://github.com/scenario-labs/skills/blob/main/skills/scenario-image-editing/SKILL.md) `skills/scenario-image-editing`: Use when editing an existing image on Scenario through MCP with a tool model, not a new generation: upscale or enhance…
+- [scenario-image](https://github.com/scenario-labs/skills/blob/main/skills/scenario-image/SKILL.md) `skills/scenario-image`: Use when generating or editing images with Scenario through MCP: text-to-image, image-to-image, instruction editing, in…
+- [scenario-inspiration](https://github.com/scenario-labs/skills/blob/main/skills/scenario-inspiration/SKILL.md) `skills/scenario-inspiration`: Use when a creative task has no direction yet: finding inspiration, exploring looks or styles, proposing concept direct…
+- [scenario-kinetic-film](https://github.com/scenario-labs/skills/blob/main/skills/scenario-kinetic-film/SKILL.md) `skills/scenario-kinetic-film`: Use when making a launch film, game teaser, trailer, product promo or brand film from a brief in kinetic typography: hu…
+- [scenario-kinetic-music-video](https://github.com/scenario-labs/skills/blob/main/skills/scenario-kinetic-music-video/SKILL.md) `skills/scenario-kinetic-music-video`: Use when turning a song into a kinetic-typography or motion-design music video, lyric video, visualizer or K-pop style…
+- [scenario-kling](https://github.com/scenario-labs/skills/blob/main/skills/scenario-kling/SKILL.md) `skills/scenario-kling`: Use when generating or editing video with Kling models on Scenario via MCP: text-to-video, image-to-video with start an…
+- [scenario-luma-image](https://github.com/scenario-labs/skills/blob/main/skills/scenario-luma-image/SKILL.md) `skills/scenario-luma-image`: Use when generating or editing images with Luma Uni-1 models on Scenario via MCP: text-to-image, prompt-based editing o…
+- [scenario-luma-video](https://github.com/scenario-labs/skills/blob/main/skills/scenario-luma-video/SKILL.md) `skills/scenario-luma-video`: Use when generating or editing video with Luma Ray models on Scenario via MCP: cinematic text-to-video, image-to-video…
+- [scenario-mai-image](https://github.com/scenario-labs/skills/blob/main/skills/scenario-mai-image/SKILL.md) `skills/scenario-mai-image`: Use when generating or editing images with Microsoft MAI Image models on Scenario via MCP: photoreal or stylized text-t…
+- [scenario-mangaka](https://github.com/scenario-labs/skills/blob/main/skills/scenario-mangaka/SKILL.md) `skills/scenario-mangaka`: Use when a comic must read and look like manga, made with Scenario: a manga one-shot or chapter, right-to-left pages an…
+- [scenario-meshy](https://github.com/scenario-labs/skills/blob/main/skills/scenario-meshy/SKILL.md) `skills/scenario-meshy`: Use when creating or refining 3D assets with Meshy models on Scenario via MCP: image-to-3D from one photo or 1-4 angles…
+- [scenario-minimax-music](https://github.com/scenario-labs/skills/blob/main/skills/scenario-minimax-music/SKILL.md) `skills/scenario-minimax-music`: Use when generating music with MiniMax models on Scenario via MCP: full songs with vocals from a lyric sheet, structure…
+- [scenario-minimax-video](https://github.com/scenario-labs/skills/blob/main/skills/scenario-minimax-video/SKILL.md) `skills/scenario-minimax-video`: Use when generating or editing video with MiniMax Hailuo models on Scenario via MCP: text-to-video, image-to-video, fir…
+- [scenario-model-comparison](https://github.com/scenario-labs/skills/blob/main/skills/scenario-model-comparison/SKILL.md) `skills/scenario-model-comparison`: Use when comparing Scenario models on the same brief through MCP: a bake-off with shared prompts and inputs, cost, gene…
+- [scenario-model-training](https://github.com/scenario-labs/skills/blob/main/skills/scenario-model-training/SKILL.md) `skills/scenario-model-training`: Use when generated assets must keep a consistent style, character, or product look and references stop scaling, or when…
+- [scenario-moderation](https://github.com/scenario-labs/skills/blob/main/skills/scenario-moderation/SKILL.md) `skills/scenario-moderation`: Use when a Scenario generation is blocked, refused, or returns a moderation or sensitive-content error, when a video is…
+- [scenario-motion-loops](https://github.com/scenario-labs/skills/blob/main/skills/scenario-motion-loops/SKILL.md) `skills/scenario-motion-loops`: Use when someone wants seamless looping motion graphics for video in their own brand colors: animated backgrounds behin…
+- [scenario-multi-reference](https://github.com/scenario-labs/skills/blob/main/skills/scenario-multi-reference/SKILL.md) `skills/scenario-multi-reference`: Use when one image must be composed from several reference pictures through the Scenario MCP server, each lending one t…
+- [scenario-orbit-views](https://github.com/scenario-labs/skills/blob/main/skills/scenario-orbit-views/SKILL.md) `skills/scenario-orbit-views`: Use when a single image of a character, creature, prop, vehicle, or building must be seen from new camera angles throug…
+- [scenario-patina-retexture](https://github.com/scenario-labs/skills/blob/main/skills/scenario-patina-retexture/SKILL.md) `skills/scenario-patina-retexture`: Use when retexturing an existing 3D asset with PATINA PBR materials through the Scenario MCP server: a GLB or Blender s…
+- [scenario-playable-ads](https://github.com/scenario-labs/skills/blob/main/skills/scenario-playable-ads/SKILL.md) `skills/scenario-playable-ads`: Use when a mobile game's gameplay recording, screenshots, existing art and sound, or only an idea or a genre name shoul…
+- [scenario-product-shots](https://github.com/scenario-labs/skills/blob/main/skills/scenario-product-shots/SKILL.md) `skills/scenario-product-shots`: Use when producing product photography with Scenario from a real product photo: e-commerce packshots on white, transpar…
+- [scenario-quality-gate](https://github.com/scenario-labs/skills/blob/main/skills/scenario-quality-gate/SKILL.md) `skills/scenario-quality-gate`: Use when a generated Scenario image needs a quality check or a brand-brief compliance verdict before it ships: pass/war…
+- [scenario-reel-recast](https://github.com/scenario-labs/skills/blob/main/skills/scenario-reel-recast/SKILL.md) `skills/scenario-reel-recast`: Use when recreating a trending reel, TikTok or Short with a different performer: the same dance, moves, timing and came…
+- [scenario-refine-loop](https://github.com/scenario-labs/skills/blob/main/skills/scenario-refine-loop/SKILL.md) `skills/scenario-refine-loop`: Use when a Scenario output must be checked and improved rather than accepted first roll: iterating a generation until i…
+- [scenario-report](https://github.com/scenario-labs/skills/blob/main/skills/scenario-report/SKILL.md) `skills/scenario-report`: Use when a Scenario user wants to report a bug or request a change, on the public tracker at github.com/scenario-labs/s…
+- [scenario-reve](https://github.com/scenario-labs/skills/blob/main/skills/scenario-reve/SKILL.md) `skills/scenario-reve`: Use when generating or editing images with Reve models on Scenario via MCP: text-to-image from a prompt alone, instruct…
+- [scenario-rodin](https://github.com/scenario-labs/skills/blob/main/skills/scenario-rodin/SKILL.md) `skills/scenario-rodin`: Use when generating 3D assets with Rodin Hyper3D models on Scenario via MCP: image-to-3D from up to five multiview stil…
+- [scenario-runway](https://github.com/scenario-labs/skills/blob/main/skills/scenario-runway/SKILL.md) `skills/scenario-runway`: Use when generating or editing video with Runway models on Scenario via MCP: text-to-video or image-to-video from a fir…
+- [scenario-seedance-drafts](https://github.com/scenario-labs/skills/blob/main/skills/scenario-seedance-drafts/SKILL.md) `skills/scenario-seedance-drafts`: Use when exploring several Seedance video takes before paying for a final: cheap 480p previews, variations of one shot…
+- [scenario-seedance-music-video](https://github.com/scenario-labs/skills/blob/main/skills/scenario-seedance-music-video/SKILL.md) `skills/scenario-seedance-music-video`: Use when turning a song, track, or audio master into a finished music video with Scenario and Seedance: planning shots…
+- [scenario-seedance-storyboard](https://github.com/scenario-labs/skills/blob/main/skills/scenario-seedance-storyboard/SKILL.md) `skills/scenario-seedance-storyboard`: Use when a Seedance video must hold continuous movement across shots: dance choreography, fights, sports, or any perfor…
+- [scenario-seedance](https://github.com/scenario-labs/skills/blob/main/skills/scenario-seedance/SKILL.md) `skills/scenario-seedance`: Use when generating or editing video with Seedance models on Scenario via MCP: text-to-video, image-to-video, first and…
+- [scenario-seedream](https://github.com/scenario-labs/skills/blob/main/skills/scenario-seedream/SKILL.md) `skills/scenario-seedream`: Use when generating or editing images with Seedream models on Scenario via MCP: text-to-image, reference-image editing,…
+- [scenario-side-view-game-kit](https://github.com/scenario-labs/skills/blob/main/skills/scenario-side-view-game-kit/SKILL.md) `skills/scenario-side-view-game-kit`: Use when making the art for a side-scroller or 2D platformer: side-view pixel-art sprite sheets for a hero and ground e…
+- [scenario-skyboxes](https://github.com/scenario-labs/skills/blob/main/skills/scenario-skyboxes/SKILL.md) `skills/scenario-skyboxes`: Use when a task involves generating or iterating on skyboxes, 360 panoramas, equirectangular images, environment maps,…
+- [scenario-sonilo](https://github.com/scenario-labs/skills/blob/main/skills/scenario-sonilo/SKILL.md) `skills/scenario-sonilo`: Use when adding sound to a video or generating standalone audio with Sonilo models on Scenario via MCP: text-to-sound-e…
+- [scenario-sparc3d](https://github.com/scenario-labs/skills/blob/main/skills/scenario-sparc3d/SKILL.md) `skills/scenario-sparc3d`: Use when turning images or photos into 3D meshes with Sparc3D models on Scenario via MCP: single-image or multi-view im…
+- [scenario-sprite-animation](https://github.com/scenario-labs/skills/blob/main/skills/scenario-sprite-animation/SKILL.md) `skills/scenario-sprite-animation`: Use when animating 2D game art with Scenario: walk, idle or attack cycles in 4 or 8 directions, isometric sprite sheets…
+- [scenario-storyboards](https://github.com/scenario-labs/skills/blob/main/skills/scenario-storyboards/SKILL.md) `skills/scenario-storyboards`: Use when a story must unfold across a sequence of Scenario images: a comic page or strip, manga or webtoon panels, a ch…
+- [scenario-task-tracking](https://github.com/scenario-labs/skills/blob/main/skills/scenario-task-tracking/SKILL.md) `skills/scenario-task-tracking`: Use when a Scenario billed call is refused with task-id-required, when a project attributes Creative Units to tasks of…
+- [scenario-team-admin](https://github.com/scenario-labs/skills/blob/main/skills/scenario-team-admin/SKILL.md) `skills/scenario-team-admin`: Use when administering a Scenario team from an agent through MCP: restricting which models a team or project can run (m…
+- [scenario-text-overlay](https://github.com/scenario-labs/skills/blob/main/skills/scenario-text-overlay/SKILL.md) `skills/scenario-text-overlay`: Use when text must appear letter-perfect on generated media: taglines, CTAs, prices, legal supers, lower thirds, end ca…
+- [scenario-textures](https://github.com/scenario-labs/skills/blob/main/skills/scenario-textures/SKILL.md) `skills/scenario-textures`: Use when a task involves game textures or materials through the Scenario MCP: seamless or tileable textures, themed tex…
+- [scenario-thumbnails](https://github.com/scenario-labs/skills/blob/main/skills/scenario-thumbnails/SKILL.md) `skills/scenario-thumbnails`: Use when creating or revising finished video thumbnails or cover images with Scenario: game trailers, boss reveals, pat…
+- [scenario-ugc](https://github.com/scenario-labs/skills/blob/main/skills/scenario-ugc/SKILL.md) `skills/scenario-ugc`: Use when producing UGC-style creator video with Scenario: a talking-head ad or testimonial from a portrait and a script…
+- [scenario-veo](https://github.com/scenario-labs/skills/blob/main/skills/scenario-veo/SKILL.md) `skills/scenario-veo`: Use when generating or extending video with Google Veo models on Scenario via MCP: text-to-video, image-to-video from a…
+- [scenario-video-ads](https://github.com/scenario-labs/skills/blob/main/skills/scenario-video-ads/SKILL.md) `skills/scenario-video-ads`: Use when producing a video ad with Scenario from a product shot or brand assets: a mobile 9:16 or landscape 16:9 commer…
+- [scenario-video-assembly](https://github.com/scenario-labs/skills/blob/main/skills/scenario-video-assembly/SKILL.md) `skills/scenario-video-assembly`: Use when generated clips must become a finished video on Scenario via MCP: cutting a shot list together, laying a timel…
+- [scenario-video-color-grade](https://github.com/scenario-labs/skills/blob/main/skills/scenario-video-color-grade/SKILL.md) `skills/scenario-video-color-grade`: Use when color grading, color correcting, or relighting an existing video or still with deterministic code instead of a…
+- [scenario-video-editing](https://github.com/scenario-labs/skills/blob/main/skills/scenario-video-editing/SKILL.md) `skills/scenario-video-editing`: Use when editing footage already on Scenario through MCP with a tool model, not a new generation: LUT grading, color co…
+- [scenario-video-to-motion](https://github.com/scenario-labs/skills/blob/main/skills/scenario-video-to-motion/SKILL.md) `skills/scenario-video-to-motion`: Use when animating a 3D character from a reference video or a text prompt through the Scenario MCP: motion capture from…
+- [scenario-video](https://github.com/scenario-labs/skills/blob/main/skills/scenario-video/SKILL.md) `skills/scenario-video`: Use when generating or editing video on Scenario via MCP: text-to-video, a music video from a song, image-to-video (sti…
+- [scenario-vidu](https://github.com/scenario-labs/skills/blob/main/skills/scenario-vidu/SKILL.md) `skills/scenario-vidu`: Use when generating video with Vidu models on Scenario via MCP: text-to-video, image-to-video from a single still, star…
+- [scenario-walkable-room](https://github.com/scenario-labs/skills/blob/main/skills/scenario-walkable-room/SKILL.md) `skills/scenario-walkable-room`: Use when one interior photo, uploaded or generated on Scenario, should become a room a visitor walks into in a web brow…
+- [scenario-wan](https://github.com/scenario-labs/skills/blob/main/skills/scenario-wan/SKILL.md) `skills/scenario-wan`: Use when generating or editing video with Wan models on Scenario via MCP: text-to-video, image-to-video with first and…
+- [scenario-workflow-authoring](https://github.com/scenario-labs/skills/blob/main/skills/scenario-workflow-authoring/SKILL.md) `skills/scenario-workflow-authoring`: Use when a task involves creating or editing a Scenario workflow graph through MCP: building an app from a brief, addin…
+- [scenario-workflows](https://github.com/scenario-labs/skills/blob/main/skills/scenario-workflows/SKILL.md) `skills/scenario-workflows`: Use when a task involves running a Scenario workflow through MCP, including anything the user calls a Scenario app, a s…
+- [scenario](https://github.com/scenario-labs/skills/blob/main/skills/scenario/SKILL.md) `skills/scenario`: Use when connecting an AI agent to Scenario (scenario.com) through MCP, or when a task involves generating images, vide…
 
 ## [coleam00/excalidraw-diagram-skill](https://github.com/coleam00/excalidraw-diagram-skill)
 
@@ -1130,7 +1098,7 @@ _Get production-ready images, video, audio, and 3D from any AI agent: skills tha
 
 _Skill to give Claude Code (and any coding agent) the ability to generate beautiful and practical Excalidraw diagrams._
 
-- [excalidraw-diagram-skill](https://github.com/coleam00/excalidraw-diagram-skill/blob/main/SKILL.md) `.`
+- [excalidraw-diagram](https://github.com/coleam00/excalidraw-diagram-skill/blob/main/SKILL.md) `.`: Create Excalidraw diagram JSON files that make visual arguments. Use when the user wants to visualize workflows, archit…
 
 ## [icip-cas/PPTAgent](https://github.com/icip-cas/PPTAgent)
 
@@ -1138,7 +1106,7 @@ _Skill to give Claude Code (and any coding agent) the ability to generate beauti
 
 _An Agentic Framework for Reflective PowerPoint Generation_
 
-- [pptagent](https://github.com/icip-cas/PPTAgent/blob/main/skills/pptagent/SKILL.md) `skills/pptagent`
+- [pptagent](https://github.com/icip-cas/PPTAgent/blob/main/skills/pptagent/SKILL.md) `skills/pptagent`: Create and revise editable PowerPoint presentations from a brief using HTML slide sources, rendering, and visual review…
 
 ## [VoltAgent/awesome-claude-design](https://github.com/VoltAgent/awesome-claude-design)
 
@@ -1154,83 +1122,83 @@ _No installable SKILL.md files: see the repo README._
 
 _UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。_
 
-- [oil-ui](https://github.com/oil-oil/oil-ui/blob/main/SKILL.md) `.`
-- [oil-motion-effect](https://github.com/oil-oil/oil-ui/blob/main/skills/oil-motion-effect/SKILL.md) `skills/oil-motion-effect`
-- [oil-ux](https://github.com/oil-oil/oil-ui/blob/main/skills/oil-ux/SKILL.md) `skills/oil-ux`
+- [oil-ui](https://github.com/oil-oil/oil-ui/blob/main/SKILL.md) `.`: UI design skill for Claude Code, Cursor, Codex & AI coding agents: design, refine, and review frontend interfaces for w…
+- [oil-motion-effect](https://github.com/oil-oil/oil-ui/blob/main/skills/oil-motion-effect/SKILL.md) `skills/oil-motion-effect`: 设计、实现和优化网页与 App 的界面动效：按下与开关反馈、状态切换、弹层与页面转场、一镜到底、首屏出场、列表增删、数字变化、滚动与指针编排；以原生 CSS 与定制曲线优先，用 6 条工程避坑配方兜住真实硬伤，再用脚本体检并逐帧截图看手感…
+- [oil-ux](https://github.com/oil-oil/oil-ui/blob/main/skills/oil-ux/SKILL.md) `skills/oil-ux`: 新做网页、后台或手机应用而操作流程还没定时使用，先定流程再交给界面实现；简化流程、排查误操作与中断时也使用。理清用户要办成什么、最少做哪些决定、出错或中断后怎样接着办，交付流程方案或有依据的问题清单。界面实现交给 Oil UI（开源版 o…
 
 ## [bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills)
 
-4.1k stars, 67 skills, MIT
+4.2k stars, 67 skills, MIT
 
 _List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex, Cursor, and other AI tools_
 
-- [agentic](https://github.com/bergside/awesome-design-skills/blob/main/skills/agentic/SKILL.md) `skills/agentic`
-- [ant](https://github.com/bergside/awesome-design-skills/blob/main/skills/ant/SKILL.md) `skills/ant`
-- [artistic](https://github.com/bergside/awesome-design-skills/blob/main/skills/artistic/SKILL.md) `skills/artistic`
-- [basic](https://github.com/bergside/awesome-design-skills/blob/main/skills/basic/SKILL.md) `skills/basic`
-- [bento](https://github.com/bergside/awesome-design-skills/blob/main/skills/bento/SKILL.md) `skills/bento`
-- [bold](https://github.com/bergside/awesome-design-skills/blob/main/skills/bold/SKILL.md) `skills/bold`
-- [brutalism](https://github.com/bergside/awesome-design-skills/blob/main/skills/brutalism/SKILL.md) `skills/brutalism`
-- [cafe](https://github.com/bergside/awesome-design-skills/blob/main/skills/cafe/SKILL.md) `skills/cafe`
-- [claude](https://github.com/bergside/awesome-design-skills/blob/main/skills/claude/SKILL.md) `skills/claude`
-- [claymorphism](https://github.com/bergside/awesome-design-skills/blob/main/skills/claymorphism/SKILL.md) `skills/claymorphism`
-- [clean](https://github.com/bergside/awesome-design-skills/blob/main/skills/clean/SKILL.md) `skills/clean`
-- [codex](https://github.com/bergside/awesome-design-skills/blob/main/skills/codex/SKILL.md) `skills/codex`
-- [colorful](https://github.com/bergside/awesome-design-skills/blob/main/skills/colorful/SKILL.md) `skills/colorful`
-- [contemporary](https://github.com/bergside/awesome-design-skills/blob/main/skills/contemporary/SKILL.md) `skills/contemporary`
-- [corporate](https://github.com/bergside/awesome-design-skills/blob/main/skills/corporate/SKILL.md) `skills/corporate`
-- [cosmic](https://github.com/bergside/awesome-design-skills/blob/main/skills/cosmic/SKILL.md) `skills/cosmic`
-- [creative](https://github.com/bergside/awesome-design-skills/blob/main/skills/creative/SKILL.md) `skills/creative`
-- [dithered](https://github.com/bergside/awesome-design-skills/blob/main/skills/dithered/SKILL.md) `skills/dithered`
-- [doodle](https://github.com/bergside/awesome-design-skills/blob/main/skills/doodle/SKILL.md) `skills/doodle`
-- [dramatic](https://github.com/bergside/awesome-design-skills/blob/main/skills/dramatic/SKILL.md) `skills/dramatic`
-- [editorial](https://github.com/bergside/awesome-design-skills/blob/main/skills/editorial/SKILL.md) `skills/editorial`
-- [enterprise](https://github.com/bergside/awesome-design-skills/blob/main/skills/enterprise/SKILL.md) `skills/enterprise`
-- [expressive](https://github.com/bergside/awesome-design-skills/blob/main/skills/expressive/SKILL.md) `skills/expressive`
-- [fantasy](https://github.com/bergside/awesome-design-skills/blob/main/skills/fantasy/SKILL.md) `skills/fantasy`
-- [fiction](https://github.com/bergside/awesome-design-skills/blob/main/skills/fiction/SKILL.md) `skills/fiction`
-- [flat](https://github.com/bergside/awesome-design-skills/blob/main/skills/flat/SKILL.md) `skills/flat`
-- [friendly](https://github.com/bergside/awesome-design-skills/blob/main/skills/friendly/SKILL.md) `skills/friendly`
-- [futuristic](https://github.com/bergside/awesome-design-skills/blob/main/skills/futuristic/SKILL.md) `skills/futuristic`
-- [geometric](https://github.com/bergside/awesome-design-skills/blob/main/skills/geometric/SKILL.md) `skills/geometric`
-- [glassmorphism](https://github.com/bergside/awesome-design-skills/blob/main/skills/glassmorphism/SKILL.md) `skills/glassmorphism`
-- [gradient](https://github.com/bergside/awesome-design-skills/blob/main/skills/gradient/SKILL.md) `skills/gradient`
-- [immersive](https://github.com/bergside/awesome-design-skills/blob/main/skills/immersive/SKILL.md) `skills/immersive`
-- [impeccable](https://github.com/bergside/awesome-design-skills/blob/main/skills/impeccable/SKILL.md) `skills/impeccable`
-- [levels](https://github.com/bergside/awesome-design-skills/blob/main/skills/levels/SKILL.md) `skills/levels`
-- [lingo](https://github.com/bergside/awesome-design-skills/blob/main/skills/lingo/SKILL.md) `skills/lingo`
-- [material](https://github.com/bergside/awesome-design-skills/blob/main/skills/material/SKILL.md) `skills/material`
-- [matrix](https://github.com/bergside/awesome-design-skills/blob/main/skills/matrix/SKILL.md) `skills/matrix`
-- [minimal](https://github.com/bergside/awesome-design-skills/blob/main/skills/minimal/SKILL.md) `skills/minimal`
-- [modern](https://github.com/bergside/awesome-design-skills/blob/main/skills/modern/SKILL.md) `skills/modern`
-- [mono](https://github.com/bergside/awesome-design-skills/blob/main/skills/mono/SKILL.md) `skills/mono`
-- [neobrutalism](https://github.com/bergside/awesome-design-skills/blob/main/skills/neobrutalism/SKILL.md) `skills/neobrutalism`
-- [neon](https://github.com/bergside/awesome-design-skills/blob/main/skills/neon/SKILL.md) `skills/neon`
-- [neumorphism](https://github.com/bergside/awesome-design-skills/blob/main/skills/neumorphism/SKILL.md) `skills/neumorphism`
-- [pacman](https://github.com/bergside/awesome-design-skills/blob/main/skills/pacman/SKILL.md) `skills/pacman`
-- [paper](https://github.com/bergside/awesome-design-skills/blob/main/skills/paper/SKILL.md) `skills/paper`
-- [perspective](https://github.com/bergside/awesome-design-skills/blob/main/skills/perspective/SKILL.md) `skills/perspective`
-- [power](https://github.com/bergside/awesome-design-skills/blob/main/skills/power/SKILL.md) `skills/power`
-- [premium](https://github.com/bergside/awesome-design-skills/blob/main/skills/premium/SKILL.md) `skills/premium`
-- [professional](https://github.com/bergside/awesome-design-skills/blob/main/skills/professional/SKILL.md) `skills/professional`
-- [pulse](https://github.com/bergside/awesome-design-skills/blob/main/skills/pulse/SKILL.md) `skills/pulse`
-- [refined](https://github.com/bergside/awesome-design-skills/blob/main/skills/refined/SKILL.md) `skills/refined`
-- [retro](https://github.com/bergside/awesome-design-skills/blob/main/skills/retro/SKILL.md) `skills/retro`
-- [riso](https://github.com/bergside/awesome-design-skills/blob/main/skills/riso/SKILL.md) `skills/riso`
-- [roku](https://github.com/bergside/awesome-design-skills/blob/main/skills/roku/SKILL.md) `skills/roku`
-- [sega](https://github.com/bergside/awesome-design-skills/blob/main/skills/sega/SKILL.md) `skills/sega`
-- [shadcn](https://github.com/bergside/awesome-design-skills/blob/main/skills/shadcn/SKILL.md) `skills/shadcn`
-- [sketch](https://github.com/bergside/awesome-design-skills/blob/main/skills/sketch/SKILL.md) `skills/sketch`
-- [skeumorphism](https://github.com/bergside/awesome-design-skills/blob/main/skills/skeumorphism/SKILL.md) `skills/skeumorphism`
-- [sleek](https://github.com/bergside/awesome-design-skills/blob/main/skills/sleek/SKILL.md) `skills/sleek`
-- [spacious](https://github.com/bergside/awesome-design-skills/blob/main/skills/spacious/SKILL.md) `skills/spacious`
-- [square](https://github.com/bergside/awesome-design-skills/blob/main/skills/square/SKILL.md) `skills/square`
-- [stitch](https://github.com/bergside/awesome-design-skills/blob/main/skills/stitch/SKILL.md) `skills/stitch`
-- [storytelling](https://github.com/bergside/awesome-design-skills/blob/main/skills/storytelling/SKILL.md) `skills/storytelling`
-- [terracotta](https://github.com/bergside/awesome-design-skills/blob/main/skills/terracotta/SKILL.md) `skills/terracotta`
-- [tetris](https://github.com/bergside/awesome-design-skills/blob/main/skills/tetris/SKILL.md) `skills/tetris`
-- [vibrant](https://github.com/bergside/awesome-design-skills/blob/main/skills/vibrant/SKILL.md) `skills/vibrant`
-- [vintage](https://github.com/bergside/awesome-design-skills/blob/main/skills/vintage/SKILL.md) `skills/vintage`
+- [agentic](https://github.com/bergside/awesome-design-skills/blob/main/skills/agentic/SKILL.md) `skills/agentic`: Conversational AI-first interface with minimal controls, clear outcomes, and delegated task flows for agentic workflows.
+- [ant](https://github.com/bergside/awesome-design-skills/blob/main/skills/ant/SKILL.md) `skills/ant`: Structured, enterprise-focused design system emphasizing clarity, consistency, and efficiency for data-dense web applic…
+- [artistic](https://github.com/bergside/awesome-design-skills/blob/main/skills/artistic/SKILL.md) `skills/artistic`: High-contrast, expressive style with creative typography and bold color choices for visually striking interfaces.
+- [basic](https://github.com/bergside/awesome-design-skills/blob/main/skills/basic/SKILL.md) `skills/basic`: Print-inspired visual language for books, magazines, and reports with editorial grids and expressive typography.
+- [bento](https://github.com/bergside/awesome-design-skills/blob/main/skills/bento/SKILL.md) `skills/bento`: Modular grid layout with card-like blocks, clear hierarchy, soft spacing, and subtle visual contrast for organized, sca…
+- [bold](https://github.com/bergside/awesome-design-skills/blob/main/skills/bold/SKILL.md) `skills/bold`: Strong visual presence with heavyweight typography, high-contrast colors, and commanding layouts.
+- [brutalism](https://github.com/bergside/awesome-design-skills/blob/main/skills/brutalism/SKILL.md) `skills/brutalism`: Raw, anti-design aesthetic inspired by concrete architecture with unadorned elements, jarring layouts, and functional m…
+- [cafe](https://github.com/bergside/awesome-design-skills/blob/main/skills/cafe/SKILL.md) `skills/cafe`: Cozy cafe-inspired interface with warm tones, soft typography, and clean layouts for a relaxed browsing experience.
+- [claude](https://github.com/bergside/awesome-design-skills/blob/main/skills/claude/SKILL.md) `skills/claude`: A research-journal aesthetic printed on warm stone — authoritative, editorial, almost achromatic. Pages live on warm iv…
+- [claymorphism](https://github.com/bergside/awesome-design-skills/blob/main/skills/claymorphism/SKILL.md) `skills/claymorphism`: Soft, rounded 3D-like shapes mimicking malleable clay with playful, puffy elements and colorful surfaces.
+- [clean](https://github.com/bergside/awesome-design-skills/blob/main/skills/clean/SKILL.md) `skills/clean`: Simplicity-focused design with ample whitespace, legible typography, and a limited color palette to reduce visual clutt…
+- [codex](https://github.com/bergside/awesome-design-skills/blob/main/skills/codex/SKILL.md) `skills/codex`: A radically minimal, blank-canvas interface built as a pure edge-to-edge surface, with almost no color and typography c…
+- [colorful](https://github.com/bergside/awesome-design-skills/blob/main/skills/colorful/SKILL.md) `skills/colorful`: Vibrant, high-contrast palettes and gradients for engaging, memorable, and modern user experiences.
+- [contemporary](https://github.com/bergside/awesome-design-skills/blob/main/skills/contemporary/SKILL.md) `skills/contemporary`: Current-era minimalist design with bento grids, dark mode support, and high-performance accessible layouts.
+- [corporate](https://github.com/bergside/awesome-design-skills/blob/main/skills/corporate/SKILL.md) `skills/corporate`: Professional, brand-aligned design with structured grids, minimalist layouts, and consistent enterprise patterns.
+- [cosmic](https://github.com/bergside/awesome-design-skills/blob/main/skills/cosmic/SKILL.md) `skills/cosmic`: Futuristic sci-fi aesthetic with dark themes, vibrant neon accents, and immersive spatial elements.
+- [creative](https://github.com/bergside/awesome-design-skills/blob/main/skills/creative/SKILL.md) `skills/creative`: Playful, character-driven design with expressive typography and bold graphics for landing pages and creative projects.
+- [dithered](https://github.com/bergside/awesome-design-skills/blob/main/skills/dithered/SKILL.md) `skills/dithered`: Dot-pattern rendering technique that simulates shades with a limited palette for nostalgic, retro, high-contrast visual…
+- [doodle](https://github.com/bergside/awesome-design-skills/blob/main/skills/doodle/SKILL.md) `skills/doodle`: Hand-drawn, sketch-like style with doodles, handwritten fonts, and imperfect lines for a playful, informal feel.
+- [dramatic](https://github.com/bergside/awesome-design-skills/blob/main/skills/dramatic/SKILL.md) `skills/dramatic`: High-contrast, theatrical design with bold layouts, immersive visuals, and unconventional compositions that command att…
+- [editorial](https://github.com/bergside/awesome-design-skills/blob/main/skills/editorial/SKILL.md) `skills/editorial`: Magazine-inspired editorial layout with refined serif typography, structured grids, and elegant reading experiences.
+- [enterprise](https://github.com/bergside/awesome-design-skills/blob/main/skills/enterprise/SKILL.md) `skills/enterprise`: Dark-themed cloud-platform aesthetic with modular grids, glass-like panels, and strong data hierarchy for productivity…
+- [expressive](https://github.com/bergside/awesome-design-skills/blob/main/skills/expressive/SKILL.md) `skills/expressive`: Vibrant, personality-driven design with bold colors, playful graphics, and dynamic layouts that balance creativity with…
+- [fantasy](https://github.com/bergside/awesome-design-skills/blob/main/skills/fantasy/SKILL.md) `skills/fantasy`: Game-inspired fantasy aesthetic with bold, premium visuals, rich color palettes, and immersive thematic elements.
+- [fiction](https://github.com/bergside/awesome-design-skills/blob/main/skills/fiction/SKILL.md) `skills/fiction`: A playful, energetic, cartoonesque interface inspired by friendly children's-book illustrations — warm cream background…
+- [flat](https://github.com/bergside/awesome-design-skills/blob/main/skills/flat/SKILL.md) `skills/flat`: Two-dimensional minimalist style with vibrant colors, clean typography, and no 3D effects for fast, user-friendly inter…
+- [friendly](https://github.com/bergside/awesome-design-skills/blob/main/skills/friendly/SKILL.md) `skills/friendly`: Approachable, intuitive design with rounded elements, ample whitespace, and soft pastel color palettes.
+- [futuristic](https://github.com/bergside/awesome-design-skills/blob/main/skills/futuristic/SKILL.md) `skills/futuristic`: Forward-looking design with tech-inspired typography, modern layouts, and a sleek, innovation-driven aesthetic.
+- [geometric](https://github.com/bergside/awesome-design-skills/blob/main/skills/geometric/SKILL.md) `skills/geometric`: Geometric, structured design with clean typography, neutral colors, precise shapes, and intuitive layouts that stay out…
+- [glassmorphism](https://github.com/bergside/awesome-design-skills/blob/main/skills/glassmorphism/SKILL.md) `skills/glassmorphism`: Frosted glass effect with translucent layers, subtle blur, and luminous borders for depth and modern elegance.
+- [gradient](https://github.com/bergside/awesome-design-skills/blob/main/skills/gradient/SKILL.md) `skills/gradient`: Smooth color transitions and gradient-rich surfaces for modern, playful interfaces with visual depth.
+- [immersive](https://github.com/bergside/awesome-design-skills/blob/main/skills/immersive/SKILL.md) `skills/immersive`: An immersive, interactive, exhibit-style interface that blends storytelling, animation, and gamified elements to create…
+- [impeccable](https://github.com/bergside/awesome-design-skills/blob/main/skills/impeccable/SKILL.md) `skills/impeccable`: A modern, graphic, editorial-poster aesthetic — warm and confident — built on alternating cream and burnt orange sectio…
+- [levels](https://github.com/bergside/awesome-design-skills/blob/main/skills/levels/SKILL.md) `skills/levels`: Conversion-focused design that removes friction and guides users toward action through clarity, trust, and speed.
+- [lingo](https://github.com/bergside/awesome-design-skills/blob/main/skills/lingo/SKILL.md) `skills/lingo`: Playful, minimal design with bright colors, rounded shapes, tactile 3D borders, and friendly illustrations for approach…
+- [material](https://github.com/bergside/awesome-design-skills/blob/main/skills/material/SKILL.md) `skills/material`: Google's Material Design with layered surfaces, dynamic theming, built-in motion, and responsive cross-platform pattern…
+- [matrix](https://github.com/bergside/awesome-design-skills/blob/main/skills/matrix/SKILL.md) `skills/matrix`: A cyber-slick, dark-only Matrix-inspired interface defined by minimalist fashion, high-tech digital elements
+- [minimal](https://github.com/bergside/awesome-design-skills/blob/main/skills/minimal/SKILL.md) `skills/minimal`: Stripped-back design emphasizing whitespace, clean typography, and restrained color for maximum clarity and focus.
+- [modern](https://github.com/bergside/awesome-design-skills/blob/main/skills/modern/SKILL.md) `skills/modern`: Contemporary editorial style with serif typography, minimal palettes, and clean layouts for polished digital products.
+- [mono](https://github.com/bergside/awesome-design-skills/blob/main/skills/mono/SKILL.md) `skills/mono`: Monospace-driven, matrix-inspired design with high-contrast elements, compact density, and a hacker-chic aesthetic.
+- [neobrutalism](https://github.com/bergside/awesome-design-skills/blob/main/skills/neobrutalism/SKILL.md) `skills/neobrutalism`: Modern take on brutalism with bold borders, vivid accent colors, and raw, high-contrast layouts on warm surfaces.
+- [neon](https://github.com/bergside/awesome-design-skills/blob/main/skills/neon/SKILL.md) `skills/neon`: Electric neon glow effects with high-contrast color pairings for bold, attention-grabbing interfaces.
+- [neumorphism](https://github.com/bergside/awesome-design-skills/blob/main/skills/neumorphism/SKILL.md) `skills/neumorphism`: Soft, extruded UI elements with inner and outer shadows on monochromatic surfaces for a tactile, embedded look.
+- [pacman](https://github.com/bergside/awesome-design-skills/blob/main/skills/pacman/SKILL.md) `skills/pacman`: Retro arcade-inspired design with pixel fonts, dotted borders, playful high-contrast colors, and 8-bit game aesthetics.
+- [paper](https://github.com/bergside/awesome-design-skills/blob/main/skills/paper/SKILL.md) `skills/paper`: Paper-textured, print-inspired design with minimal colors, clean serif/sans typography, and tactile surface qualities.
+- [perspective](https://github.com/bergside/awesome-design-skills/blob/main/skills/perspective/SKILL.md) `skills/perspective`: Spatial depth design with isometric views, vanishing points, and layered elements that guide attention through 3D-like…
+- [power](https://github.com/bergside/awesome-design-skills/blob/main/skills/power/SKILL.md) `skills/power`: High-end dark aesthetic with bold headings, monochromatic palette, and premium feel for premium brand experiences.
+- [premium](https://github.com/bergside/awesome-design-skills/blob/main/skills/premium/SKILL.md) `skills/premium`: Apple-inspired premium aesthetic with precise spacing, modern typography, and a refined, polished visual language.
+- [professional](https://github.com/bergside/awesome-design-skills/blob/main/skills/professional/SKILL.md) `skills/professional`: Polished, business-ready design with modern typography, structured layouts, and a trustworthy visual identity.
+- [pulse](https://github.com/bergside/awesome-design-skills/blob/main/skills/pulse/SKILL.md) `skills/pulse`: Dynamic, vibrant style with thick borders, geometric shapes, high-contrast colors, and expressive typography conveying…
+- [refined](https://github.com/bergside/awesome-design-skills/blob/main/skills/refined/SKILL.md) `skills/refined`: Carefully curated, modern minimal style with elegant serif typography and understated, sophisticated palettes.
+- [retro](https://github.com/bergside/awesome-design-skills/blob/main/skills/retro/SKILL.md) `skills/retro`: Throwback design with vintage-inspired typography, high-contrast retro palettes, and nostalgic visual elements.
+- [riso](https://github.com/bergside/awesome-design-skills/blob/main/skills/riso/SKILL.md) `skills/riso`: A playful, joyful, two-color risograph print aesthetic built on a single warm off-white paper surface running through e…
+- [roku](https://github.com/bergside/awesome-design-skills/blob/main/skills/roku/SKILL.md) `skills/roku`: App dashboard with purple-themed aesthetic, top-bar navigation, card-based layouts, and developer-first workflows.
+- [sega](https://github.com/bergside/awesome-design-skills/blob/main/skills/sega/SKILL.md) `skills/sega`: A playful, arcade-inspired interface for games — built on the VT323 pixel typeface, hard-edged 0px corners, chunky pill…
+- [shadcn](https://github.com/bergside/awesome-design-skills/blob/main/skills/shadcn/SKILL.md) `skills/shadcn`: Shadcn/ui-inspired design with minimal, clean components, monochrome palette, and utility-first patterns.
+- [sketch](https://github.com/bergside/awesome-design-skills/blob/main/skills/sketch/SKILL.md) `skills/sketch`: A friendly, hand-drawn sketch interface inspired by pencil illustrations on warm cream paper. Soft teal brand accents,…
+- [skeumorphism](https://github.com/bergside/awesome-design-skills/blob/main/skills/skeumorphism/SKILL.md) `skills/skeumorphism`: Real-world mimicry with textured surfaces, 3D effects, and familiar physical metaphors for intuitive digital interfaces.
+- [sleek](https://github.com/bergside/awesome-design-skills/blob/main/skills/sleek/SKILL.md) `skills/sleek`: Modern minimalist aesthetic with clean lines, intentional color palette, subtle interactions, and consistent spacing.
+- [spacious](https://github.com/bergside/awesome-design-skills/blob/main/skills/spacious/SKILL.md) `skills/spacious`: Generous whitespace, consistent padding, and grid-based layouts for clean, readable, and breathing interfaces.
+- [square](https://github.com/bergside/awesome-design-skills/blob/main/skills/square/SKILL.md) `skills/square`: Graceful, refined aesthetic with delicate typography, minimal palettes, and polished layouts that exude sophistication.
+- [stitch](https://github.com/bergside/awesome-design-skills/blob/main/skills/stitch/SKILL.md) `skills/stitch`: Clean, high-contrast enterprise design for data-driven workflows with intuitive drag-and-drop patterns and structured l…
+- [storytelling](https://github.com/bergside/awesome-design-skills/blob/main/skills/storytelling/SKILL.md) `skills/storytelling`: Narrative-driven design using visuals, copy, and interaction to guide users through engaging, emotionally resonant jour…
+- [terracotta](https://github.com/bergside/awesome-design-skills/blob/main/skills/terracotta/SKILL.md) `skills/terracotta`: A sun-baked, clay-toned editorial interface built on warm cream surfaces, ink-brown headlines set in a display serif, a…
+- [tetris](https://github.com/bergside/awesome-design-skills/blob/main/skills/tetris/SKILL.md) `skills/tetris`: Classic block-game inspired design with playful colors, bold display fonts, and compact, high-energy layouts.
+- [vibrant](https://github.com/bergside/awesome-design-skills/blob/main/skills/vibrant/SKILL.md) `skills/vibrant`: Lively, colorful design with bold playful typography, warm accents, and dynamic visual energy.
+- [vintage](https://github.com/bergside/awesome-design-skills/blob/main/skills/vintage/SKILL.md) `skills/vintage`: 1950s-1990s nostalgia with skeuomorphic touches, grainy textures, retro color palettes, and pixel-style typography.
 
 ## [Owl-Listener/designer-skills](https://github.com/Owl-Listener/designer-skills)
 
@@ -1238,117 +1206,117 @@ _List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools 
 
 _Designer Skills Collection: agentic skills, commands, and plugins for design — from research to systems, UI, interaction, and delivery._
 
-- [design-critique](https://github.com/Owl-Listener/designer-skills/blob/main/design-ops/skills/design-critique/SKILL.md) `design-ops/skills/design-critique`
-- [design-debt-audit](https://github.com/Owl-Listener/designer-skills/blob/main/design-ops/skills/design-debt-audit/SKILL.md) `design-ops/skills/design-debt-audit`
-- [design-impact-reporting](https://github.com/Owl-Listener/designer-skills/blob/main/design-ops/skills/design-impact-reporting/SKILL.md) `design-ops/skills/design-impact-reporting`
-- [design-qa-checklist](https://github.com/Owl-Listener/designer-skills/blob/main/design-ops/skills/design-qa-checklist/SKILL.md) `design-ops/skills/design-qa-checklist`
-- [design-review-process](https://github.com/Owl-Listener/designer-skills/blob/main/design-ops/skills/design-review-process/SKILL.md) `design-ops/skills/design-review-process`
-- [design-sprint-plan](https://github.com/Owl-Listener/designer-skills/blob/main/design-ops/skills/design-sprint-plan/SKILL.md) `design-ops/skills/design-sprint-plan`
-- [handoff-spec](https://github.com/Owl-Listener/designer-skills/blob/main/design-ops/skills/handoff-spec/SKILL.md) `design-ops/skills/handoff-spec`
-- [team-workflow](https://github.com/Owl-Listener/designer-skills/blob/main/design-ops/skills/team-workflow/SKILL.md) `design-ops/skills/team-workflow`
-- [version-control-strategy](https://github.com/Owl-Listener/designer-skills/blob/main/design-ops/skills/version-control-strategy/SKILL.md) `design-ops/skills/version-control-strategy`
-- [affinity-diagram](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/affinity-diagram/SKILL.md) `design-research/skills/affinity-diagram`
-- [behavioural-analytics](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/behavioural-analytics/SKILL.md) `design-research/skills/behavioural-analytics`
-- [card-sort-analysis](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/card-sort-analysis/SKILL.md) `design-research/skills/card-sort-analysis`
-- [diary-study-plan](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/diary-study-plan/SKILL.md) `design-research/skills/diary-study-plan`
-- [empathy-map](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/empathy-map/SKILL.md) `design-research/skills/empathy-map`
-- [interview-script](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/interview-script/SKILL.md) `design-research/skills/interview-script`
-- [jobs-to-be-done](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/jobs-to-be-done/SKILL.md) `design-research/skills/jobs-to-be-done`
-- [journey-map](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/journey-map/SKILL.md) `design-research/skills/journey-map`
-- [qual-quant-triangulation](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/qual-quant-triangulation/SKILL.md) `design-research/skills/qual-quant-triangulation`
-- [research-repository](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/research-repository/SKILL.md) `design-research/skills/research-repository`
-- [summarize-interview](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/summarize-interview/SKILL.md) `design-research/skills/summarize-interview`
-- [survey-design](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/survey-design/SKILL.md) `design-research/skills/survey-design`
-- [usability-test-plan](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/usability-test-plan/SKILL.md) `design-research/skills/usability-test-plan`
-- [user-persona](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/user-persona/SKILL.md) `design-research/skills/user-persona`
-- [accessibility-audit](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/accessibility-audit/SKILL.md) `design-systems/skills/accessibility-audit`
-- [component-spec](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/component-spec/SKILL.md) `design-systems/skills/component-spec`
-- [design-system-governance](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/design-system-governance/SKILL.md) `design-systems/skills/design-system-governance`
-- [design-token](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/design-token/SKILL.md) `design-systems/skills/design-token`
-- [documentation-template](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/documentation-template/SKILL.md) `design-systems/skills/documentation-template`
-- [icon-system](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/icon-system/SKILL.md) `design-systems/skills/icon-system`
-- [localization-design](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/localization-design/SKILL.md) `design-systems/skills/localization-design`
-- [motion-system](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/motion-system/SKILL.md) `design-systems/skills/motion-system`
-- [naming-convention](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/naming-convention/SKILL.md) `design-systems/skills/naming-convention`
-- [pattern-library](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/pattern-library/SKILL.md) `design-systems/skills/pattern-library`
-- [theming-system](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/theming-system/SKILL.md) `design-systems/skills/theming-system`
-- [case-study](https://github.com/Owl-Listener/designer-skills/blob/main/designer-toolkit/skills/case-study/SKILL.md) `designer-toolkit/skills/case-study`
-- [design-negotiation](https://github.com/Owl-Listener/designer-skills/blob/main/designer-toolkit/skills/design-negotiation/SKILL.md) `designer-toolkit/skills/design-negotiation`
-- [design-rationale](https://github.com/Owl-Listener/designer-skills/blob/main/designer-toolkit/skills/design-rationale/SKILL.md) `designer-toolkit/skills/design-rationale`
-- [design-system-adoption](https://github.com/Owl-Listener/designer-skills/blob/main/designer-toolkit/skills/design-system-adoption/SKILL.md) `designer-toolkit/skills/design-system-adoption`
-- [design-token-audit](https://github.com/Owl-Listener/designer-skills/blob/main/designer-toolkit/skills/design-token-audit/SKILL.md) `designer-toolkit/skills/design-token-audit`
-- [presentation-deck](https://github.com/Owl-Listener/designer-skills/blob/main/designer-toolkit/skills/presentation-deck/SKILL.md) `designer-toolkit/skills/presentation-deck`
-- [ux-writing](https://github.com/Owl-Listener/designer-skills/blob/main/designer-toolkit/skills/ux-writing/SKILL.md) `designer-toolkit/skills/ux-writing`
-- [animation-principles](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/animation-principles/SKILL.md) `interaction-design/skills/animation-principles`
-- [conversational-ux](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/conversational-ux/SKILL.md) `interaction-design/skills/conversational-ux`
-- [doherty-threshold](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/doherty-threshold/SKILL.md) `interaction-design/skills/doherty-threshold`
-- [error-handling-ux](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/error-handling-ux/SKILL.md) `interaction-design/skills/error-handling-ux`
-- [feedback-patterns](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/feedback-patterns/SKILL.md) `interaction-design/skills/feedback-patterns`
-- [fitts-law](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/fitts-law/SKILL.md) `interaction-design/skills/fitts-law`
-- [form-design](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/form-design/SKILL.md) `interaction-design/skills/form-design`
-- [gesture-patterns](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/gesture-patterns/SKILL.md) `interaction-design/skills/gesture-patterns`
-- [hicks-law](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/hicks-law/SKILL.md) `interaction-design/skills/hicks-law`
-- [interfaces-that-feel](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/interfaces-that-feel/SKILL.md) `interaction-design/skills/interfaces-that-feel`
-- [jakobs-law](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/jakobs-law/SKILL.md) `interaction-design/skills/jakobs-law`
-- [loading-states](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/loading-states/SKILL.md) `interaction-design/skills/loading-states`
-- [micro-interaction-spec](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/micro-interaction-spec/SKILL.md) `interaction-design/skills/micro-interaction-spec`
-- [millers-law](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/millers-law/SKILL.md) `interaction-design/skills/millers-law`
-- [navigation-patterns](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/navigation-patterns/SKILL.md) `interaction-design/skills/navigation-patterns`
-- [onboarding-design](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/onboarding-design/SKILL.md) `interaction-design/skills/onboarding-design`
-- [peak-end-rule](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/peak-end-rule/SKILL.md) `interaction-design/skills/peak-end-rule`
-- [search-ux](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/search-ux/SKILL.md) `interaction-design/skills/search-ux`
-- [serial-position-effect](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/serial-position-effect/SKILL.md) `interaction-design/skills/serial-position-effect`
-- [state-machine](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/state-machine/SKILL.md) `interaction-design/skills/state-machine`
-- [teslers-law](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/teslers-law/SKILL.md) `interaction-design/skills/teslers-law`
-- [zeigarnik-effect](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/zeigarnik-effect/SKILL.md) `interaction-design/skills/zeigarnik-effect`
-- [a-b-test-design](https://github.com/Owl-Listener/designer-skills/blob/main/prototyping-testing/skills/a-b-test-design/SKILL.md) `prototyping-testing/skills/a-b-test-design`
-- [accessibility-test-plan](https://github.com/Owl-Listener/designer-skills/blob/main/prototyping-testing/skills/accessibility-test-plan/SKILL.md) `prototyping-testing/skills/accessibility-test-plan`
-- [click-test-plan](https://github.com/Owl-Listener/designer-skills/blob/main/prototyping-testing/skills/click-test-plan/SKILL.md) `prototyping-testing/skills/click-test-plan`
-- [concept-selection](https://github.com/Owl-Listener/designer-skills/blob/main/prototyping-testing/skills/concept-selection/SKILL.md) `prototyping-testing/skills/concept-selection`
-- [heuristic-evaluation](https://github.com/Owl-Listener/designer-skills/blob/main/prototyping-testing/skills/heuristic-evaluation/SKILL.md) `prototyping-testing/skills/heuristic-evaluation`
-- [parallel-concepts](https://github.com/Owl-Listener/designer-skills/blob/main/prototyping-testing/skills/parallel-concepts/SKILL.md) `prototyping-testing/skills/parallel-concepts`
-- [prototype-strategy](https://github.com/Owl-Listener/designer-skills/blob/main/prototyping-testing/skills/prototype-strategy/SKILL.md) `prototyping-testing/skills/prototype-strategy`
-- [test-scenario](https://github.com/Owl-Listener/designer-skills/blob/main/prototyping-testing/skills/test-scenario/SKILL.md) `prototyping-testing/skills/test-scenario`
-- [user-flow-diagram](https://github.com/Owl-Listener/designer-skills/blob/main/prototyping-testing/skills/user-flow-diagram/SKILL.md) `prototyping-testing/skills/user-flow-diagram`
-- [wireframe-spec](https://github.com/Owl-Listener/designer-skills/blob/main/prototyping-testing/skills/wireframe-spec/SKILL.md) `prototyping-testing/skills/wireframe-spec`
-- [aesthetic-usability](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/aesthetic-usability/SKILL.md) `ui-design/skills/aesthetic-usability`
-- [color-system](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/color-system/SKILL.md) `ui-design/skills/color-system`
-- [dark-mode-design](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/dark-mode-design/SKILL.md) `ui-design/skills/dark-mode-design`
-- [data-visualization](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/data-visualization/SKILL.md) `ui-design/skills/data-visualization`
-- [illustration-style](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/illustration-style/SKILL.md) `ui-design/skills/illustration-style`
-- [law-of-closure](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/law-of-closure/SKILL.md) `ui-design/skills/law-of-closure`
-- [law-of-common-region](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/law-of-common-region/SKILL.md) `ui-design/skills/law-of-common-region`
-- [law-of-continuity](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/law-of-continuity/SKILL.md) `ui-design/skills/law-of-continuity`
-- [law-of-figure-ground](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/law-of-figure-ground/SKILL.md) `ui-design/skills/law-of-figure-ground`
-- [law-of-proximity](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/law-of-proximity/SKILL.md) `ui-design/skills/law-of-proximity`
-- [law-of-similarity](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/law-of-similarity/SKILL.md) `ui-design/skills/law-of-similarity`
-- [layout-grid](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/layout-grid/SKILL.md) `ui-design/skills/layout-grid`
-- [platform-conventions](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/platform-conventions/SKILL.md) `ui-design/skills/platform-conventions`
-- [readable-measure](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/readable-measure/SKILL.md) `ui-design/skills/readable-measure`
-- [responsive-design](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/responsive-design/SKILL.md) `ui-design/skills/responsive-design`
-- [spacing-system](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/spacing-system/SKILL.md) `ui-design/skills/spacing-system`
-- [typography-scale](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/typography-scale/SKILL.md) `ui-design/skills/typography-scale`
-- [visual-hierarchy](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/visual-hierarchy/SKILL.md) `ui-design/skills/visual-hierarchy`
-- [von-restorff-effect](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/von-restorff-effect/SKILL.md) `ui-design/skills/von-restorff-effect`
-- [business-design](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/business-design/SKILL.md) `ux-strategy/skills/business-design`
-- [competitive-analysis](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/competitive-analysis/SKILL.md) `ux-strategy/skills/competitive-analysis`
-- [content-strategy](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/content-strategy/SKILL.md) `ux-strategy/skills/content-strategy`
-- [design-brief](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/design-brief/SKILL.md) `ux-strategy/skills/design-brief`
-- [design-principles](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/design-principles/SKILL.md) `ux-strategy/skills/design-principles`
-- [experience-map](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/experience-map/SKILL.md) `ux-strategy/skills/experience-map`
-- [information-architecture](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/information-architecture/SKILL.md) `ux-strategy/skills/information-architecture`
-- [metrics-definition](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/metrics-definition/SKILL.md) `ux-strategy/skills/metrics-definition`
-- [north-star-vision](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/north-star-vision/SKILL.md) `ux-strategy/skills/north-star-vision`
-- [opportunity-framework](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/opportunity-framework/SKILL.md) `ux-strategy/skills/opportunity-framework`
-- [service-blueprint](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/service-blueprint/SKILL.md) `ux-strategy/skills/service-blueprint`
-- [stakeholder-alignment](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/stakeholder-alignment/SKILL.md) `ux-strategy/skills/stakeholder-alignment`
-- [critique-affordance](https://github.com/Owl-Listener/designer-skills/blob/main/visual-critique/skills/critique-affordance/SKILL.md) `visual-critique/skills/critique-affordance`
-- [critique-brand-consistency](https://github.com/Owl-Listener/designer-skills/blob/main/visual-critique/skills/critique-brand-consistency/SKILL.md) `visual-critique/skills/critique-brand-consistency`
-- [critique-color](https://github.com/Owl-Listener/designer-skills/blob/main/visual-critique/skills/critique-color/SKILL.md) `visual-critique/skills/critique-color`
-- [critique-composition](https://github.com/Owl-Listener/designer-skills/blob/main/visual-critique/skills/critique-composition/SKILL.md) `visual-critique/skills/critique-composition`
-- [critique-information-density](https://github.com/Owl-Listener/designer-skills/blob/main/visual-critique/skills/critique-information-density/SKILL.md) `visual-critique/skills/critique-information-density`
-- [critique-typography](https://github.com/Owl-Listener/designer-skills/blob/main/visual-critique/skills/critique-typography/SKILL.md) `visual-critique/skills/critique-typography`
-- [critique-visual-hierarchy](https://github.com/Owl-Listener/designer-skills/blob/main/visual-critique/skills/critique-visual-hierarchy/SKILL.md) `visual-critique/skills/critique-visual-hierarchy`
+- [design-critique](https://github.com/Owl-Listener/designer-skills/blob/main/design-ops/skills/design-critique/SKILL.md) `design-ops/skills/design-critique`: Facilitate a structured team critique — framing, feedback rules, and actionable outcomes. Use when running a session wi…
+- [design-debt-audit](https://github.com/Owl-Listener/designer-skills/blob/main/design-ops/skills/design-debt-audit/SKILL.md) `design-ops/skills/design-debt-audit`: Inventory and prioritise accumulated design inconsistencies across a product. Use when drift has built up over time. Fo…
+- [design-impact-reporting](https://github.com/Owl-Listener/designer-skills/blob/main/design-ops/skills/design-impact-reporting/SKILL.md) `design-ops/skills/design-impact-reporting`: Communicate design's contribution to business and user outcomes in stakeholder language. Use when reporting results upw…
+- [design-qa-checklist](https://github.com/Owl-Listener/designer-skills/blob/main/design-ops/skills/design-qa-checklist/SKILL.md) `design-ops/skills/design-qa-checklist`: Build a QA checklist for verifying that a build matches the design. Use at implementation review. For the spec engineer…
+- [design-review-process](https://github.com/Owl-Listener/designer-skills/blob/main/design-ops/skills/design-review-process/SKILL.md) `design-ops/skills/design-review-process`: Establish review gates — criteria, checkpoints, and approval flow. Use when work ships without consistent review. For r…
+- [design-sprint-plan](https://github.com/Owl-Listener/designer-skills/blob/main/design-ops/skills/design-sprint-plan/SKILL.md) `design-ops/skills/design-sprint-plan`: Plan and facilitate a design sprint from challenge framing through prototype testing. Use when compressing discovery in…
+- [handoff-spec](https://github.com/Owl-Listener/designer-skills/blob/main/design-ops/skills/handoff-spec/SKILL.md) `design-ops/skills/handoff-spec`: Write the implementation handoff — measurements, behaviours, assets, states, and edge cases. Use when engineering picks…
+- [team-workflow](https://github.com/Owl-Listener/designer-skills/blob/main/design-ops/skills/team-workflow/SKILL.md) `design-ops/skills/team-workflow`: Design the team's operating rhythm — task management, collaboration rituals, and tooling. Use when the day-to-day caden…
+- [version-control-strategy](https://github.com/Owl-Listener/designer-skills/blob/main/design-ops/skills/version-control-strategy/SKILL.md) `design-ops/skills/version-control-strategy`: Define version control for design files, components, and libraries — branching, naming, and release. Use when file hist…
+- [affinity-diagram](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/affinity-diagram/SKILL.md) `design-research/skills/affinity-diagram`: Cluster many qualitative data points into themes and insight statements. Use when synthesising across multiple sessions…
+- [behavioural-analytics](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/behavioural-analytics/SKILL.md) `design-research/skills/behavioural-analytics`: Read funnels, retention curves, and event data as a designer — separating a design problem from a tracking artefact. Us…
+- [card-sort-analysis](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/card-sort-analysis/SKILL.md) `design-research/skills/card-sort-analysis`: Analyse open or closed card sort results into a proposed grouping and label set. Use after running a sort study. For tu…
+- [diary-study-plan](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/diary-study-plan/SKILL.md) `design-research/skills/diary-study-plan`: Design a diary study — prompts, cadence, duration, participant criteria, and analysis frame. Use when behaviour unfolds…
+- [empathy-map](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/empathy-map/SKILL.md) `design-research/skills/empathy-map`: Build a Says, Thinks, Does, Feels map for one user or segment. Use when sharing user understanding quickly. For a compo…
+- [interview-script](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/interview-script/SKILL.md) `design-research/skills/interview-script`: Write a structured interview guide — warm-up, core exploration, and wrap-up. Use before running interviews. For analysi…
+- [jobs-to-be-done](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/jobs-to-be-done/SKILL.md) `design-research/skills/jobs-to-be-done`: Map functional, emotional, and social jobs with outcome expectations. Use when reframing decisions around motivation ra…
+- [journey-map](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/journey-map/SKILL.md) `design-research/skills/journey-map`: Map one persona's end-to-end experience with stages, touchpoints, emotions, and pain points. Use when improving an exis…
+- [qual-quant-triangulation](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/qual-quant-triangulation/SKILL.md) `design-research/skills/qual-quant-triangulation`: Reconcile what the numbers say with what users say, and design the study that settles it rather than restates it. Use w…
+- [research-repository](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/research-repository/SKILL.md) `design-research/skills/research-repository`: Build a repository that makes findings findable, reusable, and cumulative across teams. Use when the same research keep…
+- [summarize-interview](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/summarize-interview/SKILL.md) `design-research/skills/summarize-interview`: Turn one interview transcript into themes, supporting quotes, and action items. Use immediately after a session. For sy…
+- [survey-design](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/survey-design/SKILL.md) `design-research/skills/survey-design`: Design unbiased survey instruments — question wording, scales, and sampling — to measure attitudes at scale. Use when y…
+- [usability-test-plan](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/usability-test-plan/SKILL.md) `design-research/skills/usability-test-plan`: Design a usability study — research questions, methodology, participant criteria, metrics, and facilitation guide. Use…
+- [user-persona](https://github.com/Owl-Listener/designer-skills/blob/main/design-research/skills/user-persona/SKILL.md) `design-research/skills/user-persona`: Build research-grounded personas with goals, frustrations, and behavioural patterns. Use when decisions need a consiste…
+- [accessibility-audit](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/accessibility-audit/SKILL.md) `design-systems/skills/accessibility-audit`: Audit an existing interface against WCAG, producing findings with severity ratings and remediation steps. Use when you…
+- [component-spec](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/component-spec/SKILL.md) `design-systems/skills/component-spec`: Specify one component — props, states, variants, accessibility, and usage rules. Use when defining a library component.…
+- [design-system-governance](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/design-system-governance/SKILL.md) `design-systems/skills/design-system-governance`: Define how the system evolves — contribution model, versioning, deprecation, and change management. Use when multiple t…
+- [design-token](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/design-token/SKILL.md) `design-systems/skills/design-token`: Define and organise tokens for colour, spacing, type, and elevation with naming and usage rules. Use when establishing…
+- [documentation-template](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/documentation-template/SKILL.md) `design-systems/skills/documentation-template`: Generate a reusable documentation scaffold for components, patterns, or guidelines. Use when standardising how the syst…
+- [icon-system](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/icon-system/SKILL.md) `design-systems/skills/icon-system`: Specify an icon system — grid, sizing, stroke weight, naming, categories, and implementation. Use when standardising ic…
+- [localization-design](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/localization-design/SKILL.md) `design-systems/skills/localization-design`: Design for multiple languages, writing directions, and cultural contexts — text expansion, RTL mirroring, and locale fo…
+- [motion-system](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/motion-system/SKILL.md) `design-systems/skills/motion-system`: Define motion tokens — durations, easing vocabulary, and reduced-motion handling — for consistency product-wide. Use wh…
+- [naming-convention](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/naming-convention/SKILL.md) `design-systems/skills/naming-convention`: Establish naming rules for components, tokens, and layers with patterns and worked examples. Use when names are inconsi…
+- [pattern-library](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/pattern-library/SKILL.md) `design-systems/skills/pattern-library`: Structure a pattern entry — problem context, solution, usage examples, and related patterns. Use when documenting a rec…
+- [theming-system](https://github.com/Owl-Listener/designer-skills/blob/main/design-systems/skills/theming-system/SKILL.md) `design-systems/skills/theming-system`: Design theming architecture — brand variants, dark mode, and high-contrast — mapped through token layers. Use when one…
+- [case-study](https://github.com/Owl-Listener/designer-skills/blob/main/designer-toolkit/skills/case-study/SKILL.md) `designer-toolkit/skills/case-study`: Craft a portfolio case study with narrative arc, process evidence, and outcomes. Use when telling a project's story to…
+- [design-negotiation](https://github.com/Owl-Listener/designer-skills/blob/main/designer-toolkit/skills/design-negotiation/SKILL.md) `designer-toolkit/skills/design-negotiation`: Advocate for design quality, scope, and timeline with partners and leadership using evidence and shared goals. Use in t…
+- [design-rationale](https://github.com/Owl-Listener/designer-skills/blob/main/designer-toolkit/skills/design-rationale/SKILL.md) `designer-toolkit/skills/design-rationale`: Write rationale connecting decisions to user needs, business goals, and principles. Use when a decision needs defending…
+- [design-system-adoption](https://github.com/Owl-Listener/designer-skills/blob/main/designer-toolkit/skills/design-system-adoption/SKILL.md) `designer-toolkit/skills/design-system-adoption`: Create adoption strategy and enablement materials to drive design system usage. Use when the system exists but teams ig…
+- [design-token-audit](https://github.com/Owl-Listener/designer-skills/blob/main/designer-toolkit/skills/design-token-audit/SKILL.md) `designer-toolkit/skills/design-token-audit`: Audit token usage across a product for coverage, drift, and hard-coded values. Use when tokens exist and you suspect th…
+- [presentation-deck](https://github.com/Owl-Listener/designer-skills/blob/main/designer-toolkit/skills/presentation-deck/SKILL.md) `designer-toolkit/skills/presentation-deck`: Structure a design presentation for a specific audience and decision. Use when presenting internally. For a portfolio n…
+- [ux-writing](https://github.com/Owl-Listener/designer-skills/blob/main/designer-toolkit/skills/ux-writing/SKILL.md) `designer-toolkit/skills/ux-writing`: Write interface copy — microcopy, error messages, empty states, and CTAs. Use when the words are the deliverable. For c…
+- [animation-principles](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/animation-principles/SKILL.md) `interaction-design/skills/animation-principles`: Apply animation principles — easing, staging, follow-through — to one specific UI motion. Use when tuning how an animat…
+- [conversational-ux](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/conversational-ux/SKILL.md) `interaction-design/skills/conversational-ux`: Design voice and conversational interfaces — dialog flows, error recovery, and persona. Use when the interface speaks a…
+- [doherty-threshold](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/doherty-threshold/SKILL.md) `interaction-design/skills/doherty-threshold`: Apply the Doherty Threshold — keep system response under 400ms to preserve user flow. Use when diagnosing perceived slo…
+- [error-handling-ux](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/error-handling-ux/SKILL.md) `interaction-design/skills/error-handling-ux`: Design error prevention, detection, and recovery across a product — message content, placement, and escape routes. Use…
+- [feedback-patterns](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/feedback-patterns/SKILL.md) `interaction-design/skills/feedback-patterns`: Design confirmations, status updates, and notifications that tell users an action registered. Use when the system must…
+- [fitts-law](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/fitts-law/SKILL.md) `interaction-design/skills/fitts-law`: Apply Fitts's Law — target acquisition time depends on size and distance. Use when sizing and positioning controls, esp…
+- [form-design](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/form-design/SKILL.md) `interaction-design/skills/form-design`: Design a form end to end — field order, grouping, validation, and completion. Use when the artifact is a form. For prod…
+- [gesture-patterns](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/gesture-patterns/SKILL.md) `interaction-design/skills/gesture-patterns`: Design gesture interactions for touch and pointer — swipe, drag, long-press, and their discoverability. Use when input…
+- [hicks-law](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/hicks-law/SKILL.md) `interaction-design/skills/hicks-law`: Apply Hick's Law — decision time grows with the number of simultaneous choices. Use when a screen offers too many optio…
+- [interfaces-that-feel](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/interfaces-that-feel/SKILL.md) `interaction-design/skills/interfaces-that-feel`: Apply an emotional resonance lens to a UI that is technically correct but flat, prescribing changes at the copy, motion…
+- [jakobs-law](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/jakobs-law/SKILL.md) `interaction-design/skills/jakobs-law`: Apply Jakob's Law — users expect your product to work like the others they already use. Use when deciding whether to in…
+- [loading-states](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/loading-states/SKILL.md) `interaction-design/skills/loading-states`: Design waiting experiences — spinners, skeletons, optimistic updates, and progressive reveal. Use when content takes ti…
+- [micro-interaction-spec](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/micro-interaction-spec/SKILL.md) `interaction-design/skills/micro-interaction-spec`: Specify one micro-interaction completely — trigger, rules, feedback, loops, and modes. Use when handing a single intera…
+- [millers-law](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/millers-law/SKILL.md) `interaction-design/skills/millers-law`: Apply Miller's Law — chunk information into groups of about four to fit working memory. Use when grouping fields, menu…
+- [navigation-patterns](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/navigation-patterns/SKILL.md) `interaction-design/skills/navigation-patterns`: Select and design a navigation pattern — tabs, drawer, hierarchy, or hub — matched to product structure and user tasks.…
+- [onboarding-design](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/onboarding-design/SKILL.md) `interaction-design/skills/onboarding-design`: Design the first-run experience — activation path, progressive disclosure, and time to first value. Use for a user's ve…
+- [peak-end-rule](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/peak-end-rule/SKILL.md) `interaction-design/skills/peak-end-rule`: Apply the Peak-End Rule — a flow is remembered by its most intense moment and its last. Use when designing completion,…
+- [search-ux](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/search-ux/SKILL.md) `interaction-design/skills/search-ux`: Design search — query input, zero results, refinement, and result presentation. Use when users retrieve rather than bro…
+- [serial-position-effect](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/serial-position-effect/SKILL.md) `interaction-design/skills/serial-position-effect`: Apply the Serial Position Effect — first and last items in a sequence are recalled best. Use when ordering menus, lists…
+- [state-machine](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/state-machine/SKILL.md) `interaction-design/skills/state-machine`: Model component behaviour as explicit states, events, and transitions. Use when a component has many interacting states…
+- [teslers-law](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/teslers-law/SKILL.md) `interaction-design/skills/teslers-law`: Apply Tesler's Law — every process has irreducible complexity that someone must absorb. Use when deciding whether the p…
+- [zeigarnik-effect](https://github.com/Owl-Listener/designer-skills/blob/main/interaction-design/skills/zeigarnik-effect/SKILL.md) `interaction-design/skills/zeigarnik-effect`: Apply the Zeigarnik Effect — incomplete tasks stay mentally active. Use when designing progress indicators, saved draft…
+- [a-b-test-design](https://github.com/Owl-Listener/designer-skills/blob/main/prototyping-testing/skills/a-b-test-design/SKILL.md) `prototyping-testing/skills/a-b-test-design`: Design an A/B experiment — hypothesis, variants, primary metric, and sample size. Use when a change can be measured qua…
+- [accessibility-test-plan](https://github.com/Owl-Listener/designer-skills/blob/main/prototyping-testing/skills/accessibility-test-plan/SKILL.md) `prototyping-testing/skills/accessibility-test-plan`: Plan accessibility testing — assistive technologies, participant criteria, WCAG coverage, and session protocol. Use whe…
+- [click-test-plan](https://github.com/Owl-Listener/designer-skills/blob/main/prototyping-testing/skills/click-test-plan/SKILL.md) `prototyping-testing/skills/click-test-plan`: Design first-click and click tests for findability and navigation. Use when testing whether people can locate something…
+- [concept-selection](https://github.com/Owl-Listener/designer-skills/blob/main/prototyping-testing/skills/concept-selection/SKILL.md) `prototyping-testing/skills/concept-selection`: Choose between competing concepts against criteria fixed in advance, and record what each rejected concept was testing.…
+- [heuristic-evaluation](https://github.com/Owl-Listener/designer-skills/blob/main/prototyping-testing/skills/heuristic-evaluation/SKILL.md) `prototyping-testing/skills/heuristic-evaluation`: Run an expert review against Nielsen's heuristics and domain criteria, with severity ratings. Use when you need finding…
+- [parallel-concepts](https://github.com/Owl-Listener/designer-skills/blob/main/prototyping-testing/skills/parallel-concepts/SKILL.md) `prototyping-testing/skills/parallel-concepts`: Build several genuinely different solutions to the same problem at once, spread across what the user does rather than h…
+- [prototype-strategy](https://github.com/Owl-Listener/designer-skills/blob/main/prototyping-testing/skills/prototype-strategy/SKILL.md) `prototyping-testing/skills/prototype-strategy`: Choose prototype fidelity and method to match the design question and the decision at stake. Use before building a prot…
+- [test-scenario](https://github.com/Owl-Listener/designer-skills/blob/main/prototyping-testing/skills/test-scenario/SKILL.md) `prototyping-testing/skills/test-scenario`: Write realistic usability task scenarios with success criteria and facilitation notes. Use when you have a study and ne…
+- [user-flow-diagram](https://github.com/Owl-Listener/designer-skills/blob/main/prototyping-testing/skills/user-flow-diagram/SKILL.md) `prototyping-testing/skills/user-flow-diagram`: Diagram screen-level paths, decision points, and branch logic. Use when specifying how a feature is traversed. For the…
+- [wireframe-spec](https://github.com/Owl-Listener/designer-skills/blob/main/prototyping-testing/skills/wireframe-spec/SKILL.md) `prototyping-testing/skills/wireframe-spec`: Specify wireframe layout — content priority, component placement, and annotation. Use when defining structure before vi…
+- [aesthetic-usability](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/aesthetic-usability/SKILL.md) `ui-design/skills/aesthetic-usability`: Apply the Aesthetic-Usability Effect — polished, consistent interfaces are perceived as more usable and forgive minor f…
+- [color-system](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/color-system/SKILL.md) `ui-design/skills/color-system`: Build a product colour system — tonal scales, semantic roles, and contrast compliance. Use when defining or rebuilding…
+- [dark-mode-design](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/dark-mode-design/SKILL.md) `ui-design/skills/dark-mode-design`: Adapt an existing palette to dark mode — surface elevation, contrast rebalancing, and desaturation rules. Use when you…
+- [data-visualization](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/data-visualization/SKILL.md) `ui-design/skills/data-visualization`: Select chart types and design data encodings — marks, axes, labels, and accessible chart styling. Use when presenting d…
+- [illustration-style](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/illustration-style/SKILL.md) `ui-design/skills/illustration-style`: Define an illustration style guide — visual language, colour usage, and application rules. Use when commissioning or st…
+- [law-of-closure](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/law-of-closure/SKILL.md) `ui-design/skills/law-of-closure`: Apply the Law of Closure — the eye completes implied shapes from partial forms. Use when reducing visual weight by drop…
+- [law-of-common-region](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/law-of-common-region/SKILL.md) `ui-design/skills/law-of-common-region`: Apply the Law of Common Region — a shared container, background, or border groups elements regardless of spacing. Use w…
+- [law-of-continuity](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/law-of-continuity/SKILL.md) `ui-design/skills/law-of-continuity`: Apply the Law of Continuity — the eye follows alignment and unbroken paths. Use when sequencing steps, aligning content…
+- [law-of-figure-ground](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/law-of-figure-ground/SKILL.md) `ui-design/skills/law-of-figure-ground`: Apply the Law of Figure-Ground — establish which layer is foreground and actionable versus background. Use when designi…
+- [law-of-proximity](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/law-of-proximity/SKILL.md) `ui-design/skills/law-of-proximity`: Apply the Law of Proximity — spatial closeness groups elements more strongly than any other cue. Use when spacing alone…
+- [law-of-similarity](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/law-of-similarity/SKILL.md) `ui-design/skills/law-of-similarity`: Apply the Law of Similarity — shared colour, shape, or size signals that elements belong to one category. Use when sign…
+- [layout-grid](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/layout-grid/SKILL.md) `ui-design/skills/layout-grid`: Define a responsive grid — columns, gutters, margins, and breakpoint behaviour. Use when establishing page structure. F…
+- [platform-conventions](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/platform-conventions/SKILL.md) `ui-design/skills/platform-conventions`: Design to iOS and Android conventions — what each OS mandates, where they diverge, and when to unify. Use when shipping…
+- [readable-measure](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/readable-measure/SKILL.md) `ui-design/skills/readable-measure`: Set line length and measure for comfortable reading across type sizes and breakpoints. Use when tuning body text. Cover…
+- [responsive-design](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/responsive-design/SKILL.md) `ui-design/skills/responsive-design`: Design layouts and interactions that adapt across screen sizes and input methods. Use when one design must serve many v…
+- [spacing-system](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/spacing-system/SKILL.md) `ui-design/skills/spacing-system`: Create a spacing scale from a base unit with rules for when each step applies. Use when standardising padding and margi…
+- [typography-scale](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/typography-scale/SKILL.md) `ui-design/skills/typography-scale`: Create a modular type scale with size, weight, and line-height relationships. Use when establishing typographic structu…
+- [visual-hierarchy](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/visual-hierarchy/SKILL.md) `ui-design/skills/visual-hierarchy`: Establish hierarchy through size, weight, colour, spacing, and position so the eye lands in the intended order. Use whe…
+- [von-restorff-effect](https://github.com/Owl-Listener/designer-skills/blob/main/ui-design/skills/von-restorff-effect/SKILL.md) `ui-design/skills/von-restorff-effect`: Apply the Von Restorff Effect — the element that differs from its neighbours is the one remembered. Use when a single a…
+- [business-design](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/business-design/SKILL.md) `ux-strategy/skills/business-design`: Read financials, map competitive landscapes, and argue design decisions in the language of value. Use when defending de…
+- [competitive-analysis](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/competitive-analysis/SKILL.md) `ux-strategy/skills/competitive-analysis`: Compare UX patterns, features, strengths, and gaps across rival products. Use when you need to know what others actuall…
+- [content-strategy](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/content-strategy/SKILL.md) `ux-strategy/skills/content-strategy`: Define what content a product needs, how it is structured, and who owns it. Use when content itself is the problem. For…
+- [design-brief](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/design-brief/SKILL.md) `ux-strategy/skills/design-brief`: Write a project brief — problem space, constraints, audience, and success criteria. Use at kickoff for one specific pro…
+- [design-principles](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/design-principles/SKILL.md) `ux-strategy/skills/design-principles`: Define actionable principles that resolve trade-offs when the team disagrees. Use when the same decisions keep getting…
+- [experience-map](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/experience-map/SKILL.md) `ux-strategy/skills/experience-map`: Map the full ecosystem of touchpoints, channels, and relationships across a service. Use when the experience spans more…
+- [information-architecture](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/information-architecture/SKILL.md) `ux-strategy/skills/information-architecture`: Design content structure, hierarchy, labelling, and the navigation model. Use when organising what exists. For the UI t…
+- [metrics-definition](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/metrics-definition/SKILL.md) `ux-strategy/skills/metrics-definition`: Define UX metrics and KPIs that connect design decisions to measurable outcomes. Use when choosing what to measure. For…
+- [north-star-vision](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/north-star-vision/SKILL.md) `ux-strategy/skills/north-star-vision`: Articulate a long-horizon product vision that aligns teams and anchors strategy. Use when direction is contested or abs…
+- [opportunity-framework](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/opportunity-framework/SKILL.md) `ux-strategy/skills/opportunity-framework`: Identify, score, and prioritise design opportunities against impact and effort. Use when there are more ideas than capa…
+- [service-blueprint](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/service-blueprint/SKILL.md) `ux-strategy/skills/service-blueprint`: Map service delivery across frontstage actions, backstage processes, and supporting systems. Use when staff and operati…
+- [stakeholder-alignment](https://github.com/Owl-Listener/designer-skills/blob/main/ux-strategy/skills/stakeholder-alignment/SKILL.md) `ux-strategy/skills/stakeholder-alignment`: Build alignment artifacts — responsibility matrices, decision rights, and communication plans. Use when unclear ownersh…
+- [critique-affordance](https://github.com/Owl-Listener/designer-skills/blob/main/visual-critique/skills/critique-affordance/SKILL.md) `visual-critique/skills/critique-affordance`: Critique a rendered screen's affordances — what looks clickable, state visibility, CTA clarity, and action discoverabil…
+- [critique-brand-consistency](https://github.com/Owl-Listener/designer-skills/blob/main/visual-critique/skills/critique-brand-consistency/SKILL.md) `visual-critique/skills/critique-brand-consistency`: Critique a rendered screen against mood.md, voice.md, and tokens.md. Use when those brand files exist and you are check…
+- [critique-color](https://github.com/Owl-Listener/designer-skills/blob/main/visual-critique/skills/critique-color/SKILL.md) `visual-critique/skills/critique-color`: Critique a rendered screen's colour — contrast ratios, palette coherence, and semantic meaning. Use when reviewing one…
+- [critique-composition](https://github.com/Owl-Listener/designer-skills/blob/main/visual-critique/skills/critique-composition/SKILL.md) `visual-critique/skills/critique-composition`: Critique a rendered screen's composition — balance, whitespace, rhythm, and gestalt grouping. Use when a layout feels o…
+- [critique-information-density](https://github.com/Owl-Listener/designer-skills/blob/main/visual-critique/skills/critique-information-density/SKILL.md) `visual-critique/skills/critique-information-density`: Critique a rendered screen's density — cognitive load, content prioritisation, scanning patterns, and progressive discl…
+- [critique-typography](https://github.com/Owl-Listener/designer-skills/blob/main/visual-critique/skills/critique-typography/SKILL.md) `visual-critique/skills/critique-typography`: Critique a rendered screen's typography — scale usage, readability, consistency, and token compliance. Use when reviewi…
+- [critique-visual-hierarchy](https://github.com/Owl-Listener/designer-skills/blob/main/visual-critique/skills/critique-visual-hierarchy/SKILL.md) `visual-critique/skills/critique-visual-hierarchy`: Critique a rendered screen's hierarchy — entry point, eye flow, weight distribution, and emphasis. Use when attention l…
 
 ## [ningzimu/image-to-editable-ppt-skill](https://github.com/ningzimu/image-to-editable-ppt-skill)
 
@@ -1356,30 +1324,30 @@ _Designer Skills Collection: agentic skills, commands, and plugins for design �
 
 _Codex skill for converting slide images, PDFs, and image-based PPTX files into editable PowerPoint decks._
 
-- [image-to-editable-ppt](https://github.com/ningzimu/image-to-editable-ppt-skill/blob/main/skills/image-to-editable-ppt/SKILL.md) `skills/image-to-editable-ppt`
+- [image-to-editable-ppt](https://github.com/ningzimu/image-to-editable-ppt-skill/blob/main/skills/image-to-editable-ppt/SKILL.md) `skills/image-to-editable-ppt`: Rebuild slide images, scanned or image-based PPT/PPTX files, and PDF decks into object-level editable PowerPoint (.pptx…
 
 ## [ibelick/skills](https://github.com/ibelick/skills)
 
-3.6k stars, 16 skills, MIT
+3.8k stars, 16 skills, MIT
 
 _Making things with agents._
 
-- [baseline-ui](https://github.com/ibelick/skills/blob/main/skills/baseline-ui/SKILL.md) `skills/baseline-ui`
-- [component-canvas](https://github.com/ibelick/skills/blob/main/skills/component-canvas/SKILL.md) `skills/component-canvas`
-- [create-canvas](https://github.com/ibelick/skills/blob/main/skills/create-canvas/SKILL.md) `skills/create-canvas`
-- [create-design-md](https://github.com/ibelick/skills/blob/main/skills/create-design-md/SKILL.md) `skills/create-design-md`
-- [device-frames](https://github.com/ibelick/skills/blob/main/skills/device-frames/SKILL.md) `skills/device-frames`
-- [extract-taste](https://github.com/ibelick/skills/blob/main/skills/extract-taste/SKILL.md) `skills/extract-taste`
-- [filming-software](https://github.com/ibelick/skills/blob/main/skills/filming-software/SKILL.md) `skills/filming-software`
-- [find-references](https://github.com/ibelick/skills/blob/main/skills/find-references/SKILL.md) `skills/find-references`
-- [fixing-accessibility](https://github.com/ibelick/skills/blob/main/skills/fixing-accessibility/SKILL.md) `skills/fixing-accessibility`
-- [fixing-metadata](https://github.com/ibelick/skills/blob/main/skills/fixing-metadata/SKILL.md) `skills/fixing-metadata`
-- [fixing-motion-performance](https://github.com/ibelick/skills/blob/main/skills/fixing-motion-performance/SKILL.md) `skills/fixing-motion-performance`
-- [improve-ui](https://github.com/ibelick/skills/blob/main/skills/improve-ui/SKILL.md) `skills/improve-ui`
-- [photographing-software](https://github.com/ibelick/skills/blob/main/skills/photographing-software/SKILL.md) `skills/photographing-software`
-- [refine-taste](https://github.com/ibelick/skills/blob/main/skills/refine-taste/SKILL.md) `skills/refine-taste`
-- [session-reels](https://github.com/ibelick/skills/blob/main/skills/session-reels/SKILL.md) `skills/session-reels`
-- [ui-skills-root](https://github.com/ibelick/skills/blob/main/skills/ui-skills-root/SKILL.md) `skills/ui-skills-root`
+- [baseline-ui](https://github.com/ibelick/skills/blob/main/skills/baseline-ui/SKILL.md) `skills/baseline-ui`: Quickly deslop UI code by fixing spacing, hierarchy, typography, and small layout issues. Use when the interface needs…
+- [component-canvas](https://github.com/ibelick/skills/blob/main/skills/component-canvas/SKILL.md) `skills/component-canvas`: Build a full-screen, interactive canvas to explore existing UI components and their variants with pan and zoom.
+- [create-canvas](https://github.com/ibelick/skills/blob/main/skills/create-canvas/SKILL.md) `skills/create-canvas`: Build a freeform canvas to explore, compare, and iterate on anything.
+- [create-design-md](https://github.com/ibelick/skills/blob/main/skills/create-design-md/SKILL.md) `skills/create-design-md`: Create or update a DESIGN.md from an existing product repository or public website. Use when asked to document an inter…
+- [device-frames](https://github.com/ibelick/skills/blob/main/skills/device-frames/SKILL.md) `skills/device-frames`: Create device-framed screenshots, product images, videos, or live UI mockups. Use when placing an image, recording, web…
+- [extract-taste](https://github.com/ibelick/skills/blob/main/skills/extract-taste/SKILL.md) `skills/extract-taste`: Turn any visual reference (a website, image, video or app) into a canvas of its taste in real code: palette, fonts, typ…
+- [filming-software](https://github.com/ibelick/skills/blob/main/skills/filming-software/SKILL.md) `skills/filming-software`: Make a product film of software — a website or app filmed on a real screen through a real lens, as a sequence of moving…
+- [find-references](https://github.com/ibelick/skills/blob/main/skills/find-references/SKILL.md) `skills/find-references`: Search references for an image, site or brief, each linked to its source, on a canvas. Use when asked for references, i…
+- [fixing-accessibility](https://github.com/ibelick/skills/blob/main/skills/fixing-accessibility/SKILL.md) `skills/fixing-accessibility`: Audit and fix HTML accessibility issues including ARIA labels, keyboard navigation, focus management, color contrast, a…
+- [fixing-metadata](https://github.com/ibelick/skills/blob/main/skills/fixing-metadata/SKILL.md) `skills/fixing-metadata`: Audit and fix HTML metadata including page titles, meta descriptions, canonical URLs, Open Graph tags, Twitter cards, f…
+- [fixing-motion-performance](https://github.com/ibelick/skills/blob/main/skills/fixing-motion-performance/SKILL.md) `skills/fixing-motion-performance`: Audit and fix animation performance issues including layout thrashing, compositor properties, scroll-linked motion, and…
+- [improve-ui](https://github.com/ibelick/skills/blob/main/skills/improve-ui/SKILL.md) `skills/improve-ui`: Audit an existing product surface against its own design evidence, identify verified UI problems, and write self-contai…
+- [photographing-software](https://github.com/ibelick/skills/blob/main/skills/photographing-software/SKILL.md) `skills/photographing-software`: Create photographic images of software — a website or app shown on a real-looking laptop, display, tablet or phone, sho…
+- [refine-taste](https://github.com/ibelick/skills/blob/main/skills/refine-taste/SKILL.md) `skills/refine-taste`: Bring a taste canvas closer to its source, one version at a time: each run compares every piece with the original, fixe…
+- [session-reels](https://github.com/ibelick/skills/blob/main/skills/session-reels/SKILL.md) `skills/session-reels`: Turn past coding-agent sessions into a swipeable web feed of short visual reels, one session = one reel, showing everyt…
+- [ui-skills-root](https://github.com/ibelick/skills/blob/main/skills/ui-skills-root/SKILL.md) `skills/ui-skills-root`: Use before UI-related work to select the smallest useful UI Skills context through the ui-skills CLI.
 
 ## [plugin87/ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills)
 
@@ -1387,33 +1355,33 @@ _Making things with agents._
 
 _Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 design systems, 26 skills, any-framework code, and 52 gates that fail the build ins…_
 
-- [a11y-audit](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/a11y-audit/SKILL.md) `.claude/skills/a11y-audit`
-- [apply-aesthetic](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/apply-aesthetic/SKILL.md) `.claude/skills/apply-aesthetic`
-- [brandkit](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/brandkit/SKILL.md) `.claude/skills/brandkit`
-- [critique](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/critique/SKILL.md) `.claude/skills/critique`
-- [data-dashboard](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/data-dashboard/SKILL.md) `.claude/skills/data-dashboard`
-- [design-code](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/design-code/SKILL.md) `.claude/skills/design-code`
-- [design-component](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/design-component/SKILL.md) `.claude/skills/design-component`
-- [design-doctrine](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/design-doctrine/SKILL.md) `.claude/skills/design-doctrine`
-- [design-qa](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/design-qa/SKILL.md) `.claude/skills/design-qa`
-- [design-review](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/design-review/SKILL.md) `.claude/skills/design-review`
-- [design-screen](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/design-screen/SKILL.md) `.claude/skills/design-screen`
-- [design-tokens](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/design-tokens/SKILL.md) `.claude/skills/design-tokens`
-- [figma-integration](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/figma-integration/SKILL.md) `.claude/skills/figma-integration`
-- [gate](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/gate/SKILL.md) `.claude/skills/gate`
-- [governance](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/governance/SKILL.md) `.claude/skills/governance`
-- [grill-me](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/grill-me/SKILL.md) `.claude/skills/grill-me`
-- [image-to-code](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/image-to-code/SKILL.md) `.claude/skills/image-to-code`
-- [migrate-design-system](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/migrate-design-system/SKILL.md) `.claude/skills/migrate-design-system`
-- [observe](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/observe/SKILL.md) `.claude/skills/observe`
-- [performance](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/performance/SKILL.md) `.claude/skills/performance`
-- [prototype](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/prototype/SKILL.md) `.claude/skills/prototype`
-- [redesign](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/redesign/SKILL.md) `.claude/skills/redesign`
-- [scaffold-project](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/scaffold-project/SKILL.md) `.claude/skills/scaffold-project`
-- [ship](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/ship/SKILL.md) `.claude/skills/ship`
-- [token-build](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/token-build/SKILL.md) `.claude/skills/token-build`
-- [ux-writing](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/ux-writing/SKILL.md) `.claude/skills/ux-writing`
-- [leaky](https://github.com/plugin87/ux-ui-agent-skills/blob/main/tests/fixtures/bad/bare-paths/.claude/skills/leaky/SKILL.md) `tests/fixtures/bad/bare-paths/.claude/skills/leaky`
+- [a11y-audit](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/a11y-audit/SKILL.md) `.claude/skills/a11y-audit`: Audit a UI or design against WCAG 2.2 AA/AAA and ARIA patterns, returning criterion-referenced findings with severity a…
+- [apply-aesthetic](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/apply-aesthetic/SKILL.md) `.claude/skills/apply-aesthetic`: Apply a visual direction, an archetype (high-end agency, editorial minimal, brutalist, soft-SaaS, dark-tech) or one of…
+- [brandkit](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/brandkit/SKILL.md) `.claude/skills/brandkit`: Generate a complete, accessible brand design system from a brief, as primitive → semantic → component DTCG tokens (colo…
+- [critique](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/critique/SKILL.md) `.claude/skills/critique`: Adversarial design critique of the current work. Render it, look at it, and argue for rejection. Run after the gates ar…
+- [data-dashboard](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/data-dashboard/SKILL.md) `.claude/skills/data-dashboard`: Build a dense, data-heavy screen - an analytics console or a trading terminal - with real charts drawn from tokens: can…
+- [design-code](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/design-code/SKILL.md) `.claude/skills/design-code`: Generate production-ready, accessible, token-driven component code for ANY framework (React+Tailwind, Next.js, SwiftUI,…
+- [design-component](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/design-component/SKILL.md) `.claude/skills/design-component`: Design a UI component spec to the house quality bar (anatomy, variants, sizes, the 8 states, token mapping, and accessi…
+- [design-doctrine](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/design-doctrine/SKILL.md) `.claude/skills/design-doctrine`: The house rules for ANY design or UI work - the verification protocol (run the gate, never claim a number), the absolut…
+- [design-qa](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/design-qa/SKILL.md) `.claude/skills/design-qa`: Set up or run design QA gates for token + hardcoded-value lint, automated a11y (axe), contrast, visual regression acros…
+- [design-review](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/design-review/SKILL.md) `.claude/skills/design-review`: Review or audit a design/UI across 6 weighted dimensions with Nielsen's 10 heuristics and a prioritized findings table.…
+- [design-screen](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/design-screen/SKILL.md) `.claude/skills/design-screen`: Design or build a page, screen, landing page, website, app or UI from a request - the whole job, end to end. Use this f…
+- [design-tokens](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/design-tokens/SKILL.md) `.claude/skills/design-tokens`: Generate, extend, or audit design tokens in DTCG format with the 3-tier architecture (primitive → semantic → component)…
+- [figma-integration](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/figma-integration/SKILL.md) `.claude/skills/figma-integration`: Keep Figma and code in sync. Map the 3-tier DTCG tokens to Figma Variables (collections + modes), sync in either direct…
+- [gate](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/gate/SKILL.md) `.claude/skills/gate`: Run the one-command quality gate and report the real N/N result. Use before claiming any build/review is done. # A comm…
+- [governance](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/governance/SKILL.md) `.claude/skills/governance`: Govern how the design system evolves (SemVer for tokens/components, the contribution workflow, deprecation policy, and…
+- [grill-me](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/grill-me/SKILL.md) `.claude/skills/grill-me`: Interrogate the brief before a line is built. Ask only the questions whose answers change the work, and put every unask…
+- [image-to-code](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/image-to-code/SKILL.md) `.claude/skills/image-to-code`: Turn a reference image, screenshot, or mockup into token-driven, accessible code. Infer the design system from the refe…
+- [migrate-design-system](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/migrate-design-system/SKILL.md) `.claude/skills/migrate-design-system`: Map this token system to or from any external design system (Material Design 3, Apple HIG, Fluent, Carbon, Ant, shadcn/…
+- [observe](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/observe/SKILL.md) `.claude/skills/observe`: 'Show whether the agent followed the kit''s rules in recent sessions: pages edited and measured, Stop hook blocks, find…
+- [performance](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/performance/SKILL.md) `.claude/skills/performance`: Optimize UI performance against Core Web Vitals (LCP, INP, CLS) with loading/code-split strategy, layout-shift preventi…
+- [prototype](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/prototype/SKILL.md) `.claude/skills/prototype`: Move an idea up the fidelity ladder (content-first → wireframe → low-fi → high-fi → code) with a validation plan at eac…
+- [redesign](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/redesign/SKILL.md) `.claude/skills/redesign`: Upgrade an existing website or app to premium quality without breaking functionality. Audit the current design, identif…
+- [scaffold-project](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/scaffold-project/SKILL.md) `.claude/skills/scaffold-project`: Scaffold a new design-product project that matches the recommended Claude Code layout (the reference structure). Use wh…
+- [ship](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/ship/SKILL.md) `.claude/skills/ship`: Pre-release gate. Run the full gate, responsive + render checks, then produce the release checklist (README badge/curre…
+- [token-build](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/token-build/SKILL.md) `.claude/skills/token-build`: Set up or run the token build pipeline. Transform the DTCG tokens/*.json (source of truth) into platform artifacts (CSS…
+- [ux-writing](https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/ux-writing/SKILL.md) `.claude/skills/ux-writing`: Write or review UI copy (buttons, errors, empty states, microcopy, notifications, labels) using the voice & tone system…
+- [leaky](https://github.com/plugin87/ux-ui-agent-skills/blob/main/tests/fixtures/bad/bare-paths/.claude/skills/leaky/SKILL.md) `tests/fixtures/bad/bare-paths/.claude/skills/leaky`: A skill written the way the whole surface was written before 2026-10-05. The gate must reject it.
 
 ## [dominikmartn/nothing-design-skill](https://github.com/dominikmartn/nothing-design-skill)
 
@@ -1421,34 +1389,34 @@ _Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DT
 
 _A Claude Code skill for generating UI in the Nothing design language. Monochrome, typographic, industrial._
 
-- [nothing-design](https://github.com/dominikmartn/nothing-design-skill/blob/main/nothing-design/SKILL.md) `nothing-design`
+- [nothing-design](https://github.com/dominikmartn/nothing-design-skill/blob/main/nothing-design/SKILL.md) `nothing-design`: This skill should be used when the user explicitly says "Nothing style", "Nothing design", "/nothing-design", or direct…
 
 ## [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide)
 
-2.6k stars, 20 skills, NOASSERTION
+2.7k stars, 20 skills, NOASSERTION
 
 _A guide on how to use the Figma MCP server_
 
-- [figma-3d-transforms](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-3d-transforms/SKILL.md) `skills/figma-3d-transforms`
-- [figma-add-prototyping](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-add-prototyping/SKILL.md) `skills/figma-add-prototyping`
-- [figma-code-connect](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-code-connect/SKILL.md) `skills/figma-code-connect`
-- [figma-code-workflows](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-code-workflows/SKILL.md) `skills/figma-code-workflows`
-- [figma-create-new-file](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-create-new-file/SKILL.md) `skills/figma-create-new-file`
-- [figma-design-to-code](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-design-to-code/SKILL.md) `skills/figma-design-to-code`
-- [figma-generate-design](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-generate-design/SKILL.md) `skills/figma-generate-design`
-- [figma-generate-diagram](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-generate-diagram/SKILL.md) `skills/figma-generate-diagram`
-- [figma-generate-library](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-generate-library/SKILL.md) `skills/figma-generate-library`
-- [figma-generative-plugins](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-generative-plugins/SKILL.md) `skills/figma-generative-plugins`
-- [figma-implement-motion](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-implement-motion/SKILL.md) `skills/figma-implement-motion`
-- [figma-shaders](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-shaders/SKILL.md) `skills/figma-shaders`
-- [figma-spec](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-spec/SKILL.md) `skills/figma-spec`
-- [figma-swiftui](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-swiftui/SKILL.md) `skills/figma-swiftui`
-- [figma-use-figjam](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-use-figjam/SKILL.md) `skills/figma-use-figjam`
-- [figma-use-motion](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-use-motion/SKILL.md) `skills/figma-use-motion`
-- [figma-use-slides](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-use-slides/SKILL.md) `skills/figma-use-slides`
-- [figma-use](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-use/SKILL.md) `skills/figma-use`
-- [generate-project-plan](https://github.com/figma/mcp-server-guide/blob/main/workflow-skills/generate-project-plan/SKILL.md) `workflow-skills/generate-project-plan`
-- [video-interaction-mapper](https://github.com/figma/mcp-server-guide/blob/main/workflow-skills/video-interaction-mapper/SKILL.md) `workflow-skills/video-interaction-mapper`
+- [figma-3d-transforms](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-3d-transforms/SKILL.md) `skills/figma-3d-transforms`: Add or edit 3D transforms — depth, perspective, z-axis rotation, tilt, isometric, and parallax looks that flat 2D rotat…
+- [figma-add-prototyping](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-add-prototyping/SKILL.md) `skills/figma-add-prototyping`: Load alongside figma-use whenever creating, editing, or removing native Figma prototype interactions, including wiring…
+- [figma-code-connect](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-code-connect/SKILL.md) `skills/figma-code-connect`: Creates and maintains Figma Code Connect template files that map Figma components to code snippets. Use when the user m…
+- [figma-code-workflows](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-code-workflows/SKILL.md) `skills/figma-code-workflows`: Import existing local projects, HTML files, or GitHub/GitLab/Azure DevOps repos into Figma as editable Design layers, r…
+- [figma-create-new-file](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-create-new-file/SKILL.md) `skills/figma-create-new-file`: Always use this skill when the user wants to create a new Figma Design, FigJam, or Slides file. You MUST invoke this sk…
+- [figma-design-to-code](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-design-to-code/SKILL.md) `skills/figma-design-to-code`: **MANDATORY prerequisite** — you MUST invoke this skill BEFORE calling the `get_design_context` Figma MCP tool. You MUS…
+- [figma-generate-design](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-generate-design/SKILL.md) `skills/figma-generate-design`: Use this skill alongside figma-use when the task involves translating an application page, view, or multi-section layou…
+- [figma-generate-diagram](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-generate-diagram/SKILL.md) `skills/figma-generate-diagram`: MANDATORY prerequisite — load this skill BEFORE every `generate_diagram` tool call. NEVER call `generate_diagram` direc…
+- [figma-generate-library](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-generate-library/SKILL.md) `skills/figma-generate-library`: Build or update a professional-grade design system in Figma from a codebase. Use when the user wants to create variable…
+- [figma-generative-plugins](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-generative-plugins/SKILL.md) `skills/figma-generative-plugins`: **MANDATORY prerequisite** — load this skill before calling `create_generative_plugin` or `update_generative_plugin`. U…
+- [figma-implement-motion](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-implement-motion/SKILL.md) `skills/figma-implement-motion`: Translates Figma motion and animations into production-ready application code. Use when implementing animation/motion f…
+- [figma-shaders](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-shaders/SKILL.md) `skills/figma-shaders`: **MANDATORY prerequisite** — load this skill before calling `create_shader` or `update_shader`. Use when the user asks…
+- [figma-spec](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-spec/SKILL.md) `skills/figma-spec`: This skill is required to create, read, edit, review, or comment on Figma specs. You must read it when working on a PRD…
+- [figma-swiftui](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-swiftui/SKILL.md) `skills/figma-swiftui`: SwiftUI ↔ Figma translation. Use whenever the user mentions Swift, SwiftUI, iOS, iPhone, or iPad — in EITHER direction…
+- [figma-use-figjam](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-use-figjam/SKILL.md) `skills/figma-use-figjam`: Use this skill to create, edit, or inspect a FigJam board. It covers working with board content, managing pages, and ad…
+- [figma-use-motion](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-use-motion/SKILL.md) `skills/figma-use-motion`: Motion / animation context for the `use_figma` MCP tool — animating Figma nodes via manual keyframes, animation styles,…
+- [figma-use-slides](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-use-slides/SKILL.md) `skills/figma-use-slides`: Use this skill to create, edit, or inspect a Figma Slides deck. It covers building decks from scratch or from existing…
+- [figma-use](https://github.com/figma/mcp-server-guide/blob/main/skills/figma-use/SKILL.md) `skills/figma-use`: **MANDATORY prerequisite** — you MUST invoke this skill BEFORE every `use_figma` tool call. NEVER call `use_figma` dire…
+- [generate-project-plan](https://github.com/figma/mcp-server-guide/blob/main/workflow-skills/generate-project-plan/SKILL.md) `workflow-skills/generate-project-plan`: Generate a FigJam project plan board from a PRD plus codebase context. Interactive flow: research → propose sections →…
+- [video-interaction-mapper](https://github.com/figma/mcp-server-guide/blob/main/workflow-skills/video-interaction-mapper/SKILL.md) `workflow-skills/video-interaction-mapper`: This skill should be used when the user asks to analyze a UI screen recording and map interaction states into Figma. Tr…
 
 ## [VaneAi888/vane-gpt-image-skills](https://github.com/VaneAi888/vane-gpt-image-skills)
 
@@ -1456,13 +1424,13 @@ _A guide on how to use the Figma MCP server_
 
 _GPT Image 2.6 好玩又能用的开源玩法合集，持续更新_
 
-- [vane-gpt-image-skills](https://github.com/VaneAi888/vane-gpt-image-skills/blob/main/SKILL.md) `.`
-- [vane-book-cinema](https://github.com/VaneAi888/vane-gpt-image-skills/blob/main/skills/vane-book-cinema/SKILL.md) `skills/vane-book-cinema`
-- [vane-cinematic-poster](https://github.com/VaneAi888/vane-gpt-image-skills/blob/main/skills/vane-cinematic-poster/SKILL.md) `skills/vane-cinematic-poster`
-- [vane-pet-new-year-portrait](https://github.com/VaneAi888/vane-gpt-image-skills/blob/main/skills/vane-pet-new-year-portrait/SKILL.md) `skills/vane-pet-new-year-portrait`
-- [vane-xhs-design](https://github.com/VaneAi888/vane-gpt-image-skills/blob/main/skills/vane-xhs-design/SKILL.md) `skills/vane-xhs-design`
-- [versatile-cover-designer](https://github.com/VaneAi888/vane-gpt-image-skills/blob/main/skills/versatile-cover-designer/SKILL.md) `skills/versatile-cover-designer`
-- [wechat-red-packet-cover](https://github.com/VaneAi888/vane-gpt-image-skills/blob/main/skills/wechat-red-packet-cover/SKILL.md) `skills/wechat-red-packet-cover`
+- [vane-portrait-gif-stickers](https://github.com/VaneAi888/vane-gpt-image-skills/blob/main/SKILL.md) `.`: Turn an authorized photo or existing character into a consistent character and genuinely animated GIF sticker packs in…
+- [vane-book-cinema](https://github.com/VaneAi888/vane-gpt-image-skills/blob/main/skills/vane-book-cinema/SKILL.md) `skills/vane-book-cinema`: 将指定书籍的主题、情节、人物或意象转化为电影感海报；适用于为小说、纪实作品或非虚构书籍制作单张或系列海报、视觉方案和生图提示词。以书籍内容为依据，与为原创影片或其他非书籍主题设计海报的任务区分。 Turn a book, passage,…
+- [vane-cinematic-poster](https://github.com/VaneAi888/vane-gpt-image-skills/blob/main/skills/vane-cinematic-poster/SKILL.md) `skills/vane-cinematic-poster`: 设计电影、短片和虚构影片海报，提供 36 种可选择的构图与文字排版，可依据影片内容、素材和参考图推荐版式、编写生图提示词或生成海报。适用于电影海报、影片主视觉、电影节海报及其改版；不用于普通社媒封面或与电影无关的宣传图。 Design c…
+- [vane-pet-new-year-portrait](https://github.com/VaneAi888/vane-gpt-image-skills/blob/main/skills/vane-pet-new-year-portrait/SKILL.md) `skills/vane-pet-new-year-portrait`: 当用户想用宠物照片制作春节、新年或生肖主题写真时，依据正面照及可选多角度参考图逐张生成一套独立写真；支持九宫格预览和按已选预览逐张生成。 Create Lunar New Year, zodiac, or festive pet port…
+- [vane-xhs-design](https://github.com/VaneAi888/vane-gpt-image-skills/blob/main/skills/vane-xhs-design/SKILL.md) `skills/vane-xhs-design`: 根据用户文字、图片或主题制作小红书图文封面和正文配图，并按用户选择调用已收录的视觉风格；目前包含手帐拼贴风、极简产品风和撞色大字风。适用于规划、生成和修改小红书图文，不负责发布。 Design Xiaohongshu / REDnote…
+- [versatile-cover-designer](https://github.com/VaneAi888/vane-gpt-image-skills/blob/main/skills/versatile-cover-designer/SKILL.md) `skills/versatile-cover-designer`: 将用户提供的人物、风景、宠物、建筑、物品等照片设计成杂志、画册、专辑或其他创意封面；提供 99 种带编号的现成视觉风格预览。用户希望照片变封面、按编号选择封面风格、查看风格目录或修改已有封面时使用。 Turn a user photo i…
+- [wechat-red-packet-cover](https://github.com/VaneAi888/vane-gpt-image-skills/blob/main/skills/wechat-red-packet-cover/SKILL.md) `skills/wechat-red-packet-cover`: 制作微信静态红包封面：根据文字或参考图逐张生成封面，确认原图后制作红包模拟预览，再导出上传图片。适用于微信红包封面设计、修改与效果预览。 Design, preview, and export a static WeChat red pa…
 
 ## [GordenSun/GordenSuperPPTSkills](https://github.com/GordenSun/GordenSuperPPTSkills)
 
@@ -1470,29 +1438,28 @@ _GPT Image 2.6 好玩又能用的开源玩法合集，持续更新_
 
 _AI PPT赛道终结者，史上最最最强 PPT Skill！！！ 使用GPT生成豪华的图片格式PPT，然后转换为完全可编辑的PPTX文件。_
 
-- [GordenImage2PPTX](https://github.com/GordenSun/GordenSuperPPTSkills/blob/main/GordenImage2PPTX/SKILL.md) `GordenImage2PPTX`
-- [GordenImagePPTGen](https://github.com/GordenSun/GordenSuperPPTSkills/blob/main/GordenImagePPTGen/SKILL.md) `GordenImagePPTGen`
-- [GordenSuperPPTSkill](https://github.com/GordenSun/GordenSuperPPTSkills/blob/main/GordenSuperPPTSkill/SKILL.md) `GordenSuperPPTSkill`
+- [GordenImage2PPTX](https://github.com/GordenSun/GordenSuperPPTSkills/blob/main/GordenImage2PPTX/SKILL.md) `GordenImage2PPTX`: 把「图片格式的 PPT 文档 / 幻灯片截图 / 任意图片页」逆向还原成**可编辑的 .pptx**。强制四层流程： 复刻背景图 + 绿幕抠出整体框架图 + 绿幕抠出元素图标/装饰 + GPT 视觉提取文字，再合成（文字是真文本框、框架图…
+- [GordenImagePPTGen](https://github.com/GordenSun/GordenSuperPPTSkills/blob/main/GordenImagePPTGen/SKILL.md) `GordenImagePPTGen`: 调用 GPT imagegen技能生成「图片格式的 PPT 文档」——每页一张高信息密度、排版复杂、风格统一的幻灯片图（默认科技商务/高密度信息图， 也支持简洁/卡通/水墨/科技等任意风格），并合成为每页一张全幅图片的 .pptx。Gen…
+- [GordenSuperPPTSkill](https://github.com/GordenSun/GordenSuperPPTSkills/blob/main/GordenSuperPPTSkill/SKILL.md) `GordenSuperPPTSkill`: 一键全流程 PPT：先用 GordenImagePPTGen 生成「图片格式的 PPT」，再用 GordenImage2PPTX 把它逆向还原成「可编辑 .pptx」。 打包并依次编排这两个子技能，最终同时交付 图片型 PPT + 可编辑…
 
 ## [ReScienceLab/opc-skills](https://github.com/ReScienceLab/opc-skills)
 
-2.0k stars, 13 skills, Apache-2.0
+2.0k stars, 12 skills, Apache-2.0
 
 _Agent Skills for Solopreneurs_
 
-- [seo-geo](https://github.com/ReScienceLab/opc-skills/blob/main/.agents/skills/seo-geo/SKILL.md) `.agents/skills/seo-geo`
-- [add-new-opc-skill](https://github.com/ReScienceLab/opc-skills/blob/main/.factory/skills/add-new-opc-skill/SKILL.md) `.factory/skills/add-new-opc-skill`
-- [archive](https://github.com/ReScienceLab/opc-skills/blob/main/skills/archive/SKILL.md) `skills/archive`
-- [banner-creator](https://github.com/ReScienceLab/opc-skills/blob/main/skills/banner-creator/SKILL.md) `skills/banner-creator`
-- [domain-hunter](https://github.com/ReScienceLab/opc-skills/blob/main/skills/domain-hunter/SKILL.md) `skills/domain-hunter`
-- [logo-creator](https://github.com/ReScienceLab/opc-skills/blob/main/skills/logo-creator/SKILL.md) `skills/logo-creator`
-- [nanobanana](https://github.com/ReScienceLab/opc-skills/blob/main/skills/nanobanana/SKILL.md) `skills/nanobanana`
-- [producthunt](https://github.com/ReScienceLab/opc-skills/blob/main/skills/producthunt/SKILL.md) `skills/producthunt`
-- [reddit](https://github.com/ReScienceLab/opc-skills/blob/main/skills/reddit/SKILL.md) `skills/reddit`
-- [requesthunt](https://github.com/ReScienceLab/opc-skills/blob/main/skills/requesthunt/SKILL.md) `skills/requesthunt`
-- [seo-geo](https://github.com/ReScienceLab/opc-skills/blob/main/skills/seo-geo/SKILL.md) `skills/seo-geo`
-- [twitter](https://github.com/ReScienceLab/opc-skills/blob/main/skills/twitter/SKILL.md) `skills/twitter`
-- [template](https://github.com/ReScienceLab/opc-skills/blob/main/template/SKILL.md) `template`
+- [add-new-opc-skill](https://github.com/ReScienceLab/opc-skills/blob/main/.factory/skills/add-new-opc-skill/SKILL.md) `.factory/skills/add-new-opc-skill`: Checklist and automation guide for adding a new skill to the OPC Skills project. Ensures all required files, metadata,…
+- [archive](https://github.com/ReScienceLab/opc-skills/blob/main/skills/archive/SKILL.md) `skills/archive`: Archive session learnings, debugging solutions, and deployment logs to .archive/yyyy-mm-dd/ as indexed markdown with se…
+- [banner-creator](https://github.com/ReScienceLab/opc-skills/blob/main/skills/banner-creator/SKILL.md) `skills/banner-creator`: Create banners using AI image generation. Discuss format/style, generate variations, iterate with user feedback, crop t…
+- [domain-hunter](https://github.com/ReScienceLab/opc-skills/blob/main/skills/domain-hunter/SKILL.md) `skills/domain-hunter`: Search domains, compare prices, find promo codes, get purchase recommendations. Use when user wants to buy a domain, ch…
+- [logo-creator](https://github.com/ReScienceLab/opc-skills/blob/main/skills/logo-creator/SKILL.md) `skills/logo-creator`: Create logos using AI image generation. Discuss style/ratio, generate variations, iterate with user feedback, crop, rem…
+- [nanobanana](https://github.com/ReScienceLab/opc-skills/blob/main/skills/nanobanana/SKILL.md) `skills/nanobanana`: Generate and edit images using Google Gemini 3 Pro Image (Nano Banana Pro). Supports text-to-image, image editing, vari…
+- [producthunt](https://github.com/ReScienceLab/opc-skills/blob/main/skills/producthunt/SKILL.md) `skills/producthunt`: Search and retrieve content from Product Hunt. Get posts, topics, users, and collections via the GraphQL API. Use when…
+- [reddit](https://github.com/ReScienceLab/opc-skills/blob/main/skills/reddit/SKILL.md) `skills/reddit`: Search and retrieve content from Reddit. Get posts, comments, subreddit info, and user profiles via the public JSON API…
+- [requesthunt](https://github.com/ReScienceLab/opc-skills/blob/main/skills/requesthunt/SKILL.md) `skills/requesthunt`: Generate user demand research reports from real user feedback. Scrape and analyze feature requests, complaints, and que…
+- [seo-geo](https://github.com/ReScienceLab/opc-skills/blob/main/skills/seo-geo/SKILL.md) `skills/seo-geo` (2 copies): SEO & GEO (Generative Engine Optimization) for websites. Analyze keywords, generate schema markup, optimize for AI sear…
+- [twitter](https://github.com/ReScienceLab/opc-skills/blob/main/skills/twitter/SKILL.md) `skills/twitter`: Search and retrieve content from Twitter/X. Get user info, tweets, replies, followers, communities, spaces, and trends…
+- [skill-name](https://github.com/ReScienceLab/opc-skills/blob/main/template/SKILL.md) `template`: Clear description of what this skill does and when to use it. Include trigger keywords and contexts inline, e.g. "Use w…
 
 ## [Gabberflast/academic-pptx-skill](https://github.com/Gabberflast/academic-pptx-skill)
 
@@ -1500,7 +1467,7 @@ _Agent Skills for Solopreneurs_
 
 _A Claude Skill for creating academic presentations (conference talks, seminar slides, thesis defenses, grant briefings). Enforces action titles, structured argument, exhibit discipline, citation stan…_
 
-- [academic-pptx-skill](https://github.com/Gabberflast/academic-pptx-skill/blob/main/SKILL.md) `.`
+- [academic-pptx](https://github.com/Gabberflast/academic-pptx-skill/blob/main/SKILL.md) `.`: Use this skill whenever the user wants to create or improve a presentation for an academic context — conference papers,…
 
 ## [carnot-tech/jinba-consulting-pptx-skill](https://github.com/carnot-tech/jinba-consulting-pptx-skill)
 
@@ -1508,15 +1475,15 @@ _A Claude Skill for creating academic presentations (conference talks, seminar s
 
 _AIにまじなPPTXを作らせる Claude Code / Codex スキル_
 
-- [jinba-consulting-pptx-skill](https://github.com/carnot-tech/jinba-consulting-pptx-skill/blob/main/SKILL.md) `.`
+- [consulting-pptx-skill](https://github.com/carnot-tech/jinba-consulting-pptx-skill/blob/main/SKILL.md) `.`: スライド設計規約 slide-rules.md を核に、経営会議品質のスライドを作るスキル。規約は工程ごとに必要な節だけを scripts/rules.py で引き、規約を満たすことを確かめた部品（new_deck.py --list の…
 
 ## [abdiraimov-otabek/dashboard-design-skill](https://github.com/abdiraimov-otabek/dashboard-design-skill)
 
-1.6k stars, 1 skills, MIT
+1.7k stars, 1 skills, MIT
 
 _A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and a screenshot QA pass. Distilled from 127 shipped dashboards._
 
-- [dashboard-design](https://github.com/abdiraimov-otabek/dashboard-design-skill/blob/main/skills/dashboard-design/SKILL.md) `skills/dashboard-design`
+- [dashboard-design](https://github.com/abdiraimov-otabek/dashboard-design-skill/blob/main/skills/dashboard-design/SKILL.md) `skills/dashboard-design`: Clean, honest dashboard UI for web and SwiftUI — KPI cards, charts, heatmaps, bullet graphs, funnels, cohort grids, upt…
 
 ## [imxv/Pretty-mermaid-skills](https://github.com/imxv/Pretty-mermaid-skills)
 
@@ -1524,104 +1491,37 @@ _A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pic
 
 _AI Agent Skill to generate and render beautiful Mermaid diagrams as SVG or terminal ASCII — 15 themes, 6 diagram types, batch CLI, no browser._
 
-- [Pretty-mermaid-skills](https://github.com/imxv/Pretty-mermaid-skills/blob/main/SKILL.md) `.`
+- [pretty-mermaid](https://github.com/imxv/Pretty-mermaid-skills/blob/main/SKILL.md) `.`: Generate and render Mermaid diagrams for architecture docs, READMEs, PRs, terminals, chats, and CI as themed SVG, PNG,…
 
 ## [freshtechbro/claudedesignskills](https://github.com/freshtechbro/claudedesignskills)
 
-1.6k stars, 90 skills, MIT
+1.6k stars, 23 skills, MIT
 
 _A comprehensive collection of Claude Code skills for modern web development, specializing in 3D graphics, animation, and interactive web experiences._
 
-- [aframe-webxr](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/aframe-webxr/SKILL.md) `.claude/skills/aframe-webxr`
-- [animated-component-libraries](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/animated-component-libraries/SKILL.md) `.claude/skills/animated-component-libraries`
-- [animejs](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/animejs/SKILL.md) `.claude/skills/animejs`
-- [babylonjs-engine](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/babylonjs-engine/SKILL.md) `.claude/skills/babylonjs-engine`
-- [barba-js](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/barba-js/SKILL.md) `.claude/skills/barba-js`
-- [blender-web-pipeline](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/blender-web-pipeline/SKILL.md) `.claude/skills/blender-web-pipeline`
-- [gsap-scrolltrigger](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/gsap-scrolltrigger/SKILL.md) `.claude/skills/gsap-scrolltrigger`
-- [lightweight-3d-effects](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/lightweight-3d-effects/SKILL.md) `.claude/skills/lightweight-3d-effects`
-- [locomotive-scroll](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/locomotive-scroll/SKILL.md) `.claude/skills/locomotive-scroll`
-- [lottie-animations](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/lottie-animations/SKILL.md) `.claude/skills/lottie-animations`
-- [modern-web-design](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/modern-web-design/SKILL.md) `.claude/skills/modern-web-design`
-- [motion-framer](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/motion-framer/SKILL.md) `.claude/skills/motion-framer`
-- [pixijs-2d](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/pixijs-2d/SKILL.md) `.claude/skills/pixijs-2d`
-- [playcanvas-engine](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/playcanvas-engine/SKILL.md) `.claude/skills/playcanvas-engine`
-- [react-spring-physics](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/react-spring-physics/SKILL.md) `.claude/skills/react-spring-physics`
-- [react-three-fiber](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/react-three-fiber/SKILL.md) `.claude/skills/react-three-fiber`
-- [rive-interactive](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/rive-interactive/SKILL.md) `.claude/skills/rive-interactive`
-- [scroll-reveal-libraries](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/scroll-reveal-libraries/SKILL.md) `.claude/skills/scroll-reveal-libraries`
-- [skill-creator](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/skill-creator/SKILL.md) `.claude/skills/skill-creator`
-- [spline-interactive](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/spline-interactive/SKILL.md) `.claude/skills/spline-interactive`
-- [substance-3d-texturing](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/substance-3d-texturing/SKILL.md) `.claude/skills/substance-3d-texturing`
-- [threejs-webgl](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/threejs-webgl/SKILL.md) `.claude/skills/threejs-webgl`
-- [web3d-integration-patterns](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/web3d-integration-patterns/SKILL.md) `.claude/skills/web3d-integration-patterns`
-- [aframe-webxr](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/aframe-webxr/SKILL.md) `.factory/skills/aframe-webxr`
-- [animated-component-libraries](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/animated-component-libraries/SKILL.md) `.factory/skills/animated-component-libraries`
-- [animejs](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/animejs/SKILL.md) `.factory/skills/animejs`
-- [babylonjs-engine](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/babylonjs-engine/SKILL.md) `.factory/skills/babylonjs-engine`
-- [barba-js](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/barba-js/SKILL.md) `.factory/skills/barba-js`
-- [blender-web-pipeline](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/blender-web-pipeline/SKILL.md) `.factory/skills/blender-web-pipeline`
-- [gsap-scrolltrigger](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/gsap-scrolltrigger/SKILL.md) `.factory/skills/gsap-scrolltrigger`
-- [lightweight-3d-effects](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/lightweight-3d-effects/SKILL.md) `.factory/skills/lightweight-3d-effects`
-- [locomotive-scroll](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/locomotive-scroll/SKILL.md) `.factory/skills/locomotive-scroll`
-- [lottie-animations](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/lottie-animations/SKILL.md) `.factory/skills/lottie-animations`
-- [modern-web-design](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/modern-web-design/SKILL.md) `.factory/skills/modern-web-design`
-- [motion-framer](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/motion-framer/SKILL.md) `.factory/skills/motion-framer`
-- [pixijs-2d](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/pixijs-2d/SKILL.md) `.factory/skills/pixijs-2d`
-- [playcanvas-engine](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/playcanvas-engine/SKILL.md) `.factory/skills/playcanvas-engine`
-- [react-spring-physics](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/react-spring-physics/SKILL.md) `.factory/skills/react-spring-physics`
-- [react-three-fiber](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/react-three-fiber/SKILL.md) `.factory/skills/react-three-fiber`
-- [rive-interactive](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/rive-interactive/SKILL.md) `.factory/skills/rive-interactive`
-- [scroll-reveal-libraries](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/scroll-reveal-libraries/SKILL.md) `.factory/skills/scroll-reveal-libraries`
-- [skill-creator](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/skill-creator/SKILL.md) `.factory/skills/skill-creator`
-- [spline-interactive](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/spline-interactive/SKILL.md) `.factory/skills/spline-interactive`
-- [substance-3d-texturing](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/substance-3d-texturing/SKILL.md) `.factory/skills/substance-3d-texturing`
-- [threejs-webgl](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/threejs-webgl/SKILL.md) `.factory/skills/threejs-webgl`
-- [web3d-integration-patterns](https://github.com/freshtechbro/claudedesignskills/blob/main/.factory/skills/web3d-integration-patterns/SKILL.md) `.factory/skills/web3d-integration-patterns`
-- [animated-component-libraries](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/animation-components/skills/animated-component-libraries/SKILL.md) `plugins/bundles/animation-components/skills/animated-component-libraries`
-- [animejs](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/animation-components/skills/animejs/SKILL.md) `plugins/bundles/animation-components/skills/animejs`
-- [lottie-animations](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/animation-components/skills/lottie-animations/SKILL.md) `plugins/bundles/animation-components/skills/lottie-animations`
-- [react-spring-physics](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/animation-components/skills/react-spring-physics/SKILL.md) `plugins/bundles/animation-components/skills/react-spring-physics`
-- [scroll-reveal-libraries](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/animation-components/skills/scroll-reveal-libraries/SKILL.md) `plugins/bundles/animation-components/skills/scroll-reveal-libraries`
-- [blender-web-pipeline](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/authoring-motion/skills/blender-web-pipeline/SKILL.md) `plugins/bundles/authoring-motion/skills/blender-web-pipeline`
-- [rive-interactive](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/authoring-motion/skills/rive-interactive/SKILL.md) `plugins/bundles/authoring-motion/skills/rive-interactive`
-- [spline-interactive](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/authoring-motion/skills/spline-interactive/SKILL.md) `plugins/bundles/authoring-motion/skills/spline-interactive`
-- [substance-3d-texturing](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/authoring-motion/skills/substance-3d-texturing/SKILL.md) `plugins/bundles/authoring-motion/skills/substance-3d-texturing`
-- [babylonjs-engine](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/core-3d-animation/skills/babylonjs-engine/SKILL.md) `plugins/bundles/core-3d-animation/skills/babylonjs-engine`
-- [gsap-scrolltrigger](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/core-3d-animation/skills/gsap-scrolltrigger/SKILL.md) `plugins/bundles/core-3d-animation/skills/gsap-scrolltrigger`
-- [motion-framer](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/core-3d-animation/skills/motion-framer/SKILL.md) `plugins/bundles/core-3d-animation/skills/motion-framer`
-- [react-three-fiber](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/core-3d-animation/skills/react-three-fiber/SKILL.md) `plugins/bundles/core-3d-animation/skills/react-three-fiber`
-- [threejs-webgl](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/core-3d-animation/skills/threejs-webgl/SKILL.md) `plugins/bundles/core-3d-animation/skills/threejs-webgl`
-- [aframe-webxr](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/extended-3d-scroll/skills/aframe-webxr/SKILL.md) `plugins/bundles/extended-3d-scroll/skills/aframe-webxr`
-- [barba-js](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/extended-3d-scroll/skills/barba-js/SKILL.md) `plugins/bundles/extended-3d-scroll/skills/barba-js`
-- [lightweight-3d-effects](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/extended-3d-scroll/skills/lightweight-3d-effects/SKILL.md) `plugins/bundles/extended-3d-scroll/skills/lightweight-3d-effects`
-- [locomotive-scroll](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/extended-3d-scroll/skills/locomotive-scroll/SKILL.md) `plugins/bundles/extended-3d-scroll/skills/locomotive-scroll`
-- [pixijs-2d](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/extended-3d-scroll/skills/pixijs-2d/SKILL.md) `plugins/bundles/extended-3d-scroll/skills/pixijs-2d`
-- [playcanvas-engine](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/extended-3d-scroll/skills/playcanvas-engine/SKILL.md) `plugins/bundles/extended-3d-scroll/skills/playcanvas-engine`
-- [modern-web-design](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/meta-skills/skills/modern-web-design/SKILL.md) `plugins/bundles/meta-skills/skills/modern-web-design`
-- [web3d-integration-patterns](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/bundles/meta-skills/skills/web3d-integration-patterns/SKILL.md) `plugins/bundles/meta-skills/skills/web3d-integration-patterns`
-- [aframe-webxr](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/aframe-webxr/skills/aframe-webxr/SKILL.md) `plugins/individual/aframe-webxr/skills/aframe-webxr`
-- [animated-component-libraries](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/animated-component-libraries/skills/animated-component-libraries/SKILL.md) `plugins/individual/animated-component-libraries/skills/animated-component-libraries`
-- [animejs](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/animejs/skills/animejs/SKILL.md) `plugins/individual/animejs/skills/animejs`
-- [babylonjs-engine](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/babylonjs-engine/skills/babylonjs-engine/SKILL.md) `plugins/individual/babylonjs-engine/skills/babylonjs-engine`
-- [barba-js](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/barba-js/skills/barba-js/SKILL.md) `plugins/individual/barba-js/skills/barba-js`
-- [blender-web-pipeline](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/blender-web-pipeline/skills/blender-web-pipeline/SKILL.md) `plugins/individual/blender-web-pipeline/skills/blender-web-pipeline`
-- [gsap-scrolltrigger](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/gsap-scrolltrigger/skills/gsap-scrolltrigger/SKILL.md) `plugins/individual/gsap-scrolltrigger/skills/gsap-scrolltrigger`
-- [lightweight-3d-effects](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/lightweight-3d-effects/skills/lightweight-3d-effects/SKILL.md) `plugins/individual/lightweight-3d-effects/skills/lightweight-3d-effects`
-- [locomotive-scroll](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/locomotive-scroll/skills/locomotive-scroll/SKILL.md) `plugins/individual/locomotive-scroll/skills/locomotive-scroll`
-- [lottie-animations](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/lottie-animations/skills/lottie-animations/SKILL.md) `plugins/individual/lottie-animations/skills/lottie-animations`
-- [modern-web-design](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/modern-web-design/skills/modern-web-design/SKILL.md) `plugins/individual/modern-web-design/skills/modern-web-design`
-- [motion-framer](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/motion-framer/skills/motion-framer/SKILL.md) `plugins/individual/motion-framer/skills/motion-framer`
-- [pixijs-2d](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/pixijs-2d/skills/pixijs-2d/SKILL.md) `plugins/individual/pixijs-2d/skills/pixijs-2d`
-- [playcanvas-engine](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/playcanvas-engine/skills/playcanvas-engine/SKILL.md) `plugins/individual/playcanvas-engine/skills/playcanvas-engine`
-- [react-spring-physics](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/react-spring-physics/skills/react-spring-physics/SKILL.md) `plugins/individual/react-spring-physics/skills/react-spring-physics`
-- [react-three-fiber](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/react-three-fiber/skills/react-three-fiber/SKILL.md) `plugins/individual/react-three-fiber/skills/react-three-fiber`
-- [rive-interactive](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/rive-interactive/skills/rive-interactive/SKILL.md) `plugins/individual/rive-interactive/skills/rive-interactive`
-- [scroll-reveal-libraries](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/scroll-reveal-libraries/skills/scroll-reveal-libraries/SKILL.md) `plugins/individual/scroll-reveal-libraries/skills/scroll-reveal-libraries`
-- [spline-interactive](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/spline-interactive/skills/spline-interactive/SKILL.md) `plugins/individual/spline-interactive/skills/spline-interactive`
-- [substance-3d-texturing](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/substance-3d-texturing/skills/substance-3d-texturing/SKILL.md) `plugins/individual/substance-3d-texturing/skills/substance-3d-texturing`
-- [threejs-webgl](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/threejs-webgl/skills/threejs-webgl/SKILL.md) `plugins/individual/threejs-webgl/skills/threejs-webgl`
-- [web3d-integration-patterns](https://github.com/freshtechbro/claudedesignskills/blob/main/plugins/individual/web3d-integration-patterns/skills/web3d-integration-patterns/SKILL.md) `plugins/individual/web3d-integration-patterns/skills/web3d-integration-patterns`
+- [aframe-webxr](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/aframe-webxr/SKILL.md) `.claude/skills/aframe-webxr` (4 copies): Declarative web framework for building browser-based 3D, VR, and AR experiences using HTML and entity-component archite…
+- [animated-component-libraries](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/animated-component-libraries/SKILL.md) `.claude/skills/animated-component-libraries` (4 copies): Pre-built animated React component collections combining Magic UI (150+ TypeScript/Tailwind/Motion components) and Reac…
+- [animejs](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/animejs/SKILL.md) `.claude/skills/animejs` (4 copies): Versatile JavaScript animation engine for DOM, CSS, SVG, and JavaScript objects. Use when creating timeline-based anima…
+- [babylonjs-engine](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/babylonjs-engine/SKILL.md) `.claude/skills/babylonjs-engine` (4 copies): Comprehensive skill for Babylon.js 3D web rendering engine. Use this skill when building real-time 3D experiences, brow…
+- [barba-js](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/barba-js/SKILL.md) `.claude/skills/barba-js` (4 copies): Page transitions library for creating fluid, smooth transitions between website pages. Use this skill when implementing…
+- [blender-web-pipeline](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/blender-web-pipeline/SKILL.md) `.claude/skills/blender-web-pipeline` (4 copies): Blender to web export workflows for 3D models and animations. Use this skill when exporting Blender models to glTF for…
+- [gsap-scrolltrigger](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/gsap-scrolltrigger/SKILL.md) `.claude/skills/gsap-scrolltrigger` (4 copies): Comprehensive skill for GSAP (GreenSock Animation Platform) and ScrollTrigger plugin. Use this skill when creating web…
+- [lightweight-3d-effects](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/lightweight-3d-effects/SKILL.md) `.claude/skills/lightweight-3d-effects` (4 copies): Lightweight 3D effects for decorative elements and micro-interactions using Zdog, Vanta.js, and Vanilla-Tilt.js. Use th…
+- [locomotive-scroll](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/locomotive-scroll/SKILL.md) `.claude/skills/locomotive-scroll` (4 copies): Comprehensive skill for Locomotive Scroll smooth scrolling library with parallax effects, viewport detection, and scrol…
+- [lottie-animations](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/lottie-animations/SKILL.md) `.claude/skills/lottie-animations` (4 copies): After Effects animation rendering for web and React applications. Use this skill when implementing Lottie animations, J…
+- [modern-web-design](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/modern-web-design/SKILL.md) `.claude/skills/modern-web-design` (4 copies): Modern web design trends, principles, and implementation patterns for 2024-2025. Use this skill when designing websites…
+- [motion-framer](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/motion-framer/SKILL.md) `.claude/skills/motion-framer` (4 copies): Modern animation library for React and JavaScript. Create smooth, production-ready animations with motion components, v…
+- [pixijs-2d](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/pixijs-2d/SKILL.md) `.claude/skills/pixijs-2d` (4 copies): Fast, lightweight 2D rendering engine for creating interactive graphics, particle effects, and canvas-based application…
+- [playcanvas-engine](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/playcanvas-engine/SKILL.md) `.claude/skills/playcanvas-engine` (4 copies): Lightweight WebGL/WebGPU game engine with entity-component architecture and visual editor integration. Use this skill w…
+- [react-spring-physics](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/react-spring-physics/SKILL.md) `.claude/skills/react-spring-physics` (4 copies): Physics-based animation library combining React Spring (spring dynamics, gesture integration, 60fps animations) and Pop…
+- [react-three-fiber](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/react-three-fiber/SKILL.md) `.claude/skills/react-three-fiber` (4 copies): Build declarative 3D scenes with React Three Fiber (R3F) - a React renderer for Three.js. Use when building interactive…
+- [rive-interactive](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/rive-interactive/SKILL.md) `.claude/skills/rive-interactive` (4 copies): State machine-based vector animation with runtime interactivity and web integration. Use this skill when creating inter…
+- [scroll-reveal-libraries](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/scroll-reveal-libraries/SKILL.md) `.claude/skills/scroll-reveal-libraries` (4 copies): Simple scroll-triggered reveal animations using AOS (Animate On Scroll). Use this skill when building marketing pages,…
+- [skill-creator](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/skill-creator/SKILL.md) `.claude/skills/skill-creator` (2 copies): Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an exis…
+- [spline-interactive](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/spline-interactive/SKILL.md) `.claude/skills/spline-interactive` (4 copies): Browser-based 3D design tool with visual editor, animation, and web export. Use this skill when creating 3D scenes with…
+- [substance-3d-texturing](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/substance-3d-texturing/SKILL.md) `.claude/skills/substance-3d-texturing` (4 copies): Comprehensive skill for Adobe Substance 3D Painter texturing and material creation workflow. Use this skill when creati…
+- [threejs-webgl](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/threejs-webgl/SKILL.md) `.claude/skills/threejs-webgl` (4 copies): Comprehensive skill for Three.js 3D web development. Use this skill when building interactive 3D scenes, WebGL/WebGPU a…
+- [web3d-integration-patterns](https://github.com/freshtechbro/claudedesignskills/blob/main/.claude/skills/web3d-integration-patterns/SKILL.md) `.claude/skills/web3d-integration-patterns` (4 copies): Meta-skill for combining Three.js, GSAP ScrollTrigger, React Three Fiber, Motion, and React Spring for complex 3D web e…
 
 ## [JuneYaooo/gpt-image2-ppt-skills](https://github.com/JuneYaooo/gpt-image2-ppt-skills)
 
@@ -1629,7 +1529,7 @@ _A comprehensive collection of Claude Code skills for modern web development, sp
 
 _Clone any .pptx into your own deck — OpenAI gpt-image-2 mimics the layout, you supply the content. 10 bundled styles. \| 把任何 .pptx 模板"抄"成你的 PPT：gpt-image-2 仿版式、你换内容，另含 10 套精选风格。Claude Code / OpenClaw…_
 
-- [gpt-image2-ppt-skills](https://github.com/JuneYaooo/gpt-image2-ppt-skills/blob/main/SKILL.md) `.`
+- [gpt-image2-ppt](https://github.com/JuneYaooo/gpt-image2-ppt-skills/blob/main/SKILL.md) `.`: Generate visually striking PPT slides via OpenAI's gpt-image-2 -- use any style in styles/<collection>/STYLE_ID.md or m…
 
 ## [adithya-s-k/manim_skill](https://github.com/adithya-s-k/manim_skill)
 
@@ -1637,9 +1537,9 @@ _Clone any .pptx into your own deck — OpenAI gpt-image-2 mimics the layout, yo
 
 _Agent skills for Manim to create 3Blue1Brown style animations._
 
-- [manim-composer](https://github.com/adithya-s-k/manim_skill/blob/main/skills/manim-composer/SKILL.md) `skills/manim-composer`
-- [manimce-best-practices](https://github.com/adithya-s-k/manim_skill/blob/main/skills/manimce-best-practices/SKILL.md) `skills/manimce-best-practices`
-- [manimgl-best-practices](https://github.com/adithya-s-k/manim_skill/blob/main/skills/manimgl-best-practices/SKILL.md) `skills/manimgl-best-practices`
+- [manim-composer](https://github.com/adithya-s-k/manim_skill/blob/main/skills/manim-composer/SKILL.md) `skills/manim-composer`: Trigger when: (1) User wants to create an educational/explainer video, (2) User has a vague concept they want visualize…
+- [manimce-best-practices](https://github.com/adithya-s-k/manim_skill/blob/main/skills/manimce-best-practices/SKILL.md) `skills/manimce-best-practices`: Trigger when: (1) User mentions "manim" or "Manim Community" or "ManimCE", (2) Code contains `from manim import *`, (3)…
+- [manimgl-best-practices](https://github.com/adithya-s-k/manim_skill/blob/main/skills/manimgl-best-practices/SKILL.md) `skills/manimgl-best-practices`: Trigger when: (1) User mentions "manimgl" or "ManimGL" or "3b1b manim", (2) Code contains `from manimlib import *`, (3)…
 
 ## [YouMind-OpenLab/ai-image-prompts-skill](https://github.com/YouMind-OpenLab/ai-image-prompts-skill)
 
@@ -1647,7 +1547,7 @@ _Agent skills for Manim to create 3Blue1Brown style animations._
 
 _AI Image Prompts — 10,000+ curated prompts for any model. Works with Nano Banana Pro, Nano Banana 2, Seedream 5.0, GPT Image 1.5, Midjourney, DALL-E, Flux, Stable Diffusion, and more._
 
-- [ai-image-prompts-skill](https://github.com/YouMind-OpenLab/ai-image-prompts-skill/blob/main/SKILL.md) `.`
+- [ai-image-prompts-skill](https://github.com/YouMind-OpenLab/ai-image-prompts-skill/blob/main/SKILL.md) `.`: Recommend curated prompts from a 10,000+ real-world image generation prompt library. Works with ANY AI image model — Na…
 
 ## [AgriciDaniel/banana-claude](https://github.com/AgriciDaniel/banana-claude)
 
@@ -1655,315 +1555,124 @@ _AI Image Prompts — 10,000+ curated prompts for any model. Works with Nano Ban
 
 _AI image generation skill for Claude Code - Creative Director powered by Gemini_
 
-- [banana](https://github.com/AgriciDaniel/banana-claude/blob/main/skills/banana/SKILL.md) `skills/banana`
+- [banana](https://github.com/AgriciDaniel/banana-claude/blob/main/skills/banana/SKILL.md) `skills/banana`: Plan, generate, edit, compare, and review images with Google Gemini (Nano Banana) image models, with an exact plan and…
 
 ## [rampstackco/claude-skills](https://github.com/rampstackco/claude-skills)
 
-1.2k stars, 330 skills, MIT
+1.2k stars, 110 skills, MIT
 
 _Stack-agnostic Claude Skills covering the full website lifecycle: brand, design, content, SEO, dev, ops, growth, and research. Build, ship, audit, optimize._
 
-- [accessibility-audit](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/accessibility-audit/SKILL.md) `dist/codex/.agents/skills/accessibility-audit`
-- [ads-creative-development](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/ads-creative-development/SKILL.md) `dist/codex/.agents/skills/ads-creative-development`
-- [ads-performance-analytics](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/ads-performance-analytics/SKILL.md) `dist/codex/.agents/skills/ads-performance-analytics`
-- [after-action-report](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/after-action-report/SKILL.md) `dist/codex/.agents/skills/after-action-report`
-- [ai-content-collaboration](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/ai-content-collaboration/SKILL.md) `dist/codex/.agents/skills/ai-content-collaboration`
-- [analytics-strategy](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/analytics-strategy/SKILL.md) `dist/codex/.agents/skills/analytics-strategy`
-- [art-direction](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/art-direction/SKILL.md) `dist/codex/.agents/skills/art-direction`
-- [backlog-triage](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/backlog-triage/SKILL.md) `dist/codex/.agents/skills/backlog-triage`
-- [backup-and-disaster-recovery](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/backup-and-disaster-recovery/SKILL.md) `dist/codex/.agents/skills/backup-and-disaster-recovery`
-- [beta-program-management](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/beta-program-management/SKILL.md) `dist/codex/.agents/skills/beta-program-management`
-- [brand-archetype-system](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/brand-archetype-system/SKILL.md) `dist/codex/.agents/skills/brand-archetype-system`
-- [brand-discovery](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/brand-discovery/SKILL.md) `dist/codex/.agents/skills/brand-discovery`
-- [brand-ideation](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/brand-ideation/SKILL.md) `dist/codex/.agents/skills/brand-ideation`
-- [brand-identity](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/brand-identity/SKILL.md) `dist/codex/.agents/skills/brand-identity`
-- [brand-style-guide](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/brand-style-guide/SKILL.md) `dist/codex/.agents/skills/brand-style-guide`
-- [brand-voice](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/brand-voice/SKILL.md) `dist/codex/.agents/skills/brand-voice`
-- [calculator-design](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/calculator-design/SKILL.md) `dist/codex/.agents/skills/calculator-design`
-- [chatbot-flow-design](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/chatbot-flow-design/SKILL.md) `dist/codex/.agents/skills/chatbot-flow-design`
-- [code-review-web](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/code-review-web/SKILL.md) `dist/codex/.agents/skills/code-review-web`
-- [comparison-tool-design](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/comparison-tool-design/SKILL.md) `dist/codex/.agents/skills/comparison-tool-design`
-- [competitor-experience-audit](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/competitor-experience-audit/SKILL.md) `dist/codex/.agents/skills/competitor-experience-audit`
-- [content-and-copy](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/content-and-copy/SKILL.md) `dist/codex/.agents/skills/content-and-copy`
-- [content-brief-authoring](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/content-brief-authoring/SKILL.md) `dist/codex/.agents/skills/content-brief-authoring`
-- [content-distribution](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/content-distribution/SKILL.md) `dist/codex/.agents/skills/content-distribution`
-- [content-migration](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/content-migration/SKILL.md) `dist/codex/.agents/skills/content-migration`
-- [content-refresh-system](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/content-refresh-system/SKILL.md) `dist/codex/.agents/skills/content-refresh-system`
-- [content-repurposing](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/content-repurposing/SKILL.md) `dist/codex/.agents/skills/content-repurposing`
-- [content-strategy](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/content-strategy/SKILL.md) `dist/codex/.agents/skills/content-strategy`
-- [cost-optimization](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/cost-optimization/SKILL.md) `dist/codex/.agents/skills/cost-optimization`
-- [creative-brief-selector](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/creative-brief-selector/SKILL.md) `dist/codex/.agents/skills/creative-brief-selector`
-- [creative-brief](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/creative-brief/SKILL.md) `dist/codex/.agents/skills/creative-brief`
-- [creative-direction](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/creative-direction/SKILL.md) `dist/codex/.agents/skills/creative-direction`
-- [cro-optimization](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/cro-optimization/SKILL.md) `dist/codex/.agents/skills/cro-optimization`
-- [data-warehouse-experimentation](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/data-warehouse-experimentation/SKILL.md) `dist/codex/.agents/skills/data-warehouse-experimentation`
-- [dependency-management](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/dependency-management/SKILL.md) `dist/codex/.agents/skills/dependency-management`
-- [design-standards](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/design-standards/SKILL.md) `dist/codex/.agents/skills/design-standards`
-- [design-system](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/design-system/SKILL.md) `dist/codex/.agents/skills/design-system`
-- [discovery-research-synthesis](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/discovery-research-synthesis/SKILL.md) `dist/codex/.agents/skills/discovery-research-synthesis`
-- [dispatch-authoring](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/dispatch-authoring/SKILL.md) `dist/codex/.agents/skills/dispatch-authoring`
-- [documentation-strategy](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/documentation-strategy/SKILL.md) `dist/codex/.agents/skills/documentation-strategy`
-- [domain-strategy](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/domain-strategy/SKILL.md) `dist/codex/.agents/skills/domain-strategy`
-- [editorial-qa](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/editorial-qa/SKILL.md) `dist/codex/.agents/skills/editorial-qa`
-- [email-deliverability](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/email-deliverability/SKILL.md) `dist/codex/.agents/skills/email-deliverability`
-- [email-sequences](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/email-sequences/SKILL.md) `dist/codex/.agents/skills/email-sequences`
-- [evidence-based-reviews](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/evidence-based-reviews/SKILL.md) `dist/codex/.agents/skills/evidence-based-reviews`
-- [experiment-design](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/experiment-design/SKILL.md) `dist/codex/.agents/skills/experiment-design`
-- [experimentation-analytics](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/experimentation-analytics/SKILL.md) `dist/codex/.agents/skills/experimentation-analytics`
-- [experimentation-platform-orchestrator](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/experimentation-platform-orchestrator/SKILL.md) `dist/codex/.agents/skills/experimentation-platform-orchestrator`
-- [feature-flagging](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/feature-flagging/SKILL.md) `dist/codex/.agents/skills/feature-flagging`
-- [feature-launch-playbook](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/feature-launch-playbook/SKILL.md) `dist/codex/.agents/skills/feature-launch-playbook`
-- [form-strategy](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/form-strategy/SKILL.md) `dist/codex/.agents/skills/form-strategy`
-- [frontend-component-build](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/frontend-component-build/SKILL.md) `dist/codex/.agents/skills/frontend-component-build`
-- [funnel-flow-architecture](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/funnel-flow-architecture/SKILL.md) `dist/codex/.agents/skills/funnel-flow-architecture`
-- [incident-response](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/incident-response/SKILL.md) `dist/codex/.agents/skills/incident-response`
-- [information-architecture](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/information-architecture/SKILL.md) `dist/codex/.agents/skills/information-architecture`
-- [integration-orchestrator](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/integration-orchestrator/SKILL.md) `dist/codex/.agents/skills/integration-orchestrator`
-- [interactive-product-tour](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/interactive-product-tour/SKILL.md) `dist/codex/.agents/skills/interactive-product-tour`
-- [internationalization](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/internationalization/SKILL.md) `dist/codex/.agents/skills/internationalization`
-- [journey-mapping](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/journey-mapping/SKILL.md) `dist/codex/.agents/skills/journey-mapping`
-- [jtbd-framing](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/jtbd-framing/SKILL.md) `dist/codex/.agents/skills/jtbd-framing`
-- [landing-page-copy](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/landing-page-copy/SKILL.md) `dist/codex/.agents/skills/landing-page-copy`
-- [launch-runbook](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/launch-runbook/SKILL.md) `dist/codex/.agents/skills/launch-runbook`
-- [lead-magnet-design](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/lead-magnet-design/SKILL.md) `dist/codex/.agents/skills/lead-magnet-design`
-- [logo-design](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/logo-design/SKILL.md) `dist/codex/.agents/skills/logo-design`
-- [long-form-content-frameworks](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/long-form-content-frameworks/SKILL.md) `dist/codex/.agents/skills/long-form-content-frameworks`
-- [media-asset-management](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/media-asset-management/SKILL.md) `dist/codex/.agents/skills/media-asset-management`
-- [monitoring-and-alerting](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/monitoring-and-alerting/SKILL.md) `dist/codex/.agents/skills/monitoring-and-alerting`
-- [multi-step-form-design](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/multi-step-form-design/SKILL.md) `dist/codex/.agents/skills/multi-step-form-design`
-- [okr-design](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/okr-design/SKILL.md) `dist/codex/.agents/skills/okr-design`
-- [onboarding-wizard-design](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/onboarding-wizard-design/SKILL.md) `dist/codex/.agents/skills/onboarding-wizard-design`
-- [oss-contribution-research](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/oss-contribution-research/SKILL.md) `dist/codex/.agents/skills/oss-contribution-research`
-- [paid-media-strategy](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/paid-media-strategy/SKILL.md) `dist/codex/.agents/skills/paid-media-strategy`
-- [performance-optimization](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/performance-optimization/SKILL.md) `dist/codex/.agents/skills/performance-optimization`
-- [pillar-content-architecture](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/pillar-content-architecture/SKILL.md) `dist/codex/.agents/skills/pillar-content-architecture`
-- [pm-spec-writing](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/pm-spec-writing/SKILL.md) `dist/codex/.agents/skills/pm-spec-writing`
-- [product-analytics-setup](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/product-analytics-setup/SKILL.md) `dist/codex/.agents/skills/product-analytics-setup`
-- [product-configurator-design](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/product-configurator-design/SKILL.md) `dist/codex/.agents/skills/product-configurator-design`
-- [programmatic-seo](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/programmatic-seo/SKILL.md) `dist/codex/.agents/skills/programmatic-seo`
-- [qa-testing](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/qa-testing/SKILL.md) `dist/codex/.agents/skills/qa-testing`
-- [quiz-and-assessment-design](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/quiz-and-assessment-design/SKILL.md) `dist/codex/.agents/skills/quiz-and-assessment-design`
-- [release-management](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/release-management/SKILL.md) `dist/codex/.agents/skills/release-management`
-- [roadmap-planning](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/roadmap-planning/SKILL.md) `dist/codex/.agents/skills/roadmap-planning`
-- [scheduler-and-booking-design](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/scheduler-and-booking-design/SKILL.md) `dist/codex/.agents/skills/scheduler-and-booking-design`
-- [security-baseline](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/security-baseline/SKILL.md) `dist/codex/.agents/skills/security-baseline`
-- [seo-aeo-geo](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/seo-aeo-geo/SKILL.md) `dist/codex/.agents/skills/seo-aeo-geo`
-- [seo-audit-orchestration](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/seo-audit-orchestration/SKILL.md) `dist/codex/.agents/skills/seo-audit-orchestration`
-- [seo-backlink-audit](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/seo-backlink-audit/SKILL.md) `dist/codex/.agents/skills/seo-backlink-audit`
-- [seo-competitor](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/seo-competitor/SKILL.md) `dist/codex/.agents/skills/seo-competitor`
-- [seo-content-audit](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/seo-content-audit/SKILL.md) `dist/codex/.agents/skills/seo-content-audit`
-- [seo-content-gap-audit](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/seo-content-gap-audit/SKILL.md) `dist/codex/.agents/skills/seo-content-gap-audit`
-- [seo-keyword-gap-audit](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/seo-keyword-gap-audit/SKILL.md) `dist/codex/.agents/skills/seo-keyword-gap-audit`
-- [seo-keyword](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/seo-keyword/SKILL.md) `dist/codex/.agents/skills/seo-keyword`
-- [seo-offpage](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/seo-offpage/SKILL.md) `dist/codex/.agents/skills/seo-offpage`
-- [seo-onpage](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/seo-onpage/SKILL.md) `dist/codex/.agents/skills/seo-onpage`
-- [seo-rank-tracking](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/seo-rank-tracking/SKILL.md) `dist/codex/.agents/skills/seo-rank-tracking`
-- [seo-site-health-audit](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/seo-site-health-audit/SKILL.md) `dist/codex/.agents/skills/seo-site-health-audit`
-- [seo-technical](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/seo-technical/SKILL.md) `dist/codex/.agents/skills/seo-technical`
-- [seo-traffic-diagnosis](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/seo-traffic-diagnosis/SKILL.md) `dist/codex/.agents/skills/seo-traffic-diagnosis`
-- [skill-creation-walkthrough](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/skill-creation-walkthrough/SKILL.md) `dist/codex/.agents/skills/skill-creation-walkthrough`
-- [sprint-operations](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/sprint-operations/SKILL.md) `dist/codex/.agents/skills/sprint-operations`
-- [stakeholder-communication](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/stakeholder-communication/SKILL.md) `dist/codex/.agents/skills/stakeholder-communication`
-- [team-onboarding-playbook](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/team-onboarding-playbook/SKILL.md) `dist/codex/.agents/skills/team-onboarding-playbook`
-- [test-case-authoring](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/test-case-authoring/SKILL.md) `dist/codex/.agents/skills/test-case-authoring`
-- [ticket-authoring](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/ticket-authoring/SKILL.md) `dist/codex/.agents/skills/ticket-authoring`
-- [upgrade-flow-design](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/upgrade-flow-design/SKILL.md) `dist/codex/.agents/skills/upgrade-flow-design`
-- [usability-testing](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/usability-testing/SKILL.md) `dist/codex/.agents/skills/usability-testing`
-- [user-feedback-aggregation](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/user-feedback-aggregation/SKILL.md) `dist/codex/.agents/skills/user-feedback-aggregation`
-- [ux-research](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/ux-research/SKILL.md) `dist/codex/.agents/skills/ux-research`
-- [vendor-evaluation](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/vendor-evaluation/SKILL.md) `dist/codex/.agents/skills/vendor-evaluation`
-- [vertical-site-conventions](https://github.com/rampstackco/claude-skills/blob/main/dist/codex/.agents/skills/vertical-site-conventions/SKILL.md) `dist/codex/.agents/skills/vertical-site-conventions`
-- [accessibility-audit](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/accessibility-audit/SKILL.md) `dist/pi/.agents/skills/accessibility-audit`
-- [ads-creative-development](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/ads-creative-development/SKILL.md) `dist/pi/.agents/skills/ads-creative-development`
-- [ads-performance-analytics](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/ads-performance-analytics/SKILL.md) `dist/pi/.agents/skills/ads-performance-analytics`
-- [after-action-report](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/after-action-report/SKILL.md) `dist/pi/.agents/skills/after-action-report`
-- [ai-content-collaboration](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/ai-content-collaboration/SKILL.md) `dist/pi/.agents/skills/ai-content-collaboration`
-- [analytics-strategy](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/analytics-strategy/SKILL.md) `dist/pi/.agents/skills/analytics-strategy`
-- [art-direction](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/art-direction/SKILL.md) `dist/pi/.agents/skills/art-direction`
-- [backlog-triage](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/backlog-triage/SKILL.md) `dist/pi/.agents/skills/backlog-triage`
-- [backup-and-disaster-recovery](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/backup-and-disaster-recovery/SKILL.md) `dist/pi/.agents/skills/backup-and-disaster-recovery`
-- [beta-program-management](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/beta-program-management/SKILL.md) `dist/pi/.agents/skills/beta-program-management`
-- [brand-archetype-system](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/brand-archetype-system/SKILL.md) `dist/pi/.agents/skills/brand-archetype-system`
-- [brand-discovery](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/brand-discovery/SKILL.md) `dist/pi/.agents/skills/brand-discovery`
-- [brand-ideation](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/brand-ideation/SKILL.md) `dist/pi/.agents/skills/brand-ideation`
-- [brand-identity](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/brand-identity/SKILL.md) `dist/pi/.agents/skills/brand-identity`
-- [brand-style-guide](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/brand-style-guide/SKILL.md) `dist/pi/.agents/skills/brand-style-guide`
-- [brand-voice](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/brand-voice/SKILL.md) `dist/pi/.agents/skills/brand-voice`
-- [calculator-design](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/calculator-design/SKILL.md) `dist/pi/.agents/skills/calculator-design`
-- [chatbot-flow-design](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/chatbot-flow-design/SKILL.md) `dist/pi/.agents/skills/chatbot-flow-design`
-- [code-review-web](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/code-review-web/SKILL.md) `dist/pi/.agents/skills/code-review-web`
-- [comparison-tool-design](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/comparison-tool-design/SKILL.md) `dist/pi/.agents/skills/comparison-tool-design`
-- [competitor-experience-audit](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/competitor-experience-audit/SKILL.md) `dist/pi/.agents/skills/competitor-experience-audit`
-- [content-and-copy](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/content-and-copy/SKILL.md) `dist/pi/.agents/skills/content-and-copy`
-- [content-brief-authoring](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/content-brief-authoring/SKILL.md) `dist/pi/.agents/skills/content-brief-authoring`
-- [content-distribution](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/content-distribution/SKILL.md) `dist/pi/.agents/skills/content-distribution`
-- [content-migration](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/content-migration/SKILL.md) `dist/pi/.agents/skills/content-migration`
-- [content-refresh-system](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/content-refresh-system/SKILL.md) `dist/pi/.agents/skills/content-refresh-system`
-- [content-repurposing](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/content-repurposing/SKILL.md) `dist/pi/.agents/skills/content-repurposing`
-- [content-strategy](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/content-strategy/SKILL.md) `dist/pi/.agents/skills/content-strategy`
-- [cost-optimization](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/cost-optimization/SKILL.md) `dist/pi/.agents/skills/cost-optimization`
-- [creative-brief-selector](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/creative-brief-selector/SKILL.md) `dist/pi/.agents/skills/creative-brief-selector`
-- [creative-brief](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/creative-brief/SKILL.md) `dist/pi/.agents/skills/creative-brief`
-- [creative-direction](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/creative-direction/SKILL.md) `dist/pi/.agents/skills/creative-direction`
-- [cro-optimization](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/cro-optimization/SKILL.md) `dist/pi/.agents/skills/cro-optimization`
-- [data-warehouse-experimentation](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/data-warehouse-experimentation/SKILL.md) `dist/pi/.agents/skills/data-warehouse-experimentation`
-- [dependency-management](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/dependency-management/SKILL.md) `dist/pi/.agents/skills/dependency-management`
-- [design-standards](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/design-standards/SKILL.md) `dist/pi/.agents/skills/design-standards`
-- [design-system](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/design-system/SKILL.md) `dist/pi/.agents/skills/design-system`
-- [discovery-research-synthesis](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/discovery-research-synthesis/SKILL.md) `dist/pi/.agents/skills/discovery-research-synthesis`
-- [dispatch-authoring](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/dispatch-authoring/SKILL.md) `dist/pi/.agents/skills/dispatch-authoring`
-- [documentation-strategy](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/documentation-strategy/SKILL.md) `dist/pi/.agents/skills/documentation-strategy`
-- [domain-strategy](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/domain-strategy/SKILL.md) `dist/pi/.agents/skills/domain-strategy`
-- [editorial-qa](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/editorial-qa/SKILL.md) `dist/pi/.agents/skills/editorial-qa`
-- [email-deliverability](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/email-deliverability/SKILL.md) `dist/pi/.agents/skills/email-deliverability`
-- [email-sequences](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/email-sequences/SKILL.md) `dist/pi/.agents/skills/email-sequences`
-- [evidence-based-reviews](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/evidence-based-reviews/SKILL.md) `dist/pi/.agents/skills/evidence-based-reviews`
-- [experiment-design](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/experiment-design/SKILL.md) `dist/pi/.agents/skills/experiment-design`
-- [experimentation-analytics](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/experimentation-analytics/SKILL.md) `dist/pi/.agents/skills/experimentation-analytics`
-- [experimentation-platform-orchestrator](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/experimentation-platform-orchestrator/SKILL.md) `dist/pi/.agents/skills/experimentation-platform-orchestrator`
-- [feature-flagging](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/feature-flagging/SKILL.md) `dist/pi/.agents/skills/feature-flagging`
-- [feature-launch-playbook](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/feature-launch-playbook/SKILL.md) `dist/pi/.agents/skills/feature-launch-playbook`
-- [form-strategy](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/form-strategy/SKILL.md) `dist/pi/.agents/skills/form-strategy`
-- [frontend-component-build](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/frontend-component-build/SKILL.md) `dist/pi/.agents/skills/frontend-component-build`
-- [funnel-flow-architecture](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/funnel-flow-architecture/SKILL.md) `dist/pi/.agents/skills/funnel-flow-architecture`
-- [incident-response](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/incident-response/SKILL.md) `dist/pi/.agents/skills/incident-response`
-- [information-architecture](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/information-architecture/SKILL.md) `dist/pi/.agents/skills/information-architecture`
-- [integration-orchestrator](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/integration-orchestrator/SKILL.md) `dist/pi/.agents/skills/integration-orchestrator`
-- [interactive-product-tour](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/interactive-product-tour/SKILL.md) `dist/pi/.agents/skills/interactive-product-tour`
-- [internationalization](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/internationalization/SKILL.md) `dist/pi/.agents/skills/internationalization`
-- [journey-mapping](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/journey-mapping/SKILL.md) `dist/pi/.agents/skills/journey-mapping`
-- [jtbd-framing](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/jtbd-framing/SKILL.md) `dist/pi/.agents/skills/jtbd-framing`
-- [landing-page-copy](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/landing-page-copy/SKILL.md) `dist/pi/.agents/skills/landing-page-copy`
-- [launch-runbook](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/launch-runbook/SKILL.md) `dist/pi/.agents/skills/launch-runbook`
-- [lead-magnet-design](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/lead-magnet-design/SKILL.md) `dist/pi/.agents/skills/lead-magnet-design`
-- [logo-design](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/logo-design/SKILL.md) `dist/pi/.agents/skills/logo-design`
-- [long-form-content-frameworks](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/long-form-content-frameworks/SKILL.md) `dist/pi/.agents/skills/long-form-content-frameworks`
-- [media-asset-management](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/media-asset-management/SKILL.md) `dist/pi/.agents/skills/media-asset-management`
-- [monitoring-and-alerting](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/monitoring-and-alerting/SKILL.md) `dist/pi/.agents/skills/monitoring-and-alerting`
-- [multi-step-form-design](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/multi-step-form-design/SKILL.md) `dist/pi/.agents/skills/multi-step-form-design`
-- [okr-design](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/okr-design/SKILL.md) `dist/pi/.agents/skills/okr-design`
-- [onboarding-wizard-design](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/onboarding-wizard-design/SKILL.md) `dist/pi/.agents/skills/onboarding-wizard-design`
-- [oss-contribution-research](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/oss-contribution-research/SKILL.md) `dist/pi/.agents/skills/oss-contribution-research`
-- [paid-media-strategy](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/paid-media-strategy/SKILL.md) `dist/pi/.agents/skills/paid-media-strategy`
-- [performance-optimization](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/performance-optimization/SKILL.md) `dist/pi/.agents/skills/performance-optimization`
-- [pillar-content-architecture](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/pillar-content-architecture/SKILL.md) `dist/pi/.agents/skills/pillar-content-architecture`
-- [pm-spec-writing](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/pm-spec-writing/SKILL.md) `dist/pi/.agents/skills/pm-spec-writing`
-- [product-analytics-setup](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/product-analytics-setup/SKILL.md) `dist/pi/.agents/skills/product-analytics-setup`
-- [product-configurator-design](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/product-configurator-design/SKILL.md) `dist/pi/.agents/skills/product-configurator-design`
-- [programmatic-seo](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/programmatic-seo/SKILL.md) `dist/pi/.agents/skills/programmatic-seo`
-- [qa-testing](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/qa-testing/SKILL.md) `dist/pi/.agents/skills/qa-testing`
-- [quiz-and-assessment-design](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/quiz-and-assessment-design/SKILL.md) `dist/pi/.agents/skills/quiz-and-assessment-design`
-- [release-management](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/release-management/SKILL.md) `dist/pi/.agents/skills/release-management`
-- [roadmap-planning](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/roadmap-planning/SKILL.md) `dist/pi/.agents/skills/roadmap-planning`
-- [scheduler-and-booking-design](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/scheduler-and-booking-design/SKILL.md) `dist/pi/.agents/skills/scheduler-and-booking-design`
-- [security-baseline](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/security-baseline/SKILL.md) `dist/pi/.agents/skills/security-baseline`
-- [seo-aeo-geo](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/seo-aeo-geo/SKILL.md) `dist/pi/.agents/skills/seo-aeo-geo`
-- [seo-audit-orchestration](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/seo-audit-orchestration/SKILL.md) `dist/pi/.agents/skills/seo-audit-orchestration`
-- [seo-backlink-audit](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/seo-backlink-audit/SKILL.md) `dist/pi/.agents/skills/seo-backlink-audit`
-- [seo-competitor](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/seo-competitor/SKILL.md) `dist/pi/.agents/skills/seo-competitor`
-- [seo-content-audit](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/seo-content-audit/SKILL.md) `dist/pi/.agents/skills/seo-content-audit`
-- [seo-content-gap-audit](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/seo-content-gap-audit/SKILL.md) `dist/pi/.agents/skills/seo-content-gap-audit`
-- [seo-keyword-gap-audit](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/seo-keyword-gap-audit/SKILL.md) `dist/pi/.agents/skills/seo-keyword-gap-audit`
-- [seo-keyword](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/seo-keyword/SKILL.md) `dist/pi/.agents/skills/seo-keyword`
-- [seo-offpage](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/seo-offpage/SKILL.md) `dist/pi/.agents/skills/seo-offpage`
-- [seo-onpage](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/seo-onpage/SKILL.md) `dist/pi/.agents/skills/seo-onpage`
-- [seo-rank-tracking](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/seo-rank-tracking/SKILL.md) `dist/pi/.agents/skills/seo-rank-tracking`
-- [seo-site-health-audit](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/seo-site-health-audit/SKILL.md) `dist/pi/.agents/skills/seo-site-health-audit`
-- [seo-technical](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/seo-technical/SKILL.md) `dist/pi/.agents/skills/seo-technical`
-- [seo-traffic-diagnosis](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/seo-traffic-diagnosis/SKILL.md) `dist/pi/.agents/skills/seo-traffic-diagnosis`
-- [skill-creation-walkthrough](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/skill-creation-walkthrough/SKILL.md) `dist/pi/.agents/skills/skill-creation-walkthrough`
-- [sprint-operations](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/sprint-operations/SKILL.md) `dist/pi/.agents/skills/sprint-operations`
-- [stakeholder-communication](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/stakeholder-communication/SKILL.md) `dist/pi/.agents/skills/stakeholder-communication`
-- [team-onboarding-playbook](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/team-onboarding-playbook/SKILL.md) `dist/pi/.agents/skills/team-onboarding-playbook`
-- [test-case-authoring](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/test-case-authoring/SKILL.md) `dist/pi/.agents/skills/test-case-authoring`
-- [ticket-authoring](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/ticket-authoring/SKILL.md) `dist/pi/.agents/skills/ticket-authoring`
-- [upgrade-flow-design](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/upgrade-flow-design/SKILL.md) `dist/pi/.agents/skills/upgrade-flow-design`
-- [usability-testing](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/usability-testing/SKILL.md) `dist/pi/.agents/skills/usability-testing`
-- [user-feedback-aggregation](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/user-feedback-aggregation/SKILL.md) `dist/pi/.agents/skills/user-feedback-aggregation`
-- [ux-research](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/ux-research/SKILL.md) `dist/pi/.agents/skills/ux-research`
-- [vendor-evaluation](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/vendor-evaluation/SKILL.md) `dist/pi/.agents/skills/vendor-evaluation`
-- [vertical-site-conventions](https://github.com/rampstackco/claude-skills/blob/main/dist/pi/.agents/skills/vertical-site-conventions/SKILL.md) `dist/pi/.agents/skills/vertical-site-conventions`
-- [accessibility-audit](https://github.com/rampstackco/claude-skills/blob/main/skills/accessibility-audit/SKILL.md) `skills/accessibility-audit`
-- [ads-creative-development](https://github.com/rampstackco/claude-skills/blob/main/skills/ads-creative-development/SKILL.md) `skills/ads-creative-development`
-- [ads-performance-analytics](https://github.com/rampstackco/claude-skills/blob/main/skills/ads-performance-analytics/SKILL.md) `skills/ads-performance-analytics`
-- [after-action-report](https://github.com/rampstackco/claude-skills/blob/main/skills/after-action-report/SKILL.md) `skills/after-action-report`
-- [ai-content-collaboration](https://github.com/rampstackco/claude-skills/blob/main/skills/ai-content-collaboration/SKILL.md) `skills/ai-content-collaboration`
-- [analytics-strategy](https://github.com/rampstackco/claude-skills/blob/main/skills/analytics-strategy/SKILL.md) `skills/analytics-strategy`
-- [art-direction](https://github.com/rampstackco/claude-skills/blob/main/skills/art-direction/SKILL.md) `skills/art-direction`
-- [backlog-triage](https://github.com/rampstackco/claude-skills/blob/main/skills/backlog-triage/SKILL.md) `skills/backlog-triage`
-- [backup-and-disaster-recovery](https://github.com/rampstackco/claude-skills/blob/main/skills/backup-and-disaster-recovery/SKILL.md) `skills/backup-and-disaster-recovery`
-- [beta-program-management](https://github.com/rampstackco/claude-skills/blob/main/skills/beta-program-management/SKILL.md) `skills/beta-program-management`
-- [brand-archetype-system](https://github.com/rampstackco/claude-skills/blob/main/skills/brand-archetype-system/SKILL.md) `skills/brand-archetype-system`
-- [brand-discovery](https://github.com/rampstackco/claude-skills/blob/main/skills/brand-discovery/SKILL.md) `skills/brand-discovery`
-- [brand-ideation](https://github.com/rampstackco/claude-skills/blob/main/skills/brand-ideation/SKILL.md) `skills/brand-ideation`
-- [brand-identity](https://github.com/rampstackco/claude-skills/blob/main/skills/brand-identity/SKILL.md) `skills/brand-identity`
-- [brand-style-guide](https://github.com/rampstackco/claude-skills/blob/main/skills/brand-style-guide/SKILL.md) `skills/brand-style-guide`
-- [brand-voice](https://github.com/rampstackco/claude-skills/blob/main/skills/brand-voice/SKILL.md) `skills/brand-voice`
-- [calculator-design](https://github.com/rampstackco/claude-skills/blob/main/skills/calculator-design/SKILL.md) `skills/calculator-design`
-- [chatbot-flow-design](https://github.com/rampstackco/claude-skills/blob/main/skills/chatbot-flow-design/SKILL.md) `skills/chatbot-flow-design`
-- [code-review-web](https://github.com/rampstackco/claude-skills/blob/main/skills/code-review-web/SKILL.md) `skills/code-review-web`
-- [comparison-tool-design](https://github.com/rampstackco/claude-skills/blob/main/skills/comparison-tool-design/SKILL.md) `skills/comparison-tool-design`
-- [competitor-experience-audit](https://github.com/rampstackco/claude-skills/blob/main/skills/competitor-experience-audit/SKILL.md) `skills/competitor-experience-audit`
-- [content-and-copy](https://github.com/rampstackco/claude-skills/blob/main/skills/content-and-copy/SKILL.md) `skills/content-and-copy`
-- [content-brief-authoring](https://github.com/rampstackco/claude-skills/blob/main/skills/content-brief-authoring/SKILL.md) `skills/content-brief-authoring`
-- [content-distribution](https://github.com/rampstackco/claude-skills/blob/main/skills/content-distribution/SKILL.md) `skills/content-distribution`
-- [content-migration](https://github.com/rampstackco/claude-skills/blob/main/skills/content-migration/SKILL.md) `skills/content-migration`
-- [content-refresh-system](https://github.com/rampstackco/claude-skills/blob/main/skills/content-refresh-system/SKILL.md) `skills/content-refresh-system`
-- [content-repurposing](https://github.com/rampstackco/claude-skills/blob/main/skills/content-repurposing/SKILL.md) `skills/content-repurposing`
-- [content-strategy](https://github.com/rampstackco/claude-skills/blob/main/skills/content-strategy/SKILL.md) `skills/content-strategy`
-- [cost-optimization](https://github.com/rampstackco/claude-skills/blob/main/skills/cost-optimization/SKILL.md) `skills/cost-optimization`
-- [creative-brief-selector](https://github.com/rampstackco/claude-skills/blob/main/skills/creative-brief-selector/SKILL.md) `skills/creative-brief-selector`
-- [creative-brief](https://github.com/rampstackco/claude-skills/blob/main/skills/creative-brief/SKILL.md) `skills/creative-brief`
-- [creative-direction](https://github.com/rampstackco/claude-skills/blob/main/skills/creative-direction/SKILL.md) `skills/creative-direction`
-- [cro-optimization](https://github.com/rampstackco/claude-skills/blob/main/skills/cro-optimization/SKILL.md) `skills/cro-optimization`
-- [data-warehouse-experimentation](https://github.com/rampstackco/claude-skills/blob/main/skills/data-warehouse-experimentation/SKILL.md) `skills/data-warehouse-experimentation`
-- [dependency-management](https://github.com/rampstackco/claude-skills/blob/main/skills/dependency-management/SKILL.md) `skills/dependency-management`
-- [design-standards](https://github.com/rampstackco/claude-skills/blob/main/skills/design-standards/SKILL.md) `skills/design-standards`
-- [design-system](https://github.com/rampstackco/claude-skills/blob/main/skills/design-system/SKILL.md) `skills/design-system`
-- [discovery-research-synthesis](https://github.com/rampstackco/claude-skills/blob/main/skills/discovery-research-synthesis/SKILL.md) `skills/discovery-research-synthesis`
-- [dispatch-authoring](https://github.com/rampstackco/claude-skills/blob/main/skills/dispatch-authoring/SKILL.md) `skills/dispatch-authoring`
-- [documentation-strategy](https://github.com/rampstackco/claude-skills/blob/main/skills/documentation-strategy/SKILL.md) `skills/documentation-strategy`
-- [domain-strategy](https://github.com/rampstackco/claude-skills/blob/main/skills/domain-strategy/SKILL.md) `skills/domain-strategy`
-- [editorial-qa](https://github.com/rampstackco/claude-skills/blob/main/skills/editorial-qa/SKILL.md) `skills/editorial-qa`
-- [email-deliverability](https://github.com/rampstackco/claude-skills/blob/main/skills/email-deliverability/SKILL.md) `skills/email-deliverability`
-- [email-sequences](https://github.com/rampstackco/claude-skills/blob/main/skills/email-sequences/SKILL.md) `skills/email-sequences`
-- [evidence-based-reviews](https://github.com/rampstackco/claude-skills/blob/main/skills/evidence-based-reviews/SKILL.md) `skills/evidence-based-reviews`
-- [experiment-design](https://github.com/rampstackco/claude-skills/blob/main/skills/experiment-design/SKILL.md) `skills/experiment-design`
-- [experimentation-analytics](https://github.com/rampstackco/claude-skills/blob/main/skills/experimentation-analytics/SKILL.md) `skills/experimentation-analytics`
-- [experimentation-platform-orchestrator](https://github.com/rampstackco/claude-skills/blob/main/skills/experimentation-platform-orchestrator/SKILL.md) `skills/experimentation-platform-orchestrator`
-- [feature-flagging](https://github.com/rampstackco/claude-skills/blob/main/skills/feature-flagging/SKILL.md) `skills/feature-flagging`
-- [feature-launch-playbook](https://github.com/rampstackco/claude-skills/blob/main/skills/feature-launch-playbook/SKILL.md) `skills/feature-launch-playbook`
-- [form-strategy](https://github.com/rampstackco/claude-skills/blob/main/skills/form-strategy/SKILL.md) `skills/form-strategy`
-- [frontend-component-build](https://github.com/rampstackco/claude-skills/blob/main/skills/frontend-component-build/SKILL.md) `skills/frontend-component-build`
-- [funnel-flow-architecture](https://github.com/rampstackco/claude-skills/blob/main/skills/funnel-flow-architecture/SKILL.md) `skills/funnel-flow-architecture`
-- [incident-response](https://github.com/rampstackco/claude-skills/blob/main/skills/incident-response/SKILL.md) `skills/incident-response`
-- [information-architecture](https://github.com/rampstackco/claude-skills/blob/main/skills/information-architecture/SKILL.md) `skills/information-architecture`
-- [integration-orchestrator](https://github.com/rampstackco/claude-skills/blob/main/skills/integration-orchestrator/SKILL.md) `skills/integration-orchestrator`
-- [interactive-product-tour](https://github.com/rampstackco/claude-skills/blob/main/skills/interactive-product-tour/SKILL.md) `skills/interactive-product-tour`
-- [internationalization](https://github.com/rampstackco/claude-skills/blob/main/skills/internationalization/SKILL.md) `skills/internationalization`
-- [journey-mapping](https://github.com/rampstackco/claude-skills/blob/main/skills/journey-mapping/SKILL.md) `skills/journey-mapping`
-- [jtbd-framing](https://github.com/rampstackco/claude-skills/blob/main/skills/jtbd-framing/SKILL.md) `skills/jtbd-framing`
-- [landing-page-copy](https://github.com/rampstackco/claude-skills/blob/main/skills/landing-page-copy/SKILL.md) `skills/landing-page-copy`
-- [launch-runbook](https://github.com/rampstackco/claude-skills/blob/main/skills/launch-runbook/SKILL.md) `skills/launch-runbook`
-- [lead-magnet-design](https://github.com/rampstackco/claude-skills/blob/main/skills/lead-magnet-design/SKILL.md) `skills/lead-magnet-design`
-- [logo-design](https://github.com/rampstackco/claude-skills/blob/main/skills/logo-design/SKILL.md) `skills/logo-design`
-- [long-form-content-frameworks](https://github.com/rampstackco/claude-skills/blob/main/skills/long-form-content-frameworks/SKILL.md) `skills/long-form-content-frameworks`
-- [media-asset-management](https://github.com/rampstackco/claude-skills/blob/main/skills/media-asset-management/SKILL.md) `skills/media-asset-management`
-- [monitoring-and-alerting](https://github.com/rampstackco/claude-skills/blob/main/skills/monitoring-and-alerting/SKILL.md) `skills/monitoring-and-alerting`
-- [multi-step-form-design](https://github.com/rampstackco/claude-skills/blob/main/skills/multi-step-form-design/SKILL.md) `skills/multi-step-form-design`
-- [okr-design](https://github.com/rampstackco/claude-skills/blob/main/skills/okr-design/SKILL.md) `skills/okr-design`
-- [onboarding-wizard-design](https://github.com/rampstackco/claude-skills/blob/main/skills/onboarding-wizard-design/SKILL.md) `skills/onboarding-wizard-design`
-- [oss-contribution-research](https://github.com/rampstackco/claude-skills/blob/main/skills/oss-contribution-research/SKILL.md) `skills/oss-contribution-research`
-- [paid-media-strategy](https://github.com/rampstackco/claude-skills/blob/main/skills/paid-media-strategy/SKILL.md) `skills/paid-media-strategy`
-- [performance-optimization](https://github.com/rampstackco/claude-skills/blob/main/skills/performance-optimization/SKILL.md) `skills/performance-optimization`
-- [pillar-content-architecture](https://github.com/rampstackco/claude-skills/blob/main/skills/pillar-content-architecture/SKILL.md) `skills/pillar-content-architecture`
-- [pm-spec-writing](https://github.com/rampstackco/claude-skills/blob/main/skills/pm-spec-writing/SKILL.md) `skills/pm-spec-writing`
-- [product-analytics-setup](https://github.com/rampstackco/claude-skills/blob/main/skills/product-analytics-setup/SKILL.md) `skills/product-analytics-setup`
-- [product-configurator-design](https://github.com/rampstackco/claude-skills/blob/main/skills/product-configurator-design/SKILL.md) `skills/product-configurator-design`
-- [programmatic-seo](https://github.com/rampstackco/claude-skills/blob/main/skills/programmatic-seo/SKILL.md) `skills/programmatic-seo`
-- [qa-testing](https://github.com/rampstackco/claude-skills/blob/main/skills/qa-testing/SKILL.md) `skills/qa-testing`
-- [quiz-and-assessment-design](https://github.com/rampstackco/claude-skills/blob/main/skills/quiz-and-assessment-design/SKILL.md) `skills/quiz-and-assessment-design`
-- ...and 30 more: browse https://github.com/rampstackco/claude-skills or use `scripts/skills.py search`
+- [accessibility-audit](https://github.com/rampstackco/claude-skills/blob/main/skills/accessibility-audit/SKILL.md) `skills/accessibility-audit` (3 copies): Run a comprehensive WCAG accessibility audit covering perceivable, operable, understandable, and robust principles. Use…
+- [ads-creative-development](https://github.com/rampstackco/claude-skills/blob/main/skills/ads-creative-development/SKILL.md) `skills/ads-creative-development` (3 copies): How to produce ad creative that converts at performance scale. Hook patterns, format selection, video pacing, variation…
+- [ads-performance-analytics](https://github.com/rampstackco/claude-skills/blob/main/skills/ads-performance-analytics/SKILL.md) `skills/ads-performance-analytics` (3 copies): How to read paid media dashboards without fooling yourself. Attribution models, platform reporting quirks, multi-platfo…
+- [after-action-report](https://github.com/rampstackco/claude-skills/blob/main/skills/after-action-report/SKILL.md) `skills/after-action-report` (3 copies): Run a structured after-action review (postmortem, retrospective) on a launch, incident, or completed project to capture…
+- [ai-content-collaboration](https://github.com/rampstackco/claude-skills/blob/main/skills/ai-content-collaboration/SKILL.md) `skills/ai-content-collaboration` (3 copies): How humans and AI compose in content workflows. Where AI legitimately participates, where humans must own, hybrid workf…
+- [analytics-strategy](https://github.com/rampstackco/claude-skills/blob/main/skills/analytics-strategy/SKILL.md) `skills/analytics-strategy` (3 copies): Design measurement frameworks including event taxonomy, KPI hierarchy, dashboard architecture, attribution models, and…
+- [art-direction](https://github.com/rampstackco/claude-skills/blob/main/skills/art-direction/SKILL.md) `skills/art-direction` (3 copies): Direct visual and creative work for campaigns, photography, illustration, video, and branded experiences. Use this skil…
+- [backlog-triage](https://github.com/rampstackco/claude-skills/blob/main/skills/backlog-triage/SKILL.md) `skills/backlog-triage` (3 copies): Turn an inbox of raw requests (bug reports, feature asks, support escalations, feedback, incident follow-ups) into a ra…
+- [backup-and-disaster-recovery](https://github.com/rampstackco/claude-skills/blob/main/skills/backup-and-disaster-recovery/SKILL.md) `skills/backup-and-disaster-recovery` (3 copies): Plan and run backups, set recovery objectives, and run disaster recovery drills. Use this skill when defining RPO/RTO t…
+- [beta-program-management](https://github.com/rampstackco/claude-skills/blob/main/skills/beta-program-management/SKILL.md) `skills/beta-program-management` (3 copies): Running closed and open betas that produce real signal. Beta participant selection, structured feedback collection, bet…
+- [brand-archetype-system](https://github.com/rampstackco/claude-skills/blob/main/skills/brand-archetype-system/SKILL.md) `skills/brand-archetype-system` (3 copies): Apply pre-composed aesthetic archetype defaults to jumpstart brand design work covering color, typography, layout, voic…
+- [brand-discovery](https://github.com/rampstackco/claude-skills/blob/main/skills/brand-discovery/SKILL.md) `skills/brand-discovery` (3 copies): Run upstream brand discovery covering audience research, competitive landscape, category dynamics, problem space, and p…
+- [brand-ideation](https://github.com/rampstackco/claude-skills/blob/main/skills/brand-ideation/SKILL.md) `skills/brand-ideation` (3 copies): Generate, evaluate, and narrow brand concepts during early ideation including positioning territories, naming candidate…
+- [brand-identity](https://github.com/rampstackco/claude-skills/blob/main/skills/brand-identity/SKILL.md) `skills/brand-identity` (3 copies): Design or evaluate a brand visual identity system covering logo, color, typography, imagery direction, iconography, and…
+- [brand-style-guide](https://github.com/rampstackco/claude-skills/blob/main/skills/brand-style-guide/SKILL.md) `skills/brand-style-guide` (3 copies): Build or audit a comprehensive brand style guide that documents the full brand system including story, logo system, col…
+- [brand-voice](https://github.com/rampstackco/claude-skills/blob/main/skills/brand-voice/SKILL.md) `skills/brand-voice` (3 copies): Develop or document a complete brand voice and tone system covering voice attributes, tone shifts by context, vocabular…
+- [calculator-design](https://github.com/rampstackco/claude-skills/blob/main/skills/calculator-design/SKILL.md) `skills/calculator-design` (3 copies): Designing interactive calculators (ROI calculators, pricing estimators, savings projections, mortgage calculators, cust…
+- [chatbot-flow-design](https://github.com/rampstackco/claude-skills/blob/main/skills/chatbot-flow-design/SKILL.md) `skills/chatbot-flow-design` (3 copies): Designing conversational flows for website chatbots and AI agents. Intent recognition architecture, branching logic, fa…
+- [code-review-web](https://github.com/rampstackco/claude-skills/blob/main/skills/code-review-web/SKILL.md) `skills/code-review-web` (3 copies): Review web application code for bugs, security issues, performance problems, and stack-specific anti-patterns. Use this…
+- [comparison-tool-design](https://github.com/rampstackco/claude-skills/blob/main/skills/comparison-tool-design/SKILL.md) `skills/comparison-tool-design` (3 copies): Designing side-by-side comparison tools (plan-compare, product-compare, alternative-compare) that help users decide rat…
+- [competitor-experience-audit](https://github.com/rampstackco/claude-skills/blob/main/skills/competitor-experience-audit/SKILL.md) `skills/competitor-experience-audit` (3 copies): Audit the brand, UX, and site design of the leading sites in a vertical as a set of observable cross-site patterns, pro…
+- [content-and-copy](https://github.com/rampstackco/claude-skills/blob/main/skills/content-and-copy/SKILL.md) `skills/content-and-copy` (3 copies): Write or edit website copy, blog content, and editorial pieces with attention to voice, structure, and goal. Use this s…
+- [content-brief-authoring](https://github.com/rampstackco/claude-skills/blob/main/skills/content-brief-authoring/SKILL.md) `skills/content-brief-authoring` (3 copies): How to author a content brief that actually guides a writer (human or AI) to produce a piece that ranks, converts, or b…
+- [content-distribution](https://github.com/rampstackco/claude-skills/blob/main/skills/content-distribution/SKILL.md) `skills/content-distribution` (3 copies): Content distribution as a discipline. Owned channels (newsletter, blog, social), earned channels (PR, syndication, ment…
+- [content-migration](https://github.com/rampstackco/claude-skills/blob/main/skills/content-migration/SKILL.md) `skills/content-migration` (3 copies): Move content between platforms, domains, or URL structures while preserving SEO equity, user bookmarks, and integration…
+- [content-refresh-system](https://github.com/rampstackco/claude-skills/blob/main/skills/content-refresh-system/SKILL.md) `skills/content-refresh-system` (3 copies): Systematic content refresh discipline. Quarterly audits, refresh prioritization (which pieces, when, how deep), refresh…
+- [content-repurposing](https://github.com/rampstackco/claude-skills/blob/main/skills/content-repurposing/SKILL.md) `skills/content-repurposing` (3 copies): Cross-format content adaptation. Turning one substantial piece into many derivative formats (blog series, email sequenc…
+- [content-strategy](https://github.com/rampstackco/claude-skills/blob/main/skills/content-strategy/SKILL.md) `skills/content-strategy` (3 copies): Develop a content strategy covering editorial positioning, content pillars, formats, calendar, governance, and topical…
+- [cost-optimization](https://github.com/rampstackco/claude-skills/blob/main/skills/cost-optimization/SKILL.md) `skills/cost-optimization` (3 copies): Audit and reduce infrastructure and tooling costs without sacrificing reliability or velocity. Use this skill when revi…
+- [creative-brief-selector](https://github.com/rampstackco/claude-skills/blob/main/skills/creative-brief-selector/SKILL.md) `skills/creative-brief-selector` (3 copies): Produce a creative brief grounded in live reference sites and deliberately distinct from existing demos, for any new br…
+- [creative-brief](https://github.com/rampstackco/claude-skills/blob/main/skills/creative-brief/SKILL.md) `skills/creative-brief` (3 copies): Create or refine a creative brief that bridges discovery and execution. Use this skill whenever the user is starting a…
+- [creative-direction](https://github.com/rampstackco/claude-skills/blob/main/skills/creative-direction/SKILL.md) `skills/creative-direction` (3 copies): Walk the user through four directional axes (tone register, aesthetic philosophy, audience relationship, sensory ambiti…
+- [cro-optimization](https://github.com/rampstackco/claude-skills/blob/main/skills/cro-optimization/SKILL.md) `skills/cro-optimization` (3 copies): Run conversion rate optimization through hypothesis-driven testing including audit, hypothesis generation, test design,…
+- [data-warehouse-experimentation](https://github.com/rampstackco/claude-skills/blob/main/skills/data-warehouse-experimentation/SKILL.md) `skills/data-warehouse-experimentation` (3 copies): Running experiments out of the data warehouse instead of via dedicated experiment platforms. SQL-based assignment, expo…
+- [dependency-management](https://github.com/rampstackco/claude-skills/blob/main/skills/dependency-management/SKILL.md) `skills/dependency-management` (3 copies): Manage third-party libraries, runtimes, and SaaS dependencies. Use this skill when setting an update cadence, respondin…
+- [design-standards](https://github.com/rampstackco/claude-skills/blob/main/skills/design-standards/SKILL.md) `skills/design-standards` (3 copies): Apply production-grade design standards when building or reviewing pages, components, or UI. Use this skill whenever th…
+- [design-system](https://github.com/rampstackco/claude-skills/blob/main/skills/design-system/SKILL.md) `skills/design-system` (3 copies): Build or audit a design system including component library, design tokens, naming conventions, contribution model, and…
+- [discovery-research-synthesis](https://github.com/rampstackco/claude-skills/blob/main/skills/discovery-research-synthesis/SKILL.md) `skills/discovery-research-synthesis` (3 copies): Turning research artifacts into actionable PM insight. Customer interviews, user research notes, support ticket reviews…
+- [dispatch-authoring](https://github.com/rampstackco/claude-skills/blob/main/skills/dispatch-authoring/SKILL.md) `skills/dispatch-authoring` (3 copies): Write the structured handoff from a planning session to a coding agent: a dispatch with a header, Gate 0 checks, scope,…
+- [documentation-strategy](https://github.com/rampstackco/claude-skills/blob/main/skills/documentation-strategy/SKILL.md) `skills/documentation-strategy` (3 copies): Design and run a documentation system for a team or product. Use this skill when planning what to document, choosing a…
+- [domain-strategy](https://github.com/rampstackco/claude-skills/blob/main/skills/domain-strategy/SKILL.md) `skills/domain-strategy` (3 copies): Plan, manage, and optimize a domain portfolio. Use this skill for DNS architecture decisions, redirect strategies, regi…
+- [editorial-qa](https://github.com/rampstackco/claude-skills/blob/main/skills/editorial-qa/SKILL.md) `skills/editorial-qa` (3 copies): Pre-publish QA framework for content. Brief adherence, voice consistency, fact accuracy, structure and clarity, AI-cont…
+- [email-deliverability](https://github.com/rampstackco/claude-skills/blob/main/skills/email-deliverability/SKILL.md) `skills/email-deliverability` (3 copies): Make sure email actually reaches inboxes. Use this skill when setting up email authentication (SPF, DKIM, DMARC), diagn…
+- [email-sequences](https://github.com/rampstackco/claude-skills/blob/main/skills/email-sequences/SKILL.md) `skills/email-sequences` (3 copies): Design and write email campaigns and sequences including onboarding flows, lifecycle campaigns, transactional emails, n…
+- [evidence-based-reviews](https://github.com/rampstackco/claude-skills/blob/main/skills/evidence-based-reviews/SKILL.md) `skills/evidence-based-reviews` (3 copies): Produce honest product reviews and buying guides without fabricated first-hand experience, using disclosed evidence tie…
+- [experiment-design](https://github.com/rampstackco/claude-skills/blob/main/skills/experiment-design/SKILL.md) `skills/experiment-design` (3 copies): A discipline for designing experiments (A/B tests, multivariate, holdouts) so the results actually answer the question…
+- [experimentation-analytics](https://github.com/rampstackco/claude-skills/blob/main/skills/experimentation-analytics/SKILL.md) `skills/experimentation-analytics` (3 copies): How to read experiment results without fooling yourself. Confidence intervals, p-values, multiple testing, sequential t…
+- [experimentation-platform-orchestrator](https://github.com/rampstackco/claude-skills/blob/main/skills/experimentation-platform-orchestrator/SKILL.md) `skills/experimentation-platform-orchestrator` (3 copies): A platform decision framework for experimentation. When to use Statsig vs PostHog vs GrowthBook vs Optimizely vs Amplit…
+- [feature-flagging](https://github.com/rampstackco/claude-skills/blob/main/skills/feature-flagging/SKILL.md) `skills/feature-flagging` (3 copies): Operational discipline for feature flags as production infrastructure. Flag types, naming, targeting rules, rollout str…
+- [feature-launch-playbook](https://github.com/rampstackco/claude-skills/blob/main/skills/feature-launch-playbook/SKILL.md) `skills/feature-launch-playbook` (3 copies): The operational playbook for launching a feature well. Positioning, internal alignment, customer comms, sales enablemen…
+- [form-strategy](https://github.com/rampstackco/claude-skills/blob/main/skills/form-strategy/SKILL.md) `skills/form-strategy` (3 copies): Design forms that convert, validate well, resist spam, and integrate cleanly with downstream systems. Use this skill wh…
+- [frontend-component-build](https://github.com/rampstackco/claude-skills/blob/main/skills/frontend-component-build/SKILL.md) `skills/frontend-component-build` (3 copies): Build production-ready frontend components with accessible markup, sensible props, defined states, and tested behavior.…
+- [funnel-flow-architecture](https://github.com/rampstackco/claude-skills/blob/main/skills/funnel-flow-architecture/SKILL.md) `skills/funnel-flow-architecture` (3 copies): Architecting cross-tool conversion flows that match audience and stage. Landing page to lead magnet to nurture sequence…
+- [incident-response](https://github.com/rampstackco/claude-skills/blob/main/skills/incident-response/SKILL.md) `skills/incident-response` (3 copies): Manage active production incidents through detection, triage, mitigation, communication, and resolution with structured…
+- [information-architecture](https://github.com/rampstackco/claude-skills/blob/main/skills/information-architecture/SKILL.md) `skills/information-architecture` (3 copies): Design the structure of a website or product including sitemap, navigation, URL structure, content types, taxonomy, and…
+- [integration-orchestrator](https://github.com/rampstackco/claude-skills/blob/main/skills/integration-orchestrator/SKILL.md) `skills/integration-orchestrator` (3 copies): Generate a phased delivery orchestration plan for creative-direction-driven work: which skills run when, what locks at…
+- [interactive-product-tour](https://github.com/rampstackco/claude-skills/blob/main/skills/interactive-product-tour/SKILL.md) `skills/interactive-product-tour` (3 copies): Designing in-product tours, tooltips, and contextual help that teach product capabilities without becoming friction. Tr…
+- [internationalization](https://github.com/rampstackco/claude-skills/blob/main/skills/internationalization/SKILL.md) `skills/internationalization` (3 copies): Plan and run a multi-language or multi-region site. Use this skill when adding new locales, choosing URL structure for…
+- [journey-mapping](https://github.com/rampstackco/claude-skills/blob/main/skills/journey-mapping/SKILL.md) `skills/journey-mapping` (3 copies): Build customer journey maps and service blueprints that visualize the end-to-end user experience including touchpoints,…
+- [jtbd-framing](https://github.com/rampstackco/claude-skills/blob/main/skills/jtbd-framing/SKILL.md) `skills/jtbd-framing` (3 copies): The Jobs-to-be-Done framework as applied product methodology. Job statements, struggling moments, hire and fire criteri…
+- [landing-page-copy](https://github.com/rampstackco/claude-skills/blob/main/skills/landing-page-copy/SKILL.md) `skills/landing-page-copy` (3 copies): Write landing page copy with attention to the hero, value proposition, social proof, objection handling, and conversion…
+- [launch-runbook](https://github.com/rampstackco/claude-skills/blob/main/skills/launch-runbook/SKILL.md) `skills/launch-runbook` (3 copies): Plan and execute a launch runbook covering pre-launch verification, go-live procedures, DNS cutover, post-launch monito…
+- [lead-magnet-design](https://github.com/rampstackco/claude-skills/blob/main/skills/lead-magnet-design/SKILL.md) `skills/lead-magnet-design` (3 copies): Designing lead magnets that earn the email. The discipline of building gated content (ebooks, templates, checklists, sw…
+- [logo-design](https://github.com/rampstackco/claude-skills/blob/main/skills/logo-design/SKILL.md) `skills/logo-design` (3 copies): Generate logo variants for a brand, producing multiple production-grade marks across different architectures (wordmark,…
+- [long-form-content-frameworks](https://github.com/rampstackco/claude-skills/blob/main/skills/long-form-content-frameworks/SKILL.md) `skills/long-form-content-frameworks` (3 copies): Patterns for individual long-form content pieces. Case studies, whitepapers, research reports, definitive guides, manif…
+- [media-asset-management](https://github.com/rampstackco/claude-skills/blob/main/skills/media-asset-management/SKILL.md) `skills/media-asset-management` (3 copies): Plan and run a media pipeline for images, video, and downloadable assets. Use this skill when designing image storage a…
+- [monitoring-and-alerting](https://github.com/rampstackco/claude-skills/blob/main/skills/monitoring-and-alerting/SKILL.md) `skills/monitoring-and-alerting` (3 copies): Design and run a monitoring system for a website or web app. Use this skill when setting up uptime checks, defining SLO…
+- [multi-step-form-design](https://github.com/rampstackco/claude-skills/blob/main/skills/multi-step-form-design/SKILL.md) `skills/multi-step-form-design` (3 copies): Designing forms with multiple steps, progress indicators, conditional logic, and save-and-resume mechanics. The discipl…
+- [okr-design](https://github.com/rampstackco/claude-skills/blob/main/skills/okr-design/SKILL.md) `skills/okr-design` (3 copies): OKR design as actually shipped, not as conference-talk theory. Outcome statements that drive decisions, key results tha…
+- [onboarding-wizard-design](https://github.com/rampstackco/claude-skills/blob/main/skills/onboarding-wizard-design/SKILL.md) `skills/onboarding-wizard-design` (3 copies): Designing first-run product onboarding wizards that get users to the ah-ha moment without overwhelming them. Step archi…
+- [oss-contribution-research](https://github.com/rampstackco/claude-skills/blob/main/skills/oss-contribution-research/SKILL.md) `skills/oss-contribution-research` (3 copies): Research and prepare an outside contribution to an open-source repo, then stop at a queue item for a human to approve:…
+- [paid-media-strategy](https://github.com/rampstackco/claude-skills/blob/main/skills/paid-media-strategy/SKILL.md) `skills/paid-media-strategy` (3 copies): A discipline for running paid media that does not light money on fire. Hypothesis writing for paid spend, channel selec…
+- [performance-optimization](https://github.com/rampstackco/claude-skills/blob/main/skills/performance-optimization/SKILL.md) `skills/performance-optimization` (3 copies): Diagnose and fix web performance issues including Core Web Vitals (LCP, INP, CLS), bundle size, asset optimization, ren…
+- [pillar-content-architecture](https://github.com/rampstackco/claude-skills/blob/main/skills/pillar-content-architecture/SKILL.md) `skills/pillar-content-architecture` (3 copies): How to design a content hub that earns topical authority. Pillar topic selection, cluster planning, internal linking ar…
+- [pm-spec-writing](https://github.com/rampstackco/claude-skills/blob/main/skills/pm-spec-writing/SKILL.md) `skills/pm-spec-writing` (3 copies): Translate ideas, feature requests, or vague concepts into specific, actionable dev briefs. Use this skill whenever the…
+- [product-analytics-setup](https://github.com/rampstackco/claude-skills/blob/main/skills/product-analytics-setup/SKILL.md) `skills/product-analytics-setup` (3 copies): How to actually instrument product analytics correctly. Event taxonomy, property design, naming conventions, schema ver…
+- [product-configurator-design](https://github.com/rampstackco/claude-skills/blob/main/skills/product-configurator-design/SKILL.md) `skills/product-configurator-design` (3 copies): Designing build-your-own product configurators (Tesla-style, custom-pricing, plan-builders) with constraint logic, real…
+- [programmatic-seo](https://github.com/rampstackco/claude-skills/blob/main/skills/programmatic-seo/SKILL.md) `skills/programmatic-seo` (3 copies): How to design and run a programmatic SEO program that produces durable traffic instead of penalty-bait. Data source ide…
+- [qa-testing](https://github.com/rampstackco/claude-skills/blob/main/skills/qa-testing/SKILL.md) `skills/qa-testing` (3 copies): Run QA testing on a page, feature, or full site at one of three depth tiers (smoke, standard, full). Use this skill whe…
+- [quiz-and-assessment-design](https://github.com/rampstackco/claude-skills/blob/main/skills/quiz-and-assessment-design/SKILL.md) `skills/quiz-and-assessment-design` (3 copies): Designing quizzes, personality assessments, and recommendation tools that segment users into actionable categories rath…
+- [release-management](https://github.com/rampstackco/claude-skills/blob/main/skills/release-management/SKILL.md) `skills/release-management` (3 copies): Run the recurring release cycle that turns merged work into a shipped, communicated release: a stated release model, a…
+- [roadmap-planning](https://github.com/rampstackco/claude-skills/blob/main/skills/roadmap-planning/SKILL.md) `skills/roadmap-planning` (3 copies): Build a multi-quarter roadmap from a backlog of ideas, requests, and ongoing initiatives. Use this skill when planning…
+- [scheduler-and-booking-design](https://github.com/rampstackco/claude-skills/blob/main/skills/scheduler-and-booking-design/SKILL.md) `skills/scheduler-and-booking-design` (3 copies): Designing meeting schedulers and booking experiences that qualify leads, set up calls well, and convert at higher rates…
+- [security-baseline](https://github.com/rampstackco/claude-skills/blob/main/skills/security-baseline/SKILL.md) `skills/security-baseline` (3 copies): Establish a security baseline for a website or web app. Use this skill when configuring HTTPS and TLS, setting security…
+- [seo-aeo-geo](https://github.com/rampstackco/claude-skills/blob/main/skills/seo-aeo-geo/SKILL.md) `skills/seo-aeo-geo` (3 copies): Optimize content and site structure for AI-driven search experiences including AI overviews, large language model citat…
+- [seo-audit-orchestration](https://github.com/rampstackco/claude-skills/blob/main/skills/seo-audit-orchestration/SKILL.md) `skills/seo-audit-orchestration` (3 copies): Master orchestrator for a full SEO audit suite powered by the Ahrefs MCP. Use this skill when running a comprehensive S…
+- [seo-backlink-audit](https://github.com/rampstackco/claude-skills/blob/main/skills/seo-backlink-audit/SKILL.md) `skills/seo-backlink-audit` (3 copies): Audit a backlink profile using Ahrefs MCP data: profile health, anchor text distribution, toxic link identification, lo…
+- [seo-competitor](https://github.com/rampstackco/claude-skills/blob/main/skills/seo-competitor/SKILL.md) `skills/seo-competitor` (3 copies): Run a competitive SEO analysis comparing the user's site to chosen competitors across SERP overlap, content depth, back…
+- [seo-content-audit](https://github.com/rampstackco/claude-skills/blob/main/skills/seo-content-audit/SKILL.md) `skills/seo-content-audit` (3 copies): Audit existing content across a site to decide what to keep, update, merge, redirect, or delete. Use this skill wheneve…
+- [seo-content-gap-audit](https://github.com/rampstackco/claude-skills/blob/main/skills/seo-content-gap-audit/SKILL.md) `skills/seo-content-gap-audit` (3 copies): Audit content gaps and decay using Ahrefs MCP data: missing topics, thin coverage, outdated content, and decaying pages…
+- [seo-keyword-gap-audit](https://github.com/rampstackco/claude-skills/blob/main/skills/seo-keyword-gap-audit/SKILL.md) `skills/seo-keyword-gap-audit` (3 copies): Find keywords competitors rank for that the target property does not, and prioritize them by opportunity. Uses Ahrefs M…
+- [seo-keyword](https://github.com/rampstackco/claude-skills/blob/main/skills/seo-keyword/SKILL.md) `skills/seo-keyword` (3 copies): Run keyword research, classify by search intent, cluster into topical groups, and prioritize for content production. Us…
+- [seo-offpage](https://github.com/rampstackco/claude-skills/blob/main/skills/seo-offpage/SKILL.md) `skills/seo-offpage` (3 copies): Plan and execute off-page SEO including link building, digital PR, brand mentions, citation building, and external auth…
+- [seo-onpage](https://github.com/rampstackco/claude-skills/blob/main/skills/seo-onpage/SKILL.md) `skills/seo-onpage` (3 copies): Run a comprehensive on-page SEO audit or optimization pass covering title tags, meta descriptions, header structure, co…
+- [seo-rank-tracking](https://github.com/rampstackco/claude-skills/blob/main/skills/seo-rank-tracking/SKILL.md) `skills/seo-rank-tracking` (3 copies): Set up and run rank tracking using Ahrefs MCP: pick the right keywords to track, segment them by purpose, set baselines…
+- [seo-site-health-audit](https://github.com/rampstackco/claude-skills/blob/main/skills/seo-site-health-audit/SKILL.md) `skills/seo-site-health-audit` (3 copies): Triage technical SEO findings from Ahrefs Site Audit (and similar crawlers) by SEO impact, not just severity. Use this…
+- [seo-technical](https://github.com/rampstackco/claude-skills/blob/main/skills/seo-technical/SKILL.md) `skills/seo-technical` (3 copies): Run a comprehensive technical SEO audit covering crawlability, indexability, rendering, site architecture, structured d…
+- [seo-traffic-diagnosis](https://github.com/rampstackco/claude-skills/blob/main/skills/seo-traffic-diagnosis/SKILL.md) `skills/seo-traffic-diagnosis` (3 copies): Diagnose organic traffic changes (drops, stalls, or unexpected wins) using Ahrefs MCP plus Search Console data. Use thi…
+- [skill-creation-walkthrough](https://github.com/rampstackco/claude-skills/blob/main/skills/skill-creation-walkthrough/SKILL.md) `skills/skill-creation-walkthrough` (3 copies): Step-by-step guide for creating your own Claude Skills, from deciding whether a skill is the right tool to writing the…
+- [sprint-operations](https://github.com/rampstackco/claude-skills/blob/main/skills/sprint-operations/SKILL.md) `skills/sprint-operations` (3 copies): Run the measurement and ceremony layer of a delivery team: the metric set, estimation and capacity, the five sprint cer…
+- [stakeholder-communication](https://github.com/rampstackco/claude-skills/blob/main/skills/stakeholder-communication/SKILL.md) `skills/stakeholder-communication` (3 copies): Communicate effectively with stakeholders across functions and seniority levels. Use this skill when writing status upd…
+- [team-onboarding-playbook](https://github.com/rampstackco/claude-skills/blob/main/skills/team-onboarding-playbook/SKILL.md) `skills/team-onboarding-playbook` (3 copies): Design a structured onboarding experience that gets new team members productive in 30, 60, and 90 days. Use when a new…
+- [test-case-authoring](https://github.com/rampstackco/claude-skills/blob/main/skills/test-case-authoring/SKILL.md) `skills/test-case-authoring` (3 copies): Write the test plan and test cases for a single work item: every acceptance criterion traced to a case, each case with…
+- [ticket-authoring](https://github.com/rampstackco/claude-skills/blob/main/skills/ticket-authoring/SKILL.md) `skills/ticket-authoring` (3 copies): Write complete, ready-to-pull work items for an issue tracker: bugs, tasks, stories, spikes, and epics, each with the f…
+- [upgrade-flow-design](https://github.com/rampstackco/claude-skills/blob/main/skills/upgrade-flow-design/SKILL.md) `skills/upgrade-flow-design` (3 copies): Designing free-to-paid conversion flows for SaaS products. Trigger moments, paywall design, value demonstration, upsell…
+- [usability-testing](https://github.com/rampstackco/claude-skills/blob/main/skills/usability-testing/SKILL.md) `skills/usability-testing` (3 copies): Plan and run usability tests on existing or prototype designs including test design, task scripts, moderation, observat…
+- [user-feedback-aggregation](https://github.com/rampstackco/claude-skills/blob/main/skills/user-feedback-aggregation/SKILL.md) `skills/user-feedback-aggregation` (3 copies): Collecting and synthesizing user feedback across channels (support tickets, NPS, in-app feedback, sales calls, social m…
+- [ux-research](https://github.com/rampstackco/claude-skills/blob/main/skills/ux-research/SKILL.md) `skills/ux-research` (3 copies): Plan and execute user research including research planning, recruiting, interview design, qualitative synthesis, and tr…
+- [vendor-evaluation](https://github.com/rampstackco/claude-skills/blob/main/skills/vendor-evaluation/SKILL.md) `skills/vendor-evaluation` (3 copies): Evaluate, select, and contract with vendors and SaaS tools. Use this skill when comparing alternatives, running an RFP,…
+- [vertical-site-conventions](https://github.com/rampstackco/claude-skills/blob/main/skills/vertical-site-conventions/SKILL.md) `skills/vertical-site-conventions` (3 copies): Compose pages and sites that read as their vertical: ecommerce-catalog storefronts that look like storefronts, hospital…
 
 ## [Jaksenc/icon-design](https://github.com/Jaksenc/icon-design)
 
@@ -1971,15 +1680,24 @@ _Stack-agnostic Claude Skills covering the full website lifecycle: brand, design
 
 _One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch._
 
-- [icon-design](https://github.com/Jaksenc/icon-design/blob/main/skills/icon-design/SKILL.md) `skills/icon-design`
+- [icon-design](https://github.com/Jaksenc/icon-design/blob/main/skills/icon-design/SKILL.md) `skills/icon-design`: Work with existing icon systems or create and deliver a custom family. Use for requests like “add a custom icon matchin…
+
+## [smixs/visual-skills](https://github.com/smixs/visual-skills)
+
+999 stars, 2 skills, CC-BY-4.0
+
+_AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance 2.5, Kling 3.0 Turbo/Omni, Veo 3.1, Nano Banana 2, GPT Image 2.5._
+
+- [image](https://github.com/smixs/visual-skills/blob/main/image/SKILL.md) `image`: Image prompts, Style Roulette and reference style extraction. Use when the entire message is "рандом" or "random" (new…
+- [video](https://github.com/smixs/visual-skills/blob/main/video/SKILL.md) `video`: Use this skill whenever the user asks to create, improve, audit, or split prompts for AI video generators (Seedance, Kl…
 
 ## [dominikmartn/hue](https://github.com/dominikmartn/hue)
 
-994 stars, 1 skills, MIT
+995 stars, 1 skills, MIT
 
 _open-source skill that learns any brand and turns it into a complete design system. works on claude code and codex. install once, every UI your assistant builds matches your brand._
 
-- [hue](https://github.com/dominikmartn/hue/blob/main/SKILL.md) `.`
+- [hue](https://github.com/dominikmartn/hue/blob/main/SKILL.md) `.`: Meta-skill that generates new design language skills. Works on Claude Code and Codex. Use when the user says 'create a…
 
 ## [raphaelsalaja/userinterface-wiki](https://github.com/raphaelsalaja/userinterface-wiki)
 
@@ -1987,800 +1705,4 @@ _open-source skill that learns any brand and turns it into a complete design sys
 
 _A Living Manual for Better Interfaces_
 
-- [skills](https://github.com/raphaelsalaja/userinterface-wiki/blob/main/skills/SKILL.md) `skills`
-
-## [smixs/visual-skills](https://github.com/smixs/visual-skills)
-
-973 stars, 2 skills, CC-BY-4.0
-
-_AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance 2.5, Kling 3.0 Turbo/Omni, Veo 3.1, Nano Banana 2, GPT Image 2.5._
-
-- [image](https://github.com/smixs/visual-skills/blob/main/image/SKILL.md) `image`
-- [video](https://github.com/smixs/visual-skills/blob/main/video/SKILL.md) `video`
-
-## [inference-sh/skills](https://github.com/inference-sh/skills)
-
-848 stars, 98 skills, NOASSERTION
-
-_inference.sh Agent skills for using our API to give your agents access to hundreds of apps and other agents_
-
-- [affirmations](https://github.com/inference-sh/skills/blob/main/guides/agent/affirmations/SKILL.md) `guides/agent/affirmations`
-- [ai-automation-workflows](https://github.com/inference-sh/skills/blob/main/guides/content/ai-automation-workflows/SKILL.md) `guides/content/ai-automation-workflows`
-- [ai-content-pipeline](https://github.com/inference-sh/skills/blob/main/guides/content/ai-content-pipeline/SKILL.md) `guides/content/ai-content-pipeline`
-- [ai-podcast-creation](https://github.com/inference-sh/skills/blob/main/guides/content/ai-podcast-creation/SKILL.md) `guides/content/ai-podcast-creation`
-- [ai-podcast](https://github.com/inference-sh/skills/blob/main/guides/content/ai-podcast/SKILL.md) `guides/content/ai-podcast`
-- [content-repurposing](https://github.com/inference-sh/skills/blob/main/guides/content/content-repurposing/SKILL.md) `guides/content/content-repurposing`
-- [app-store-screenshots](https://github.com/inference-sh/skills/blob/main/guides/design/app-store-screenshots/SKILL.md) `guides/design/app-store-screenshots`
-- [book-cover-design](https://github.com/inference-sh/skills/blob/main/guides/design/book-cover-design/SKILL.md) `guides/design/book-cover-design`
-- [character-design-sheet](https://github.com/inference-sh/skills/blob/main/guides/design/character-design-sheet/SKILL.md) `guides/design/character-design-sheet`
-- [data-visualization](https://github.com/inference-sh/skills/blob/main/guides/design/data-visualization/SKILL.md) `guides/design/data-visualization`
-- [email-design](https://github.com/inference-sh/skills/blob/main/guides/design/email-design/SKILL.md) `guides/design/email-design`
-- [landing-page-design](https://github.com/inference-sh/skills/blob/main/guides/design/landing-page-design/SKILL.md) `guides/design/landing-page-design`
-- [logo-design-guide](https://github.com/inference-sh/skills/blob/main/guides/design/logo-design-guide/SKILL.md) `guides/design/logo-design-guide`
-- [og-image-design](https://github.com/inference-sh/skills/blob/main/guides/design/og-image-design/SKILL.md) `guides/design/og-image-design`
-- [pitch-deck-visuals](https://github.com/inference-sh/skills/blob/main/guides/design/pitch-deck-visuals/SKILL.md) `guides/design/pitch-deck-visuals`
-- [youtube-thumbnail-design](https://github.com/inference-sh/skills/blob/main/guides/design/youtube-thumbnail-design/SKILL.md) `guides/design/youtube-thumbnail-design`
-- [ai-product-photography](https://github.com/inference-sh/skills/blob/main/guides/photo/ai-product-photography/SKILL.md) `guides/photo/ai-product-photography`
-- [product-photography](https://github.com/inference-sh/skills/blob/main/guides/photo/product-photography/SKILL.md) `guides/photo/product-photography`
-- [competitor-teardown](https://github.com/inference-sh/skills/blob/main/guides/product/competitor-teardown/SKILL.md) `guides/product/competitor-teardown`
-- [customer-persona](https://github.com/inference-sh/skills/blob/main/guides/product/customer-persona/SKILL.md) `guides/product/customer-persona`
-- [product-changelog](https://github.com/inference-sh/skills/blob/main/guides/product/product-changelog/SKILL.md) `guides/product/product-changelog`
-- [product-hunt-launch](https://github.com/inference-sh/skills/blob/main/guides/product/product-hunt-launch/SKILL.md) `guides/product/product-hunt-launch`
-- [prompt-engineering](https://github.com/inference-sh/skills/blob/main/guides/prompting/prompt-engineering/SKILL.md) `guides/prompting/prompt-engineering`
-- [video-prompting-guide](https://github.com/inference-sh/skills/blob/main/guides/prompting/video-prompting-guide/SKILL.md) `guides/prompting/video-prompting-guide`
-- [ai-social-media-content](https://github.com/inference-sh/skills/blob/main/guides/social/ai-social-media-content/SKILL.md) `guides/social/ai-social-media-content`
-- [linkedin-content](https://github.com/inference-sh/skills/blob/main/guides/social/linkedin-content/SKILL.md) `guides/social/linkedin-content`
-- [social-media-carousel](https://github.com/inference-sh/skills/blob/main/guides/social/social-media-carousel/SKILL.md) `guides/social/social-media-carousel`
-- [twitter-thread-creation](https://github.com/inference-sh/skills/blob/main/guides/social/twitter-thread-creation/SKILL.md) `guides/social/twitter-thread-creation`
-- [ai-marketing-videos](https://github.com/inference-sh/skills/blob/main/guides/video/ai-marketing-videos/SKILL.md) `guides/video/ai-marketing-videos`
-- [explainer-video-guide](https://github.com/inference-sh/skills/blob/main/guides/video/explainer-video-guide/SKILL.md) `guides/video/explainer-video-guide`
-- [storyboard-creation](https://github.com/inference-sh/skills/blob/main/guides/video/storyboard-creation/SKILL.md) `guides/video/storyboard-creation`
-- [talking-head-production](https://github.com/inference-sh/skills/blob/main/guides/video/talking-head-production/SKILL.md) `guides/video/talking-head-production`
-- [video-ad-specs](https://github.com/inference-sh/skills/blob/main/guides/video/video-ad-specs/SKILL.md) `guides/video/video-ad-specs`
-- [case-study-writing](https://github.com/inference-sh/skills/blob/main/guides/writing/case-study-writing/SKILL.md) `guides/writing/case-study-writing`
-- [newsletter-curation](https://github.com/inference-sh/skills/blob/main/guides/writing/newsletter-curation/SKILL.md) `guides/writing/newsletter-curation`
-- [press-release-writing](https://github.com/inference-sh/skills/blob/main/guides/writing/press-release-writing/SKILL.md) `guides/writing/press-release-writing`
-- [seo-content-brief](https://github.com/inference-sh/skills/blob/main/guides/writing/seo-content-brief/SKILL.md) `guides/writing/seo-content-brief`
-- [technical-blog-writing](https://github.com/inference-sh/skills/blob/main/guides/writing/technical-blog-writing/SKILL.md) `guides/writing/technical-blog-writing`
-- [building-apps](https://github.com/inference-sh/skills/blob/main/sdk/building-apps/SKILL.md) `sdk/building-apps`
-- [javascript-sdk](https://github.com/inference-sh/skills/blob/main/sdk/javascript-sdk/SKILL.md) `sdk/javascript-sdk`
-- [python-sdk](https://github.com/inference-sh/skills/blob/main/sdk/python-sdk/SKILL.md) `sdk/python-sdk`
-- [ai-3d-generation](https://github.com/inference-sh/skills/blob/main/tools/3d/ai-3d-generation/SKILL.md) `tools/3d/ai-3d-generation`
-- [agent-tools](https://github.com/inference-sh/skills/blob/main/tools/agent-tools/SKILL.md) `tools/agent-tools`
-- [ai-music-generation](https://github.com/inference-sh/skills/blob/main/tools/audio/ai-music-generation/SKILL.md) `tools/audio/ai-music-generation`
-- [ai-voice-cloning](https://github.com/inference-sh/skills/blob/main/tools/audio/ai-voice-cloning/SKILL.md) `tools/audio/ai-voice-cloning`
-- [dialogue-audio](https://github.com/inference-sh/skills/blob/main/tools/audio/dialogue-audio/SKILL.md) `tools/audio/dialogue-audio`
-- [elevenlabs-dialogue](https://github.com/inference-sh/skills/blob/main/tools/audio/elevenlabs-dialogue/SKILL.md) `tools/audio/elevenlabs-dialogue`
-- [elevenlabs-dubbing](https://github.com/inference-sh/skills/blob/main/tools/audio/elevenlabs-dubbing/SKILL.md) `tools/audio/elevenlabs-dubbing`
-- [elevenlabs-music](https://github.com/inference-sh/skills/blob/main/tools/audio/elevenlabs-music/SKILL.md) `tools/audio/elevenlabs-music`
-- [elevenlabs-sound-effects](https://github.com/inference-sh/skills/blob/main/tools/audio/elevenlabs-sound-effects/SKILL.md) `tools/audio/elevenlabs-sound-effects`
-- [elevenlabs-stt](https://github.com/inference-sh/skills/blob/main/tools/audio/elevenlabs-stt/SKILL.md) `tools/audio/elevenlabs-stt`
-- [elevenlabs-tts](https://github.com/inference-sh/skills/blob/main/tools/audio/elevenlabs-tts/SKILL.md) `tools/audio/elevenlabs-tts`
-- [elevenlabs-voice-changer](https://github.com/inference-sh/skills/blob/main/tools/audio/elevenlabs-voice-changer/SKILL.md) `tools/audio/elevenlabs-voice-changer`
-- [elevenlabs-voice-isolator](https://github.com/inference-sh/skills/blob/main/tools/audio/elevenlabs-voice-isolator/SKILL.md) `tools/audio/elevenlabs-voice-isolator`
-- [speech-to-text](https://github.com/inference-sh/skills/blob/main/tools/audio/speech-to-text/SKILL.md) `tools/audio/speech-to-text`
-- [text-to-speech](https://github.com/inference-sh/skills/blob/main/tools/audio/text-to-speech/SKILL.md) `tools/audio/text-to-speech`
-- [ai-image-generation](https://github.com/inference-sh/skills/blob/main/tools/image/ai-image-generation/SKILL.md) `tools/image/ai-image-generation`
-- [background-removal](https://github.com/inference-sh/skills/blob/main/tools/image/background-removal/SKILL.md) `tools/image/background-removal`
-- [flux-image](https://github.com/inference-sh/skills/blob/main/tools/image/flux-image/SKILL.md) `tools/image/flux-image`
-- [gpt-image](https://github.com/inference-sh/skills/blob/main/tools/image/gpt-image/SKILL.md) `tools/image/gpt-image`
-- [image-editing](https://github.com/inference-sh/skills/blob/main/tools/image/image-editing/SKILL.md) `tools/image/image-editing`
-- [image-upscaling](https://github.com/inference-sh/skills/blob/main/tools/image/image-upscaling/SKILL.md) `tools/image/image-upscaling`
-- [nano-banana-2](https://github.com/inference-sh/skills/blob/main/tools/image/nano-banana-2/SKILL.md) `tools/image/nano-banana-2`
-- [nano-banana](https://github.com/inference-sh/skills/blob/main/tools/image/nano-banana/SKILL.md) `tools/image/nano-banana`
-- [p-image](https://github.com/inference-sh/skills/blob/main/tools/image/p-image/SKILL.md) `tools/image/p-image`
-- [qwen-image-2-pro](https://github.com/inference-sh/skills/blob/main/tools/image/qwen-image-2-pro/SKILL.md) `tools/image/qwen-image-2-pro`
-- [qwen-image-2](https://github.com/inference-sh/skills/blob/main/tools/image/qwen-image-2/SKILL.md) `tools/image/qwen-image-2`
-- [infsh-cli](https://github.com/inference-sh/skills/blob/main/tools/infsh-cli/SKILL.md) `tools/infsh-cli`
-- [academic-research](https://github.com/inference-sh/skills/blob/main/tools/llm/academic-research/SKILL.md) `tools/llm/academic-research`
-- [ai-rag-pipeline](https://github.com/inference-sh/skills/blob/main/tools/llm/ai-rag-pipeline/SKILL.md) `tools/llm/ai-rag-pipeline`
-- [claude](https://github.com/inference-sh/skills/blob/main/tools/llm/claude/SKILL.md) `tools/llm/claude`
-- [gemini](https://github.com/inference-sh/skills/blob/main/tools/llm/gemini/SKILL.md) `tools/llm/gemini`
-- [gpt](https://github.com/inference-sh/skills/blob/main/tools/llm/gpt/SKILL.md) `tools/llm/gpt`
-- [llm-models](https://github.com/inference-sh/skills/blob/main/tools/llm/llm-models/SKILL.md) `tools/llm/llm-models`
-- [web-search](https://github.com/inference-sh/skills/blob/main/tools/llm/web-search/SKILL.md) `tools/llm/web-search`
-- [twitter-automation](https://github.com/inference-sh/skills/blob/main/tools/social/twitter-automation/SKILL.md) `tools/social/twitter-automation`
-- [agent-browser](https://github.com/inference-sh/skills/blob/main/tools/utilities/agent-browser/SKILL.md) `tools/utilities/agent-browser`
-- [cloud-sandbox](https://github.com/inference-sh/skills/blob/main/tools/utilities/cloud-sandbox/SKILL.md) `tools/utilities/cloud-sandbox`
-- [python-executor](https://github.com/inference-sh/skills/blob/main/tools/utilities/python-executor/SKILL.md) `tools/utilities/python-executor`
-- [related-skill](https://github.com/inference-sh/skills/blob/main/tools/utilities/related-skill/SKILL.md) `tools/utilities/related-skill`
-- [ai-avatar-video](https://github.com/inference-sh/skills/blob/main/tools/video/ai-avatar-video/SKILL.md) `tools/video/ai-avatar-video`
-- [ai-video-generation](https://github.com/inference-sh/skills/blob/main/tools/video/ai-video-generation/SKILL.md) `tools/video/ai-video-generation`
-- [google-veo](https://github.com/inference-sh/skills/blob/main/tools/video/google-veo/SKILL.md) `tools/video/google-veo`
-- [happyhorse](https://github.com/inference-sh/skills/blob/main/tools/video/happyhorse/SKILL.md) `tools/video/happyhorse`
-- [heygen](https://github.com/inference-sh/skills/blob/main/tools/video/heygen/SKILL.md) `tools/video/heygen`
-- [image-to-video](https://github.com/inference-sh/skills/blob/main/tools/video/image-to-video/SKILL.md) `tools/video/image-to-video`
-- [kling](https://github.com/inference-sh/skills/blob/main/tools/video/kling/SKILL.md) `tools/video/kling`
-- [p-video-avatar](https://github.com/inference-sh/skills/blob/main/tools/video/p-video-avatar/SKILL.md) `tools/video/p-video-avatar`
-- [p-video](https://github.com/inference-sh/skills/blob/main/tools/video/p-video/SKILL.md) `tools/video/p-video`
-- [pixverse](https://github.com/inference-sh/skills/blob/main/tools/video/pixverse/SKILL.md) `tools/video/pixverse`
-- [remotion-render](https://github.com/inference-sh/skills/blob/main/tools/video/remotion-render/SKILL.md) `tools/video/remotion-render`
-- [runway](https://github.com/inference-sh/skills/blob/main/tools/video/runway/SKILL.md) `tools/video/runway`
-- [seedance](https://github.com/inference-sh/skills/blob/main/tools/video/seedance/SKILL.md) `tools/video/seedance`
-- [video-enhancement](https://github.com/inference-sh/skills/blob/main/tools/video/video-enhancement/SKILL.md) `tools/video/video-enhancement`
-- [agent-ui](https://github.com/inference-sh/skills/blob/main/ui/agent-ui/SKILL.md) `ui/agent-ui`
-- [chat-ui](https://github.com/inference-sh/skills/blob/main/ui/chat-ui/SKILL.md) `ui/chat-ui`
-- [tools-ui](https://github.com/inference-sh/skills/blob/main/ui/tools-ui/SKILL.md) `ui/tools-ui`
-- [widgets-ui](https://github.com/inference-sh/skills/blob/main/ui/widgets-ui/SKILL.md) `ui/widgets-ui`
-
-## [ItsssssJack/power-design](https://github.com/ItsssssJack/power-design)
-
-845 stars, 1 skills, NOASSERTION
-
-_A Claude skill for slides that don't look like AI made them. Brand DNA × 20 codified design principles._
-
-- [power-design](https://github.com/ItsssssJack/power-design/blob/main/SKILL.md) `.`
-
-## [langchain-ai/design-agent](https://github.com/langchain-ai/design-agent)
-
-841 stars, 51 skills, Apache-2.0
-
-_Open-source design agent: on-brand stills, decks, diagrams, charts and motion graphics from a chat thread, built on Deep Agents._
-
-- [brand-onboarding](https://github.com/langchain-ai/design-agent/blob/main/.agents/skills/brand-onboarding/SKILL.md) `.agents/skills/brand-onboarding`
-- [deep-agents-core](https://github.com/langchain-ai/design-agent/blob/main/.agents/skills/deep-agents-core/SKILL.md) `.agents/skills/deep-agents-core`
-- [deep-agents-memory](https://github.com/langchain-ai/design-agent/blob/main/.agents/skills/deep-agents-memory/SKILL.md) `.agents/skills/deep-agents-memory`
-- [deep-agents-orchestration](https://github.com/langchain-ai/design-agent/blob/main/.agents/skills/deep-agents-orchestration/SKILL.md) `.agents/skills/deep-agents-orchestration`
-- [design-agent-customize](https://github.com/langchain-ai/design-agent/blob/main/.agents/skills/design-agent-customize/SKILL.md) `.agents/skills/design-agent-customize`
-- [design-agent-deploy](https://github.com/langchain-ai/design-agent/blob/main/.agents/skills/design-agent-deploy/SKILL.md) `.agents/skills/design-agent-deploy`
-- [design-agent-evals](https://github.com/langchain-ai/design-agent/blob/main/.agents/skills/design-agent-evals/SKILL.md) `.agents/skills/design-agent-evals`
-- [design-agent-onboarding](https://github.com/langchain-ai/design-agent/blob/main/.agents/skills/design-agent-onboarding/SKILL.md) `.agents/skills/design-agent-onboarding`
-- [design-agent-troubleshoot](https://github.com/langchain-ai/design-agent/blob/main/.agents/skills/design-agent-troubleshoot/SKILL.md) `.agents/skills/design-agent-troubleshoot`
-- [design-agent-update](https://github.com/langchain-ai/design-agent/blob/main/.agents/skills/design-agent-update/SKILL.md) `.agents/skills/design-agent-update`
-- [langsmith-dataset](https://github.com/langchain-ai/design-agent/blob/main/.agents/skills/langsmith-dataset/SKILL.md) `.agents/skills/langsmith-dataset`
-- [langsmith-evaluator](https://github.com/langchain-ai/design-agent/blob/main/.agents/skills/langsmith-evaluator/SKILL.md) `.agents/skills/langsmith-evaluator`
-- [managed-deep-agents](https://github.com/langchain-ai/design-agent/blob/main/.agents/skills/managed-deep-agents/SKILL.md) `.agents/skills/managed-deep-agents`
-- [release-check](https://github.com/langchain-ai/design-agent/blob/main/.agents/skills/release-check/SKILL.md) `.agents/skills/release-check`
-- [vendor-sync](https://github.com/langchain-ai/design-agent/blob/main/.agents/skills/vendor-sync/SKILL.md) `.agents/skills/vendor-sync`
-- [brand-design](https://github.com/langchain-ai/design-agent/blob/main/skills/brand-design/SKILL.md) `skills/brand-design`
-- [content-brief](https://github.com/langchain-ai/design-agent/blob/main/skills/content-brief/SKILL.md) `skills/content-brief`
-- [data-viz](https://github.com/langchain-ai/design-agent/blob/main/skills/data-viz/SKILL.md) `skills/data-viz`
-- [design-wiki](https://github.com/langchain-ai/design-agent/blob/main/skills/design-wiki/SKILL.md) `skills/design-wiki`
-- [embedded-captions](https://github.com/langchain-ai/design-agent/blob/main/skills/embedded-captions/SKILL.md) `skills/embedded-captions`
-- [faceless-explainer](https://github.com/langchain-ai/design-agent/blob/main/skills/faceless-explainer/SKILL.md) `skills/faceless-explainer`
-- [film-breakdown](https://github.com/langchain-ai/design-agent/blob/main/skills/film-breakdown/SKILL.md) `skills/film-breakdown`
-- [general-video](https://github.com/langchain-ai/design-agent/blob/main/skills/general-video/SKILL.md) `skills/general-video`
-- [gif-edit](https://github.com/langchain-ai/design-agent/blob/main/skills/gif-edit/SKILL.md) `skills/gif-edit`
-- [hyperframes-animation](https://github.com/langchain-ai/design-agent/blob/main/skills/hyperframes-animation/SKILL.md) `skills/hyperframes-animation`
-- [hyperframes-audio](https://github.com/langchain-ai/design-agent/blob/main/skills/hyperframes-audio/SKILL.md) `skills/hyperframes-audio`
-- [hyperframes-cli](https://github.com/langchain-ai/design-agent/blob/main/skills/hyperframes-cli/SKILL.md) `skills/hyperframes-cli`
-- [hyperframes-core](https://github.com/langchain-ai/design-agent/blob/main/skills/hyperframes-core/SKILL.md) `skills/hyperframes-core`
-- [hyperframes-creative](https://github.com/langchain-ai/design-agent/blob/main/skills/hyperframes-creative/SKILL.md) `skills/hyperframes-creative`
-- [hyperframes-keyframes](https://github.com/langchain-ai/design-agent/blob/main/skills/hyperframes-keyframes/SKILL.md) `skills/hyperframes-keyframes`
-- [hyperframes-registry](https://github.com/langchain-ai/design-agent/blob/main/skills/hyperframes-registry/SKILL.md) `skills/hyperframes-registry`
-- [hyperframes](https://github.com/langchain-ai/design-agent/blob/main/skills/hyperframes/SKILL.md) `skills/hyperframes`
-- [image-generation](https://github.com/langchain-ai/design-agent/blob/main/skills/image-generation/SKILL.md) `skills/image-generation`
-- [image-ops](https://github.com/langchain-ai/design-agent/blob/main/skills/image-ops/SKILL.md) `skills/image-ops`
-- [langsmith-trace](https://github.com/langchain-ai/design-agent/blob/main/skills/langsmith-trace/SKILL.md) `skills/langsmith-trace`
-- [launch-film](https://github.com/langchain-ai/design-agent/blob/main/skills/launch-film/SKILL.md) `skills/launch-film`
-- [media-production](https://github.com/langchain-ai/design-agent/blob/main/skills/media-production/SKILL.md) `skills/media-production`
-- [media-use](https://github.com/langchain-ai/design-agent/blob/main/skills/media-use/SKILL.md) `skills/media-use`
-- [motion-direction](https://github.com/langchain-ai/design-agent/blob/main/skills/motion-direction/SKILL.md) `skills/motion-direction`
-- [motion-graphics](https://github.com/langchain-ai/design-agent/blob/main/skills/motion-graphics/SKILL.md) `skills/motion-graphics`
-- [music-to-video](https://github.com/langchain-ai/design-agent/blob/main/skills/music-to-video/SKILL.md) `skills/music-to-video`
-- [paper-design](https://github.com/langchain-ai/design-agent/blob/main/skills/paper-design/SKILL.md) `skills/paper-design`
-- [pr-to-video](https://github.com/langchain-ai/design-agent/blob/main/skills/pr-to-video/SKILL.md) `skills/pr-to-video`
-- [reference-study](https://github.com/langchain-ai/design-agent/blob/main/skills/reference-study/SKILL.md) `skills/reference-study`
-- [remotion-to-hyperframes](https://github.com/langchain-ai/design-agent/blob/main/skills/remotion-to-hyperframes/SKILL.md) `skills/remotion-to-hyperframes`
-- [slideshow](https://github.com/langchain-ai/design-agent/blob/main/skills/slideshow/SKILL.md) `skills/slideshow`
-- [sound](https://github.com/langchain-ai/design-agent/blob/main/skills/sound/SKILL.md) `skills/sound`
-- [stills](https://github.com/langchain-ai/design-agent/blob/main/skills/stills/SKILL.md) `skills/stills`
-- [storyboard](https://github.com/langchain-ai/design-agent/blob/main/skills/storyboard/SKILL.md) `skills/storyboard`
-- [thumbnails](https://github.com/langchain-ai/design-agent/blob/main/skills/thumbnails/SKILL.md) `skills/thumbnails`
-- [visual-verify](https://github.com/langchain-ai/design-agent/blob/main/skills/visual-verify/SKILL.md) `skills/visual-verify`
-
-## [bitwize-music-studio/claude-ai-music-skills](https://github.com/bitwize-music-studio/claude-ai-music-skills)
-
-790 stars, 63 skills, CC0-1.0
-
-_Human + AI music production workflow for Suno - skills, templates, and tools_
-
-- [about](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/about/SKILL.md) `skills/about`
-- [album-art-director](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/album-art-director/SKILL.md) `skills/album-art-director`
-- [album-conceptualizer](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/album-conceptualizer/SKILL.md) `skills/album-conceptualizer`
-- [album-dashboard](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/album-dashboard/SKILL.md) `skills/album-dashboard`
-- [album-ideas](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/album-ideas/SKILL.md) `skills/album-ideas`
-- [check-take](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/check-take/SKILL.md) `skills/check-take`
-- [clipboard](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/clipboard/SKILL.md) `skills/clipboard`
-- [cloud-uploader](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/cloud-uploader/SKILL.md) `skills/cloud-uploader`
-- [configure](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/configure/SKILL.md) `skills/configure`
-- [document-hunter](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/document-hunter/SKILL.md) `skills/document-hunter`
-- [edit-take](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/edit-take/SKILL.md) `skills/edit-take`
-- [explicit-checker](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/explicit-checker/SKILL.md) `skills/explicit-checker`
-- [extend-take](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/extend-take/SKILL.md) `skills/extend-take`
-- [generate](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/generate/SKILL.md) `skills/generate`
-- [genre-creator](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/genre-creator/SKILL.md) `skills/genre-creator`
-- [health-check](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/health-check/SKILL.md) `skills/health-check`
-- [help](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/help/SKILL.md) `skills/help`
-- [import-art](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/import-art/SKILL.md) `skills/import-art`
-- [import-audio](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/import-audio/SKILL.md) `skills/import-audio`
-- [import-track](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/import-track/SKILL.md) `skills/import-track`
-- [listen](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/listen/SKILL.md) `skills/listen`
-- [lyric-refiner](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/lyric-refiner/SKILL.md) `skills/lyric-refiner`
-- [lyric-reviewer](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/lyric-reviewer/SKILL.md) `skills/lyric-reviewer`
-- [lyric-video](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/lyric-video/SKILL.md) `skills/lyric-video`
-- [lyric-writer](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/lyric-writer/SKILL.md) `skills/lyric-writer`
-- [mastering-engineer](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/mastering-engineer/SKILL.md) `skills/mastering-engineer`
-- [mix-engineer](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/mix-engineer/SKILL.md) `skills/mix-engineer`
-- [music-video](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/music-video/SKILL.md) `skills/music-video`
-- [new-album](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/new-album/SKILL.md) `skills/new-album`
-- [next-step](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/next-step/SKILL.md) `skills/next-step`
-- [plagiarism-checker](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/plagiarism-checker/SKILL.md) `skills/plagiarism-checker`
-- [pre-generation-check](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/pre-generation-check/SKILL.md) `skills/pre-generation-check`
-- [promo-director](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/promo-director/SKILL.md) `skills/promo-director`
-- [promo-reviewer](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/promo-reviewer/SKILL.md) `skills/promo-reviewer`
-- [promo-writer](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/promo-writer/SKILL.md) `skills/promo-writer`
-- [promote-idea](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/promote-idea/SKILL.md) `skills/promote-idea`
-- [pronunciation-specialist](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/pronunciation-specialist/SKILL.md) `skills/pronunciation-specialist`
-- [release-director](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/release-director/SKILL.md) `skills/release-director`
-- [release-kit](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/release-kit/SKILL.md) `skills/release-kit`
-- [rename](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/rename/SKILL.md) `skills/rename`
-- [researcher](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/researcher/SKILL.md) `skills/researcher`
-- [researchers-biographical](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/researchers-biographical/SKILL.md) `skills/researchers-biographical`
-- [researchers-financial](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/researchers-financial/SKILL.md) `skills/researchers-financial`
-- [researchers-gov](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/researchers-gov/SKILL.md) `skills/researchers-gov`
-- [researchers-historical](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/researchers-historical/SKILL.md) `skills/researchers-historical`
-- [researchers-journalism](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/researchers-journalism/SKILL.md) `skills/researchers-journalism`
-- [researchers-legal](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/researchers-legal/SKILL.md) `skills/researchers-legal`
-- [researchers-primary-source](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/researchers-primary-source/SKILL.md) `skills/researchers-primary-source`
-- [researchers-security](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/researchers-security/SKILL.md) `skills/researchers-security`
-- [researchers-tech](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/researchers-tech/SKILL.md) `skills/researchers-tech`
-- [researchers-verifier](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/researchers-verifier/SKILL.md) `skills/researchers-verifier`
-- [resume](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/resume/SKILL.md) `skills/resume`
-- [session-start](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/session-start/SKILL.md) `skills/session-start`
-- [setup](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/setup/SKILL.md) `skills/setup`
-- [sheet-music-publisher](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/sheet-music-publisher/SKILL.md) `skills/sheet-music-publisher`
-- [sound-effects](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/sound-effects/SKILL.md) `skills/sound-effects`
-- [suno-engineer](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/suno-engineer/SKILL.md) `skills/suno-engineer`
-- [suno-voice](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/suno-voice/SKILL.md) `skills/suno-voice`
-- [test](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/test/SKILL.md) `skills/test`
-- [tutorial](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/tutorial/SKILL.md) `skills/tutorial`
-- [validate-album](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/validate-album/SKILL.md) `skills/validate-album`
-- [verify-sources](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/verify-sources/SKILL.md) `skills/verify-sources`
-- [voice-checker](https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/voice-checker/SKILL.md) `skills/voice-checker`
-
-## [arla6ka/design.how](https://github.com/arla6ka/design.how)
-
-719 stars, 85 skills, MIT
-
-_Design systems, skills and visuals for coding agents_
-
-- [build-design-system](https://github.com/arla6ka/design.how/blob/main/skills/build-design-system/SKILL.md) `skills/build-design-system`
-- [component-docs](https://github.com/arla6ka/design.how/blob/main/skills/component-docs/SKILL.md) `skills/component-docs`
-- [design-system-boss](https://github.com/arla6ka/design.how/blob/main/skills/design-system-boss/SKILL.md) `skills/design-system-boss`
-- [make-font](https://github.com/arla6ka/design.how/blob/main/skills/make-font/SKILL.md) `skills/make-font`
-- [make-logo](https://github.com/arla6ka/design.how/blob/main/skills/make-logo/SKILL.md) `skills/make-logo`
-- [make-motion](https://github.com/arla6ka/design.how/blob/main/skills/make-motion/SKILL.md) `skills/make-motion`
-- [migrate-design-system](https://github.com/arla6ka/design.how/blob/main/skills/migrate-design-system/SKILL.md) `skills/migrate-design-system`
-- [token-mapping](https://github.com/arla6ka/design.how/blob/main/skills/token-mapping/SKILL.md) `skills/token-mapping`
-- [ui-review](https://github.com/arla6ka/design.how/blob/main/skills/ui-review/SKILL.md) `skills/ui-review`
-- [glaze](https://github.com/arla6ka/design.how/blob/main/systems/glaze/SKILL.md) `systems/glaze`
-- [lime](https://github.com/arla6ka/design.how/blob/main/systems/lime/SKILL.md) `systems/lime`
-- [quartz](https://github.com/arla6ka/design.how/blob/main/systems/quartz/SKILL.md) `systems/quartz`
-- [sodium](https://github.com/arla6ka/design.how/blob/main/systems/sodium/SKILL.md) `systems/sodium`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/ai-lights/skill/SKILL.md) `vault/ai-lights/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/badge-trail/skill/SKILL.md) `vault/badge-trail/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/blur-glow/skill/SKILL.md) `vault/blur-glow/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/blur-reveal/skill/SKILL.md) `vault/blur-reveal/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/bond-type/skill/SKILL.md) `vault/bond-type/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/brick-reveal/skill/SKILL.md) `vault/brick-reveal/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/checker-conveyor/skill/SKILL.md) `vault/checker-conveyor/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/chroma-glow/skill/SKILL.md) `vault/chroma-glow/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/cloud-type/skill/SKILL.md) `vault/cloud-type/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/code-trail/skill/SKILL.md) `vault/code-trail/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/color-depth/skill/SKILL.md) `vault/color-depth/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/crystal-cluster/skill/SKILL.md) `vault/crystal-cluster/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/cursors/skill/SKILL.md) `vault/cursors/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/dash-cascade/skill/SKILL.md) `vault/dash-cascade/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/datamosh/skill/SKILL.md) `vault/datamosh/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/design-tiles/skill/SKILL.md) `vault/design-tiles/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/dot-cut/skill/SKILL.md) `vault/dot-cut/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/dot-globe/skill/SKILL.md) `vault/dot-globe/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/eclipse-grid/skill/SKILL.md) `vault/eclipse-grid/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/emboss/skill/SKILL.md) `vault/emboss/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/fade-motion/skill/SKILL.md) `vault/fade-motion/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/flip-type/skill/SKILL.md) `vault/flip-type/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/flood-type/skill/SKILL.md) `vault/flood-type/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/folder-embroidery/skill/SKILL.md) `vault/folder-embroidery/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/ghosty-reveal/skill/SKILL.md) `vault/ghosty-reveal/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/glass-type/skill/SKILL.md) `vault/glass-type/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/glitch-word/skill/SKILL.md) `vault/glitch-word/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/holo/skill/SKILL.md) `vault/holo/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/hover-video/skill/SKILL.md) `vault/hover-video/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/image-galaxy/skill/SKILL.md) `vault/image-galaxy/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/image-sphere/skill/SKILL.md) `vault/image-sphere/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/ink-flood/skill/SKILL.md) `vault/ink-flood/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/kinetic-typography/skill/SKILL.md) `vault/kinetic-typography/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/liquid-metal/skill/SKILL.md) `vault/liquid-metal/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/liquid-ui/skill/SKILL.md) `vault/liquid-ui/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/loud-burst/skill/SKILL.md) `vault/loud-burst/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/misprint-type/skill/SKILL.md) `vault/misprint-type/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/orbit/skill/SKILL.md) `vault/orbit/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/peak-gradient/skill/SKILL.md) `vault/peak-gradient/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/phase-table/skill/SKILL.md) `vault/phase-table/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/pixel-brushes/skill/SKILL.md) `vault/pixel-brushes/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/pixel-cycle/skill/SKILL.md) `vault/pixel-cycle/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/pixel-fire/skill/SKILL.md) `vault/pixel-fire/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/pixel-scan/skill/SKILL.md) `vault/pixel-scan/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/pixel-threshold/skill/SKILL.md) `vault/pixel-threshold/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/pop-type/skill/SKILL.md) `vault/pop-type/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/ransom-note/skill/SKILL.md) `vault/ransom-note/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/reality-split/skill/SKILL.md) `vault/reality-split/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/ripple-grid/skill/SKILL.md) `vault/ripple-grid/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/roll-type/skill/SKILL.md) `vault/roll-type/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/rush-type/skill/SKILL.md) `vault/rush-type/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/sandbox/skill/SKILL.md) `vault/sandbox/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/shutter-type/skill/SKILL.md) `vault/shutter-type/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/slide-stack/skill/SKILL.md) `vault/slide-stack/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/smear-type/skill/SKILL.md) `vault/smear-type/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/spike-type/skill/SKILL.md) `vault/spike-type/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/spray-burst/skill/SKILL.md) `vault/spray-burst/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/squircle/skill/SKILL.md) `vault/squircle/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/stack-type/skill/SKILL.md) `vault/stack-type/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/stamp-type/skill/SKILL.md) `vault/stamp-type/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/sunset-slam/skill/SKILL.md) `vault/sunset-slam/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/swing-type/skill/SKILL.md) `vault/swing-type/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/text-reveal/skill/SKILL.md) `vault/text-reveal/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/tile-field/skill/SKILL.md) `vault/tile-field/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/typer/skill/SKILL.md) `vault/typer/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/vector-editor/skill/SKILL.md) `vault/vector-editor/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/verb-type/skill/SKILL.md) `vault/verb-type/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/voice-wave/skill/SKILL.md) `vault/voice-wave/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/warp-type/skill/SKILL.md) `vault/warp-type/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/wild-type/skill/SKILL.md) `vault/wild-type/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/word-carousel/skill/SKILL.md) `vault/word-carousel/skill`
-- [skill](https://github.com/arla6ka/design.how/blob/main/vault/word-stickers/skill/SKILL.md) `vault/word-stickers/skill`
-
-## [kwakseongjae/oh-my-design](https://github.com/kwakseongjae/oh-my-design)
-
-680 stars, 90 skills, MIT
-
-_Give your AI coding agent a design system. One command installs 500+ quality-graded company DESIGN.md references + skills into Claude Code, Codex, Cursor, and OpenCode. Free, MIT, zero AI calls._
-
-- [ego-browser](https://github.com/kwakseongjae/oh-my-design/blob/main/.agents/skills/ego-browser/SKILL.md) `.agents/skills/ego-browser`
-- [google-analytics](https://github.com/kwakseongjae/oh-my-design/blob/main/.agents/skills/google-analytics/SKILL.md) `.agents/skills/google-analytics`
-- [omd-add-reference](https://github.com/kwakseongjae/oh-my-design/blob/main/.agents/skills/omd-add-reference/SKILL.md) `.agents/skills/omd-add-reference`
-- [omd-batch-launch](https://github.com/kwakseongjae/oh-my-design/blob/main/.agents/skills/omd-batch-launch/SKILL.md) `.agents/skills/omd-batch-launch`
-- [omd-component-harvest](https://github.com/kwakseongjae/oh-my-design/blob/main/.agents/skills/omd-component-harvest/SKILL.md) `.agents/skills/omd-component-harvest`
-- [omd-design](https://github.com/kwakseongjae/oh-my-design/blob/main/.agents/skills/omd-design/SKILL.md) `.agents/skills/omd-design`
-- [omd-lab-01-designmd-impact](https://github.com/kwakseongjae/oh-my-design/blob/main/.agents/skills/omd-lab-01-designmd-impact/SKILL.md) `.agents/skills/omd-lab-01-designmd-impact`
-- [omd-migrate](https://github.com/kwakseongjae/oh-my-design/blob/main/.agents/skills/omd-migrate/SKILL.md) `.agents/skills/omd-migrate`
-- [omd-token-backfill](https://github.com/kwakseongjae/oh-my-design/blob/main/.agents/skills/omd-token-backfill/SKILL.md) `.agents/skills/omd-token-backfill`
-- [omd](https://github.com/kwakseongjae/oh-my-design/blob/main/.agents/skills/omd/SKILL.md) `.agents/skills/omd`
-- [claude-design](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/claude-design/SKILL.md) `.claude/skills/claude-design`
-- [hangul](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/hangul/SKILL.md) `.claude/skills/hangul`
-- [omd-add-reference](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-add-reference/SKILL.md) `.claude/skills/omd-add-reference`
-- [omd-aphrodite](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-aphrodite/SKILL.md) `.claude/skills/omd-aphrodite`
-- [omd-apply](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-apply/SKILL.md) `.claude/skills/omd-apply`
-- [omd-asset-fetch](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-asset-fetch/SKILL.md) `.claude/skills/omd-asset-fetch`
-- [omd-autopilot](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-autopilot/SKILL.md) `.claude/skills/omd-autopilot`
-- [omd-batch-launch](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-batch-launch/SKILL.md) `.claude/skills/omd-batch-launch`
-- [omd-cjk-type-shader](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-cjk-type-shader/SKILL.md) `.claude/skills/omd-cjk-type-shader`
-- [omd-codex-image](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-codex-image/SKILL.md) `.claude/skills/omd-codex-image`
-- [omd-component-harvest](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-component-harvest/SKILL.md) `.claude/skills/omd-component-harvest`
-- [omd-designer-review](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-designer-review/SKILL.md) `.claude/skills/omd-designer-review`
-- [omd-experiment-gallery](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-experiment-gallery/SKILL.md) `.claude/skills/omd-experiment-gallery`
-- [omd-feel](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-feel/SKILL.md) `.claude/skills/omd-feel`
-- [omd-final-qa](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-final-qa/SKILL.md) `.claude/skills/omd-final-qa`
-- [omd-harness](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-harness/SKILL.md) `.claude/skills/omd-harness`
-- [omd-humanize](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-humanize/SKILL.md) `.claude/skills/omd-humanize`
-- [omd-init](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-init/SKILL.md) `.claude/skills/omd-init`
-- [omd-issue](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-issue/SKILL.md) `.claude/skills/omd-issue`
-- [omd-kr-writer](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-kr-writer/SKILL.md) `.claude/skills/omd-kr-writer`
-- [omd-lab-01-designmd-impact](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-lab-01-designmd-impact/SKILL.md) `.claude/skills/omd-lab-01-designmd-impact`
-- [omd-lab-02-design-harness](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-lab-02-design-harness/SKILL.md) `.claude/skills/omd-lab-02-design-harness`
-- [omd-landing](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-landing/SKILL.md) `.claude/skills/omd-landing`
-- [omd-learn](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-learn/SKILL.md) `.claude/skills/omd-learn`
-- [omd-locale-adapter](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-locale-adapter/SKILL.md) `.claude/skills/omd-locale-adapter`
-- [omd-media](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-media/SKILL.md) `.claude/skills/omd-media`
-- [omd-migrate](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-migrate/SKILL.md) `.claude/skills/omd-migrate`
-- [omd-orchestrator](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-orchestrator/SKILL.md) `.claude/skills/omd-orchestrator`
-- [omd-reference-capture](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-reference-capture/SKILL.md) `.claude/skills/omd-reference-capture`
-- [omd-release-hygiene](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-release-hygiene/SKILL.md) `.claude/skills/omd-release-hygiene`
-- [omd-remember](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-remember/SKILL.md) `.claude/skills/omd-remember`
-- [omd-restraint](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-restraint/SKILL.md) `.claude/skills/omd-restraint`
-- [omd-setup](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-setup/SKILL.md) `.claude/skills/omd-setup`
-- [omd-shader-hero](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-shader-hero/SKILL.md) `.claude/skills/omd-shader-hero`
-- [omd-showcase](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-showcase/SKILL.md) `.claude/skills/omd-showcase`
-- [omd-slop-audit](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-slop-audit/SKILL.md) `.claude/skills/omd-slop-audit`
-- [omd-sync](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-sync/SKILL.md) `.claude/skills/omd-sync`
-- [omd-taste](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-taste/SKILL.md) `.claude/skills/omd-taste`
-- [omd-token-backfill](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-token-backfill/SKILL.md) `.claude/skills/omd-token-backfill`
-- [omd-update](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd-update/SKILL.md) `.claude/skills/omd-update`
-- [omd](https://github.com/kwakseongjae/oh-my-design/blob/main/.claude/skills/omd/SKILL.md) `.claude/skills/omd`
-- [omd-decision-context-closure](https://github.com/kwakseongjae/oh-my-design/blob/main/benchmarks/ui-resolve-bench/experimental-skills/omd-decision-context-closure/SKILL.md) `benchmarks/ui-resolve-bench/experimental-skills/omd-decision-context-closure`
-- [neutral-media-tools](https://github.com/kwakseongjae/oh-my-design/blob/main/benchmarks/ui-resolve-bench/fixtures/four-arm-runtime/neutral-media-tools/SKILL.md) `benchmarks/ui-resolve-bench/fixtures/four-arm-runtime/neutral-media-tools`
-- [bench-fixture-gen](https://github.com/kwakseongjae/oh-my-design/blob/main/benchmarks/ui-resolve-bench/skills/bench-fixture-gen/SKILL.md) `benchmarks/ui-resolve-bench/skills/bench-fixture-gen`
-- [kana](https://github.com/kwakseongjae/oh-my-design/blob/main/docs/drafts/kana/SKILL.md) `docs/drafts/kana`
-- [claude-design](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/claude-design/SKILL.md) `skills/claude-design`
-- [hangul](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/hangul/SKILL.md) `skills/hangul`
-- [omd-3d-hero](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-3d-hero/SKILL.md) `skills/omd-3d-hero`
-- [omd-aphrodite](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-aphrodite/SKILL.md) `skills/omd-aphrodite`
-- [omd-apply](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-apply/SKILL.md) `skills/omd-apply`
-- [omd-asset-fetch](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-asset-fetch/SKILL.md) `skills/omd-asset-fetch`
-- [omd-autopilot](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-autopilot/SKILL.md) `skills/omd-autopilot`
-- [omd-brand-look](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-brand-look/SKILL.md) `skills/omd-brand-look`
-- [omd-cjk-type-shader](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-cjk-type-shader/SKILL.md) `skills/omd-cjk-type-shader`
-- [omd-codex-image](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-codex-image/SKILL.md) `skills/omd-codex-image`
-- [omd-designer-review](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-designer-review/SKILL.md) `skills/omd-designer-review`
-- [omd-experiment-gallery](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-experiment-gallery/SKILL.md) `skills/omd-experiment-gallery`
-- [omd-feel](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-feel/SKILL.md) `skills/omd-feel`
-- [omd-final-qa](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-final-qa/SKILL.md) `skills/omd-final-qa`
-- [omd-harness](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-harness/SKILL.md) `skills/omd-harness`
-- [omd-humanize](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-humanize/SKILL.md) `skills/omd-humanize`
-- [omd-init](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-init/SKILL.md) `skills/omd-init`
-- [omd-issue](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-issue/SKILL.md) `skills/omd-issue`
-- [omd-kr-writer](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-kr-writer/SKILL.md) `skills/omd-kr-writer`
-- [omd-lab-02-design-harness](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-lab-02-design-harness/SKILL.md) `skills/omd-lab-02-design-harness`
-- [omd-landing](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-landing/SKILL.md) `skills/omd-landing`
-- [omd-learn](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-learn/SKILL.md) `skills/omd-learn`
-- [omd-locale-adapter](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-locale-adapter/SKILL.md) `skills/omd-locale-adapter`
-- [omd-media](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-media/SKILL.md) `skills/omd-media`
-- [omd-orchestrator](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-orchestrator/SKILL.md) `skills/omd-orchestrator`
-- [omd-reference-capture](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-reference-capture/SKILL.md) `skills/omd-reference-capture`
-- [omd-remember](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-remember/SKILL.md) `skills/omd-remember`
-- [omd-restraint](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-restraint/SKILL.md) `skills/omd-restraint`
-- [omd-setup](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-setup/SKILL.md) `skills/omd-setup`
-- [omd-shader-hero](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-shader-hero/SKILL.md) `skills/omd-shader-hero`
-- [omd-showcase](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-showcase/SKILL.md) `skills/omd-showcase`
-- [omd-slop-audit](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-slop-audit/SKILL.md) `skills/omd-slop-audit`
-- [omd-sync](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-sync/SKILL.md) `skills/omd-sync`
-- [omd-taste](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-taste/SKILL.md) `skills/omd-taste`
-- [omd-update](https://github.com/kwakseongjae/oh-my-design/blob/main/skills/omd-update/SKILL.md) `skills/omd-update`
-
-## [elevenlabs/skills](https://github.com/elevenlabs/skills)
-
-642 stars, 14 skills, MIT
-
-_Collections of skills for building with ElevenLabs_
-
-- [update-skills-from-changelog](https://github.com/elevenlabs/skills/blob/main/.agents/skills/update-skills-from-changelog/SKILL.md) `.agents/skills/update-skills-from-changelog`
-- [agents](https://github.com/elevenlabs/skills/blob/main/agents/SKILL.md) `agents`
-- [dubbing](https://github.com/elevenlabs/skills/blob/main/dubbing/SKILL.md) `dubbing`
-- [migration](https://github.com/elevenlabs/skills/blob/main/migration/SKILL.md) `migration`
-- [music](https://github.com/elevenlabs/skills/blob/main/music/SKILL.md) `music`
-- [onboarding](https://github.com/elevenlabs/skills/blob/main/onboarding/SKILL.md) `onboarding`
-- [realtime](https://github.com/elevenlabs/skills/blob/main/realtime/SKILL.md) `realtime`
-- [setup-api-key](https://github.com/elevenlabs/skills/blob/main/setup-api-key/SKILL.md) `setup-api-key`
-- [sound-effects](https://github.com/elevenlabs/skills/blob/main/sound-effects/SKILL.md) `sound-effects`
-- [speech-engine](https://github.com/elevenlabs/skills/blob/main/speech-engine/SKILL.md) `speech-engine`
-- [speech-to-text](https://github.com/elevenlabs/skills/blob/main/speech-to-text/SKILL.md) `speech-to-text`
-- [text-to-speech](https://github.com/elevenlabs/skills/blob/main/text-to-speech/SKILL.md) `text-to-speech`
-- [voice-changer](https://github.com/elevenlabs/skills/blob/main/voice-changer/SKILL.md) `voice-changer`
-- [voice-isolator](https://github.com/elevenlabs/skills/blob/main/voice-isolator/SKILL.md) `voice-isolator`
-
-## [Railly/tinte](https://github.com/Railly/tinte)
-
-639 stars, 3 skills, MIT
-
-_Compile your design system into an Agent Plugin. Extract an identity from any reference, emit SKILL.md + tokens.css, lint what bypasses your tokens._
-
-- [tinte-design](https://github.com/Railly/tinte/blob/main/apps/web/public/plugin/skills/tinte-design/SKILL.md) `apps/web/public/plugin/skills/tinte-design`
-- [ray](https://github.com/Railly/tinte/blob/main/skills/ray/SKILL.md) `skills/ray`
-- [tinte](https://github.com/Railly/tinte/blob/main/skills/tinte/SKILL.md) `skills/tinte`
-
-## [fatihaydost/brand-identity-skill](https://github.com/fatihaydost/brand-identity-skill)
-
-610 stars, 2 skills, MIT
-
-_A Claude Code skill that designs a brand identity as one system: logo, typography and colour palette built together from one brief, measured, compared as identity cards, and delivered as a brand guid…_
-
-- [brand-identity](https://github.com/fatihaydost/brand-identity-skill/blob/main/skills/brand-identity/SKILL.md) `skills/brand-identity`
-- [ko](https://github.com/fatihaydost/brand-identity-skill/blob/main/translations/ko/SKILL.md) `translations/ko`
-
-## [Sleepy-Avacado/FigGenie-paper-diagram-skill](https://github.com/Sleepy-Avacado/FigGenie-paper-diagram-skill)
-
-587 stars, 1 skills, MIT
-
-_FigGenie — 无痛画顶会风格论文图. Painless top-conf-style paper figures: get a camera-ready diagram (SVG, PDF, editable PPTX)._
-
-- [figgenie-paper-diagram](https://github.com/Sleepy-Avacado/FigGenie-paper-diagram-skill/blob/main/skills/figgenie-paper-diagram/SKILL.md) `skills/figgenie-paper-diagram`
-
-## [antvis/chart-visualization-skills](https://github.com/antvis/chart-visualization-skills)
-
-557 stars, 9 skills, MIT
-
-_⛏️ Turning data into a visual language for better thinking with Skills._
-
-- [antv-g2-chart](https://github.com/antvis/chart-visualization-skills/blob/master/skills/antv-g2-chart/SKILL.md) `skills/antv-g2-chart`
-- [antv-g6-graph](https://github.com/antvis/chart-visualization-skills/blob/master/skills/antv-g6-graph/SKILL.md) `skills/antv-g6-graph`
-- [antv-gpt-vis](https://github.com/antvis/chart-visualization-skills/blob/master/skills/antv-gpt-vis/SKILL.md) `skills/antv-gpt-vis`
-- [antv-infographic](https://github.com/antvis/chart-visualization-skills/blob/master/skills/antv-infographic/SKILL.md) `skills/antv-infographic`
-- [antv-t8-ntv](https://github.com/antvis/chart-visualization-skills/blob/master/skills/antv-t8-ntv/SKILL.md) `skills/antv-t8-ntv`
-- [antv-x6-editor](https://github.com/antvis/chart-visualization-skills/blob/master/skills/antv-x6-editor/SKILL.md) `skills/antv-x6-editor`
-- [chart-visualization](https://github.com/antvis/chart-visualization-skills/blob/master/skills/chart-visualization/SKILL.md) `skills/chart-visualization`
-- [gpt-vis](https://github.com/antvis/chart-visualization-skills/blob/master/skills/gpt-vis/SKILL.md) `skills/gpt-vis`
-- [icon-retrieval](https://github.com/antvis/chart-visualization-skills/blob/master/skills/icon-retrieval/SKILL.md) `skills/icon-retrieval`
-
-## [VoltAgent/official-design-md](https://github.com/VoltAgent/official-design-md)
-
-549 stars, 0 skills, MIT
-
-_Official DESIGN.md files published by companies themselves._
-
-_No installable SKILL.md files: see the repo README._
-
-## [educlopez/ui-craft](https://github.com/educlopez/ui-craft)
-
-532 stars, 246 skills, MIT
-
-_Design engineering system for AI coding agents — ship UI with craft-level quality. Install as an agent skill._
-
-- [adapt](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/adapt/SKILL.md) `.agents/skills/adapt`
-- [animate](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/animate/SKILL.md) `.agents/skills/animate`
-- [audit](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/audit/SKILL.md) `.agents/skills/audit`
-- [bolder](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/bolder/SKILL.md) `.agents/skills/bolder`
-- [brief](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/brief/SKILL.md) `.agents/skills/brief`
-- [clarify](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/clarify/SKILL.md) `.agents/skills/clarify`
-- [colorize](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/colorize/SKILL.md) `.agents/skills/colorize`
-- [craft](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/craft/SKILL.md) `.agents/skills/craft`
-- [critique](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/critique/SKILL.md) `.agents/skills/critique`
-- [delight](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/delight/SKILL.md) `.agents/skills/delight`
-- [distill](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/distill/SKILL.md) `.agents/skills/distill`
-- [extract](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/extract/SKILL.md) `.agents/skills/extract`
-- [finalize](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/finalize/SKILL.md) `.agents/skills/finalize`
-- [harden](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/harden/SKILL.md) `.agents/skills/harden`
-- [heuristic](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/heuristic/SKILL.md) `.agents/skills/heuristic`
-- [polish](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/polish/SKILL.md) `.agents/skills/polish`
-- [quieter](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/quieter/SKILL.md) `.agents/skills/quieter`
-- [redesign](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/redesign/SKILL.md) `.agents/skills/redesign`
-- [remember](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/remember/SKILL.md) `.agents/skills/remember`
-- [sddesign](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/sddesign/SKILL.md) `.agents/skills/sddesign`
-- [shape](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/shape/SKILL.md) `.agents/skills/shape`
-- [start](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/start/SKILL.md) `.agents/skills/start`
-- [tokens](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/tokens/SKILL.md) `.agents/skills/tokens`
-- [typeset](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/typeset/SKILL.md) `.agents/skills/typeset`
-- [ui-craft-dense-dashboard](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/ui-craft-dense-dashboard/SKILL.md) `.agents/skills/ui-craft-dense-dashboard`
-- [ui-craft-editorial](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/ui-craft-editorial/SKILL.md) `.agents/skills/ui-craft-editorial`
-- [ui-craft-minimal](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/ui-craft-minimal/SKILL.md) `.agents/skills/ui-craft-minimal`
-- [ui-craft](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/ui-craft/SKILL.md) `.agents/skills/ui-craft`
-- [unhappy](https://github.com/educlopez/ui-craft/blob/main/.agents/skills/unhappy/SKILL.md) `.agents/skills/unhappy`
-- [friction-log](https://github.com/educlopez/ui-craft/blob/main/.claude/skills/friction-log/SKILL.md) `.claude/skills/friction-log`
-- [adapt](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/adapt/SKILL.md) `.codex/skills/adapt`
-- [animate](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/animate/SKILL.md) `.codex/skills/animate`
-- [audit](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/audit/SKILL.md) `.codex/skills/audit`
-- [bolder](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/bolder/SKILL.md) `.codex/skills/bolder`
-- [brief](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/brief/SKILL.md) `.codex/skills/brief`
-- [clarify](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/clarify/SKILL.md) `.codex/skills/clarify`
-- [colorize](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/colorize/SKILL.md) `.codex/skills/colorize`
-- [craft](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/craft/SKILL.md) `.codex/skills/craft`
-- [critique](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/critique/SKILL.md) `.codex/skills/critique`
-- [delight](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/delight/SKILL.md) `.codex/skills/delight`
-- [distill](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/distill/SKILL.md) `.codex/skills/distill`
-- [extract](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/extract/SKILL.md) `.codex/skills/extract`
-- [finalize](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/finalize/SKILL.md) `.codex/skills/finalize`
-- [harden](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/harden/SKILL.md) `.codex/skills/harden`
-- [heuristic](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/heuristic/SKILL.md) `.codex/skills/heuristic`
-- [polish](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/polish/SKILL.md) `.codex/skills/polish`
-- [quieter](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/quieter/SKILL.md) `.codex/skills/quieter`
-- [redesign](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/redesign/SKILL.md) `.codex/skills/redesign`
-- [remember](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/remember/SKILL.md) `.codex/skills/remember`
-- [sddesign](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/sddesign/SKILL.md) `.codex/skills/sddesign`
-- [shape](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/shape/SKILL.md) `.codex/skills/shape`
-- [start](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/start/SKILL.md) `.codex/skills/start`
-- [tokens](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/tokens/SKILL.md) `.codex/skills/tokens`
-- [typeset](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/typeset/SKILL.md) `.codex/skills/typeset`
-- [ui-craft-dense-dashboard](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/ui-craft-dense-dashboard/SKILL.md) `.codex/skills/ui-craft-dense-dashboard`
-- [ui-craft-editorial](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/ui-craft-editorial/SKILL.md) `.codex/skills/ui-craft-editorial`
-- [ui-craft-minimal](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/ui-craft-minimal/SKILL.md) `.codex/skills/ui-craft-minimal`
-- [ui-craft](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/ui-craft/SKILL.md) `.codex/skills/ui-craft`
-- [unhappy](https://github.com/educlopez/ui-craft/blob/main/.codex/skills/unhappy/SKILL.md) `.codex/skills/unhappy`
-- [friction-log](https://github.com/educlopez/ui-craft/blob/main/.cursor/skills/friction-log/SKILL.md) `.cursor/skills/friction-log`
-- [adapt](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/adapt/SKILL.md) `.gemini/skills/adapt`
-- [animate](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/animate/SKILL.md) `.gemini/skills/animate`
-- [audit](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/audit/SKILL.md) `.gemini/skills/audit`
-- [bolder](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/bolder/SKILL.md) `.gemini/skills/bolder`
-- [brief](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/brief/SKILL.md) `.gemini/skills/brief`
-- [clarify](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/clarify/SKILL.md) `.gemini/skills/clarify`
-- [colorize](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/colorize/SKILL.md) `.gemini/skills/colorize`
-- [craft](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/craft/SKILL.md) `.gemini/skills/craft`
-- [critique](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/critique/SKILL.md) `.gemini/skills/critique`
-- [delight](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/delight/SKILL.md) `.gemini/skills/delight`
-- [distill](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/distill/SKILL.md) `.gemini/skills/distill`
-- [extract](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/extract/SKILL.md) `.gemini/skills/extract`
-- [finalize](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/finalize/SKILL.md) `.gemini/skills/finalize`
-- [harden](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/harden/SKILL.md) `.gemini/skills/harden`
-- [heuristic](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/heuristic/SKILL.md) `.gemini/skills/heuristic`
-- [polish](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/polish/SKILL.md) `.gemini/skills/polish`
-- [quieter](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/quieter/SKILL.md) `.gemini/skills/quieter`
-- [redesign](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/redesign/SKILL.md) `.gemini/skills/redesign`
-- [remember](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/remember/SKILL.md) `.gemini/skills/remember`
-- [sddesign](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/sddesign/SKILL.md) `.gemini/skills/sddesign`
-- [shape](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/shape/SKILL.md) `.gemini/skills/shape`
-- [start](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/start/SKILL.md) `.gemini/skills/start`
-- [tokens](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/tokens/SKILL.md) `.gemini/skills/tokens`
-- [typeset](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/typeset/SKILL.md) `.gemini/skills/typeset`
-- [ui-craft-dense-dashboard](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/ui-craft-dense-dashboard/SKILL.md) `.gemini/skills/ui-craft-dense-dashboard`
-- [ui-craft-editorial](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/ui-craft-editorial/SKILL.md) `.gemini/skills/ui-craft-editorial`
-- [ui-craft-minimal](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/ui-craft-minimal/SKILL.md) `.gemini/skills/ui-craft-minimal`
-- [ui-craft](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/ui-craft/SKILL.md) `.gemini/skills/ui-craft`
-- [unhappy](https://github.com/educlopez/ui-craft/blob/main/.gemini/skills/unhappy/SKILL.md) `.gemini/skills/unhappy`
-- [adapt](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/adapt/SKILL.md) `.opencode/skills/adapt`
-- [animate](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/animate/SKILL.md) `.opencode/skills/animate`
-- [audit](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/audit/SKILL.md) `.opencode/skills/audit`
-- [bolder](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/bolder/SKILL.md) `.opencode/skills/bolder`
-- [brief](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/brief/SKILL.md) `.opencode/skills/brief`
-- [clarify](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/clarify/SKILL.md) `.opencode/skills/clarify`
-- [colorize](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/colorize/SKILL.md) `.opencode/skills/colorize`
-- [craft](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/craft/SKILL.md) `.opencode/skills/craft`
-- [critique](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/critique/SKILL.md) `.opencode/skills/critique`
-- [delight](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/delight/SKILL.md) `.opencode/skills/delight`
-- [distill](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/distill/SKILL.md) `.opencode/skills/distill`
-- [extract](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/extract/SKILL.md) `.opencode/skills/extract`
-- [finalize](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/finalize/SKILL.md) `.opencode/skills/finalize`
-- [harden](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/harden/SKILL.md) `.opencode/skills/harden`
-- [heuristic](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/heuristic/SKILL.md) `.opencode/skills/heuristic`
-- [polish](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/polish/SKILL.md) `.opencode/skills/polish`
-- [quieter](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/quieter/SKILL.md) `.opencode/skills/quieter`
-- [redesign](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/redesign/SKILL.md) `.opencode/skills/redesign`
-- [remember](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/remember/SKILL.md) `.opencode/skills/remember`
-- [sddesign](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/sddesign/SKILL.md) `.opencode/skills/sddesign`
-- [shape](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/shape/SKILL.md) `.opencode/skills/shape`
-- [start](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/start/SKILL.md) `.opencode/skills/start`
-- [tokens](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/tokens/SKILL.md) `.opencode/skills/tokens`
-- [typeset](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/typeset/SKILL.md) `.opencode/skills/typeset`
-- [ui-craft-dense-dashboard](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/ui-craft-dense-dashboard/SKILL.md) `.opencode/skills/ui-craft-dense-dashboard`
-- [ui-craft-editorial](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/ui-craft-editorial/SKILL.md) `.opencode/skills/ui-craft-editorial`
-- [ui-craft-minimal](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/ui-craft-minimal/SKILL.md) `.opencode/skills/ui-craft-minimal`
-- [ui-craft](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/ui-craft/SKILL.md) `.opencode/skills/ui-craft`
-- [unhappy](https://github.com/educlopez/ui-craft/blob/main/.opencode/skills/unhappy/SKILL.md) `.opencode/skills/unhappy`
-- [ui-craft-dense-dashboard](https://github.com/educlopez/ui-craft/blob/main/cli/assets/claude/skills/ui-craft-dense-dashboard/SKILL.md) `cli/assets/claude/skills/ui-craft-dense-dashboard`
-- [ui-craft-editorial](https://github.com/educlopez/ui-craft/blob/main/cli/assets/claude/skills/ui-craft-editorial/SKILL.md) `cli/assets/claude/skills/ui-craft-editorial`
-- [ui-craft-minimal](https://github.com/educlopez/ui-craft/blob/main/cli/assets/claude/skills/ui-craft-minimal/SKILL.md) `cli/assets/claude/skills/ui-craft-minimal`
-- [ui-craft](https://github.com/educlopez/ui-craft/blob/main/cli/assets/claude/skills/ui-craft/SKILL.md) `cli/assets/claude/skills/ui-craft`
-- [adapt](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/adapt/SKILL.md) `cli/assets/codex/skills/adapt`
-- [animate](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/animate/SKILL.md) `cli/assets/codex/skills/animate`
-- [audit](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/audit/SKILL.md) `cli/assets/codex/skills/audit`
-- [bolder](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/bolder/SKILL.md) `cli/assets/codex/skills/bolder`
-- [brief](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/brief/SKILL.md) `cli/assets/codex/skills/brief`
-- [clarify](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/clarify/SKILL.md) `cli/assets/codex/skills/clarify`
-- [colorize](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/colorize/SKILL.md) `cli/assets/codex/skills/colorize`
-- [craft](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/craft/SKILL.md) `cli/assets/codex/skills/craft`
-- [critique](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/critique/SKILL.md) `cli/assets/codex/skills/critique`
-- [delight](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/delight/SKILL.md) `cli/assets/codex/skills/delight`
-- [distill](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/distill/SKILL.md) `cli/assets/codex/skills/distill`
-- [extract](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/extract/SKILL.md) `cli/assets/codex/skills/extract`
-- [finalize](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/finalize/SKILL.md) `cli/assets/codex/skills/finalize`
-- [harden](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/harden/SKILL.md) `cli/assets/codex/skills/harden`
-- [heuristic](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/heuristic/SKILL.md) `cli/assets/codex/skills/heuristic`
-- [polish](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/polish/SKILL.md) `cli/assets/codex/skills/polish`
-- [quieter](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/quieter/SKILL.md) `cli/assets/codex/skills/quieter`
-- [redesign](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/redesign/SKILL.md) `cli/assets/codex/skills/redesign`
-- [remember](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/remember/SKILL.md) `cli/assets/codex/skills/remember`
-- [sddesign](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/sddesign/SKILL.md) `cli/assets/codex/skills/sddesign`
-- [shape](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/shape/SKILL.md) `cli/assets/codex/skills/shape`
-- [start](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/start/SKILL.md) `cli/assets/codex/skills/start`
-- [tokens](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/tokens/SKILL.md) `cli/assets/codex/skills/tokens`
-- [typeset](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/typeset/SKILL.md) `cli/assets/codex/skills/typeset`
-- [ui-craft-dense-dashboard](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/ui-craft-dense-dashboard/SKILL.md) `cli/assets/codex/skills/ui-craft-dense-dashboard`
-- [ui-craft-editorial](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/ui-craft-editorial/SKILL.md) `cli/assets/codex/skills/ui-craft-editorial`
-- [ui-craft-minimal](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/ui-craft-minimal/SKILL.md) `cli/assets/codex/skills/ui-craft-minimal`
-- [ui-craft](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/ui-craft/SKILL.md) `cli/assets/codex/skills/ui-craft`
-- [unhappy](https://github.com/educlopez/ui-craft/blob/main/cli/assets/codex/skills/unhappy/SKILL.md) `cli/assets/codex/skills/unhappy`
-- [adapt](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/adapt/SKILL.md) `cli/assets/cursor/skills/adapt`
-- [animate](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/animate/SKILL.md) `cli/assets/cursor/skills/animate`
-- [audit](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/audit/SKILL.md) `cli/assets/cursor/skills/audit`
-- [bolder](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/bolder/SKILL.md) `cli/assets/cursor/skills/bolder`
-- [brief](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/brief/SKILL.md) `cli/assets/cursor/skills/brief`
-- [clarify](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/clarify/SKILL.md) `cli/assets/cursor/skills/clarify`
-- [colorize](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/colorize/SKILL.md) `cli/assets/cursor/skills/colorize`
-- [craft](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/craft/SKILL.md) `cli/assets/cursor/skills/craft`
-- [critique](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/critique/SKILL.md) `cli/assets/cursor/skills/critique`
-- [delight](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/delight/SKILL.md) `cli/assets/cursor/skills/delight`
-- [distill](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/distill/SKILL.md) `cli/assets/cursor/skills/distill`
-- [extract](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/extract/SKILL.md) `cli/assets/cursor/skills/extract`
-- [finalize](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/finalize/SKILL.md) `cli/assets/cursor/skills/finalize`
-- [harden](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/harden/SKILL.md) `cli/assets/cursor/skills/harden`
-- [heuristic](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/heuristic/SKILL.md) `cli/assets/cursor/skills/heuristic`
-- [polish](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/polish/SKILL.md) `cli/assets/cursor/skills/polish`
-- [quieter](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/quieter/SKILL.md) `cli/assets/cursor/skills/quieter`
-- [redesign](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/redesign/SKILL.md) `cli/assets/cursor/skills/redesign`
-- [remember](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/remember/SKILL.md) `cli/assets/cursor/skills/remember`
-- [sddesign](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/sddesign/SKILL.md) `cli/assets/cursor/skills/sddesign`
-- [shape](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/shape/SKILL.md) `cli/assets/cursor/skills/shape`
-- [start](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/start/SKILL.md) `cli/assets/cursor/skills/start`
-- [tokens](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/tokens/SKILL.md) `cli/assets/cursor/skills/tokens`
-- [typeset](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/typeset/SKILL.md) `cli/assets/cursor/skills/typeset`
-- [ui-craft-dense-dashboard](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/ui-craft-dense-dashboard/SKILL.md) `cli/assets/cursor/skills/ui-craft-dense-dashboard`
-- [ui-craft-editorial](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/ui-craft-editorial/SKILL.md) `cli/assets/cursor/skills/ui-craft-editorial`
-- [ui-craft-minimal](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/ui-craft-minimal/SKILL.md) `cli/assets/cursor/skills/ui-craft-minimal`
-- [ui-craft](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/ui-craft/SKILL.md) `cli/assets/cursor/skills/ui-craft`
-- [unhappy](https://github.com/educlopez/ui-craft/blob/main/cli/assets/cursor/skills/unhappy/SKILL.md) `cli/assets/cursor/skills/unhappy`
-- [adapt](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/adapt/SKILL.md) `cli/assets/gemini/skills/adapt`
-- [animate](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/animate/SKILL.md) `cli/assets/gemini/skills/animate`
-- [audit](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/audit/SKILL.md) `cli/assets/gemini/skills/audit`
-- [bolder](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/bolder/SKILL.md) `cli/assets/gemini/skills/bolder`
-- [brief](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/brief/SKILL.md) `cli/assets/gemini/skills/brief`
-- [clarify](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/clarify/SKILL.md) `cli/assets/gemini/skills/clarify`
-- [colorize](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/colorize/SKILL.md) `cli/assets/gemini/skills/colorize`
-- [craft](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/craft/SKILL.md) `cli/assets/gemini/skills/craft`
-- [critique](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/critique/SKILL.md) `cli/assets/gemini/skills/critique`
-- [delight](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/delight/SKILL.md) `cli/assets/gemini/skills/delight`
-- [distill](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/distill/SKILL.md) `cli/assets/gemini/skills/distill`
-- [extract](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/extract/SKILL.md) `cli/assets/gemini/skills/extract`
-- [finalize](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/finalize/SKILL.md) `cli/assets/gemini/skills/finalize`
-- [harden](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/harden/SKILL.md) `cli/assets/gemini/skills/harden`
-- [heuristic](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/heuristic/SKILL.md) `cli/assets/gemini/skills/heuristic`
-- [polish](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/polish/SKILL.md) `cli/assets/gemini/skills/polish`
-- [quieter](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/quieter/SKILL.md) `cli/assets/gemini/skills/quieter`
-- [redesign](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/redesign/SKILL.md) `cli/assets/gemini/skills/redesign`
-- [remember](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/remember/SKILL.md) `cli/assets/gemini/skills/remember`
-- [sddesign](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/sddesign/SKILL.md) `cli/assets/gemini/skills/sddesign`
-- [shape](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/shape/SKILL.md) `cli/assets/gemini/skills/shape`
-- [start](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/start/SKILL.md) `cli/assets/gemini/skills/start`
-- [tokens](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/tokens/SKILL.md) `cli/assets/gemini/skills/tokens`
-- [typeset](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/typeset/SKILL.md) `cli/assets/gemini/skills/typeset`
-- [ui-craft-dense-dashboard](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/ui-craft-dense-dashboard/SKILL.md) `cli/assets/gemini/skills/ui-craft-dense-dashboard`
-- [ui-craft-editorial](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/ui-craft-editorial/SKILL.md) `cli/assets/gemini/skills/ui-craft-editorial`
-- [ui-craft-minimal](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/ui-craft-minimal/SKILL.md) `cli/assets/gemini/skills/ui-craft-minimal`
-- [ui-craft](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/ui-craft/SKILL.md) `cli/assets/gemini/skills/ui-craft`
-- [unhappy](https://github.com/educlopez/ui-craft/blob/main/cli/assets/gemini/skills/unhappy/SKILL.md) `cli/assets/gemini/skills/unhappy`
-- [ui-craft-dense-dashboard](https://github.com/educlopez/ui-craft/blob/main/cli/assets/opencode/skills/ui-craft-dense-dashboard/SKILL.md) `cli/assets/opencode/skills/ui-craft-dense-dashboard`
-- [ui-craft-editorial](https://github.com/educlopez/ui-craft/blob/main/cli/assets/opencode/skills/ui-craft-editorial/SKILL.md) `cli/assets/opencode/skills/ui-craft-editorial`
-- [ui-craft-minimal](https://github.com/educlopez/ui-craft/blob/main/cli/assets/opencode/skills/ui-craft-minimal/SKILL.md) `cli/assets/opencode/skills/ui-craft-minimal`
-- [ui-craft](https://github.com/educlopez/ui-craft/blob/main/cli/assets/opencode/skills/ui-craft/SKILL.md) `cli/assets/opencode/skills/ui-craft`
-- [adapt](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/adapt/SKILL.md) `plugins/claude-directory/skills/adapt`
-- [animate](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/animate/SKILL.md) `plugins/claude-directory/skills/animate`
-- [audit](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/audit/SKILL.md) `plugins/claude-directory/skills/audit`
-- [bolder](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/bolder/SKILL.md) `plugins/claude-directory/skills/bolder`
-- [brief](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/brief/SKILL.md) `plugins/claude-directory/skills/brief`
-- [clarify](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/clarify/SKILL.md) `plugins/claude-directory/skills/clarify`
-- [colorize](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/colorize/SKILL.md) `plugins/claude-directory/skills/colorize`
-- [craft](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/craft/SKILL.md) `plugins/claude-directory/skills/craft`
-- [critique](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/critique/SKILL.md) `plugins/claude-directory/skills/critique`
-- [delight](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/delight/SKILL.md) `plugins/claude-directory/skills/delight`
-- [distill](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/distill/SKILL.md) `plugins/claude-directory/skills/distill`
-- [extract](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/extract/SKILL.md) `plugins/claude-directory/skills/extract`
-- [finalize](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/finalize/SKILL.md) `plugins/claude-directory/skills/finalize`
-- [harden](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/harden/SKILL.md) `plugins/claude-directory/skills/harden`
-- [heuristic](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/heuristic/SKILL.md) `plugins/claude-directory/skills/heuristic`
-- [polish](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/polish/SKILL.md) `plugins/claude-directory/skills/polish`
-- [quieter](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/quieter/SKILL.md) `plugins/claude-directory/skills/quieter`
-- [redesign](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/redesign/SKILL.md) `plugins/claude-directory/skills/redesign`
-- [remember](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/remember/SKILL.md) `plugins/claude-directory/skills/remember`
-- [sddesign](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/sddesign/SKILL.md) `plugins/claude-directory/skills/sddesign`
-- [shape](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/shape/SKILL.md) `plugins/claude-directory/skills/shape`
-- [start](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/start/SKILL.md) `plugins/claude-directory/skills/start`
-- [tokens](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/tokens/SKILL.md) `plugins/claude-directory/skills/tokens`
-- [typeset](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/typeset/SKILL.md) `plugins/claude-directory/skills/typeset`
-- [ui-craft-dense-dashboard](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/ui-craft-dense-dashboard/SKILL.md) `plugins/claude-directory/skills/ui-craft-dense-dashboard`
-- [ui-craft-editorial](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/ui-craft-editorial/SKILL.md) `plugins/claude-directory/skills/ui-craft-editorial`
-- [ui-craft-minimal](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/ui-craft-minimal/SKILL.md) `plugins/claude-directory/skills/ui-craft-minimal`
-- [ui-craft](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/ui-craft/SKILL.md) `plugins/claude-directory/skills/ui-craft`
-- [unhappy](https://github.com/educlopez/ui-craft/blob/main/plugins/claude-directory/skills/unhappy/SKILL.md) `plugins/claude-directory/skills/unhappy`
-- [ui-craft-dense-dashboard](https://github.com/educlopez/ui-craft/blob/main/skills/ui-craft-dense-dashboard/SKILL.md) `skills/ui-craft-dense-dashboard`
-- [ui-craft-editorial](https://github.com/educlopez/ui-craft/blob/main/skills/ui-craft-editorial/SKILL.md) `skills/ui-craft-editorial`
-- [ui-craft-minimal](https://github.com/educlopez/ui-craft/blob/main/skills/ui-craft-minimal/SKILL.md) `skills/ui-craft-minimal`
-- [ui-craft](https://github.com/educlopez/ui-craft/blob/main/skills/ui-craft/SKILL.md) `skills/ui-craft`
-
-## [orange2ai/orange-line-illustration](https://github.com/orange2ai/orange-line-illustration)
-
-467 stars, 1 skills, NOASSERTION
-
-_🍊 New Yorker-style minimalist editorial illustration skill for AI agents — one idea, one accent, lots of silence. Free for open-source use; commercial license for closed-source._
-
-- [orange-line-illustration](https://github.com/orange2ai/orange-line-illustration/blob/main/SKILL.md) `.`
-
-## [ryanbbrown/revealjs-skill](https://github.com/ryanbbrown/revealjs-skill)
-
-430 stars, 1 skills, MIT
-
-_Coding agent skill for making reveal.js presentations_
-
-- [revealjs](https://github.com/ryanbbrown/revealjs-skill/blob/main/skills/revealjs/SKILL.md) `skills/revealjs`
-
-## [arvindrk/extract-design-system](https://github.com/arvindrk/extract-design-system)
-
-416 stars, 1 skills, MIT
-
-_Extract design tokens (colors, typography, spacing, border radius, shadows) from any public website. Generates JSON and CSS custom properties for local projects. Available as an AI agent skill (Claud…_
-
-- [extract-design-system](https://github.com/arvindrk/extract-design-system/blob/main/skills/extract-design-system/SKILL.md) `skills/extract-design-system`
-
-## [jakubkrehel/oklch-skill](https://github.com/jakubkrehel/oklch-skill)
-
-301 stars, 1 skills, MIT
-
-_An agent skill that helps you work with OKLCH colors._
-
-- [oklch-skill](https://github.com/jakubkrehel/oklch-skill/blob/main/skills/oklch-skill/SKILL.md) `skills/oklch-skill`
+- [userinterface-wiki](https://github.com/raphaelsalaja/userinterface-wiki/blob/main/skills/SKILL.md) `skills`: UI/UX best practices for web interfaces. Use when reviewing animations, CSS, audio, typography, UX patterns, prefetchin…

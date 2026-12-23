@@ -6,226 +6,171 @@ GSAP, Three.js, WebGL shaders, Motion, Remotion, HyperFrames, Awwwards-style scr
 
 ## [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
 
-111.5k stars, 30 skills, Apache-2.0
+112.5k stars, 24 skills, Apache-2.0
 
 _HyperFrames: HTML-based video and motion graphics framework with agent skills._
 
-- [captions-overlay](https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/captions-overlay/SKILL.md) `.agents/skills/captions-overlay`
-- [changelog-video](https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/changelog-video/SKILL.md) `.agents/skills/changelog-video`
-- [cut-the-curve](https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/cut-the-curve/SKILL.md) `.agents/skills/cut-the-curve`
-- [motion-doctrine](https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/motion-doctrine/SKILL.md) `.agents/skills/motion-doctrine`
-- [oversized-cursor](https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/oversized-cursor/SKILL.md) `.agents/skills/oversized-cursor`
-- [seam-craft](https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/seam-craft/SKILL.md) `.agents/skills/seam-craft`
-- [captions-overlay](https://github.com/heygen-com/hyperframes/blob/main/.claude/skills/captions-overlay/SKILL.md) `.claude/skills/captions-overlay`
-- [changelog-video](https://github.com/heygen-com/hyperframes/blob/main/.claude/skills/changelog-video/SKILL.md) `.claude/skills/changelog-video`
-- [cut-the-curve](https://github.com/heygen-com/hyperframes/blob/main/.claude/skills/cut-the-curve/SKILL.md) `.claude/skills/cut-the-curve`
-- [motion-doctrine](https://github.com/heygen-com/hyperframes/blob/main/.claude/skills/motion-doctrine/SKILL.md) `.claude/skills/motion-doctrine`
-- [oversized-cursor](https://github.com/heygen-com/hyperframes/blob/main/.claude/skills/oversized-cursor/SKILL.md) `.claude/skills/oversized-cursor`
-- [seam-craft](https://github.com/heygen-com/hyperframes/blob/main/.claude/skills/seam-craft/SKILL.md) `.claude/skills/seam-craft`
-- [canopy-part-title](https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/canopy-part-title/SKILL.md) `registry/blocks/canopy-part-title`
-- [code-slice-hero](https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/code-slice-hero/SKILL.md) `registry/blocks/code-slice-hero`
-- [cuboid-carousel](https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/cuboid-carousel/SKILL.md) `registry/blocks/cuboid-carousel`
-- [frost-sequence-camera-orbit](https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/frost-sequence-camera-orbit/SKILL.md) `registry/blocks/frost-sequence-camera-orbit`
-- [glass-shard-title](https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/glass-shard-title/SKILL.md) `registry/blocks/glass-shard-title`
-- [orbit-card](https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/orbit-card/SKILL.md) `registry/blocks/orbit-card`
-- [wireframe-portal-title](https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/wireframe-portal-title/SKILL.md) `registry/blocks/wireframe-portal-title`
+- [captions-overlay](https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/captions-overlay/SKILL.md) `.agents/skills/captions-overlay` (2 copies): Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that caption…
+- [changelog-video](https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/changelog-video/SKILL.md) `.agents/skills/changelog-video` (2 copies): Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand bac…
+- [cut-the-curve](https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/cut-the-curve/SKILL.md) `.agents/skills/cut-the-curve` (2 copies): The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, r…
+- [motion-doctrine](https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/motion-doctrine/SKILL.md) `.agents/skills/motion-doctrine` (2 copies): GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-…
+- [oversized-cursor](https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/oversized-cursor/SKILL.md) `.agents/skills/oversized-cursor` (2 copies): House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a…
+- [seam-craft](https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/seam-craft/SKILL.md) `.agents/skills/seam-craft` (2 copies): Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transit…
+- [canopy-part-title](https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/canopy-part-title/SKILL.md) `registry/blocks/canopy-part-title`: Leaves sweep through the frame and part to reveal the headline. HyperFrames block, 1920×1080, 12s, 11 variables.
+- [code-slice-hero](https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/code-slice-hero/SKILL.md) `registry/blocks/code-slice-hero`: A tiled headline surface flips cell by cell under a sweeping depth field to reveal the rear headline. HyperFrames block…
+- [cuboid-carousel](https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/cuboid-carousel/SKILL.md) `registry/blocks/cuboid-carousel`: A chain of bevelled cuboids rides a travelling wave as a content carousel. HyperFrames block, 1920×1080, 6.666666666666…
+- [frost-sequence-camera-orbit](https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/frost-sequence-camera-orbit/SKILL.md) `registry/blocks/frost-sequence-camera-orbit`: An orbiting camera follows an ice logo as it breaks apart, reforms into two text moments, and fades. HyperFrames block,…
+- [glass-shard-title](https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/glass-shard-title/SKILL.md) `registry/blocks/glass-shard-title`: Glass shards fly in through fog and tile themselves into the headline. HyperFrames block, 1920×1080, 12.16s, 19 variabl…
+- [orbit-card](https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/orbit-card/SKILL.md) `registry/blocks/orbit-card`: A single feature card orbits a dot sphere on approved Blender camera motion. HyperFrames block, 1920×1080, 10s, 4 varia…
+- [wireframe-portal-title](https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/wireframe-portal-title/SKILL.md) `registry/blocks/wireframe-portal-title`: A wireframe portal bursts open, the title comes through, then its letters swap into a second phrase. HyperFrames block,…
 - [registry-pinned-command](https://github.com/heygen-com/hyperframes/blob/main/scripts/fixtures/registry-pinned-command/SKILL.md) `scripts/fixtures/registry-pinned-command`
-- [agent-wrapped](https://github.com/heygen-com/hyperframes/blob/main/skills/community/agent-wrapped/SKILL.md) `skills/community/agent-wrapped`
-- [figma](https://github.com/heygen-com/hyperframes/blob/main/skills/figma/SKILL.md) `skills/figma`
-- [hyperframes-cli](https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/SKILL.md) `skills/hyperframes-cli`
-- [hyperframes-registry](https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/SKILL.md) `skills/hyperframes-registry`
-- [hyperframes](https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/SKILL.md) `skills/hyperframes`
-- [media-use](https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/SKILL.md) `skills/media-use`
-- [remotion-to-hyperframes](https://github.com/heygen-com/hyperframes/blob/main/skills/remotion-to-hyperframes/SKILL.md) `skills/remotion-to-hyperframes`
-- [reverse-any-video](https://github.com/heygen-com/hyperframes/blob/main/skills/reverse-any-video/SKILL.md) `skills/reverse-any-video`
-- [slideshow](https://github.com/heygen-com/hyperframes/blob/main/skills/slideshow/SKILL.md) `skills/slideshow`
-- [style-sampling](https://github.com/heygen-com/hyperframes/blob/main/skills/style-sampling/SKILL.md) `skills/style-sampling`
+- [agent-wrapped](https://github.com/heygen-com/hyperframes/blob/main/skills/community/agent-wrapped/SKILL.md) `skills/community/agent-wrapped`: Make a personal Wrapped video from local agent history, memories or supplied notes. Use for “make my Wrapped”, Claude W…
+- [figma](https://github.com/heygen-com/hyperframes/blob/main/skills/figma/SKILL.md) `skills/figma`: Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed mo…
+- [hyperframes-cli](https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/SKILL.md) `skills/hyperframes-cli`: HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and rec…
+- [hyperframes-registry](https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/SKILL.md) `skills/hyperframes-registry`: About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, ki…
+- [hyperframes](https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/SKILL.md) `skills/hyperframes`: Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films…
+- [media-use](https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/SKILL.md) `skills/media-use`: Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and gener…
+- [remotion-to-hyperframes](https://github.com/heygen-com/hyperframes/blob/main/skills/remotion-to-hyperframes/SKILL.md) `skills/remotion-to-hyperframes`: Bring existing video code or footage into HyperFrames and verify it frame by frame against the original - Remotion firs…
+- [reverse-any-video](https://github.com/heygen-com/hyperframes/blob/main/skills/reverse-any-video/SKILL.md) `skills/reverse-any-video`: Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated…
+- [slideshow](https://github.com/heygen-com/hyperframes/blob/main/skills/slideshow/SKILL.md) `skills/slideshow`: Build a HyperFrames slideshow to present live - slides, fragment reveals, branching hotspots and presenter mode with sp…
+- [style-sampling](https://github.com/heygen-com/hyperframes/blob/main/skills/style-sampling/SKILL.md) `skills/style-sampling`: Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand…
 
 ## [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)
 
-90.2k stars, 141 skills, AGPL-3.0
+90.6k stars, 92 skills, AGPL-3.0
 
 _Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editin…_
 
-- [3d-asset-generation](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/3d-asset-generation/SKILL.md) `.agents/skills/3d-asset-generation`
-- [acestep](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/acestep/SKILL.md) `.agents/skills/acestep`
-- [agents](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/agents/SKILL.md) `.agents/skills/agents`
-- [ai-video-gen](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/ai-video-gen/SKILL.md) `.agents/skills/ai-video-gen`
-- [atlas-cloud](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/atlas-cloud/SKILL.md) `.agents/skills/atlas-cloud`
-- [avatar-video](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/avatar-video/SKILL.md) `.agents/skills/avatar-video`
-- [azure-speech-to-text](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/azure-speech-to-text/SKILL.md) `.agents/skills/azure-speech-to-text`
-- [azure-text-to-speech](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/azure-text-to-speech/SKILL.md) `.agents/skills/azure-text-to-speech`
-- [beautiful-mermaid](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/beautiful-mermaid/SKILL.md) `.agents/skills/beautiful-mermaid`
-- [bfl-api](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/bfl-api/SKILL.md) `.agents/skills/bfl-api`
-- [canvas-procedural-animation](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/canvas-procedural-animation/SKILL.md) `.agents/skills/canvas-procedural-animation`
-- [character-animation-qa](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/character-animation-qa/SKILL.md) `.agents/skills/character-animation-qa`
-- [character-rigging](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/character-rigging/SKILL.md) `.agents/skills/character-rigging`
-- [comfyui](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/comfyui/SKILL.md) `.agents/skills/comfyui`
-- [create-video](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/create-video/SKILL.md) `.agents/skills/create-video`
-- [d3-viz](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/d3-viz/SKILL.md) `.agents/skills/d3-viz`
-- [dashscope](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/dashscope/SKILL.md) `.agents/skills/dashscope`
-- [doubao-tts](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/doubao-tts/SKILL.md) `.agents/skills/doubao-tts`
-- [elevenlabs](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/elevenlabs/SKILL.md) `.agents/skills/elevenlabs`
-- [faceswap](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/faceswap/SKILL.md) `.agents/skills/faceswap`
-- [ffmpeg](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/ffmpeg/SKILL.md) `.agents/skills/ffmpeg`
-- [fish-audio-tts](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/fish-audio-tts/SKILL.md) `.agents/skills/fish-audio-tts`
-- [flux-best-practices](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/flux-best-practices/SKILL.md) `.agents/skills/flux-best-practices`
-- [framer-motion](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/framer-motion/SKILL.md) `.agents/skills/framer-motion`
-- [gemini-omni](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/gemini-omni/SKILL.md) `.agents/skills/gemini-omni`
-- [grok-media](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/grok-media/SKILL.md) `.agents/skills/grok-media`
-- [gsap-core](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/gsap-core/SKILL.md) `.agents/skills/gsap-core`
-- [gsap-frameworks](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/gsap-frameworks/SKILL.md) `.agents/skills/gsap-frameworks`
-- [gsap-performance](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/gsap-performance/SKILL.md) `.agents/skills/gsap-performance`
-- [gsap-plugins](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/gsap-plugins/SKILL.md) `.agents/skills/gsap-plugins`
-- [gsap-react](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/gsap-react/SKILL.md) `.agents/skills/gsap-react`
-- [gsap-scrolltrigger](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/gsap-scrolltrigger/SKILL.md) `.agents/skills/gsap-scrolltrigger`
-- [gsap-timeline](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/gsap-timeline/SKILL.md) `.agents/skills/gsap-timeline`
-- [gsap-utils](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/gsap-utils/SKILL.md) `.agents/skills/gsap-utils`
-- [heygen](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/heygen/SKILL.md) `.agents/skills/heygen`
-- [hyperframes-animation](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/hyperframes-animation/SKILL.md) `.agents/skills/hyperframes-animation`
-- [hyperframes-cli](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/hyperframes-cli/SKILL.md) `.agents/skills/hyperframes-cli`
-- [hyperframes-core](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/hyperframes-core/SKILL.md) `.agents/skills/hyperframes-core`
-- [hyperframes-creative](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/hyperframes-creative/SKILL.md) `.agents/skills/hyperframes-creative`
-- [hyperframes-media](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/hyperframes-media/SKILL.md) `.agents/skills/hyperframes-media`
-- [hyperframes-registry](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/hyperframes-registry/SKILL.md) `.agents/skills/hyperframes-registry`
-- [hyperframes](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/hyperframes/SKILL.md) `.agents/skills/hyperframes`
-- [kling-official](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/kling-official/SKILL.md) `.agents/skills/kling-official`
-- [lottie-bodymovin](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/lottie-bodymovin/SKILL.md) `.agents/skills/lottie-bodymovin`
-- [ltx2](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/ltx2/SKILL.md) `.agents/skills/ltx2`
-- [lyria](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/lyria/SKILL.md) `.agents/skills/lyria`
-- [manim-composer](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/manim-composer/SKILL.md) `.agents/skills/manim-composer`
-- [manimce-best-practices](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/manimce-best-practices/SKILL.md) `.agents/skills/manimce-best-practices`
-- [manimgl-best-practices](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/manimgl-best-practices/SKILL.md) `.agents/skills/manimgl-best-practices`
-- [media-use](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/media-use/SKILL.md) `.agents/skills/media-use`
-- [minimax-h3](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/minimax-h3/SKILL.md) `.agents/skills/minimax-h3`
-- [motion-graphics](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/motion-graphics/SKILL.md) `.agents/skills/motion-graphics`
-- [music-to-video](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/music-to-video/SKILL.md) `.agents/skills/music-to-video`
-- [music](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/music/SKILL.md) `.agents/skills/music`
-- [pika-h3-flex](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/pika-h3-flex/SKILL.md) `.agents/skills/pika-h3-flex`
-- [playwright-recording](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/playwright-recording/SKILL.md) `.agents/skills/playwright-recording`
-- [pose-library-design](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/pose-library-design/SKILL.md) `.agents/skills/pose-library-design`
-- [provider-model-refresh](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/provider-model-refresh/SKILL.md) `.agents/skills/provider-model-refresh`
-- [provider-refresh-oct23](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/provider-refresh-oct23/SKILL.md) `.agents/skills/provider-refresh-oct23`
-- [remotion-best-practices](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/remotion-best-practices/SKILL.md) `.agents/skills/remotion-best-practices`
-- [remotion-to-hyperframes](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/remotion-to-hyperframes/SKILL.md) `.agents/skills/remotion-to-hyperframes`
-- [remotion](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/remotion/SKILL.md) `.agents/skills/remotion`
-- [seedance-2-0](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/seedance-2-0/SKILL.md) `.agents/skills/seedance-2-0`
-- [seedance-2-5](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/seedance-2-5/SKILL.md) `.agents/skills/seedance-2-5`
-- [setup-api-key](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/setup-api-key/SKILL.md) `.agents/skills/setup-api-key`
-- [sound-effects](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/sound-effects/SKILL.md) `.agents/skills/sound-effects`
-- [speech-to-text](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/speech-to-text/SKILL.md) `.agents/skills/speech-to-text`
-- [svg-character-animation](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/svg-character-animation/SKILL.md) `.agents/skills/svg-character-animation`
-- [synthetic-screen-recording](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/synthetic-screen-recording/SKILL.md) `.agents/skills/synthetic-screen-recording`
-- [tailwind-design-system](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/tailwind-design-system/SKILL.md) `.agents/skills/tailwind-design-system`
-- [text-to-speech](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/text-to-speech/SKILL.md) `.agents/skills/text-to-speech`
-- [threejs-animation](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-animation/SKILL.md) `.agents/skills/threejs-animation`
-- [threejs-fundamentals](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-fundamentals/SKILL.md) `.agents/skills/threejs-fundamentals`
-- [threejs-geometry](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-geometry/SKILL.md) `.agents/skills/threejs-geometry`
-- [threejs-interaction](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-interaction/SKILL.md) `.agents/skills/threejs-interaction`
-- [threejs-lighting](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-lighting/SKILL.md) `.agents/skills/threejs-lighting`
-- [threejs-loaders](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-loaders/SKILL.md) `.agents/skills/threejs-loaders`
-- [threejs-materials](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-materials/SKILL.md) `.agents/skills/threejs-materials`
-- [threejs-postprocessing](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-postprocessing/SKILL.md) `.agents/skills/threejs-postprocessing`
-- [threejs-shaders](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-shaders/SKILL.md) `.agents/skills/threejs-shaders`
-- [threejs-textures](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-textures/SKILL.md) `.agents/skills/threejs-textures`
-- [threejs-world-generation](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-world-generation/SKILL.md) `.agents/skills/threejs-world-generation`
-- [vercel-composition-patterns](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/vercel-composition-patterns/SKILL.md) `.agents/skills/vercel-composition-patterns`
-- [vercel-react-best-practices](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/vercel-react-best-practices/SKILL.md) `.agents/skills/vercel-react-best-practices`
-- [video-download](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/video-download/SKILL.md) `.agents/skills/video-download`
-- [video-edit](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/video-edit/SKILL.md) `.agents/skills/video-edit`
-- [video-toolkit](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/video-toolkit/SKILL.md) `.agents/skills/video-toolkit`
-- [video-translate](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/video-translate/SKILL.md) `.agents/skills/video-translate`
-- [video-understand](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/video-understand/SKILL.md) `.agents/skills/video-understand`
-- [visual-style](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/visual-style/SKILL.md) `.agents/skills/visual-style`
-- [web-design-guidelines](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/web-design-guidelines/SKILL.md) `.agents/skills/web-design-guidelines`
-- [website-to-video](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/website-to-video/SKILL.md) `.agents/skills/website-to-video`
-- [acestep](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/acestep/SKILL.md) `.claude/skills/acestep`
-- [agents](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/agents/SKILL.md) `.claude/skills/agents`
-- [ai-video-gen](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/ai-video-gen/SKILL.md) `.claude/skills/ai-video-gen`
-- [avatar-video](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/avatar-video/SKILL.md) `.claude/skills/avatar-video`
-- [azure-speech-to-text](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/azure-speech-to-text/SKILL.md) `.claude/skills/azure-speech-to-text`
-- [azure-text-to-speech](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/azure-text-to-speech/SKILL.md) `.claude/skills/azure-text-to-speech`
-- [beautiful-mermaid](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/beautiful-mermaid/SKILL.md) `.claude/skills/beautiful-mermaid`
-- [bfl-api](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/bfl-api/SKILL.md) `.claude/skills/bfl-api`
-- [create-video](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/create-video/SKILL.md) `.claude/skills/create-video`
-- [d3-viz](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/d3-viz/SKILL.md) `.claude/skills/d3-viz`
-- [elevenlabs](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/elevenlabs/SKILL.md) `.claude/skills/elevenlabs`
-- [faceswap](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/faceswap/SKILL.md) `.claude/skills/faceswap`
-- [ffmpeg](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/ffmpeg/SKILL.md) `.claude/skills/ffmpeg`
-- [flux-best-practices](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/flux-best-practices/SKILL.md) `.claude/skills/flux-best-practices`
-- [framer-motion](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/framer-motion/SKILL.md) `.claude/skills/framer-motion`
-- [heygen](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/heygen/SKILL.md) `.claude/skills/heygen`
-- [lottie-bodymovin](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/lottie-bodymovin/SKILL.md) `.claude/skills/lottie-bodymovin`
-- [ltx2](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/ltx2/SKILL.md) `.claude/skills/ltx2`
-- [manim-composer](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/manim-composer/SKILL.md) `.claude/skills/manim-composer`
-- [manimce-best-practices](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/manimce-best-practices/SKILL.md) `.claude/skills/manimce-best-practices`
-- [manimgl-best-practices](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/manimgl-best-practices/SKILL.md) `.claude/skills/manimgl-best-practices`
-- [music](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/music/SKILL.md) `.claude/skills/music`
-- [playwright-recording](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/playwright-recording/SKILL.md) `.claude/skills/playwright-recording`
-- [remotion-best-practices](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/remotion-best-practices/SKILL.md) `.claude/skills/remotion-best-practices`
-- [remotion](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/remotion/SKILL.md) `.claude/skills/remotion`
-- [setup-api-key](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/setup-api-key/SKILL.md) `.claude/skills/setup-api-key`
-- [sound-effects](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/sound-effects/SKILL.md) `.claude/skills/sound-effects`
-- [speech-to-text](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/speech-to-text/SKILL.md) `.claude/skills/speech-to-text`
-- [tailwind-design-system](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/tailwind-design-system/SKILL.md) `.claude/skills/tailwind-design-system`
-- [text-to-speech](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/text-to-speech/SKILL.md) `.claude/skills/text-to-speech`
-- [threejs-animation](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/threejs-animation/SKILL.md) `.claude/skills/threejs-animation`
-- [threejs-fundamentals](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/threejs-fundamentals/SKILL.md) `.claude/skills/threejs-fundamentals`
-- [threejs-geometry](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/threejs-geometry/SKILL.md) `.claude/skills/threejs-geometry`
-- [threejs-interaction](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/threejs-interaction/SKILL.md) `.claude/skills/threejs-interaction`
-- [threejs-lighting](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/threejs-lighting/SKILL.md) `.claude/skills/threejs-lighting`
-- [threejs-loaders](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/threejs-loaders/SKILL.md) `.claude/skills/threejs-loaders`
-- [threejs-materials](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/threejs-materials/SKILL.md) `.claude/skills/threejs-materials`
-- [threejs-postprocessing](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/threejs-postprocessing/SKILL.md) `.claude/skills/threejs-postprocessing`
-- [threejs-shaders](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/threejs-shaders/SKILL.md) `.claude/skills/threejs-shaders`
-- [threejs-textures](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/threejs-textures/SKILL.md) `.claude/skills/threejs-textures`
-- [vercel-composition-patterns](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/vercel-composition-patterns/SKILL.md) `.claude/skills/vercel-composition-patterns`
-- [vercel-react-best-practices](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/vercel-react-best-practices/SKILL.md) `.claude/skills/vercel-react-best-practices`
-- [video-download](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/video-download/SKILL.md) `.claude/skills/video-download`
-- [video-edit](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/video-edit/SKILL.md) `.claude/skills/video-edit`
-- [video-translate](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/video-translate/SKILL.md) `.claude/skills/video-translate`
-- [video-understand](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/video-understand/SKILL.md) `.claude/skills/video-understand`
-- [video_toolkit](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/video_toolkit/SKILL.md) `.claude/skills/video_toolkit`
-- [visual-style](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/visual-style/SKILL.md) `.claude/skills/visual-style`
-- [web-design-guidelines](https://github.com/OpenMontageInc/OpenMontage/blob/main/.claude/skills/web-design-guidelines/SKILL.md) `.claude/skills/web-design-guidelines`
+- [3d-asset-generation](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/3d-asset-generation/SKILL.md) `.agents/skills/3d-asset-generation`: Generate, reconstruct, inspect, and route production 3D assets for OpenMontage worlds using Atlas Cloud, fal.ai, Meshy,…
+- [acestep](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/acestep/SKILL.md) `.agents/skills/acestep` (2 copies): AI music generation with ACE-Step 1.5 — background music, vocal tracks, covers, stem extraction for video production. U…
+- [agents](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/agents/SKILL.md) `.agents/skills/agents` (2 copies): Build voice AI agents with ElevenLabs. Use when creating voice assistants, customer service bots, interactive voice cha…
+- [ai-video-gen](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/ai-video-gen/SKILL.md) `.agents/skills/ai-video-gen` (2 copies): Generate AI videos from text prompts using multiple provider gateways. Use when: (1) Generating videos from text descri…
+- [atlas-cloud](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/atlas-cloud/SKILL.md) `.agents/skills/atlas-cloud`: Generate or edit images and videos through the Atlas Cloud gateway. Use for Atlas-hosted Seedance 2.5/2.0, Gemini Omni…
+- [avatar-video](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/avatar-video/SKILL.md) `.agents/skills/avatar-video` (2 copies): Create AI avatar videos with precise control over avatars, voices, scripts, scenes, and backgrounds using HeyGen's v2 A…
+- [azure-speech-to-text](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/azure-speech-to-text/SKILL.md) `.agents/skills/azure-speech-to-text` (2 copies): Transcribe audio to text using Azure AI Speech (Fast Transcription REST API). Use when converting audio/video to text,…
+- [azure-text-to-speech](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/azure-text-to-speech/SKILL.md) `.agents/skills/azure-text-to-speech` (2 copies): Generate neural narration audio using Azure AI Speech (REST text-to-speech). Use when synthesizing voiceovers or narrat…
+- [beautiful-mermaid](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/beautiful-mermaid/SKILL.md) `.agents/skills/beautiful-mermaid` (2 copies): Render Mermaid diagrams as SVG and PNG using the Beautiful Mermaid library. Use when the user asks to render a Mermaid…
+- [bfl-api](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/bfl-api/SKILL.md) `.agents/skills/bfl-api` (2 copies): BFL FLUX API integration guide covering endpoints, async polling patterns, rate limiting, error handling, webhooks, and…
+- [canvas-procedural-animation](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/canvas-procedural-animation/SKILL.md) `.agents/skills/canvas-procedural-animation`: Use p5.js/canvas for local procedural character effects: particles, weather, squash/stretch, walk cycles, and environme…
+- [character-animation-qa](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/character-animation-qa/SKILL.md) `.agents/skills/character-animation-qa`: Review local character animation with schema checks, Playwright browser previews, frame sampling, and FFmpeg/ffprobe fi…
+- [character-rigging](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/character-rigging/SKILL.md) `.agents/skills/character-rigging`: Build data-driven 2D character rigs for local animation: parts, pivots, layers, constraints, views, and reusable rig pa…
+- [comfyui](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/comfyui/SKILL.md) `.agents/skills/comfyui`: Use when working with ComfyUI workflows in OpenMontage, including comfyui_image/comfyui_video/comfyui_music, custom wor…
+- [create-video](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/create-video/SKILL.md) `.agents/skills/create-video` (2 copies): Create videos from a text prompt using HeyGen's Video Agent. Use when: (1) Creating a video from a description or idea,…
+- [d3-viz](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/d3-viz/SKILL.md) `.agents/skills/d3-viz` (2 copies): Creating interactive data visualisations using d3.js. This skill should be used when creating custom charts, graphs, ne…
+- [dashscope](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/dashscope/SKILL.md) `.agents/skills/dashscope`: DashScope (Alibaba Cloud Bailian / 阿里云百炼) integration — image generation (qwen-image-2.0-pro), text-to-speech (qwen3-tt…
+- [doubao-tts](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/doubao-tts/SKILL.md) `.agents/skills/doubao-tts`: Generate Mandarin and multilingual narration with Volcengine Doubao Speech 2.0. Use when creating Chinese voiceovers, w…
+- [elevenlabs](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/elevenlabs/SKILL.md) `.agents/skills/elevenlabs` (2 copies): Generate AI voiceovers, sound effects, and music using ElevenLabs APIs. Use when creating audio content for videos, pod…
+- [faceswap](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/faceswap/SKILL.md) `.agents/skills/faceswap` (2 copies): Swap faces in a video using AI via the HeyGen API. Use when: (1) Replacing a face in a video with another face, (2) Fac…
+- [ffmpeg](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/ffmpeg/SKILL.md) `.agents/skills/ffmpeg` (2 copies): Video and audio processing with FFmpeg. Use for format conversion, resizing, compression, audio extraction, and prepari…
+- [fish-audio-tts](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/fish-audio-tts/SKILL.md) `.agents/skills/fish-audio-tts`: Generate expressive, multilingual narration with fish.audio (S1 / S2-generation models) and reuse cloned voices via ref…
+- [flux-best-practices](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/flux-best-practices/SKILL.md) `.agents/skills/flux-best-practices` (2 copies): Comprehensive guide for BFL FLUX image generation models. Covers prompting, T2I, I2I, structured JSON, hex colors, typo…
+- [framer-motion](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/framer-motion/SKILL.md) `.agents/skills/framer-motion` (2 copies): Use when implementing Disney's 12 animation principles with Framer Motion in React applications
+- [gemini-omni](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/gemini-omni/SKILL.md) `.agents/skills/gemini-omni`: Generate and conversationally edit short videos with stable Google Gemini Omni Flash (`gemini-omni-1.1-flash`). Use whe…
+- [grok-media](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/grok-media/SKILL.md) `.agents/skills/grok-media`: xAI Grok image and video generation guide covering authentication, endpoints, prompt structure, image editing, referenc…
+- [gsap-core](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/gsap-core/SKILL.md) `.agents/skills/gsap-core`: Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedi…
+- [gsap-frameworks](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/gsap-frameworks/SKILL.md) `.agents/skills/gsap-frameworks`: Official GSAP skill for Vue, Svelte, and other non-React frameworks — lifecycle, scoping selectors, cleanup on unmount.…
+- [gsap-performance](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/gsap-performance/SKILL.md) `.agents/skills/gsap-performance`: Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimi…
+- [gsap-plugins](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/gsap-plugins/SKILL.md) `.agents/skills/gsap-plugins`: Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer…
+- [gsap-react](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/gsap-react/SKILL.md) `.agents/skills/gsap-react`: Official GSAP skill for React — useGSAP hook, refs, gsap.context(), cleanup. Use when the user wants animation in React…
+- [gsap-scrolltrigger](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/gsap-scrolltrigger/SKILL.md) `.agents/skills/gsap-scrolltrigger`: Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers. Use when building or recomm…
+- [gsap-timeline](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/gsap-timeline/SKILL.md) `.agents/skills/gsap-timeline`: Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. Use when sequencing animati…
+- [gsap-utils](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/gsap-utils/SKILL.md) `.agents/skills/gsap-utils`: Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use wh…
+- [heygen](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/heygen/SKILL.md) `.agents/skills/heygen` (2 copies): [DEPRECATED] Use `create-video` for prompt-based video generation or `avatar-video` for precise avatar/scene control. T…
+- [hyperframes-animation](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/hyperframes-animation/SKILL.md) `.agents/skills/hyperframes-animation`: All animation knowledge for HyperFrames — atomic motion rules, multi-phase scene blueprints, scene transitions, broader…
+- [hyperframes-cli](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/hyperframes-cli/SKILL.md) `.agents/skills/hyperframes-cli`: HyperFrames CLI dev loop. Use when running npx hyperframes init, add, catalog, capture, lint, validate, inspect, layout…
+- [hyperframes-core](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/hyperframes-core/SKILL.md) `.agents/skills/hyperframes-core`: The HyperFrames composition contract — build one renderable project. Use for composition structure, the `data-*` timing…
+- [hyperframes-creative](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/hyperframes-creative/SKILL.md) `.agents/skills/hyperframes-creative`: Non-animation creative direction for HyperFrames videos. Use for design spec (frame.md / design.md) handling, palettes,…
+- [hyperframes-media](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/hyperframes-media/SKILL.md) `.agents/skills/hyperframes-media`: Audio and media assets for HyperFrames compositions, produced by one shared audio engine (`scripts/audio.mjs`) — multi-…
+- [hyperframes-registry](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/hyperframes-registry/SKILL.md) `.agents/skills/hyperframes-registry`: Install and wire registry blocks and components into HyperFrames compositions. Use when running hyperframes add, instal…
+- [hyperframes](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/hyperframes/SKILL.md) `.agents/skills/hyperframes`: READ THIS FIRST for any request to make, create, edit, animate, or render a video, animation, or motion graphic — a pro…
+- [kling-official](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/kling-official/SKILL.md) `.agents/skills/kling-official`: Official Kling direct API guidance for OpenMontage providers. Use before calling `kling_official_video`, `kling_officia…
+- [lottie-bodymovin](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/lottie-bodymovin/SKILL.md) `.agents/skills/lottie-bodymovin` (2 copies): Use when implementing Disney's 12 animation principles with Lottie animations exported from After Effects
+- [ltx2](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/ltx2/SKILL.md) `.agents/skills/ltx2` (2 copies): AI video generation with LTX-2.3 22B — text-to-video, image-to-video clips for video production. Use when generating vi…
+- [lyria](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/lyria/SKILL.md) `.agents/skills/lyria`: Generate and validate music with Google Lyria through the Gemini Interactions API. Use before calling OpenMontage `goog…
+- [manim-composer](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/manim-composer/SKILL.md) `.agents/skills/manim-composer` (2 copies): Trigger when: (1) User wants to create an educational/explainer video, (2) User has a vague concept they want visualize…
+- [manimce-best-practices](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/manimce-best-practices/SKILL.md) `.agents/skills/manimce-best-practices` (2 copies): Trigger when: (1) User mentions "manim" or "Manim Community" or "ManimCE", (2) Code contains `from manim import *`, (3)…
+- [manimgl-best-practices](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/manimgl-best-practices/SKILL.md) `.agents/skills/manimgl-best-practices` (2 copies): Trigger when: (1) User mentions "manimgl" or "ManimGL" or "3b1b manim", (2) Code contains `from manimlib import *`, (3)…
+- [media-use](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/media-use/SKILL.md) `.agents/skills/media-use`: Agent Media OS — resolve any media need (BGM, SFX, image, icon) into a frozen local file + ledger record. One verb (`re…
+- [minimax-h3](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/minimax-h3/SKILL.md) `.agents/skills/minimax-h3`: Generate MiniMax H3 (Hailuo 3.0) video through the official MiniMax v2 API, fal.ai, Runway, ComfyUI Partner Nodes, or l…
+- [motion-graphics](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/motion-graphics/SKILL.md) `.agents/skills/motion-graphics`: Use when the user wants a short, design-led motion graphic where motion is the message: kinetic typography, stat or num…
+- [music-to-video](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/music-to-video/SKILL.md) `.agents/skills/music-to-video`: Use when the user has a music track (an audio file, or a video to pull audio from) and wants a beat-synced HyperFrames…
+- [music](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/music/SKILL.md) `.agents/skills/music` (2 copies): Generate music using ElevenLabs Music API. Use when creating instrumental tracks, songs with lyrics, background music,…
+- [pika-h3-flex](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/pika-h3-flex/SKILL.md) `.agents/skills/pika-h3-flex`: Generate 3-15 second video with native synchronized audio using Pika H3 Flex through the Pika API (`pika_video`). Use f…
+- [playwright-recording](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/playwright-recording/SKILL.md) `.agents/skills/playwright-recording` (2 copies): Record browser interactions as video using Playwright. Use for capturing demo videos, app walkthroughs, and UI flows fo…
+- [pose-library-design](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/pose-library-design/SKILL.md) `.agents/skills/pose-library-design`: Design reusable 2D character pose libraries, action cycles, and expression states for data-driven animation.
+- [provider-model-refresh](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/provider-model-refresh/SKILL.md) `.agents/skills/provider-model-refresh`: Use the September 2026 image, video, speech and Avatar V adapters with explicit model/host contracts.
+- [provider-refresh-oct23](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/provider-refresh-oct23/SKILL.md) `.agents/skills/provider-refresh-oct23`: API contracts and production routing for the October 23, 2026 provider refresh.
+- [remotion-best-practices](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/remotion-best-practices/SKILL.md) `.agents/skills/remotion-best-practices` (2 copies): Best practices for Remotion - Video creation in React
+- [remotion-to-hyperframes](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/remotion-to-hyperframes/SKILL.md) `.agents/skills/remotion-to-hyperframes`: Port an existing Remotion (React) composition to HyperFrames HTML. Use ONLY when the user explicitly asks to port/conve…
+- [remotion](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/remotion/SKILL.md) `.agents/skills/remotion` (2 copies): Toolkit-specific Remotion patterns — custom transitions, shared components, and project conventions. For core Remotion…
+- [seedance-2-0](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/seedance-2-0/SKILL.md) `.agents/skills/seedance-2-0`: Generate cinematic clips with ByteDance Seedance 2.0 — the preferred premium video model in OpenMontage when a paid gat…
+- [seedance-2-5](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/seedance-2-5/SKILL.md) `.agents/skills/seedance-2-5`: Generate 4-30 second cinematic video with ByteDance Seedance 2.5 through fal.ai, Volcengine Ark, Runway, or ComfyUI Par…
+- [setup-api-key](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/setup-api-key/SKILL.md) `.agents/skills/setup-api-key` (2 copies): Guides users through setting up an ElevenLabs API key for ElevenLabs MCP tools. Use when the user needs to configure an…
+- [sound-effects](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/sound-effects/SKILL.md) `.agents/skills/sound-effects` (2 copies): Generate sound effects from text descriptions using ElevenLabs. Use when creating sound effects, generating audio textu…
+- [speech-to-text](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/speech-to-text/SKILL.md) `.agents/skills/speech-to-text` (2 copies): Transcribe audio to text using ElevenLabs Scribe v2. Use when converting audio/video to text, generating subtitles, tra…
+- [svg-character-animation](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/svg-character-animation/SKILL.md) `.agents/skills/svg-character-animation`: Animate SVG character rigs with GSAP, CSS transforms, Remotion frame control, and HyperFrames-compatible browser previe…
+- [synthetic-screen-recording](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/synthetic-screen-recording/SKILL.md) `.agents/skills/synthetic-screen-recording`: Synthetic terminal-style screen recording guidance for Remotion `TerminalScene`.
+- [tailwind-design-system](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/tailwind-design-system/SKILL.md) `.agents/skills/tailwind-design-system` (2 copies): Build scalable design systems with Tailwind CSS v4, design tokens, component libraries, and responsive patterns. Use wh…
+- [text-to-speech](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/text-to-speech/SKILL.md) `.agents/skills/text-to-speech` (2 copies): HeyGen native Voice1 and catalog speech, voice discovery, timestamps, and streaming.
+- [threejs-animation](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-animation/SKILL.md) `.agents/skills/threejs-animation` (2 copies): Three.js animation - keyframe animation, skeletal animation, morph targets, animation mixing. Use when animating object…
+- [threejs-fundamentals](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-fundamentals/SKILL.md) `.agents/skills/threejs-fundamentals` (2 copies): Three.js scene setup, cameras, renderer, Object3D hierarchy, coordinate systems. Use when setting up 3D scenes, creatin…
+- [threejs-geometry](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-geometry/SKILL.md) `.agents/skills/threejs-geometry` (2 copies): Three.js geometry creation - built-in shapes, BufferGeometry, custom geometry, instancing. Use when creating 3D shapes,…
+- [threejs-interaction](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-interaction/SKILL.md) `.agents/skills/threejs-interaction` (2 copies): Three.js interaction - raycasting, controls, mouse/touch input, object selection. Use when handling user input, impleme…
+- [threejs-lighting](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-lighting/SKILL.md) `.agents/skills/threejs-lighting` (2 copies): Three.js lighting - light types, shadows, environment lighting. Use when adding lights, configuring shadows, setting up…
+- [threejs-loaders](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-loaders/SKILL.md) `.agents/skills/threejs-loaders` (2 copies): Three.js asset loading - GLTF, textures, images, models, async patterns. Use when loading 3D models, textures, HDR envi…
+- [threejs-materials](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-materials/SKILL.md) `.agents/skills/threejs-materials` (2 copies): Three.js materials - PBR, basic, phong, shader materials, material properties. Use when styling meshes, working with te…
+- [threejs-postprocessing](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-postprocessing/SKILL.md) `.agents/skills/threejs-postprocessing` (2 copies): Three.js post-processing - EffectComposer, bloom, DOF, screen effects. Use when adding visual effects, color grading, b…
+- [threejs-shaders](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-shaders/SKILL.md) `.agents/skills/threejs-shaders` (2 copies): Three.js shaders - GLSL, ShaderMaterial, uniforms, custom effects. Use when creating custom visual effects, modifying v…
+- [threejs-textures](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-textures/SKILL.md) `.agents/skills/threejs-textures` (2 copies): Three.js textures - texture types, UV mapping, environment maps, texture settings. Use when working with images, UV coo…
+- [threejs-world-generation](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/threejs-world-generation/SKILL.md) `.agents/skills/threejs-world-generation`: Build deterministic, editable, free-viewpoint Three.js worlds from text or structured briefs. Use for cinematic 3D terr…
+- [vercel-composition-patterns](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/vercel-composition-patterns/SKILL.md) `.agents/skills/vercel-composition-patterns` (2 copies): React composition patterns that scale. Use when refactoring components with boolean prop proliferation, building flexib…
+- [vercel-react-best-practices](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/vercel-react-best-practices/SKILL.md) `.agents/skills/vercel-react-best-practices` (2 copies): React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing,…
+- [video-download](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/video-download/SKILL.md) `.agents/skills/video-download` (2 copies): Download video and audio from YouTube and 1000+ sites using yt-dlp. No API keys needed. Use when: (1) Downloading a vid…
+- [video-edit](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/video-edit/SKILL.md) `.agents/skills/video-edit` (2 copies): Edit videos locally using ffmpeg. Trim, concat, resize, speed, overlay, extract audio, compress, and convert. Use when:…
+- [video-toolkit](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/video-toolkit/SKILL.md) `.agents/skills/video-toolkit` (2 copies): Create professional videos autonomously using claude-code-video-toolkit — AI voiceovers, image generation, music, talki…
+- [video-translate](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/video-translate/SKILL.md) `.agents/skills/video-translate` (2 copies): Translate and dub existing videos into multiple languages using HeyGen. Use when: (1) Translating a video into another…
+- [video-understand](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/video-understand/SKILL.md) `.agents/skills/video-understand` (2 copies): Understand video content locally using ffmpeg frame extraction and Whisper transcription. No API keys needed. Use when:…
+- [visual-style](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/visual-style/SKILL.md) `.agents/skills/visual-style` (2 copies): Create, extract, and apply portable visual design systems via visual-style.md files. Use when: (1) Creating a visual-st…
+- [web-design-guidelines](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/web-design-guidelines/SKILL.md) `.agents/skills/web-design-guidelines` (2 copies): Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit…
+- [website-to-video](https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/website-to-video/SKILL.md) `.agents/skills/website-to-video`: Capture a general website/URL and turn it into a HyperFrames video (site tour, showcase, or social clip from the site's…
 
 ## [emilkowalski/skills](https://github.com/emilkowalski/skills)
 
-67.1k stars, 23 skills, MIT
+67.5k stars, 23 skills, MIT
 
 _Emil Kowalski's animation and interface-craft skills (web animation, easing, transitions)._
 
-- [animate-expo](https://github.com/emilkowalski/skills/blob/main/skills/animate-expo/SKILL.md) `skills/animate-expo`
-- [animate](https://github.com/emilkowalski/skills/blob/main/skills/animate/SKILL.md) `skills/animate`
-- [animation-performance](https://github.com/emilkowalski/skills/blob/main/skills/animation-performance/SKILL.md) `skills/animation-performance`
-- [animation-vocabulary](https://github.com/emilkowalski/skills/blob/main/skills/animation-vocabulary/SKILL.md) `skills/animation-vocabulary`
-- [apple-design](https://github.com/emilkowalski/skills/blob/main/skills/apple-design/SKILL.md) `skills/apple-design`
-- [ask-emil](https://github.com/emilkowalski/skills/blob/main/skills/ask-emil/SKILL.md) `skills/ask-emil`
-- [ask-sonner](https://github.com/emilkowalski/skills/blob/main/skills/ask-sonner/SKILL.md) `skills/ask-sonner`
-- [break-ui](https://github.com/emilkowalski/skills/blob/main/skills/break-ui/SKILL.md) `skills/break-ui`
-- [choreograph](https://github.com/emilkowalski/skills/blob/main/skills/choreograph/SKILL.md) `skills/choreograph`
-- [emil-design-eng](https://github.com/emilkowalski/skills/blob/main/skills/emil-design-eng/SKILL.md) `skills/emil-design-eng`
-- [find-animation-opportunities](https://github.com/emilkowalski/skills/blob/main/skills/find-animation-opportunities/SKILL.md) `skills/find-animation-opportunities`
-- [fix-layout-shift](https://github.com/emilkowalski/skills/blob/main/skills/fix-layout-shift/SKILL.md) `skills/fix-layout-shift`
-- [gestures](https://github.com/emilkowalski/skills/blob/main/skills/gestures/SKILL.md) `skills/gestures`
-- [improve-animations](https://github.com/emilkowalski/skills/blob/main/skills/improve-animations/SKILL.md) `skills/improve-animations`
-- [interrupt-ui](https://github.com/emilkowalski/skills/blob/main/skills/interrupt-ui/SKILL.md) `skills/interrupt-ui`
-- [learn-taste](https://github.com/emilkowalski/skills/blob/main/skills/learn-taste/SKILL.md) `skills/learn-taste`
-- [mobile-native](https://github.com/emilkowalski/skills/blob/main/skills/mobile-native/SKILL.md) `skills/mobile-native`
-- [pick-ui-library](https://github.com/emilkowalski/skills/blob/main/skills/pick-ui-library/SKILL.md) `skills/pick-ui-library`
-- [prototype](https://github.com/emilkowalski/skills/blob/main/skills/prototype/SKILL.md) `skills/prototype`
-- [remove-animations](https://github.com/emilkowalski/skills/blob/main/skills/remove-animations/SKILL.md) `skills/remove-animations`
-- [review-animations](https://github.com/emilkowalski/skills/blob/main/skills/review-animations/SKILL.md) `skills/review-animations`
-- [ui-research](https://github.com/emilkowalski/skills/blob/main/skills/ui-research/SKILL.md) `skills/ui-research`
-- [write-swift](https://github.com/emilkowalski/skills/blob/main/skills/write-swift/SKILL.md) `skills/write-swift`
+- [animate-expo](https://github.com/emilkowalski/skills/blob/main/skills/animate-expo/SKILL.md) `skills/animate-expo`: Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right —…
+- [animate](https://github.com/emilkowalski/skills/blob/main/skills/animate/SKILL.md) `skills/animate`: Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it a…
+- [animation-performance](https://github.com/emilkowalski/skills/blob/main/skills/animation-performance/SKILL.md) `skills/animation-performance`: Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when t…
+- [animation-vocabulary](https://github.com/emilkowalski/skills/blob/main/skills/animation-vocabulary/SKILL.md) `skills/animation-vocabulary`: Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term ("the bo…
+- [apple-design](https://github.com/emilkowalski/skills/blob/main/skills/apple-design/SKILL.md) `skills/apple-design`: Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing…
+- [ask-emil](https://github.com/emilkowalski/skills/blob/main/skills/ask-emil/SKILL.md) `skills/ask-emil`: Ask which skill or flow fits your situation. A router over the skills in this repo.
+- [ask-sonner](https://github.com/emilkowalski/skills/blob/main/skills/ask-sonner/SKILL.md) `skills/ask-sonner`: Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and lo…
+- [break-ui](https://github.com/emilkowalski/skills/blob/main/skills/break-ui/SKILL.md) `skills/break-ui`: Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fi…
+- [choreograph](https://github.com/emilkowalski/skills/blob/main/skills/choreograph/SKILL.md) `skills/choreograph`: Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what s…
+- [emil-design-eng](https://github.com/emilkowalski/skills/blob/main/skills/emil-design-eng/SKILL.md) `skills/emil-design-eng`: Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible d…
+- [find-animation-opportunities](https://github.com/emilkowalski/skills/blob/main/skills/find-animation-opportunities/SKILL.md) `skills/find-animation-opportunities`: Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it p…
+- [fix-layout-shift](https://github.com/emilkowalski/skills/blob/main/skills/fix-layout-shift/SKILL.md) `skills/fix-layout-shift`: Find and fix every layout shift in an app — content that jumps when fonts, images, or data arrive, buttons that move ri…
+- [gestures](https://github.com/emilkowalski/skills/blob/main/skills/gestures/SKILL.md) `skills/gestures`: Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing…
+- [improve-animations](https://github.com/emilkowalski/skills/blob/main/skills/improve-animations/SKILL.md) `skills/improve-animations`: Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-con…
+- [interrupt-ui](https://github.com/emilkowalski/skills/blob/main/skills/interrupt-ui/SKILL.md) `skills/interrupt-ui`: Make every animation interruptible — interrupt each one halfway, find the ones that jump, restart, ignore clicks, or bl…
+- [learn-taste](https://github.com/emilkowalski/skills/blob/main/skills/learn-taste/SKILL.md) `skills/learn-taste`: Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check.
+- [mobile-native](https://github.com/emilkowalski/skills/blob/main/skills/mobile-native/SKILL.md) `skills/mobile-native`: Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate "a website in a browser" from so…
+- [pick-ui-library](https://github.com/emilkowalski/skills/blob/main/skills/pick-ui-library/SKILL.md) `skills/pick-ui-library`: Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command menus, OTP, numbers, ch…
+- [prototype](https://github.com/emilkowalski/skills/blob/main/skills/prototype/SKILL.md) `skills/prototype`: Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip…
+- [remove-animations](https://github.com/emilkowalski/skills/blob/main/skills/remove-animations/SKILL.md) `skills/remove-animations`: Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, fu…
+- [review-animations](https://github.com/emilkowalski/skills/blob/main/skills/review-animations/SKILL.md) `skills/review-animations`: Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy.…
+- [ui-research](https://github.com/emilkowalski/skills/blob/main/skills/ui-research/SKILL.md) `skills/ui-research`: Research a UI question before building — open the products, open-source components, and docs that solve it best, measur…
+- [write-swift](https://github.com/emilkowalski/skills/blob/main/skills/write-swift/SKILL.md) `skills/write-swift`: How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@con…
 
 ## [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)
 
-28.2k stars, 1 skills, Apache-2.0
+28.6k stars, 1 skills, Apache-2.0
 
 _AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN)…_
 
-- [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft/blob/main/SKILL.md) `.`
+- [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft/blob/main/SKILL.md) `.`: Create cinematic product videos from frontend projects or webpages with Remotion, real page captures, shot cards, the I…
 
 ## [greensock/gsap-skills](https://github.com/greensock/gsap-skills)
 
@@ -233,56 +178,56 @@ _AI video skill for Claude Code & Codex — cinematic, editable product promos w
 
 _Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage._
 
-- [gsap-core](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-core/SKILL.md) `skills/gsap-core`
-- [gsap-frameworks](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-frameworks/SKILL.md) `skills/gsap-frameworks`
-- [gsap-performance](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-performance/SKILL.md) `skills/gsap-performance`
-- [gsap-plugins](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-plugins/SKILL.md) `skills/gsap-plugins`
-- [gsap-react](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-react/SKILL.md) `skills/gsap-react`
-- [gsap-scrolltrigger](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-scrolltrigger/SKILL.md) `skills/gsap-scrolltrigger`
-- [gsap-timeline](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-timeline/SKILL.md) `skills/gsap-timeline`
-- [gsap-utils](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-utils/SKILL.md) `skills/gsap-utils`
+- [gsap-core](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-core/SKILL.md) `skills/gsap-core`: Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedi…
+- [gsap-frameworks](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-frameworks/SKILL.md) `skills/gsap-frameworks`: Official GSAP skill for Vue, Svelte, and other non-React frameworks — lifecycle, scoping selectors, cleanup on unmount.…
+- [gsap-performance](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-performance/SKILL.md) `skills/gsap-performance`: Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimi…
+- [gsap-plugins](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-plugins/SKILL.md) `skills/gsap-plugins`: Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer…
+- [gsap-react](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-react/SKILL.md) `skills/gsap-react`: Official GSAP skill for React — useGSAP hook, refs, gsap.context(), cleanup. Use when the user wants animation in React…
+- [gsap-scrolltrigger](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-scrolltrigger/SKILL.md) `skills/gsap-scrolltrigger`: Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers. Use when building or recomm…
+- [gsap-timeline](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-timeline/SKILL.md) `skills/gsap-timeline`: Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. Use when sequencing animati…
+- [gsap-utils](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-utils/SKILL.md) `skills/gsap-utils`: Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use wh…
 
 ## [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx)
 
-13.6k stars, 1 skills, MIT
+13.8k stars, 1 skills, MIT
 
 _244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own._
 
-- [pixelfx](https://github.com/patch-gg/pixelfx/blob/main/skills/pixelfx/SKILL.md) `skills/pixelfx`
+- [pixelfx](https://github.com/patch-gg/pixelfx/blob/main/skills/pixelfx/SKILL.md) `skills/pixelfx`: Make pixel art effects and sprite animations in code with the pixelfx library, which has 244 ready-made ones, acted out…
 
 ## [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director)
 
-13.0k stars, 1 skills, MIT
+13.3k stars, 1 skills, MIT
 
 _AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT)._
 
-- [directing-stickman-videos](https://github.com/doorlessai/stickman-video-director/blob/main/skills/directing-stickman-videos/SKILL.md) `skills/directing-stickman-videos`
+- [directing-stickman-videos](https://github.com/doorlessai/stickman-video-director/blob/main/skills/directing-stickman-videos/SKILL.md) `skills/directing-stickman-videos`: Turn topics, notes, articles or scripts into finished 2D stickman (stick figure) & whiteboard animated MP4 videos for e…
 
 ## [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts)
 
-7.4k stars, 1 skills, MIT
+7.6k stars, 1 skills, MIT
 
 _Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion_
 
-- [claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts/blob/main/SKILL.md) `.`
+- [cartoon-3d-short](https://github.com/mromidev/claude-animated-shorts/blob/main/SKILL.md) `.`: Make a ~55-70 s vertical cartoon story short in the "2D characters in a colourful 3D world" style (flat bean-head carto…
 
 ## [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills)
 
-5.5k stars, 13 skills, MIT
+5.6k stars, 13 skills, MIT
 
-- [threejs-animation](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-animation/SKILL.md) `skills/threejs-animation`
-- [threejs-asset-pipeline](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-asset-pipeline/SKILL.md) `skills/threejs-asset-pipeline`
-- [threejs-fundamentals](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-fundamentals/SKILL.md) `skills/threejs-fundamentals`
-- [threejs-geometry](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-geometry/SKILL.md) `skills/threejs-geometry`
-- [threejs-interaction](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-interaction/SKILL.md) `skills/threejs-interaction`
-- [threejs-lighting](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-lighting/SKILL.md) `skills/threejs-lighting`
-- [threejs-loaders](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-loaders/SKILL.md) `skills/threejs-loaders`
-- [threejs-materials](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-materials/SKILL.md) `skills/threejs-materials`
-- [threejs-performance](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-performance/SKILL.md) `skills/threejs-performance`
-- [threejs-postprocessing](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-postprocessing/SKILL.md) `skills/threejs-postprocessing`
-- [threejs-react-three-fiber](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-react-three-fiber/SKILL.md) `skills/threejs-react-three-fiber`
-- [threejs-shaders](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-shaders/SKILL.md) `skills/threejs-shaders`
-- [threejs-textures](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-textures/SKILL.md) `skills/threejs-textures`
+- [threejs-animation](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-animation/SKILL.md) `skills/threejs-animation`: Keyframe, skeletal and morph-target animation, procedural motion and clip blending, on WebGL or with WebGPU and TSL. Us…
+- [threejs-asset-pipeline](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-asset-pipeline/SKILL.md) `skills/threejs-asset-pipeline`: Shrinking glTF assets for three.js with gltf-transform: inspect, validate and optimize commands, Draco, meshopt and qua…
+- [threejs-fundamentals](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-fundamentals/SKILL.md) `skills/threejs-fundamentals`: Three.js scene setup: scenes and fog, cameras, the renderer and tone mapping, the animation loop, object hierarchies, t…
+- [threejs-geometry](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-geometry/SKILL.md) `skills/threejs-geometry`: Creating and shaping three.js geometry: built-in shapes, 3D text, vertex buffers and attributes, merging, instancing, b…
+- [threejs-interaction](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-interaction/SKILL.md) `skills/threejs-interaction`: Picking with raycasting, camera controls, transform gizmos, drag, hover and box selection for three.js, identical under…
+- [threejs-lighting](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-lighting/SKILL.md) `skills/threejs-lighting`: Light types and physical units, shadow maps, HDR environment lighting, light probes, and lighting performance, on WebGL…
+- [threejs-loaders](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-loaders/SKILL.md) `skills/threejs-loaders`: Loading three.js assets: glTF with Draco, meshopt and KTX2 compression, other model formats, textures, HDR and EXR envi…
+- [threejs-materials](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-materials/SKILL.md) `skills/threejs-materials`: Choosing and configuring three.js materials - unlit, diffuse, specular, PBR, toon, point and line materials - shared pr…
+- [threejs-performance](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-performance/SKILL.md) `skills/threejs-performance`: Measuring and optimizing three.js speed: render statistics, memory counters, fewer draw calls via merging, instancing,…
+- [threejs-postprocessing](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-postprocessing/SKILL.md) `skills/threejs-postprocessing`: Three.js post-processing: composer pass chains, built-in renderer effects, and the WebGPU/TSL node pipeline — bloom, de…
+- [threejs-react-three-fiber](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-react-three-fiber/SKILL.md) `skills/threejs-react-three-fiber`: Building three.js scenes from React with React Three Fiber and drei: renderer setup, the scene graph as JSX, frame-loop…
+- [threejs-shaders](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-shaders/SKILL.md) `skills/threejs-shaders`: Custom GLSL vertex and fragment shaders: uniforms, varyings, shader chunks, extending built-in materials, instanced att…
+- [threejs-textures](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-textures/SKILL.md) `skills/threejs-textures`: Three.js textures: image loading, color spaces, UV channels and transforms, texture types from canvas to HDR and KTX2,…
 
 ## [elvarofficial/teardown](https://github.com/elvarofficial/teardown)
 
@@ -290,7 +235,7 @@ _Free Claude skill: viral animated story shorts (2D characters in a 3D world) wi
 
 _A Claude Code skill that turns any machine into a 3D simulator you can take apart_
 
-- [teardown](https://github.com/elvarofficial/teardown/blob/main/SKILL.md) `.`
+- [teardown](https://github.com/elvarofficial/teardown/blob/main/SKILL.md) `.`: Build an interactive 3D simulator of a real machine or mechanism (an engine, a landing gear, a walking linkage, a pump,…
 
 ## [nexu-io/html-video](https://github.com/nexu-io/html-video)
 
@@ -298,20 +243,20 @@ _A Claude Code skill that turns any machine into a 3D simulator you can take apa
 
 _Programmatic video for coding agents — HTML to video on your laptop. Turn HTML, CSS & data into real MP4s with pluggable render engines, 21 templates, AI soundtrack. Apache-2.0, no per-render fees. A…_
 
-- [frame-bold-poster](https://github.com/nexu-io/html-video/blob/main/templates/frame-bold-poster/SKILL.md) `templates/frame-bold-poster`
-- [frame-bold-signal](https://github.com/nexu-io/html-video/blob/main/templates/frame-bold-signal/SKILL.md) `templates/frame-bold-signal`
-- [frame-build-minimal](https://github.com/nexu-io/html-video/blob/main/templates/frame-build-minimal/SKILL.md) `templates/frame-build-minimal`
-- [frame-creative-voltage](https://github.com/nexu-io/html-video/blob/main/templates/frame-creative-voltage/SKILL.md) `templates/frame-creative-voltage`
-- [frame-data-chart-nyt](https://github.com/nexu-io/html-video/blob/main/templates/frame-data-chart-nyt/SKILL.md) `templates/frame-data-chart-nyt`
-- [frame-data-rollup](https://github.com/nexu-io/html-video/blob/main/templates/frame-data-rollup/SKILL.md) `templates/frame-data-rollup`
-- [frame-electric-studio](https://github.com/nexu-io/html-video/blob/main/templates/frame-electric-studio/SKILL.md) `templates/frame-electric-studio`
-- [frame-glitch-title](https://github.com/nexu-io/html-video/blob/main/templates/frame-glitch-title/SKILL.md) `templates/frame-glitch-title`
-- [frame-light-leak-cinema](https://github.com/nexu-io/html-video/blob/main/templates/frame-light-leak-cinema/SKILL.md) `templates/frame-light-leak-cinema`
-- [frame-liquid-bg-hero](https://github.com/nexu-io/html-video/blob/main/templates/frame-liquid-bg-hero/SKILL.md) `templates/frame-liquid-bg-hero`
-- [frame-logo-outro](https://github.com/nexu-io/html-video/blob/main/templates/frame-logo-outro/SKILL.md) `templates/frame-logo-outro`
-- [frame-pentagram-stat](https://github.com/nexu-io/html-video/blob/main/templates/frame-pentagram-stat/SKILL.md) `templates/frame-pentagram-stat`
-- [frame-takram-organic](https://github.com/nexu-io/html-video/blob/main/templates/frame-takram-organic/SKILL.md) `templates/frame-takram-organic`
-- [vfx-text-cursor](https://github.com/nexu-io/html-video/blob/main/templates/vfx-text-cursor/SKILL.md) `templates/vfx-text-cursor`
+- [frame-bold-poster](https://github.com/nexu-io/html-video/blob/main/templates/frame-bold-poster/SKILL.md) `templates/frame-bold-poster`: A 1970s European editorial poster in motion — a red rule draws across, a giant tilted figure drops in, a three-line hea…
+- [frame-bold-signal](https://github.com/nexu-io/html-video/blob/main/templates/frame-bold-signal/SKILL.md) `templates/frame-bold-signal`: Bold colored card on a dark gradient — big section number, nav breadcrumb, orange card sliding in, title rising.
+- [frame-build-minimal](https://github.com/nexu-io/html-video/blob/main/templates/frame-build-minimal/SKILL.md) `templates/frame-build-minimal`: Luxury-minimal whitespace hero — single word reveals letter by letter, warm-gold hairline, breathing indicators.
+- [frame-creative-voltage](https://github.com/nexu-io/html-video/blob/main/templates/frame-creative-voltage/SKILL.md) `templates/frame-creative-voltage`: Electric split with hand-drawn script — offset panels slide in, display title rises with an outlined word, script strok…
+- [frame-data-chart-nyt](https://github.com/nexu-io/html-video/blob/main/templates/frame-data-chart-nyt/SKILL.md) `templates/frame-data-chart-nyt`: NYT-newsroom typography, staggered reveal animation, and editorial-grade charts (line, bar, or range band).
+- [frame-data-rollup](https://github.com/nexu-io/html-video/blob/main/templates/frame-data-rollup/SKILL.md) `templates/frame-data-rollup`: A native Remotion data frame — bars grow from zero by real data via spring physics while the figures roll 0→target in s…
+- [frame-electric-studio](https://github.com/nexu-io/html-video/blob/main/templates/frame-electric-studio/SKILL.md) `templates/frame-electric-studio`: Two-panel split with quote as hero — white/blue panels open from center, accent bar grows, quote reveals line by line.
+- [frame-glitch-title](https://github.com/nexu-io/html-video/blob/main/templates/frame-glitch-title/SKILL.md) `templates/frame-glitch-title`: Digital glitch, chromatic offset, and data-corruption title frame for video transitions or cyberpunk heroes.
+- [frame-light-leak-cinema](https://github.com/nexu-io/html-video/blob/main/templates/frame-light-leak-cinema/SKILL.md) `templates/frame-light-leak-cinema`: Film light leaks, grain, 16:9 letterbox, and large serif type for cinematic openings or chapter cards.
+- [frame-liquid-bg-hero](https://github.com/nexu-io/html-video/blob/main/templates/frame-liquid-bg-hero/SKILL.md) `templates/frame-liquid-bg-hero`: WebGL-style fluid displacement background with a quote overlay, suited to video intros, landing heroes, or posters.
+- [frame-logo-outro](https://github.com/nexu-io/html-video/blob/main/templates/frame-logo-outro/SKILL.md) `templates/frame-logo-outro`: Segmented logo assembly, glow bloom, and tagline reveal for video outros or brand closing frames.
+- [frame-pentagram-stat](https://github.com/nexu-io/html-video/blob/main/templates/frame-pentagram-stat/SKILL.md) `templates/frame-pentagram-stat`: Swiss-grid statistic anchor — giant number, red accent, growing bars, black data bar. Rational and editorial.
+- [frame-takram-organic](https://github.com/nexu-io/html-video/blob/main/templates/frame-takram-organic/SKILL.md) `templates/frame-takram-organic`: Soft-tech radial node graph as art — frosted rounded card, curved links drawing in, nodes popping outward, gentle float.
+- [vfx-text-cursor](https://github.com/nexu-io/html-video/blob/main/templates/vfx-text-cursor/SKILL.md) `templates/vfx-text-cursor`: Cursor light trail, chromatic rays, and directional flares for word-by-word quote reveals in video intros.
 
 ## [aldegad/sprite-gen](https://github.com/aldegad/sprite-gen)
 
@@ -319,7 +264,15 @@ _Programmatic video for coding agents — HTML to video on your laptop. Turn HTM
 
 _Generate clean 2D game sprites & animation atlases — component-row pipeline: state rows, alpha cleanup, frame extraction, runtime atlases. Codex/Claude skill._
 
-- [sprite-gen](https://github.com/aldegad/sprite-gen/blob/main/SKILL.md) `.`
+- [sprite-gen](https://github.com/aldegad/sprite-gen/blob/main/SKILL.md) `.`: Generates images and game sprites through GPT, Grok, Higgsfield or Antigravity with guided provider choices, separate s…
+
+## [NiazMorshed2007/reanimate](https://github.com/NiazMorshed2007/reanimate)
+
+4.3k stars, 1 skills, MIT
+
+_A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same._
+
+- [reanimate](https://github.com/NiazMorshed2007/reanimate/blob/main/skills/reanimate/SKILL.md) `skills/reanimate`: Clone a section, widget, page or animation from any reference (a live website URL, a screen recording, an mp4/mov/webm,…
 
 ## [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer)
 
@@ -327,15 +280,7 @@ _Generate clean 2D game sprites & animation atlases — component-row pipeline: 
 
 _Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar.…_
 
-- [anything2explainer](https://github.com/Vincentwei1021/anything2explainer/blob/main/SKILL.md) `.`
-
-## [NiazMorshed2007/reanimate](https://github.com/NiazMorshed2007/reanimate)
-
-4.2k stars, 1 skills, MIT
-
-_A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same._
-
-- [reanimate](https://github.com/NiazMorshed2007/reanimate/blob/main/skills/reanimate/SKILL.md) `skills/reanimate`
+- [anything2explainer](https://github.com/Vincentwei1021/anything2explainer/blob/main/SKILL.md) `.`: 给一个主题，产出一条黑底 MG 风格（幕底可选星点或点阵波）、有配音字幕章节进度条的科普讲解视频（中文或英文；Remotion 代码动画；时长由用户定，常用 3–5 分钟）。内含可编译模板、图元库、配音/分镜/渲染工具、风格与动效规范、多…
 
 ## [Motionsites-AI/claude-skill](https://github.com/Motionsites-AI/claude-skill)
 
@@ -343,84 +288,69 @@ _A Claude Code skill that reverse-engineers any animation frame by frame, then p
 
 _Free Claude skill: make Claude build award-level, cinematic landing pages. By MotionSites._
 
-- [motionsites-web-builder](https://github.com/Motionsites-AI/claude-skill/blob/main/plugins/motionsites-web-builder/skills/motionsites-web-builder/SKILL.md) `plugins/motionsites-web-builder/skills/motionsites-web-builder`
+- [motionsites-web-builder](https://github.com/Motionsites-AI/claude-skill/blob/main/plugins/motionsites-web-builder/skills/motionsites-web-builder/SKILL.md) `plugins/motionsites-web-builder/skills/motionsites-web-builder`: Build cinematic, award-level websites, landing pages and hero sections (or detailed prompts for Lovable, Bolt, v0 and o…
 
 ## [nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit)
 
-3.7k stars, 30 skills, NOASSERTION
+3.8k stars, 15 skills, NOASSERTION
 
 _Herk Edit Kit by Nate Herk: edit videos, reels, and YouTube Shorts with Codex or Claude Code. 15 skills, transcript-driven cuts, storytelling, 406 motion-graphics cards, and HyperFrames templates._
 
-- [cut-mistakes](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/cut-mistakes/SKILL.md) `.agents/skills/cut-mistakes`
-- [cut-silences](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/cut-silences/SKILL.md) `.agents/skills/cut-silences`
-- [edit-video](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/edit-video/SKILL.md) `.agents/skills/edit-video`
-- [gsap](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/gsap/SKILL.md) `.agents/skills/gsap`
-- [hyperframes-cli](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/hyperframes-cli/SKILL.md) `.agents/skills/hyperframes-cli`
-- [hyperframes-registry](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/hyperframes-registry/SKILL.md) `.agents/skills/hyperframes-registry`
-- [hyperframes-video-beats](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/hyperframes-video-beats/SKILL.md) `.agents/skills/hyperframes-video-beats`
-- [hyperframes](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/hyperframes/SKILL.md) `.agents/skills/hyperframes`
-- [make-a-video](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/make-a-video/SKILL.md) `.agents/skills/make-a-video`
-- [motion-showreel](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/motion-showreel/SKILL.md) `.agents/skills/motion-showreel`
-- [short-form-edit](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/short-form-edit/SKILL.md) `.agents/skills/short-form-edit`
-- [short-form-video](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/short-form-video/SKILL.md) `.agents/skills/short-form-video`
-- [style-library](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/style-library/SKILL.md) `.agents/skills/style-library`
-- [video-storytelling](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/video-storytelling/SKILL.md) `.agents/skills/video-storytelling`
-- [website-to-hyperframes](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/website-to-hyperframes/SKILL.md) `.agents/skills/website-to-hyperframes`
-- [cut-mistakes](https://github.com/nateherkai/herk-edit-kit/blob/main/.claude/skills/cut-mistakes/SKILL.md) `.claude/skills/cut-mistakes`
-- [cut-silences](https://github.com/nateherkai/herk-edit-kit/blob/main/.claude/skills/cut-silences/SKILL.md) `.claude/skills/cut-silences`
-- [edit-video](https://github.com/nateherkai/herk-edit-kit/blob/main/.claude/skills/edit-video/SKILL.md) `.claude/skills/edit-video`
-- [gsap](https://github.com/nateherkai/herk-edit-kit/blob/main/.claude/skills/gsap/SKILL.md) `.claude/skills/gsap`
-- [hyperframes-cli](https://github.com/nateherkai/herk-edit-kit/blob/main/.claude/skills/hyperframes-cli/SKILL.md) `.claude/skills/hyperframes-cli`
-- [hyperframes-registry](https://github.com/nateherkai/herk-edit-kit/blob/main/.claude/skills/hyperframes-registry/SKILL.md) `.claude/skills/hyperframes-registry`
-- [hyperframes-video-beats](https://github.com/nateherkai/herk-edit-kit/blob/main/.claude/skills/hyperframes-video-beats/SKILL.md) `.claude/skills/hyperframes-video-beats`
-- [hyperframes](https://github.com/nateherkai/herk-edit-kit/blob/main/.claude/skills/hyperframes/SKILL.md) `.claude/skills/hyperframes`
-- [make-a-video](https://github.com/nateherkai/herk-edit-kit/blob/main/.claude/skills/make-a-video/SKILL.md) `.claude/skills/make-a-video`
-- [motion-showreel](https://github.com/nateherkai/herk-edit-kit/blob/main/.claude/skills/motion-showreel/SKILL.md) `.claude/skills/motion-showreel`
-- [short-form-edit](https://github.com/nateherkai/herk-edit-kit/blob/main/.claude/skills/short-form-edit/SKILL.md) `.claude/skills/short-form-edit`
-- [short-form-video](https://github.com/nateherkai/herk-edit-kit/blob/main/.claude/skills/short-form-video/SKILL.md) `.claude/skills/short-form-video`
-- [style-library](https://github.com/nateherkai/herk-edit-kit/blob/main/.claude/skills/style-library/SKILL.md) `.claude/skills/style-library`
-- [video-storytelling](https://github.com/nateherkai/herk-edit-kit/blob/main/.claude/skills/video-storytelling/SKILL.md) `.claude/skills/video-storytelling`
-- [website-to-hyperframes](https://github.com/nateherkai/herk-edit-kit/blob/main/.claude/skills/website-to-hyperframes/SKILL.md) `.claude/skills/website-to-hyperframes`
-
-## [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills)
-
-3.5k stars, 10 skills, MIT
-
-_56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.…_
-
-- [animated-infographic](https://github.com/iart-ai/motion-skills/blob/master/skills/animated-infographic/SKILL.md) `skills/animated-infographic`
-- [animation-principles](https://github.com/iart-ai/motion-skills/blob/master/skills/animation-principles/SKILL.md) `skills/animation-principles`
-- [chart-animation](https://github.com/iart-ai/motion-skills/blob/master/skills/chart-animation/SKILL.md) `skills/chart-animation`
-- [explainer-video](https://github.com/iart-ai/motion-skills/blob/master/skills/explainer-video/SKILL.md) `skills/explainer-video`
-- [javascript-animation](https://github.com/iart-ai/motion-skills/blob/master/skills/javascript-animation/SKILL.md) `skills/javascript-animation`
-- [lower-thirds](https://github.com/iart-ai/motion-skills/blob/master/skills/lower-thirds/SKILL.md) `skills/lower-thirds`
-- [motion-art-direction](https://github.com/iart-ai/motion-skills/blob/master/skills/motion-art-direction/SKILL.md) `skills/motion-art-direction`
-- [remotion-video](https://github.com/iart-ai/motion-skills/blob/master/skills/remotion-video/SKILL.md) `skills/remotion-video`
-- [repo-launch-video](https://github.com/iart-ai/motion-skills/blob/master/skills/repo-launch-video/SKILL.md) `skills/repo-launch-video`
-- [talking-head-b-roll](https://github.com/iart-ai/motion-skills/blob/master/skills/talking-head-b-roll/SKILL.md) `skills/talking-head-b-roll`
+- [cut-mistakes](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/cut-mistakes/SKILL.md) `.agents/skills/cut-mistakes` (2 copies): Agent 2 of the video editing pipeline. Finds and removes spoken mistakes — stutters, repeated words, false starts, and…
+- [cut-silences](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/cut-silences/SKILL.md) `.agents/skills/cut-silences` (2 copies): Agent 1 of the video editing pipeline. Removes silences and dead air from a talking-head recording. Use when asked to c…
+- [edit-video](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/edit-video/SKILL.md) `.agents/skills/edit-video` (2 copies): Edit a raw talking-head video through transcription, silence trimming, mistake review, visual storytelling, motion grap…
+- [gsap](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/gsap/SKILL.md) `.agents/skills/gsap` (2 copies): GSAP animation reference for HyperFrames. Covers gsap.to(), from(), fromTo(), easing, stagger, defaults, timelines (gsa…
+- [hyperframes-cli](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/hyperframes-cli/SKILL.md) `.agents/skills/hyperframes-cli` (2 copies): HyperFrames CLI tool — hyperframes init, lint, preview, render, transcribe, tts, doctor, browser, info, upgrade, compos…
+- [hyperframes-registry](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/hyperframes-registry/SKILL.md) `.agents/skills/hyperframes-registry` (2 copies): Install and wire registry blocks and components into HyperFrames compositions. Use when running hyperframes add, instal…
+- [hyperframes-video-beats](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/hyperframes-video-beats/SKILL.md) `.agents/skills/hyperframes-video-beats` (2 copies): Plan, write, time, style, and validate motion-graphic beats for long-form talking-head HyperFrames videos. Use when Cod…
+- [hyperframes](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/hyperframes/SKILL.md) `.agents/skills/hyperframes` (2 copies): Create video compositions, animations, title cards, overlays, captions, voiceovers, audio-reactive visuals, and scene t…
+- [make-a-video](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/make-a-video/SKILL.md) `.agents/skills/make-a-video` (2 copies): Beginner-friendly end-to-end video creator for HyperFrames. Use when the user says "make a video", "create a video", "n…
+- [motion-showreel](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/motion-showreel/SKILL.md) `.agents/skills/motion-showreel` (2 copies): Design and build a 10-30 second motion-design showreel or brand reel in the style of Nate's Opus 5.5 "CLAUDE / MOTION R…
+- [short-form-edit](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/short-form-edit/SKILL.md) `.agents/skills/short-form-edit` (2 copies): Turn talking-head footage into a finished reel, YouTube Short, or short advertisement with curiosity-led openings, earn…
+- [short-form-video](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/short-form-video/SKILL.md) `.agents/skills/short-form-video` (2 copies): Maintain the existing May Shorts teaching compositions using their legacy face-mode, scene-overlay, and karaoke-caption…
+- [style-library](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/style-library/SKILL.md) `.agents/skills/style-library` (2 copies): Select, customize, or extend the project's reusable motion-graphics card library and style templates. Use for choosing…
+- [video-storytelling](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/video-storytelling/SKILL.md) `.agents/skills/video-storytelling` (2 copies): Design and build the visual layer of a long-form talking-head video as one persistent world the camera moves through, i…
+- [website-to-hyperframes](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/website-to-hyperframes/SKILL.md) `.agents/skills/website-to-hyperframes` (2 copies): Capture a website and create a HyperFrames video from it. Use when: (1) a user provides a URL and wants a video, (2) so…
 
 ## [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills)
 
-3.5k stars, 16 skills, MIT
+3.6k stars, 16 skills, MIT
 
 _Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea._
 
-- [anthropic](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/anthropic/SKILL.md) `skills/anthropic`
-- [breakdown](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/breakdown/SKILL.md) `skills/breakdown`
-- [dan-koe](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/dan-koe/SKILL.md) `skills/dan-koe`
-- [graph](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/graph/SKILL.md) `skills/graph`
-- [kurzgesagt](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/kurzgesagt/SKILL.md) `skills/kurzgesagt`
-- [low-poly](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/low-poly/SKILL.md) `skills/low-poly`
-- [map-route](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/map-route/SKILL.md) `skills/map-route`
-- [minecraft](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/minecraft/SKILL.md) `skills/minecraft`
-- [minimalistic-graphics](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/minimalistic-graphics/SKILL.md) `skills/minimalistic-graphics`
-- [ps2](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/ps2/SKILL.md) `skills/ps2`
-- [roblox](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/roblox/SKILL.md) `skills/roblox`
-- [sims](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/sims/SKILL.md) `skills/sims`
-- [stick-figure](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/stick-figure/SKILL.md) `skills/stick-figure`
-- [vox](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/vox/SKILL.md) `skills/vox`
-- [zach-3d-films](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/zach-3d-films/SKILL.md) `skills/zach-3d-films`
-- [zach-d-films](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/zach-d-films/SKILL.md) `skills/zach-d-films`
+- [anthropic](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/anthropic/SKILL.md) `skills/anthropic`: Makes a quiet, film-like "locked horizon" animation for a reel, in the style of Anthropic's launch films. One curved ho…
+- [breakdown](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/breakdown/SKILL.md) `skills/breakdown`: Makes a 3D exploded-view animation for a reel. A phone floats on a dark studio backdrop, comes apart layer by layer (gl…
+- [dan-koe](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/dan-koe/SKILL.md) `skills/dan-koe`: Makes Dan Koe style minimal black-and-white line art for a reel. One white dot on pure black grows into a hairline tree…
+- [graph](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/graph/SKILL.md) `skills/graph`: Makes a minimal line-graph animation for a reel. A smooth black line draws itself on white (or white on black) while on…
+- [kurzgesagt](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/kurzgesagt/SKILL.md) `skills/kurzgesagt`: Makes a Kurzgesagt style flat-vector space explainer shot for a reel. Deep navy-purple space with twinkling stars, flat…
+- [low-poly](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/low-poly/SKILL.md) `skills/low-poly`: Makes a PS1/N64-era low-poly 3D animation for a reel, in the style of "low poly shorts". Chunky low-resolution pixels,…
+- [map-route](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/map-route/SKILL.md) `skills/map-route`: Makes a 3D map animation for a reel. A clean white city with parks and a river, a coloured route that draws itself from…
+- [minecraft](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/minecraft/SKILL.md) `skills/minecraft`: Makes a Minecraft-style blocky voxel animation for a reel. A cottage builds itself block by block on a grassy hill, abo…
+- [minimalistic-graphics](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/minimalistic-graphics/SKILL.md) `skills/minimalistic-graphics`: Makes a minimal black-and-white line-art animation for a reel. Thin outlined steps rise one by one, a white dot hops up…
+- [ps2](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/ps2/SKILL.md) `skills/ps2`: Makes a PlayStation-2-era game scene for a reel, like an open-world game from 2001 to 2005 on an old TV. Soft low-resol…
+- [roblox](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/roblox/SKILL.md) `skills/roblox`: Makes a Roblox-style 3D animation for a reel, with blocky game people. Soft rounded plastic, simple drawn faces, bright…
+- [sims](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/sims/SKILL.md) `skills/sims`: Makes a 2004 life-sim game scene for a reel, in the style of The Sims. A house with the walls cut away seen from above,…
+- [stick-figure](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/stick-figure/SKILL.md) `skills/stick-figure`: Makes a code-animated stick-figure explainer reel (9:16, 30 to 45 s) from a question or topic. A bright cartoon world w…
+- [vox](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/vox/SKILL.md) `skills/vox`: Makes a Vox style paper-collage explainer shot for a reel. A real desk with a folded paper map, halftone black-and-whit…
+- [zach-3d-films](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/zach-3d-films/SKILL.md) `skills/zach-3d-films`: Makes a 3D cartoon "what if" explainer short (9:16) entirely in code with three.js, in the style of Zack D. Films-type…
+- [zach-d-films](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/zach-d-films/SKILL.md) `skills/zach-d-films`: Makes a 3D cartoon "what if" explainer short (9:16) in the style of Zack D. Films-type videos, entirely in code with th…
+
+## [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills)
+
+3.6k stars, 10 skills, MIT
+
+_56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.…_
+
+- [animated-infographic](https://github.com/iart-ai/motion-skills/blob/master/skills/animated-infographic/SKILL.md) `skills/animated-infographic`: This skill should be used when the user asks to "make an animated infographic", "create an infographic video", "build a…
+- [animation-principles](https://github.com/iart-ai/motion-skills/blob/master/skills/animation-principles/SKILL.md) `skills/animation-principles`: This skill should be used when the user asks to "make this animation feel natural", "fix motion that feels stiff/floaty…
+- [chart-animation](https://github.com/iart-ai/motion-skills/blob/master/skills/chart-animation/SKILL.md) `skills/chart-animation`: This skill should be used when the user asks to "make a bar chart race", "turn a CSV into a video", "make a motion grap…
+- [explainer-video](https://github.com/iart-ai/motion-skills/blob/master/skills/explainer-video/SKILL.md) `skills/explainer-video`: This skill should be used when the user asks to "make an explainer video", "a 30-second explainer" (any request for an…
+- [javascript-animation](https://github.com/iart-ai/motion-skills/blob/master/skills/javascript-animation/SKILL.md) `skills/javascript-animation`: This skill should be used when the user asks to "draw every frame in JavaScript", "make an animation with no image asse…
+- [lower-thirds](https://github.com/iart-ai/motion-skills/blob/master/skills/lower-thirds/SKILL.md) `skills/lower-thirds`: Make animated lower thirds and other broadcast overlays (name straps, corner bugs, subscribe reminders, scripture or so…
+- [motion-art-direction](https://github.com/iart-ai/motion-skills/blob/master/skills/motion-art-direction/SKILL.md) `skills/motion-art-direction`: This skill should be used when the user asks to "direct a motion graphics video", "do creative/art direction for a vide…
+- [remotion-video](https://github.com/iart-ai/motion-skills/blob/master/skills/remotion-video/SKILL.md) `skills/remotion-video`: This skill should be used when the user asks to "make a video with Remotion", "create a programmatic/data-driven video…
+- [repo-launch-video](https://github.com/iart-ai/motion-skills/blob/master/skills/repo-launch-video/SKILL.md) `skills/repo-launch-video`: Make a short launch or release video for a software project from its own repository. Reads the README, package manifest…
+- [talking-head-b-roll](https://github.com/iart-ai/motion-skills/blob/master/skills/talking-head-b-roll/SKILL.md) `skills/talking-head-b-roll`: Add b-roll motion graphics to a talking-head video. Transcribes the recording with word timings, decides line by line w…
 
 ## [oil-oil/oil-motion](https://github.com/oil-oil/oil-motion)
 
@@ -428,7 +358,7 @@ _Sixteen Claude Code skills that make animations for reels, no footage needed: P
 
 _Web animation skill for Claude Code & Codex. 帮你做跟着滚动和鼠标动的网页动画。_
 
-- [oil-motion](https://github.com/oil-oil/oil-motion/blob/main/SKILL.md) `.`
+- [oil-motion](https://github.com/oil-oil/oil-motion/blob/main/SKILL.md) `.`: 把 AI 生成或已有的视频、序列帧变成随滚动、指针、拖动、触摸、设备方向、音频、数据或状态变化的网页动画：设计动作方向，生成关键帧与视频，整理成图集或视频，编译时间轴并接入运行时。用户需要角色转向、产品拆解、镜头穿越、一镜到底转场，或要清…
 
 ## [nolangz/pixel2motion](https://github.com/nolangz/pixel2motion)
 
@@ -436,23 +366,23 @@ _Web animation skill for Claude Code & Codex. 帮你做跟着滚动和鼠标动�
 
 _AI logo animation skill: turn raster logos into smooth SVG animation, animated HTML demos, GIF/video previews, and motion QA evidence._
 
-- [pixel2motion](https://github.com/nolangz/pixel2motion/blob/main/SKILL.md) `.`
+- [pixel2motion](https://github.com/nolangz/pixel2motion/blob/main/SKILL.md) `.`: Turn a raster logo (PNG/JPG/WebP/screenshot) into a clean minimal SVG with edge smoothness as the primary hard gate and…
 
 ## [Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing)
 
-2.3k stars, 1 skills, Apache-2.0
+2.4k stars, 1 skills, Apache-2.0
 
 _Looksmaxxing for motion graphics. An agent skill that turns AI slop videos into films that look made by a motion designer._
 
-- [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing/blob/main/SKILL.md) `.`
+- [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing/blob/main/SKILL.md) `.`: Direct and build professional motion-graphics films (launch videos, product promos, feature reveals, brand stings, kine…
 
 ## [XiaoyeCodes/code-animation-prompts](https://github.com/XiaoyeCodes/code-animation-prompts)
 
-2.1k stars, 1 skills, NOASSERTION
+2.2k stars, 1 skills, NOASSERTION
 
 _341 种代码动画风格提示词、196 张参考静帧与离线挑选器，封装为 Claude Code / Codex Skill，支持一键导入与 HTML 视频渲染。_
 
-- [code-animation-prompts](https://github.com/XiaoyeCodes/code-animation-prompts/blob/main/skills/code-animation-prompts/SKILL.md) `skills/code-animation-prompts`
+- [code-animation-prompts](https://github.com/XiaoyeCodes/code-animation-prompts/blob/main/skills/code-animation-prompts/SKILL.md) `skills/code-animation-prompts`: 使用 341 种风格提示词和参考静帧制作代码动画、HTML 动效或视频。适用于按风格编号选型、组合视觉风格、把内容转成可编辑动画并渲染成片。
 
 ## [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill)
 
@@ -460,7 +390,7 @@ _341 种代码动画风格提示词、196 张参考静帧与离线挑选器，�
 
 _Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound des…_
 
-- [remotion-motion-graphics](https://github.com/haidrrrry/claude-remotion-skill/blob/main/remotion-motion-graphics/SKILL.md) `remotion-motion-graphics`
+- [remotion-motion-graphics](https://github.com/haidrrrry/claude-remotion-skill/blob/main/remotion-motion-graphics/SKILL.md) `remotion-motion-graphics`: Create and edit professional motion graphics videos with Remotion (React-based video). Use this skill EVERY time the us…
 
 ## [Barty-Bart/motion-graphics](https://github.com/Barty-Bart/motion-graphics)
 
@@ -468,29 +398,28 @@ _Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claud
 
 _Motion-graphics skills for Claude Code and Codex._
 
-- [explainer-default](https://github.com/Barty-Bart/motion-graphics/blob/main/skills/explainer-default/SKILL.md) `skills/explainer-default`
-- [explainer-engaging](https://github.com/Barty-Bart/motion-graphics/blob/main/skills/explainer-engaging/SKILL.md) `skills/explainer-engaging`
-- [explainer-high-energy](https://github.com/Barty-Bart/motion-graphics/blob/main/skills/explainer-high-energy/SKILL.md) `skills/explainer-high-energy`
-- [motion-broll](https://github.com/Barty-Bart/motion-graphics/blob/main/skills/motion-broll/SKILL.md) `skills/motion-broll`
-- [object-separation](https://github.com/Barty-Bart/motion-graphics/blob/main/skills/object-separation/SKILL.md) `skills/object-separation`
-- [sound-effects](https://github.com/Barty-Bart/motion-graphics/blob/main/skills/sound-effects/SKILL.md) `skills/sound-effects`
-
-## [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation)
-
-1.7k stars, 2 skills, MIT
-
-_A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle._
-
-- [line-art-animation](https://github.com/JDhruv14/line-art-animation/blob/main/SKILL.md) `.`
-- [line-art-animation](https://github.com/JDhruv14/line-art-animation/blob/main/skills/line-art-animation/SKILL.md) `skills/line-art-animation`
+- [explainer-default](https://github.com/Barty-Bart/motion-graphics/blob/main/skills/explainer-default/SKILL.md) `skills/explainer-default`: Make a clean 45–90 second product demo video for any software product, rendered from code to MP4 with music. Airy light…
+- [explainer-engaging](https://github.com/Barty-Bart/motion-graphics/blob/main/skills/explainer-engaging/SKILL.md) `skills/explainer-engaging`: Make a 10–30 second continuous-shot explainer for any product, rendered from code to MP4 with sound. One hero element (…
+- [explainer-high-energy](https://github.com/Barty-Bart/motion-graphics/blob/main/skills/explainer-high-energy/SKILL.md) `skills/explainer-high-energy`: Make a 12–20 second high-energy motion-graphics promo for any product, rendered from code to MP4 with synthesised music…
+- [motion-broll](https://github.com/Barty-Bart/motion-graphics/blob/main/skills/motion-broll/SKILL.md) `skills/motion-broll`: Turn a talking-head video and its transcript into motion-graphic B-roll timed to the speaker's words, in a continuous o…
+- [object-separation](https://github.com/Barty-Bart/motion-graphics/blob/main/skills/object-separation/SKILL.md) `skills/object-separation`: Separate a person, product or hand from the background in a video, on the user's own computer with SAM 2. Scans the mac…
+- [sound-effects](https://github.com/Barty-Bart/motion-graphics/blob/main/skills/sound-effects/SKILL.md) `skills/sound-effects`: Add a measured sound pass to a motion-graphics video made with Claude Code (HyperFrames, Remotion, GSAP, Claude Motion…
 
 ## [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill)
 
-1.7k stars, 1 skills, NOASSERTION
+1.8k stars, 1 skills, NOASSERTION
 
 _Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desk…_
 
-- [scrolltide-ai-studio](https://github.com/scrolltide/ai-studio-skill/blob/main/skills/scrolltide-ai-studio/SKILL.md) `skills/scrolltide-ai-studio`
+- [scrolltide-ai-studio](https://github.com/scrolltide/ai-studio-skill/blob/main/skills/scrolltide-ai-studio/SKILL.md) `skills/scrolltide-ai-studio`: Build scroll-driven websites (pinned scroll films, layered parallax scenes, paths that draw themselves, sideways reels)…
+
+## [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation)
+
+1.8k stars, 1 skills, MIT
+
+_A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle._
+
+- [line-art-animation](https://github.com/JDhruv14/line-art-animation/blob/main/SKILL.md) `.` (2 copies): Build animated line-art components in SVG and TypeScript — thin ink lines on paper, people and animals that walk, run,…
 
 ## [echris6/motion-video-kit](https://github.com/echris6/motion-video-kit)
 
@@ -498,16 +427,7 @@ _Free Claude skill for websites that move when you scroll: scroll films, layered
 
 _Claude Code skill kit for premium AI-assisted business videos: independent critic loop, motion principles from 28 launch films, quality bar, sound design, business offers, Three.js patterns, scripts_
 
-- [business-motion-film](https://github.com/echris6/motion-video-kit/blob/main/business-motion-film/SKILL.md) `business-motion-film`
-
-## [kurbaitaev/ghost-editor](https://github.com/kurbaitaev/ghost-editor)
-
-1.5k stars, 2 skills, MIT
-
-_ghost-editor is a free, open-source Claude Code video editing skill under the MIT license that also works with Codex._
-
-- [ghost-editor](https://github.com/kurbaitaev/ghost-editor/blob/main/SKILL.md) `.`
-- [zernio](https://github.com/kurbaitaev/ghost-editor/blob/main/skills/zernio/SKILL.md) `skills/zernio`
+- [business-motion-film](https://github.com/echris6/motion-video-kit/blob/main/business-motion-film/SKILL.md) `business-motion-film`: Plan, build and quality-check a premium short commercial for a real business (roofing, property, ecommerce, B2B softwar…
 
 ## [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills)
 
@@ -515,7 +435,16 @@ _ghost-editor is a free, open-source Claude Code video editing skill under the M
 
 _Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2. Start with an editable scene, change the lighting or geometry, and bundle it into a single shader…_
 
-- [shader-art-coding](https://github.com/gokayfem/shader-skills/blob/main/skills/shader-art-coding/SKILL.md) `skills/shader-art-coding`
+- [shader-art-coding](https://github.com/gokayfem/shader-skills/blob/main/skills/shader-art-coding/SKILL.md) `skills/shader-art-coding`: Create, debug, optimize, port and explain procedural GLSL fragment shaders for Shadertoy (mainImage) and WebGL2 (GLSL E…
+
+## [kurbaitaev/ghost-editor](https://github.com/kurbaitaev/ghost-editor)
+
+1.5k stars, 2 skills, MIT
+
+_ghost-editor is a free, open-source Claude Code video editing skill under the MIT license that also works with Codex._
+
+- [ghost-editor](https://github.com/kurbaitaev/ghost-editor/blob/main/SKILL.md) `.`: Open-source AI video editor for Claude Code. Turns a raw talking-head phone take into a finished vertical 1080x1920 ree…
+- [zernio-publish](https://github.com/kurbaitaev/ghost-editor/blob/main/skills/zernio/SKILL.md) `skills/zernio`: Post, publish, schedule or save as a draft a finished video or Ghost Editor reel on Instagram, TikTok or YouTube Shorts…
 
 ## [cclank/lanshu-animated-architecture-diagram](https://github.com/cclank/lanshu-animated-architecture-diagram)
 
@@ -523,7 +452,7 @@ _Shader Skills helps coding agents write, debug and optimize procedural GLSL for
 
 _Premium hand-drawn animated architecture diagram Codex skill_
 
-- [lanshu-animated-architecture-diagram](https://github.com/cclank/lanshu-animated-architecture-diagram/blob/main/SKILL.md) `.`
+- [lanshu-animated-architecture-diagram](https://github.com/cclank/lanshu-animated-architecture-diagram/blob/main/SKILL.md) `.`: Create premium hand-drawn architecture and process diagrams in the Lanshu animated GIF style, with editable .excalidraw…
 
 ## [rossark0/rossark-motion-skill](https://github.com/rossark0/rossark-motion-skill)
 
@@ -531,7 +460,18 @@ _Premium hand-drawn animated architecture diagram Codex skill_
 
 _Turn any SVG into a professional 60 fps animation. A Claude Code skill that brings anything drawn to life: live faces, full-body acting and whole scenes, in React Native and SwiftUI._
 
-- [rossark-motion-skill](https://github.com/rossark0/rossark-motion-skill/blob/main/SKILL.md) `.`
+- [rossark-motion-skill](https://github.com/rossark0/rossark-motion-skill/blob/main/SKILL.md) `.`: Bring anything drawn to life with calm, believable motion. It covers characters and creatures (gliding pupils, blinks,…
+
+## [fahniazz/shorts-studio-skills](https://github.com/fahniazz/shorts-studio-skills)
+
+1.1k stars, 4 skills, MIT
+
+_Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js._
+
+- [captions](https://github.com/fahniazz/shorts-studio-skills/blob/main/skills/captions/SKILL.md) `skills/captions`: Make word-synced captions for a short as a SEPARATE green-screen clip (plus optional ProRes 4444 alpha) for After Effec…
+- [cartoon-3d-short](https://github.com/fahniazz/shorts-studio-skills/blob/main/skills/cartoon-3d-short/SKILL.md) `skills/cartoon-3d-short`: Make a ~55-70 s vertical cartoon story short ("2D characters in a 3D world", rendered with three.js in Remotion). Looks…
+- [minecraft-shorts](https://github.com/fahniazz/shorts-studio-skills/blob/main/skills/minecraft-shorts/SKILL.md) `skills/minecraft-shorts`: Write ~30-60 s Minecraft short scripts (narration EN + ID, fact check, in-game test list, footage prep) with three prov…
+- [minecraft-story](https://github.com/fahniazz/shorts-studio-skills/blob/main/skills/minecraft-story/SKILL.md) `skills/minecraft-story`: Bikin video cerita Minecraft format "In this world / In this town" (fiktif, vertikal) yang dirender penuh di Remotion +…
 
 ## [op7418/guizang-product-video-skill](https://github.com/op7418/guizang-product-video-skill)
 
@@ -539,272 +479,261 @@ _Turn any SVG into a professional 60 fps animation. A Claude Code skill that bri
 
 _归藏 product video skill：复用真实产品组件和设计语言，用代码制作软件更新宣传片。包含分镜文案、原创配乐、动作音效与视频渲染，支持 Claude Code 和 Codex。_
 
-- [guizang-product-video-skill](https://github.com/op7418/guizang-product-video-skill/blob/main/SKILL.md) `.`
-
-## [fahniazz/claude-shorts-skills](https://github.com/fahniazz/claude-shorts-skills)
-
-1.0k stars, 4 skills, MIT
-
-_Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft stor…_
-
-- [captions](https://github.com/fahniazz/claude-shorts-skills/blob/main/skills/captions/SKILL.md) `skills/captions`
-- [cartoon-3d-short](https://github.com/fahniazz/claude-shorts-skills/blob/main/skills/cartoon-3d-short/SKILL.md) `skills/cartoon-3d-short`
-- [minecraft-shorts](https://github.com/fahniazz/claude-shorts-skills/blob/main/skills/minecraft-shorts/SKILL.md) `skills/minecraft-shorts`
-- [minecraft-story](https://github.com/fahniazz/claude-shorts-skills/blob/main/skills/minecraft-story/SKILL.md) `skills/minecraft-story`
+- [guizang-product-video-skill](https://github.com/op7418/guizang-product-video-skill/blob/main/SKILL.md) `.`: 制作代码驱动的软件产品宣传片和版本更新片（product promo、release notes video、changelog promo）。从真实功能和产品设计出发定方向，用真实组件、GSAP/Three.js 动效、原创配乐和动作音…
 
 ## [howseen-ai/claude-motion-design](https://github.com/howseen-ai/claude-motion-design)
 
-979 stars, 1 skills, MIT
+981 stars, 1 skills, MIT
 
 _A Claude Code skill to make motion design videos in pure code: HTML + Playwright + ffmpeg. No After Effects, no Remotion license._
 
-- [motion-design](https://github.com/howseen-ai/claude-motion-design/blob/main/skill/motion-design/SKILL.md) `skill/motion-design`
-
-## [agiwhitelist/auteur](https://github.com/agiwhitelist/auteur)
-
-943 stars, 1 skills, MIT
-
-_The Claude Code skill that directs a website like a film. Commit-sheet, generated assets, build, and an executable anti-slop linter that gates every ship._
-
-- [auteur](https://github.com/agiwhitelist/auteur/blob/main/SKILL.md) `.`
+- [motion-design](https://github.com/howseen-ai/claude-motion-design/blob/main/skill/motion-design/SKILL.md) `skill/motion-design`: Code-only motion design pipeline (no After Effects) for Raphaël / Howseen: launch films, showreels, product promos, Lin…
 
 ## [AgriciDaniel/claude-shorts](https://github.com/AgriciDaniel/claude-shorts)
 
-931 stars, 1 skills, MIT
+950 stars, 1 skills, MIT
 
 _Interactive longform-to-shortform video creator — Claude Code skill with Remotion-rendered animated captions, AI segment scoring, cursor tracking, and audio-aware boundary snapping_
 
-- [claude-shorts](https://github.com/AgriciDaniel/claude-shorts/blob/main/SKILL.md) `.`
+- [shorts](https://github.com/AgriciDaniel/claude-shorts/blob/main/SKILL.md) `.`: Interactive longform-to-shortform video creator. Extracts viral-ready short clips from long videos using Claude as the…
+
+## [agiwhitelist/auteur](https://github.com/agiwhitelist/auteur)
+
+944 stars, 1 skills, MIT
+
+_The Claude Code skill that directs a website like a film. Commit-sheet, generated assets, build, and an executable anti-slop linter that gates every ship._
+
+- [auteur](https://github.com/agiwhitelist/auteur/blob/main/SKILL.md) `.`: Design and build complete web experiences from scratch — award-level product and marketing pages, cinematic scroll-dire…
 
 ## [GenielabsOpenSource/spine-animation-ai](https://github.com/GenielabsOpenSource/spine-animation-ai)
 
-919 stars, 2 skills, NOASSERTION
+925 stars, 2 skills, NOASSERTION
 
 _AI-powered Claude skill for Spine 2D skeletal animation — auto-rig, animate, and preview characters_
 
 - [genie-studio](https://github.com/GenielabsOpenSource/spine-animation-ai/blob/main/reskin-app/design-system/genie-studio/SKILL.md) `reskin-app/design-system/genie-studio`
-- [spine-animation-ai](https://github.com/GenielabsOpenSource/spine-animation-ai/blob/main/SKILL.md) `.`
+- [spine-animation](https://github.com/GenielabsOpenSource/spine-animation-ai/blob/main/SKILL.md) `.`: Create Spine 2D skeletal animations from pre-existing character assets (separated body-part PNGs, atlas spritesheet, or…
 
 ## [AirsupHQ/machine-skill](https://github.com/AirsupHQ/machine-skill)
 
-908 stars, 1 skills, MIT
+917 stars, 1 skills, MIT
 
 _Describe any machine in one line. Claude builds a photoreal, physics based, interactive simulation of it in one HTML file, plus the film to post it. An open source Claude Code skill._
 
-- [machine-skill](https://github.com/AirsupHQ/machine-skill/blob/main/SKILL.md) `.`
+- [machine](https://github.com/AirsupHQ/machine-skill/blob/main/SKILL.md) `.`: Turn one line ("a turbofan jet engine", "a mechanical watch", "an LVAD heart pump") into a photoreal, physics based, in…
 
 ## [dylantarre/animation-principles](https://github.com/dylantarre/animation-principles)
 
-805 stars, 144 skills, MIT
+815 stars, 144 skills, MIT
 
 _Disney's 12 Animation Principles - Claude Code Skill Marketplace_
 
-- [3d-spatial](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/3d-spatial/SKILL.md) `skills/01-by-domain/3d-spatial`
-- [accessible-motion](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/accessible-motion/SKILL.md) `skills/01-by-domain/accessible-motion`
-- [brand-marketing](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/brand-marketing/SKILL.md) `skills/01-by-domain/brand-marketing`
-- [data-visualization](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/data-visualization/SKILL.md) `skills/01-by-domain/data-visualization`
-- [game-development](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/game-development/SKILL.md) `skills/01-by-domain/game-development`
-- [micro-interactions](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/micro-interactions/SKILL.md) `skills/01-by-domain/micro-interactions`
-- [mobile-touch](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/mobile-touch/SKILL.md) `skills/01-by-domain/mobile-touch`
-- [page-transitions](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/page-transitions/SKILL.md) `skills/01-by-domain/page-transitions`
-- [presentations](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/presentations/SKILL.md) `skills/01-by-domain/presentations`
-- [universal-fallback](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/universal-fallback/SKILL.md) `skills/01-by-domain/universal-fallback`
-- [video-motion-graphics](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/video-motion-graphics/SKILL.md) `skills/01-by-domain/video-motion-graphics`
-- [web-motion-design](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/web-motion-design/SKILL.md) `skills/01-by-domain/web-motion-design`
-- [anticipation-payoff](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/anticipation-payoff/SKILL.md) `skills/02-by-thinking-style/anticipation-payoff`
-- [attention-direction](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/attention-direction/SKILL.md) `skills/02-by-thinking-style/attention-direction`
-- [character-appeal](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/character-appeal/SKILL.md) `skills/02-by-thinking-style/character-appeal`
-- [emotional-narrative](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/emotional-narrative/SKILL.md) `skills/02-by-thinking-style/emotional-narrative`
-- [exaggerated-clarity](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/exaggerated-clarity/SKILL.md) `skills/02-by-thinking-style/exaggerated-clarity`
-- [naturalistic-motion](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/naturalistic-motion/SKILL.md) `skills/02-by-thinking-style/naturalistic-motion`
-- [physics-intuition](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/physics-intuition/SKILL.md) `skills/02-by-thinking-style/physics-intuition`
-- [problem-diagnosis](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/problem-diagnosis/SKILL.md) `skills/02-by-thinking-style/problem-diagnosis`
-- [rhythm-pacing](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/rhythm-pacing/SKILL.md) `skills/02-by-thinking-style/rhythm-pacing`
-- [spatial-thinking](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/spatial-thinking/SKILL.md) `skills/02-by-thinking-style/spatial-thinking`
-- [timing-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/timing-mastery/SKILL.md) `skills/02-by-thinking-style/timing-mastery`
-- [universal-mindset](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/universal-mindset/SKILL.md) `skills/02-by-thinking-style/universal-mindset`
-- [accessibility-advocate](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/accessibility-advocate/SKILL.md) `skills/03-by-role-persona/accessibility-advocate`
-- [animator-traditional](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/animator-traditional/SKILL.md) `skills/03-by-role-persona/animator-traditional`
-- [brand-strategist](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/brand-strategist/SKILL.md) `skills/03-by-role-persona/brand-strategist`
-- [creative-director](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/creative-director/SKILL.md) `skills/03-by-role-persona/creative-director`
-- [educator-teacher](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/educator-teacher/SKILL.md) `skills/03-by-role-persona/educator-teacher`
-- [filmmaker](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/filmmaker/SKILL.md) `skills/03-by-role-persona/filmmaker`
-- [frontend-developer](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/frontend-developer/SKILL.md) `skills/03-by-role-persona/frontend-developer`
-- [game-designer](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/game-designer/SKILL.md) `skills/03-by-role-persona/game-designer`
-- [motion-designer](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/motion-designer/SKILL.md) `skills/03-by-role-persona/motion-designer`
-- [product-manager](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/product-manager/SKILL.md) `skills/03-by-role-persona/product-manager`
-- [universal-practitioner](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/universal-practitioner/SKILL.md) `skills/03-by-role-persona/universal-practitioner`
-- [ux-researcher](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/ux-researcher/SKILL.md) `skills/03-by-role-persona/ux-researcher`
-- [absolute-beginner](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/absolute-beginner/SKILL.md) `skills/04-by-skill-level/absolute-beginner`
-- [advanced](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/advanced/SKILL.md) `skills/04-by-skill-level/advanced`
-- [deep-dive](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/deep-dive/SKILL.md) `skills/04-by-skill-level/deep-dive`
-- [expert](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/expert/SKILL.md) `skills/04-by-skill-level/expert`
-- [intermediate](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/intermediate/SKILL.md) `skills/04-by-skill-level/intermediate`
-- [master](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/master/SKILL.md) `skills/04-by-skill-level/master`
-- [novice](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/novice/SKILL.md) `skills/04-by-skill-level/novice`
-- [quick-start](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/quick-start/SKILL.md) `skills/04-by-skill-level/quick-start`
-- [refresher](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/refresher/SKILL.md) `skills/04-by-skill-level/refresher`
-- [teaching-others](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/teaching-others/SKILL.md) `skills/04-by-skill-level/teaching-others`
-- [troubleshooting](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/troubleshooting/SKILL.md) `skills/04-by-skill-level/troubleshooting`
-- [universal-reference](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/universal-reference/SKILL.md) `skills/04-by-skill-level/universal-reference`
-- [attention-grabbers](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/attention-grabbers/SKILL.md) `skills/05-by-animation-type/attention-grabbers`
-- [continuous-loops](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/continuous-loops/SKILL.md) `skills/05-by-animation-type/continuous-loops`
-- [entrance-animations](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/entrance-animations/SKILL.md) `skills/05-by-animation-type/entrance-animations`
-- [exit-animations](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/exit-animations/SKILL.md) `skills/05-by-animation-type/exit-animations`
-- [feedback-indicators](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/feedback-indicators/SKILL.md) `skills/05-by-animation-type/feedback-indicators`
-- [gesture-responses](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/gesture-responses/SKILL.md) `skills/05-by-animation-type/gesture-responses`
-- [hover-interactions](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/hover-interactions/SKILL.md) `skills/05-by-animation-type/hover-interactions`
-- [loading-states](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/loading-states/SKILL.md) `skills/05-by-animation-type/loading-states`
-- [scroll-animations](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/scroll-animations/SKILL.md) `skills/05-by-animation-type/scroll-animations`
-- [state-changes](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/state-changes/SKILL.md) `skills/05-by-animation-type/state-changes`
-- [transition-sequences](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/transition-sequences/SKILL.md) `skills/05-by-animation-type/transition-sequences`
-- [universal-patterns](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/universal-patterns/SKILL.md) `skills/05-by-animation-type/universal-patterns`
-- [calm-relaxation](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/calm-relaxation/SKILL.md) `skills/06-by-emotional-outcome/calm-relaxation`
-- [comfort-safety](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/comfort-safety/SKILL.md) `skills/06-by-emotional-outcome/comfort-safety`
-- [elegance-sophistication](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/elegance-sophistication/SKILL.md) `skills/06-by-emotional-outcome/elegance-sophistication`
-- [excitement-energy](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/excitement-energy/SKILL.md) `skills/06-by-emotional-outcome/excitement-energy`
-- [friendliness-approachability](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/friendliness-approachability/SKILL.md) `skills/06-by-emotional-outcome/friendliness-approachability`
-- [joy-delight](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/joy-delight/SKILL.md) `skills/06-by-emotional-outcome/joy-delight`
-- [playfulness-fun](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/playfulness-fun/SKILL.md) `skills/06-by-emotional-outcome/playfulness-fun`
-- [power-confidence](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/power-confidence/SKILL.md) `skills/06-by-emotional-outcome/power-confidence`
-- [professionalism-credibility](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/professionalism-credibility/SKILL.md) `skills/06-by-emotional-outcome/professionalism-credibility`
-- [trust-reliability](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/trust-reliability/SKILL.md) `skills/06-by-emotional-outcome/trust-reliability`
-- [universal-emotion](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/universal-emotion/SKILL.md) `skills/06-by-emotional-outcome/universal-emotion`
-- [urgency-action](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/urgency-action/SKILL.md) `skills/06-by-emotional-outcome/urgency-action`
-- [accordions-dropdowns](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/accordions-dropdowns/SKILL.md) `skills/07-by-ui-element/accordions-dropdowns`
-- [buttons-ctas](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/buttons-ctas/SKILL.md) `skills/07-by-ui-element/buttons-ctas`
-- [cards-containers](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/cards-containers/SKILL.md) `skills/07-by-ui-element/cards-containers`
-- [carousels-sliders](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/carousels-sliders/SKILL.md) `skills/07-by-ui-element/carousels-sliders`
-- [forms-inputs](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/forms-inputs/SKILL.md) `skills/07-by-ui-element/forms-inputs`
-- [icons-badges](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/icons-badges/SKILL.md) `skills/07-by-ui-element/icons-badges`
-- [lists-grids](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/lists-grids/SKILL.md) `skills/07-by-ui-element/lists-grids`
-- [loaders-spinners](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/loaders-spinners/SKILL.md) `skills/07-by-ui-element/loaders-spinners`
-- [modals-dialogs](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/modals-dialogs/SKILL.md) `skills/07-by-ui-element/modals-dialogs`
-- [navigation-menus](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/navigation-menus/SKILL.md) `skills/07-by-ui-element/navigation-menus`
-- [notifications-toasts](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/notifications-toasts/SKILL.md) `skills/07-by-ui-element/notifications-toasts`
-- [universal-elements](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/universal-elements/SKILL.md) `skills/07-by-ui-element/universal-elements`
-- [e-commerce-retail](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/e-commerce-retail/SKILL.md) `skills/08-by-industry/e-commerce-retail`
-- [education-learning](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/education-learning/SKILL.md) `skills/08-by-industry/education-learning`
-- [enterprise-b2b](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/enterprise-b2b/SKILL.md) `skills/08-by-industry/enterprise-b2b`
-- [fintech-banking](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/fintech-banking/SKILL.md) `skills/08-by-industry/fintech-banking`
-- [fitness-wellness](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/fitness-wellness/SKILL.md) `skills/08-by-industry/fitness-wellness`
-- [gaming-entertainment](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/gaming-entertainment/SKILL.md) `skills/08-by-industry/gaming-entertainment`
-- [healthcare-medical](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/healthcare-medical/SKILL.md) `skills/08-by-industry/healthcare-medical`
-- [media-publishing](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/media-publishing/SKILL.md) `skills/08-by-industry/media-publishing`
-- [saas-productivity](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/saas-productivity/SKILL.md) `skills/08-by-industry/saas-productivity`
-- [social-media](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/social-media/SKILL.md) `skills/08-by-industry/social-media`
-- [travel-hospitality](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/travel-hospitality/SKILL.md) `skills/08-by-industry/travel-hospitality`
-- [universal-industry](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/universal-industry/SKILL.md) `skills/08-by-industry/universal-industry`
-- [after-effects](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/after-effects/SKILL.md) `skills/09-by-tool-framework/after-effects`
-- [anime-js](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/anime-js/SKILL.md) `skills/09-by-tool-framework/anime-js`
-- [css-native](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/css-native/SKILL.md) `skills/09-by-tool-framework/css-native`
-- [figma-prototyping](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/figma-prototyping/SKILL.md) `skills/09-by-tool-framework/figma-prototyping`
-- [framer-motion](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/framer-motion/SKILL.md) `skills/09-by-tool-framework/framer-motion`
-- [gsap-greensock](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/gsap-greensock/SKILL.md) `skills/09-by-tool-framework/gsap-greensock`
-- [lottie-bodymovin](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/lottie-bodymovin/SKILL.md) `skills/09-by-tool-framework/lottie-bodymovin`
-- [motion-one](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/motion-one/SKILL.md) `skills/09-by-tool-framework/motion-one`
-- [popmotion](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/popmotion/SKILL.md) `skills/09-by-tool-framework/popmotion`
-- [react-spring](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/react-spring/SKILL.md) `skills/09-by-tool-framework/react-spring`
-- [rive-animations](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/rive-animations/SKILL.md) `skills/09-by-tool-framework/rive-animations`
-- [universal-tool](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/universal-tool/SKILL.md) `skills/09-by-tool-framework/universal-tool`
-- [continuous-infinite](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/continuous-infinite/SKILL.md) `skills/10-by-time-scale/continuous-infinite`
-- [deliberate-1200-2000ms](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/deliberate-1200-2000ms/SKILL.md) `skills/10-by-time-scale/deliberate-1200-2000ms`
-- [dramatic-2000ms-plus](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/dramatic-2000ms-plus/SKILL.md) `skills/10-by-time-scale/dramatic-2000ms-plus`
-- [instant-0-100ms](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/instant-0-100ms/SKILL.md) `skills/10-by-time-scale/instant-0-100ms`
-- [large-500-800ms](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/large-500-800ms/SKILL.md) `skills/10-by-time-scale/large-500-800ms`
-- [medium-300-500ms](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/medium-300-500ms/SKILL.md) `skills/10-by-time-scale/medium-300-500ms`
-- [micro-100-200ms](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/micro-100-200ms/SKILL.md) `skills/10-by-time-scale/micro-100-200ms`
-- [orchestrated-sequences](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/orchestrated-sequences/SKILL.md) `skills/10-by-time-scale/orchestrated-sequences`
-- [responsive-adaptive](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/responsive-adaptive/SKILL.md) `skills/10-by-time-scale/responsive-adaptive`
-- [slow-800-1200ms](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/slow-800-1200ms/SKILL.md) `skills/10-by-time-scale/slow-800-1200ms`
-- [small-200-300ms](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/small-200-300ms/SKILL.md) `skills/10-by-time-scale/small-200-300ms`
-- [universal-timing](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/universal-timing/SKILL.md) `skills/10-by-time-scale/universal-timing`
-- [anticipation-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/anticipation-mastery/SKILL.md) `skills/11-by-principle-focus/anticipation-mastery`
-- [appeal-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/appeal-mastery/SKILL.md) `skills/11-by-principle-focus/appeal-mastery`
-- [arc-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/arc-mastery/SKILL.md) `skills/11-by-principle-focus/arc-mastery`
-- [exaggeration-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/exaggeration-mastery/SKILL.md) `skills/11-by-principle-focus/exaggeration-mastery`
-- [follow-through-overlapping](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/follow-through-overlapping/SKILL.md) `skills/11-by-principle-focus/follow-through-overlapping`
-- [secondary-action-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/secondary-action-mastery/SKILL.md) `skills/11-by-principle-focus/secondary-action-mastery`
-- [slow-in-out-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/slow-in-out-mastery/SKILL.md) `skills/11-by-principle-focus/slow-in-out-mastery`
-- [solid-drawing-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/solid-drawing-mastery/SKILL.md) `skills/11-by-principle-focus/solid-drawing-mastery`
-- [squash-stretch-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/squash-stretch-mastery/SKILL.md) `skills/11-by-principle-focus/squash-stretch-mastery`
-- [staging-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/staging-mastery/SKILL.md) `skills/11-by-principle-focus/staging-mastery`
-- [straight-ahead-pose-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/straight-ahead-pose-mastery/SKILL.md) `skills/11-by-principle-focus/straight-ahead-pose-mastery`
-- [timing-principle-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/timing-principle-mastery/SKILL.md) `skills/11-by-principle-focus/timing-principle-mastery`
-- [accessibility-issues](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/accessibility-issues/SKILL.md) `skills/12-by-problem-type/accessibility-issues`
-- [attention-management](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/attention-management/SKILL.md) `skills/12-by-problem-type/attention-management`
-- [brand-consistency](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/brand-consistency/SKILL.md) `skills/12-by-problem-type/brand-consistency`
-- [emotional-disconnect](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/emotional-disconnect/SKILL.md) `skills/12-by-problem-type/emotional-disconnect`
-- [implementation-debugging](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/implementation-debugging/SKILL.md) `skills/12-by-problem-type/implementation-debugging`
-- [motion-sickness](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/motion-sickness/SKILL.md) `skills/12-by-problem-type/motion-sickness`
-- [performance-optimization](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/performance-optimization/SKILL.md) `skills/12-by-problem-type/performance-optimization`
-- [technical-constraints](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/technical-constraints/SKILL.md) `skills/12-by-problem-type/technical-constraints`
-- [timing-calibration](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/timing-calibration/SKILL.md) `skills/12-by-problem-type/timing-calibration`
-- [universal-solutions](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/universal-solutions/SKILL.md) `skills/12-by-problem-type/universal-solutions`
-- [user-feedback-clarity](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/user-feedback-clarity/SKILL.md) `skills/12-by-problem-type/user-feedback-clarity`
-- [ux-friction](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/ux-friction/SKILL.md) `skills/12-by-problem-type/ux-friction`
+- [3d-spatial](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/3d-spatial/SKILL.md) `skills/01-by-domain/3d-spatial`: Use when working in Blender, Unity 3D, Unreal Engine, Cinema 4D, VR/AR applications, or any three-dimensional animation…
+- [accessible-motion](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/accessible-motion/SKILL.md) `skills/01-by-domain/accessible-motion`: Use when implementing reduced motion alternatives, vestibular-safe animations, WCAG compliance, or designing for users…
+- [brand-marketing](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/brand-marketing/SKILL.md) `skills/01-by-domain/brand-marketing`: Use when creating commercial animations, advertising motion, brand identity animation, logo reveals, or marketing video…
+- [data-visualization](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/data-visualization/SKILL.md) `skills/01-by-domain/data-visualization`: Use when animating charts, graphs, dashboards, data transitions, or any information visualization work.
+- [game-development](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/game-development/SKILL.md) `skills/01-by-domain/game-development`: Use when implementing game animations, player feedback, character movement, or interactive entertainment in Unity, Unre…
+- [micro-interactions](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/micro-interactions/SKILL.md) `skills/01-by-domain/micro-interactions`: Use when designing small UI feedback moments like button states, toggles, form validation, loading indicators, or notif…
+- [mobile-touch](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/mobile-touch/SKILL.md) `skills/01-by-domain/mobile-touch`: Use when designing iOS/Android gestures, haptic feedback, touch interactions, or native mobile animations.
+- [page-transitions](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/page-transitions/SKILL.md) `skills/01-by-domain/page-transitions`: Use when implementing route changes, view transitions, modal opens/closes, or navigation animation in web and mobile ap…
+- [presentations](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/presentations/SKILL.md) `skills/01-by-domain/presentations`: Use when creating Keynote, PowerPoint, Google Slides animations, or any presentation motion design work.
+- [universal-fallback](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/universal-fallback/SKILL.md) `skills/01-by-domain/universal-fallback`: Use when the animation domain is unclear or spans multiple contexts—provides general-purpose Disney animation principle…
+- [video-motion-graphics](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/video-motion-graphics/SKILL.md) `skills/01-by-domain/video-motion-graphics`: Use when creating After Effects compositions, Premiere Pro motion, video titles, explainer videos, or broadcast motion…
+- [web-motion-design](https://github.com/dylantarre/animation-principles/blob/main/skills/01-by-domain/web-motion-design/SKILL.md) `skills/01-by-domain/web-motion-design`: Use when building CSS animations, JavaScript transitions, React/Vue motion, or any browser-based animation work.
+- [anticipation-payoff](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/anticipation-payoff/SKILL.md) `skills/02-by-thinking-style/anticipation-payoff`: Use when designing action sequences, gags, reveals, or any motion that needs setup before delivery—preparing audiences…
+- [attention-direction](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/attention-direction/SKILL.md) `skills/02-by-thinking-style/attention-direction`: Use when controlling where the audience looks—composing shots, choreographing action, revealing information, or any sit…
+- [character-appeal](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/character-appeal/SKILL.md) `skills/02-by-thinking-style/character-appeal`: Use when creating or animating characters that need to connect with audiences—hero protagonists, memorable villains, lo…
+- [emotional-narrative](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/emotional-narrative/SKILL.md) `skills/02-by-thinking-style/emotional-narrative`: Use when animation needs to convey feeling, tell a story, or connect emotionally—character moments, dramatic beats, or…
+- [exaggerated-clarity](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/exaggerated-clarity/SKILL.md) `skills/02-by-thinking-style/exaggerated-clarity`: Use when motion needs to read clearly and powerfully—broad comedy, action highlights, important story beats, or any mom…
+- [naturalistic-motion](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/naturalistic-motion/SKILL.md) `skills/02-by-thinking-style/naturalistic-motion`: Use when animation should feel organic and lifelike—creature animation, realistic characters, nature elements, or any m…
+- [physics-intuition](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/physics-intuition/SKILL.md) `skills/02-by-thinking-style/physics-intuition`: Use when motion needs to feel physically grounded—objects falling, characters jumping, things colliding, or any element…
+- [problem-diagnosis](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/problem-diagnosis/SKILL.md) `skills/02-by-thinking-style/problem-diagnosis`: Use when animation "feels wrong" but you can't pinpoint why—debugging floaty movement, stiff characters, unclear action…
+- [rhythm-pacing](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/rhythm-pacing/SKILL.md) `skills/02-by-thinking-style/rhythm-pacing`: Use when animation needs musical flow—dance sequences, action choreography, comedic timing, scene pacing, or any motion…
+- [spatial-thinking](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/spatial-thinking/SKILL.md) `skills/02-by-thinking-style/spatial-thinking`: Use when animation involves depth, perspective, volume, or three-dimensional awareness—camera moves, character position…
+- [timing-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/timing-mastery/SKILL.md) `skills/02-by-thinking-style/timing-mastery`: Use when determining how fast or slow motion should be—pacing action sequences, dramatic pauses, comedic beats, or any…
+- [universal-mindset](https://github.com/dylantarre/animation-principles/blob/main/skills/02-by-thinking-style/universal-mindset/SKILL.md) `skills/02-by-thinking-style/universal-mindset`: Use when approaching any animation task—establishing foundational thinking patterns, teaching animation principles, or…
+- [accessibility-advocate](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/accessibility-advocate/SKILL.md) `skills/03-by-role-persona/accessibility-advocate`: Use when designing inclusive animations, addressing vestibular disorders and motion sensitivity, or ensuring animation…
+- [animator-traditional](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/animator-traditional/SKILL.md) `skills/03-by-role-persona/animator-traditional`: Use when creating hand-drawn or classical animation, working with frame-by-frame techniques, or applying Disney princip…
+- [brand-strategist](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/brand-strategist/SKILL.md) `skills/03-by-role-persona/brand-strategist`: Use when defining brand motion identity, creating animation guidelines for brand expression, or aligning animation with…
+- [creative-director](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/creative-director/SKILL.md) `skills/03-by-role-persona/creative-director`: Use when overseeing animation vision, setting creative direction for motion, or guiding teams on animation quality and…
+- [educator-teacher](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/educator-teacher/SKILL.md) `skills/03-by-role-persona/educator-teacher`: Use when creating educational content, explaining concepts through animation, or when teaching animation principles to…
+- [filmmaker](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/filmmaker/SKILL.md) `skills/03-by-role-persona/filmmaker`: Use when creating cinematic sequences, narrative animations, or when applying animation principles to video storytellin…
+- [frontend-developer](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/frontend-developer/SKILL.md) `skills/03-by-role-persona/frontend-developer`: Use when implementing animations in code, building UI transitions, or when a developer needs practical animation guidan…
+- [game-designer](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/game-designer/SKILL.md) `skills/03-by-role-persona/game-designer`: Use when designing game feel, player feedback systems, or when creating animations that enhance gameplay and player sat…
+- [motion-designer](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/motion-designer/SKILL.md) `skills/03-by-role-persona/motion-designer`: Use when designing visual motion systems, creating animation specifications, or when a designer needs guidance on craft…
+- [product-manager](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/product-manager/SKILL.md) `skills/03-by-role-persona/product-manager`: Use when prioritizing animation features, building motion roadmaps, or when a PM needs to understand the business value…
+- [universal-practitioner](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/universal-practitioner/SKILL.md) `skills/03-by-role-persona/universal-practitioner`: Use when applying animation principles in any context, for any role, or when a general understanding of Disney's 12 pri…
+- [ux-researcher](https://github.com/dylantarre/animation-principles/blob/main/skills/03-by-role-persona/ux-researcher/SKILL.md) `skills/03-by-role-persona/ux-researcher`: Use when evaluating animation usability, conducting motion studies, or when researching how animation affects user perc…
+- [absolute-beginner](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/absolute-beginner/SKILL.md) `skills/04-by-skill-level/absolute-beginner`: Use when someone has never heard of animation principles, needs the simplest explanation possible, or is a complete new…
+- [advanced](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/advanced/SKILL.md) `skills/04-by-skill-level/advanced`: Use when someone has strong command of animation principles and seeks deeper understanding of subtle applications, edge…
+- [deep-dive](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/deep-dive/SKILL.md) `skills/04-by-skill-level/deep-dive`: Use when someone needs comprehensive reference material on animation principles with technical depth and extensive cont…
+- [expert](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/expert/SKILL.md) `skills/04-by-skill-level/expert`: Use when someone has mastery of animation principles and wants to explore intentional rule-breaking, stylistic innovati…
+- [intermediate](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/intermediate/SKILL.md) `skills/04-by-skill-level/intermediate`: Use when someone has working knowledge of animation principles and needs guidance on combining them effectively in more…
+- [master](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/master/SKILL.md) `skills/04-by-skill-level/master`: Use when someone seeks the philosophical foundation of animation principles, wants to understand why they work, or is a…
+- [novice](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/novice/SKILL.md) `skills/04-by-skill-level/novice`: Use when someone has basic awareness of animation principles and wants to start applying them in simple projects
+- [quick-start](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/quick-start/SKILL.md) `skills/04-by-skill-level/quick-start`: Use when someone needs a rapid overview of all 12 animation principles in under 5 minutes
+- [refresher](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/refresher/SKILL.md) `skills/04-by-skill-level/refresher`: Use when an experienced animator needs a quick reminder of the 12 principles without basic explanations
+- [teaching-others](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/teaching-others/SKILL.md) `skills/04-by-skill-level/teaching-others`: Use when someone needs to explain animation principles to students, mentees, or team members at various skill levels
+- [troubleshooting](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/troubleshooting/SKILL.md) `skills/04-by-skill-level/troubleshooting`: Use when animation feels wrong and you need to diagnose which principle is failing or being misapplied
+- [universal-reference](https://github.com/dylantarre/animation-principles/blob/main/skills/04-by-skill-level/universal-reference/SKILL.md) `skills/04-by-skill-level/universal-reference`: Use when discussing animation principles with users of unknown skill level, or when providing a balanced reference that…
+- [attention-grabbers](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/attention-grabbers/SKILL.md) `skills/05-by-animation-type/attention-grabbers`: Use when drawing user focus - notification badges, new feature highlights, error callouts, promotional banners, or any…
+- [continuous-loops](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/continuous-loops/SKILL.md) `skills/05-by-animation-type/continuous-loops`: Use when creating ongoing animations - loading spinners, pulsing indicators, ambient motion, background effects, or any…
+- [entrance-animations](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/entrance-animations/SKILL.md) `skills/05-by-animation-type/entrance-animations`: Use when elements need to appear on screen - page loads, modals opening, items being added, content reveals, or any "co…
+- [exit-animations](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/exit-animations/SKILL.md) `skills/05-by-animation-type/exit-animations`: Use when elements need to leave the screen - closing modals, dismissing notifications, removing items, page transitions…
+- [feedback-indicators](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/feedback-indicators/SKILL.md) `skills/05-by-animation-type/feedback-indicators`: Use when confirming user actions - success checkmarks, error alerts, form validation, save confirmations, or any animat…
+- [gesture-responses](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/gesture-responses/SKILL.md) `skills/05-by-animation-type/gesture-responses`: Use when responding to touch or click interactions - button presses, drag feedback, swipe responses, tap ripples, or an…
+- [hover-interactions](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/hover-interactions/SKILL.md) `skills/05-by-animation-type/hover-interactions`: Use when creating mouse hover effects - button highlights, card lifts, link underlines, image zooms, or any pointer-tri…
+- [loading-states](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/loading-states/SKILL.md) `skills/05-by-animation-type/loading-states`: Use when indicating progress or waiting - spinners, progress bars, skeleton screens, shimmer effects, or any animation…
+- [scroll-animations](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/scroll-animations/SKILL.md) `skills/05-by-animation-type/scroll-animations`: Use when triggering animations on scroll - reveal effects, parallax, sticky headers, progress indicators, or any scroll…
+- [state-changes](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/state-changes/SKILL.md) `skills/05-by-animation-type/state-changes`: Use when elements transform in place - toggle switches, expanding accordions, checkbox animations, button states, or an…
+- [transition-sequences](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/transition-sequences/SKILL.md) `skills/05-by-animation-type/transition-sequences`: Use when orchestrating multi-step animations - page transitions, onboarding flows, wizard steps, complex reveals, or an…
+- [universal-patterns](https://github.com/dylantarre/animation-principles/blob/main/skills/05-by-animation-type/universal-patterns/SKILL.md) `skills/05-by-animation-type/universal-patterns`: Use when creating any animation type - provides foundational timing, easing, and principle application that applies to…
+- [calm-relaxation](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/calm-relaxation/SKILL.md) `skills/06-by-emotional-outcome/calm-relaxation`: Use when creating animations that soothe users, reduce anxiety, or create peaceful, meditative experiences.
+- [comfort-safety](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/comfort-safety/SKILL.md) `skills/06-by-emotional-outcome/comfort-safety`: Use when creating animations that reassure users, reduce anxiety, or communicate protection and security.
+- [elegance-sophistication](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/elegance-sophistication/SKILL.md) `skills/06-by-emotional-outcome/elegance-sophistication`: Use when creating animations that convey luxury, refinement, or premium brand experiences.
+- [excitement-energy](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/excitement-energy/SKILL.md) `skills/06-by-emotional-outcome/excitement-energy`: Use when creating animations that generate enthusiasm, build anticipation, or create high-energy experiences.
+- [friendliness-approachability](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/friendliness-approachability/SKILL.md) `skills/06-by-emotional-outcome/friendliness-approachability`: Use when creating animations that feel warm, welcoming, and make users feel comfortable engaging.
+- [joy-delight](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/joy-delight/SKILL.md) `skills/06-by-emotional-outcome/joy-delight`: Use when creating animations that evoke happiness, surprise, or delightful moments in the user experience.
+- [playfulness-fun](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/playfulness-fun/SKILL.md) `skills/06-by-emotional-outcome/playfulness-fun`: Use when creating animations that entertain, engage with humor, or create lighthearted interactive experiences.
+- [power-confidence](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/power-confidence/SKILL.md) `skills/06-by-emotional-outcome/power-confidence`: Use when creating animations that convey strength, authority, or bold confidence in brand and product.
+- [professionalism-credibility](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/professionalism-credibility/SKILL.md) `skills/06-by-emotional-outcome/professionalism-credibility`: Use when creating animations for business contexts that require seriousness, competence, and trustworthy presentation.
+- [trust-reliability](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/trust-reliability/SKILL.md) `skills/06-by-emotional-outcome/trust-reliability`: Use when creating animations that build user confidence, establish credibility, and communicate dependability.
+- [universal-emotion](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/universal-emotion/SKILL.md) `skills/06-by-emotional-outcome/universal-emotion`: Use when you need to achieve any emotional outcome through animation—provides a framework for mapping Disney principles…
+- [urgency-action](https://github.com/dylantarre/animation-principles/blob/main/skills/06-by-emotional-outcome/urgency-action/SKILL.md) `skills/06-by-emotional-outcome/urgency-action`: Use when creating animations that prompt immediate user action, highlight time-sensitivity, or drive conversions.
+- [accordions-dropdowns](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/accordions-dropdowns/SKILL.md) `skills/07-by-ui-element/accordions-dropdowns`: Use when animating accordions, collapsibles, dropdowns, or expand/collapse elements for smooth reveal transitions
+- [buttons-ctas](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/buttons-ctas/SKILL.md) `skills/07-by-ui-element/buttons-ctas`: Use when animating buttons, CTAs, or clickable action elements to create satisfying, responsive interactions
+- [cards-containers](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/cards-containers/SKILL.md) `skills/07-by-ui-element/cards-containers`: Use when animating cards, panels, tiles, or container elements to create depth and interactivity
+- [carousels-sliders](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/carousels-sliders/SKILL.md) `skills/07-by-ui-element/carousels-sliders`: Use when animating carousels, sliders, image galleries, or horizontally scrolling content for smooth navigation
+- [forms-inputs](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/forms-inputs/SKILL.md) `skills/07-by-ui-element/forms-inputs`: Use when animating form fields, inputs, textareas, selects, or interactive form elements to improve usability and feedb…
+- [icons-badges](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/icons-badges/SKILL.md) `skills/07-by-ui-element/icons-badges`: Use when animating icons, badges, avatars, status indicators, or small visual elements to add personality and feedback
+- [lists-grids](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/lists-grids/SKILL.md) `skills/07-by-ui-element/lists-grids`: Use when animating lists, grids, tables, or collections of items to create smooth ordering, filtering, and loading stat…
+- [loaders-spinners](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/loaders-spinners/SKILL.md) `skills/07-by-ui-element/loaders-spinners`: Use when creating loading indicators, spinners, progress bars, or skeleton screens to communicate system status
+- [modals-dialogs](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/modals-dialogs/SKILL.md) `skills/07-by-ui-element/modals-dialogs`: Use when animating modals, dialogs, popovers, or overlay content to create smooth entrances and exits
+- [navigation-menus](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/navigation-menus/SKILL.md) `skills/07-by-ui-element/navigation-menus`: Use when animating navigation bars, menus, sidebars, or wayfinding elements to create smooth, intuitive transitions
+- [notifications-toasts](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/notifications-toasts/SKILL.md) `skills/07-by-ui-element/notifications-toasts`: Use when animating notifications, toasts, alerts, snackbars, or system messages to grab attention appropriately
+- [universal-elements](https://github.com/dylantarre/animation-principles/blob/main/skills/07-by-ui-element/universal-elements/SKILL.md) `skills/07-by-ui-element/universal-elements`: Use when animating any UI element not covered by specific skills, or when applying general animation principles across…
+- [e-commerce-retail](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/e-commerce-retail/SKILL.md) `skills/08-by-industry/e-commerce-retail`: Use when designing animations for shopping apps, product catalogs, checkout flows, or retail experiences
+- [education-learning](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/education-learning/SKILL.md) `skills/08-by-industry/education-learning`: Use when designing animations for educational platforms, e-learning, tutoring apps, or skill-building experiences
+- [enterprise-b2b](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/enterprise-b2b/SKILL.md) `skills/08-by-industry/enterprise-b2b`: Use when designing animations for enterprise software, B2B platforms, admin dashboards, or corporate applications
+- [fintech-banking](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/fintech-banking/SKILL.md) `skills/08-by-industry/fintech-banking`: Use when designing animations for banking apps, payment systems, investment platforms, or financial dashboards
+- [fitness-wellness](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/fitness-wellness/SKILL.md) `skills/08-by-industry/fitness-wellness`: Use when designing animations for fitness apps, wellness platforms, workout trackers, or meditation experiences
+- [gaming-entertainment](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/gaming-entertainment/SKILL.md) `skills/08-by-industry/gaming-entertainment`: Use when designing animations for gaming apps, streaming platforms, entertainment portals, or interactive media
+- [healthcare-medical](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/healthcare-medical/SKILL.md) `skills/08-by-industry/healthcare-medical`: Use when designing animations for medical apps, patient portals, telehealth, or health tracking interfaces
+- [media-publishing](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/media-publishing/SKILL.md) `skills/08-by-industry/media-publishing`: Use when designing animations for news sites, content platforms, publishing apps, or media consumption experiences
+- [saas-productivity](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/saas-productivity/SKILL.md) `skills/08-by-industry/saas-productivity`: Use when designing animations for business tools, project management, collaboration software, or productivity apps
+- [social-media](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/social-media/SKILL.md) `skills/08-by-industry/social-media`: Use when designing animations for social platforms, messaging apps, content sharing, or community features
+- [travel-hospitality](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/travel-hospitality/SKILL.md) `skills/08-by-industry/travel-hospitality`: Use when designing animations for travel booking, hospitality apps, tourism platforms, or vacation planning experiences
+- [universal-industry](https://github.com/dylantarre/animation-principles/blob/main/skills/08-by-industry/universal-industry/SKILL.md) `skills/08-by-industry/universal-industry`: Use when designing animations for any industry or when industry-specific guidelines do not apply
+- [after-effects](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/after-effects/SKILL.md) `skills/09-by-tool-framework/after-effects`: Use when implementing Disney's 12 animation principles in Adobe After Effects
+- [anime-js](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/anime-js/SKILL.md) `skills/09-by-tool-framework/anime-js`: Use when implementing Disney's 12 animation principles with Anime.js library
+- [css-native](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/css-native/SKILL.md) `skills/09-by-tool-framework/css-native`: Use when implementing Disney's 12 animation principles with pure CSS animations and transitions
+- [figma-prototyping](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/figma-prototyping/SKILL.md) `skills/09-by-tool-framework/figma-prototyping`: Use when implementing Disney's 12 animation principles in Figma prototypes and Smart Animate
+- [framer-motion](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/framer-motion/SKILL.md) `skills/09-by-tool-framework/framer-motion`: Use when implementing Disney's 12 animation principles with Framer Motion in React applications
+- [gsap-greensock](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/gsap-greensock/SKILL.md) `skills/09-by-tool-framework/gsap-greensock`: Use when implementing Disney's 12 animation principles with GSAP (GreenSock Animation Platform)
+- [lottie-bodymovin](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/lottie-bodymovin/SKILL.md) `skills/09-by-tool-framework/lottie-bodymovin`: Use when implementing Disney's 12 animation principles with Lottie animations exported from After Effects
+- [motion-one](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/motion-one/SKILL.md) `skills/09-by-tool-framework/motion-one`: Use when implementing Disney's 12 animation principles with Motion One (modern, lightweight animation library)
+- [popmotion](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/popmotion/SKILL.md) `skills/09-by-tool-framework/popmotion`: Use when implementing Disney's 12 animation principles with Popmotion's functional animation library
+- [react-spring](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/react-spring/SKILL.md) `skills/09-by-tool-framework/react-spring`: Use when implementing Disney's 12 animation principles with React Spring's physics-based animations
+- [rive-animations](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/rive-animations/SKILL.md) `skills/09-by-tool-framework/rive-animations`: Use when implementing Disney's 12 animation principles with Rive interactive animations
+- [universal-tool](https://github.com/dylantarre/animation-principles/blob/main/skills/09-by-tool-framework/universal-tool/SKILL.md) `skills/09-by-tool-framework/universal-tool`: Use when implementing Disney's 12 animation principles with any animation tool or framework
+- [continuous-infinite](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/continuous-infinite/SKILL.md) `skills/10-by-time-scale/continuous-infinite`: Use when building ongoing loop animations - loading states, ambient motion, background effects that run indefinitely wi…
+- [deliberate-1200-2000ms](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/deliberate-1200-2000ms/SKILL.md) `skills/10-by-time-scale/deliberate-1200-2000ms`: Use when building slow intentional animations between 1200-2000ms - app intros, loading sequences, storytelling moments…
+- [dramatic-2000ms-plus](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/dramatic-2000ms-plus/SKILL.md) `skills/10-by-time-scale/dramatic-2000ms-plus`: Use when building extended animation sequences over 2000ms - cinematic intros, story sequences, premium experiences whe…
+- [instant-0-100ms](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/instant-0-100ms/SKILL.md) `skills/10-by-time-scale/instant-0-100ms`: Use when building instantaneous UI feedback under 100ms - button presses, toggles, state changes that feel immediate an…
+- [large-500-800ms](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/large-500-800ms/SKILL.md) `skills/10-by-time-scale/large-500-800ms`: Use when building larger movement animations between 500-800ms - hero transitions, complex reveals, animations that tel…
+- [medium-300-500ms](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/medium-300-500ms/SKILL.md) `skills/10-by-time-scale/medium-300-500ms`: Use when building standard animations between 300-500ms - page transitions, significant UI changes, animated illustrati…
+- [micro-100-200ms](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/micro-100-200ms/SKILL.md) `skills/10-by-time-scale/micro-100-200ms`: Use when building micro-interactions between 100-200ms - tooltips appearing, dropdown opens, small feedback animations…
+- [orchestrated-sequences](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/orchestrated-sequences/SKILL.md) `skills/10-by-time-scale/orchestrated-sequences`: Use when building multi-part animation sequences - staggered reveals, choreographed UI, coordinated motion where multip…
+- [responsive-adaptive](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/responsive-adaptive/SKILL.md) `skills/10-by-time-scale/responsive-adaptive`: Use when building context-dependent animations - duration that changes based on device, distance, user preference, or i…
+- [slow-800-1200ms](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/slow-800-1200ms/SKILL.md) `skills/10-by-time-scale/slow-800-1200ms`: Use when building deliberate motion between 800-1200ms - dramatic reveals, loading sequences, storytelling moments wher…
+- [small-200-300ms](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/small-200-300ms/SKILL.md) `skills/10-by-time-scale/small-200-300ms`: Use when building small transitions between 200-300ms - modal appearances, card expansions, navigation transitions that…
+- [universal-timing](https://github.com/dylantarre/animation-principles/blob/main/skills/10-by-time-scale/universal-timing/SKILL.md) `skills/10-by-time-scale/universal-timing`: Use when learning animation timing fundamentals - principles that apply regardless of duration, the foundational rules…
+- [anticipation-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/anticipation-mastery/SKILL.md) `skills/11-by-principle-focus/anticipation-mastery`: Use when designing action sequences, user interactions, state transitions, or any motion that needs telegraphing to fee…
+- [appeal-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/appeal-mastery/SKILL.md) `skills/11-by-principle-focus/appeal-mastery`: Use when designing character personalities, creating memorable motion signatures, ensuring animations feel polished, or…
+- [arc-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/arc-mastery/SKILL.md) `skills/11-by-principle-focus/arc-mastery`: Use when designing motion paths, character movement trajectories, gesture animations, or any motion that should feel na…
+- [exaggeration-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/exaggeration-mastery/SKILL.md) `skills/11-by-principle-focus/exaggeration-mastery`: Use when determining how far to push motion beyond realism, calibrating animation intensity for context, or making key…
+- [follow-through-overlapping](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/follow-through-overlapping/SKILL.md) `skills/11-by-principle-focus/follow-through-overlapping`: Use when animating multi-part objects, character appendages, fabric, hair, or any motion requiring realistic drag, mome…
+- [secondary-action-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/secondary-action-mastery/SKILL.md) `skills/11-by-principle-focus/secondary-action-mastery`: Use when enriching primary animations, adding supporting details, creating depth in motion, or making scenes feel alive…
+- [slow-in-out-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/slow-in-out-mastery/SKILL.md) `skills/11-by-principle-focus/slow-in-out-mastery`: Use when designing easing curves, controlling motion pacing, creating natural acceleration/deceleration, or making move…
+- [solid-drawing-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/solid-drawing-mastery/SKILL.md) `skills/11-by-principle-focus/solid-drawing-mastery`: Use when creating motion that needs dimensional grounding, designing transforms that maintain object integrity, or ensu…
+- [squash-stretch-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/squash-stretch-mastery/SKILL.md) `skills/11-by-principle-focus/squash-stretch-mastery`: Use when implementing deformation effects, bounce animations, impact responses, or any motion requiring organic elastic…
+- [staging-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/staging-mastery/SKILL.md) `skills/11-by-principle-focus/staging-mastery`: Use when composing scenes, designing layouts, directing user attention, or ensuring a single clear idea is communicated…
+- [straight-ahead-pose-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/straight-ahead-pose-mastery/SKILL.md) `skills/11-by-principle-focus/straight-ahead-pose-mastery`: Use when planning animation workflows, deciding between spontaneous vs controlled approaches, or balancing creative fre…
+- [timing-principle-mastery](https://github.com/dylantarre/animation-principles/blob/main/skills/11-by-principle-focus/timing-principle-mastery/SKILL.md) `skills/11-by-principle-focus/timing-principle-mastery`: Use when determining animation durations, controlling pacing, establishing rhythm, or making motion feel appropriately…
+- [accessibility-issues](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/accessibility-issues/SKILL.md) `skills/12-by-problem-type/accessibility-issues`: Use when animation excludes users with vestibular disorders, cognitive disabilities, or assistive technology needs
+- [attention-management](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/attention-management/SKILL.md) `skills/12-by-problem-type/attention-management`: Use when wrong elements get attention, important content is missed, or visual hierarchy is broken by animation
+- [brand-consistency](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/brand-consistency/SKILL.md) `skills/12-by-problem-type/brand-consistency`: Use when animation doesn't match brand personality, feels generic, or clashes with design language
+- [emotional-disconnect](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/emotional-disconnect/SKILL.md) `skills/12-by-problem-type/emotional-disconnect`: Use when animation feels wrong, creates unintended emotional response, or mismatches context
+- [implementation-debugging](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/implementation-debugging/SKILL.md) `skills/12-by-problem-type/implementation-debugging`: Use when animation doesn't work as expected, has bugs, or behaves inconsistently
+- [motion-sickness](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/motion-sickness/SKILL.md) `skills/12-by-problem-type/motion-sickness`: Use when animation causes dizziness, nausea, disorientation, or vestibular discomfort
+- [performance-optimization](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/performance-optimization/SKILL.md) `skills/12-by-problem-type/performance-optimization`: Use when animation runs slow, janky, or causes frame drops
+- [technical-constraints](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/technical-constraints/SKILL.md) `skills/12-by-problem-type/technical-constraints`: Use when animation is limited by browser support, platform capabilities, or technical requirements
+- [timing-calibration](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/timing-calibration/SKILL.md) `skills/12-by-problem-type/timing-calibration`: Use when animation speed feels wrong—too fast, too slow, or inconsistent
+- [universal-solutions](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/universal-solutions/SKILL.md) `skills/12-by-problem-type/universal-solutions`: Use when facing any animation problem as a comprehensive diagnostic framework
+- [user-feedback-clarity](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/user-feedback-clarity/SKILL.md) `skills/12-by-problem-type/user-feedback-clarity`: Use when users don't notice feedback, miss state changes, or can't tell if their action worked
+- [ux-friction](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/ux-friction/SKILL.md) `skills/12-by-problem-type/ux-friction`: Use when animation causes user confusion, delays task completion, or creates frustration
 
 ## [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)
 
-722 stars, 15 skills, MIT
+752 stars, 15 skills, MIT
 
 _AI video editor for coding agents: Claude Code, Codex or Cursor edits your footage, makes motion graphics, adds narration and captions, and renders a checked MP4. Open-source alternative to Claude Mo…_
 
-- [composition-design-review](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/composition-design-review/SKILL.md) `packages/skills/composition-design-review`
-- [design-system-importer](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/design-system-importer/SKILL.md) `packages/skills/design-system-importer`
-- [frontend-design](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/frontend-design/SKILL.md) `packages/skills/frontend-design`
-- [gate-control](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/gate-control/SKILL.md) `packages/skills/gate-control`
-- [orchestration](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/orchestration/SKILL.md) `packages/skills/orchestration`
-- [stage-assemble](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-assemble/SKILL.md) `packages/skills/stage-assemble`
-- [stage-compose](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-compose/SKILL.md) `packages/skills/stage-compose`
-- [stage-consistency](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-consistency/SKILL.md) `packages/skills/stage-consistency`
-- [stage-decide](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-decide/SKILL.md) `packages/skills/stage-decide`
-- [stage-edit](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-edit/SKILL.md) `packages/skills/stage-edit`
-- [stage-generate](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-generate/SKILL.md) `packages/skills/stage-generate`
-- [stage-plan](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-plan/SKILL.md) `packages/skills/stage-plan`
-- [video-craft](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/video-craft/SKILL.md) `packages/skills/video-craft`
-- [video-router](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/video-router/SKILL.md) `packages/skills/video-router`
-- [video-studio](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/video-studio/SKILL.md) `packages/skills/video-studio`
+- [composition-design-review](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/composition-design-review/SKILL.md) `packages/skills/composition-design-review`: Design review layer for OrkasVideoStudio COMPOSE previews and drafts. Review the complete snapshot index and inspect th…
+- [design-system-importer](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/design-system-importer/SKILL.md) `packages/skills/design-system-importer`: Turns reference images, videos, screenshots and brand guides into concrete visual and timing constraints (reproduce, ed…
+- [frontend-design](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/frontend-design/SKILL.md) `packages/skills/frontend-design`: Visual direction for page-rendered video: design presets, type, palette, layout and motion. Read as needed before writi…
+- [gate-control](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/gate-control/SKILL.md) `packages/skills/gate-control`: Resolve review gates for an explicitly requested legacy plan workflow.
+- [orchestration](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/orchestration/SKILL.md) `packages/skills/orchestration`: Compatibility entry for multi-source production; use video-studio for current work.
+- [stage-assemble](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-assemble/SKILL.md) `packages/skills/stage-assemble`: Assemble legacy EDL parts or a current mixed-source video.
+- [stage-compose](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-compose/SKILL.md) `packages/skills/stage-compose`: Author scene-based HTML video with declarative HyperFrames timing; retain legacy v2 composition APIs for existing proje…
+- [stage-consistency](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-consistency/SKILL.md) `packages/skills/stage-consistency`: Keep recurring characters, props and shot geography consistent across generated shots.
+- [stage-decide](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-decide/SKILL.md) `packages/skills/stage-decide`: EDIT with content judgment: pick highlights, remove dead air or fillers, shorten recordings into a reviewable rough cut.
+- [stage-edit](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-edit/SKILL.md) `packages/skills/stage-edit`: Work on real footage with ffmpeg: trim, join, reframe, mix, burn subtitles, overlay, extract frames.
+- [stage-generate](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-generate/SKILL.md) `packages/skills/stage-generate`: Produce authorized native image/video shots while preserving references, settings and completed outputs.
+- [stage-plan](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-plan/SKILL.md) `packages/skills/stage-plan`: Maintain an existing legacy EDL or prepare a user-requested plan.
+- [video-craft](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/video-craft/SKILL.md) `packages/skills/video-craft`: What makes a video good: hooks, pacing, hierarchy, type, motion, captions, audio, platform norms and a pre-publish chec…
+- [video-router](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/video-router/SKILL.md) `packages/skills/video-router`: Compatibility entry for earlier skill installations. Start new work with video-studio.
+- [video-studio](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/video-studio/SKILL.md) `packages/skills/video-studio`: Make a whole video from one request: gather material, produce, check and deliver. Read first for a new video or script…
 
 ## [0xS4N4TG/kinetograph](https://github.com/0xS4N4TG/kinetograph)
 
-584 stars, 8 skills, Apache-2.0
+586 stars, 8 skills, Apache-2.0
 
 _A blazingly fast programmatic video engine, made for agents._
 
-- [kinetograph-create](https://github.com/0xS4N4TG/kinetograph/blob/main/packages/cli/skills/kinetograph-create/SKILL.md) `packages/cli/skills/kinetograph-create`
-- [kinetograph-docs](https://github.com/0xS4N4TG/kinetograph/blob/main/packages/cli/skills/kinetograph-docs/SKILL.md) `packages/cli/skills/kinetograph-docs`
-- [kinetograph-markup](https://github.com/0xS4N4TG/kinetograph/blob/main/packages/cli/skills/kinetograph-markup/SKILL.md) `packages/cli/skills/kinetograph-markup`
-- [kinetograph-migrate](https://github.com/0xS4N4TG/kinetograph/blob/main/packages/cli/skills/kinetograph-migrate/SKILL.md) `packages/cli/skills/kinetograph-migrate`
-- [kinetograph-render](https://github.com/0xS4N4TG/kinetograph/blob/main/packages/cli/skills/kinetograph-render/SKILL.md) `packages/cli/skills/kinetograph-render`
-- [kinetograph-studio](https://github.com/0xS4N4TG/kinetograph/blob/main/packages/cli/skills/kinetograph-studio/SKILL.md) `packages/cli/skills/kinetograph-studio`
-- [kinetograph-upgrade](https://github.com/0xS4N4TG/kinetograph/blob/main/packages/cli/skills/kinetograph-upgrade/SKILL.md) `packages/cli/skills/kinetograph-upgrade`
-- [kinetograph](https://github.com/0xS4N4TG/kinetograph/blob/main/packages/cli/skills/kinetograph/SKILL.md) `packages/cli/skills/kinetograph`
+- [kinetograph-create](https://github.com/0xS4N4TG/kinetograph/blob/main/packages/cli/skills/kinetograph-create/SKILL.md) `packages/cli/skills/kinetograph-create`: Start a new Kinetograph project or add to one. Use when the folder has no Kinetograph project yet, when asked for a new…
+- [kinetograph-docs](https://github.com/0xS4N4TG/kinetograph/blob/main/packages/cli/skills/kinetograph-docs/SKILL.md) `packages/cli/skills/kinetograph-docs`: Search the Kinetograph docs at kinetograph.dev and read a page as Markdown. Use when you need a fact about Kinetograph…
+- [kinetograph-markup](https://github.com/0xS4N4TG/kinetograph/blob/main/packages/cli/skills/kinetograph-markup/SKILL.md) `packages/cli/skills/kinetograph-markup`: Write or change a Kinetograph composition: the Remotion API, native elements (Layer, Rect, Text, Image, Camera, Audio),…
+- [kinetograph-migrate](https://github.com/0xS4N4TG/kinetograph/blob/main/packages/cli/skills/kinetograph-migrate/SKILL.md) `packages/cli/skills/kinetograph-migrate`: Move an existing Remotion project onto Kinetograph so it renders without a browser. Use when the user has a Remotion pr…
+- [kinetograph-render](https://github.com/0xS4N4TG/kinetograph/blob/main/packages/cli/skills/kinetograph-render/SKILL.md) `packages/cli/skills/kinetograph-render`: Look at, check and export a Kinetograph composition. Use to see frames (`still`, `strip`, `onion`), check a project wit…
+- [kinetograph-studio](https://github.com/0xS4N4TG/kinetograph/blob/main/packages/cli/skills/kinetograph-studio/SKILL.md) `packages/cli/skills/kinetograph-studio`: Open Kinetograph Studio, the local editor with a live preview, timeline, props and presets, export and a chat with the…
+- [kinetograph-upgrade](https://github.com/0xS4N4TG/kinetograph/blob/main/packages/cli/skills/kinetograph-upgrade/SKILL.md) `packages/cli/skills/kinetograph-upgrade`: Upgrade Kinetograph in a project: the `kinetograph` CLI, its `@kinetographdev/*` packages and plugins together, and the…
+- [kinetograph](https://github.com/0xS4N4TG/kinetograph/blob/main/packages/cli/skills/kinetograph/SKILL.md) `packages/cli/skills/kinetograph`: Entry point for making videos and motion graphics with Kinetograph, a video engine with no browser in it. Use first whe…
 
 ## [Kianzzz/xilo-opus-video](https://github.com/Kianzzz/xilo-opus-video)
 
-496 stars, 1 skills, MIT
+499 stars, 1 skills, MIT
 
 _用 Claude Opus 5.5 写代码做视频：先给三个方案和预览，确认后逐帧渲染成片 \| Canvas / WebGL / Three.js / Remotion / HyperFrames \| Claude Code Skill_
 
-- [xilo-opus-video](https://github.com/Kianzzz/xilo-opus-video/blob/main/skills/xilo-opus-video/SKILL.md) `skills/xilo-opus-video`
+- [xilo-opus-video](https://github.com/Kianzzz/xilo-opus-video/blob/main/skills/xilo-opus-video/SKILL.md) `skills/xilo-opus-video`: Make videos with code (Canvas / HTML-CSS-SVG / WebGL shaders / Three.js / Remotion / HyperFrames / Manim + code-synthes…
 
 ## [AustinZ21/cinematic-skills](https://github.com/AustinZ21/cinematic-skills)
 
-418 stars, 2 skills, MIT
+437 stars, 2 skills, MIT
 
 _Agent skills that direct films, not just generate them: camera language, shot planning and a still-to-film pipeline for any AI agent._
 
-- [shot-director](https://github.com/AustinZ21/cinematic-skills/blob/main/skills/shot-director/SKILL.md) `skills/shot-director`
-- [still-to-film](https://github.com/AustinZ21/cinematic-skills/blob/main/skills/still-to-film/SKILL.md) `skills/still-to-film`
+- [shot-director](https://github.com/AustinZ21/cinematic-skills/blob/main/skills/shot-director/SKILL.md) `skills/shot-director`: Plan, write and review shots like a film director. Use whenever a video is being planned, prompted or critiqued, includ…
+- [still-to-film](https://github.com/AustinZ21/cinematic-skills/blob/main/skills/still-to-film/SKILL.md) `skills/still-to-film`: Turn still images (AI-generated or photos) into a cinematic film with real camera moves instead of a slideshow. Use whe…
 
 ## [mattypark/Motion-graphics-skill](https://github.com/mattypark/Motion-graphics-skill)
 
-330 stars, 1 skills, NOASSERTION
+338 stars, 1 skills, NOASSERTION
 
 _Best Motion graphics and video editing skill for Claude Code, Codex and Cursor. Plan, animate, edit, caption and sound-design complete videos, rendered locally without After Effects._
 
-- [motion-video-director](https://github.com/mattypark/Motion-graphics-skill/blob/main/skills/motion-video-director/SKILL.md) `skills/motion-video-director`
+- [motion-video-director](https://github.com/mattypark/Motion-graphics-skill/blob/main/skills/motion-video-director/SKILL.md) `skills/motion-video-director`: Plan, direct, and produce code-drawn 2D/3D motion graphics and edited videos (reels, hooks, SaaS/product explainers, ta…
 
 ## [199-biotechnologies/motion-dev-animations-skill](https://github.com/199-biotechnologies/motion-dev-animations-skill)
 
@@ -812,26 +741,43 @@ _Best Motion graphics and video editing skill for Claude Code, Codex and Cursor.
 
 _Claude Code skill for Motion.dev -- 120fps web animations, spring physics, scroll effects, gesture interactions_
 
-- [motion-dev-animations-skill](https://github.com/199-biotechnologies/motion-dev-animations-skill/blob/main/SKILL.md) `.`
+- [motion-dev-animations](https://github.com/199-biotechnologies/motion-dev-animations-skill/blob/main/SKILL.md) `.`: Creates 120fps GPU-accelerated animations with Motion.dev (Framer Motion successor) for React, Next.js, Svelte, and Ast…
+
+## [remi-kailli/blender-procedural-animation-skill](https://github.com/remi-kailli/blender-procedural-animation-skill)
+
+237 stars, 10 skills, NOASSERTION
+
+_Agent skills to direct, animate, review and deliver short 3D films in Blender through Python, with a multi-agent quality pipeline (golden poses, 12 principles, hands, contacts)._
+
+- [procedural-blender-animation](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/procedural-blender-animation/SKILL.md) `skills/procedural-blender-animation`: Use when producing 3D animation. Brief, preview, verify.
+- [three-d-body-animation](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/three-d-body-animation/SKILL.md) `skills/three-d-body-animation`: Use when animating body action and performance.
+- [three-d-finishing](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/three-d-finishing/SKILL.md) `skills/three-d-finishing`: Use when finishing 3D films. Edit, mix, deliver.
+- [three-d-hands-contacts](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/three-d-hands-contacts/SKILL.md) `skills/three-d-hands-contacts`: Use when animating hands, grips and surface contacts.
+- [three-d-lookdev](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/three-d-lookdev/SKILL.md) `skills/three-d-lookdev`: Use when developing 3D materials, light and render look.
+- [three-d-mise-en-scene](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/three-d-mise-en-scene/SKILL.md) `skills/three-d-mise-en-scene`: Use when directing camera, cuts, timing. Measure, audit.
+- [three-d-modeling](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/three-d-modeling/SKILL.md) `skills/three-d-modeling`: Use when building 3D meshes for a defined use.
+- [three-d-quality-review](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/three-d-quality-review/SKILL.md) `skills/three-d-quality-review`: Use when reviewing 3D work. Inspect, evidence, gate.
+- [three-d-rigging](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/three-d-rigging/SKILL.md) `skills/three-d-rigging`: Use when building or validating animation rigs.
+- [three-d-staging](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/three-d-staging/SKILL.md) `skills/three-d-staging`: Use when designing 3D story, staging and cameras.
 
 ## [buildwithhanif/claude-animation-skill](https://github.com/buildwithhanif/claude-animation-skill)
 
-223 stars, 1 skills, MIT
+226 stars, 1 skills, MIT
 
 _Hand-drawn 2D animation written as code: detail bible, a detailed ant rig, brush/watercolour pen, frame-matched recreation loop, synthesised sound. Node canvas + ffmpeg._
 
-- [claude-animation](https://github.com/buildwithhanif/claude-animation-skill/blob/main/plugins/claude-animation/skills/claude-animation/SKILL.md) `plugins/claude-animation/skills/claude-animation`
+- [claude-animation](https://github.com/buildwithhanif/claude-animation-skill/blob/main/plugins/claude-animation/skills/claude-animation/SKILL.md) `plugins/claude-animation/skills/claude-animation`: Make short hand-drawn 2D animations entirely in JavaScript — storybook / textured-editorial illustration (paper grain,…
 
 ## [Liamrjohnston/remotion-motion-graphics-skill](https://github.com/Liamrjohnston/remotion-motion-graphics-skill)
 
-207 stars, 4 skills, MIT
+210 stars, 4 skills, MIT
 
 _Production-ready Remotion motion graphics skills for AI video workflows_
 
-- [article-highlights](https://github.com/Liamrjohnston/remotion-motion-graphics-skill/blob/main/skills/article-highlights/SKILL.md) `skills/article-highlights`
-- [cinematic-camera](https://github.com/Liamrjohnston/remotion-motion-graphics-skill/blob/main/skills/cinematic-camera/SKILL.md) `skills/cinematic-camera`
-- [motion-graphics](https://github.com/Liamrjohnston/remotion-motion-graphics-skill/blob/main/skills/motion-graphics/SKILL.md) `skills/motion-graphics`
-- [terminal-inserts](https://github.com/Liamrjohnston/remotion-motion-graphics-skill/blob/main/skills/terminal-inserts/SKILL.md) `skills/terminal-inserts`
+- [article-highlights](https://github.com/Liamrjohnston/remotion-motion-graphics-skill/blob/main/skills/article-highlights/SKILL.md) `skills/article-highlights`: Editorial Remotion article inserts with mandatory format/background intake, layered highlights, zero neon/glow, and mob…
+- [cinematic-camera](https://github.com/Liamrjohnston/remotion-motion-graphics-skill/blob/main/skills/cinematic-camera/SKILL.md) `skills/cinematic-camera`: Continuous-scene Remotion camera system with mandatory intake, approved-reference review, anti-neon rules, and first-pa…
+- [motion-graphics](https://github.com/Liamrjohnston/remotion-motion-graphics-skill/blob/main/skills/motion-graphics/SKILL.md) `skills/motion-graphics`: Add cached official-asset and product research preflight before reference selection and build authorization.
+- [terminal-inserts](https://github.com/Liamrjohnston/remotion-motion-graphics-skill/blob/main/skills/terminal-inserts/SKILL.md) `skills/terminal-inserts`: Authentic, restrained Remotion terminal inserts with mandatory format/background intake and zero neon or glow.
 
 ## [camilleroux/genart-skill](https://github.com/camilleroux/genart-skill)
 
@@ -839,24 +785,7 @@ _Production-ready Remotion motion graphics skills for AI video workflows_
 
 _Generative art skill for Claude Code — deterministic, hash-seeded, onchain-ready_
 
-- [genart](https://github.com/camilleroux/genart-skill/blob/main/skills/genart/SKILL.md) `skills/genart`
-
-## [remi-kailli/blender-procedural-animation-skill](https://github.com/remi-kailli/blender-procedural-animation-skill)
-
-196 stars, 10 skills, NOASSERTION
-
-_Agent skills to direct, animate, review and deliver short 3D films in Blender through Python, with a multi-agent quality pipeline (golden poses, 12 principles, hands, contacts)._
-
-- [procedural-blender-animation](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/procedural-blender-animation/SKILL.md) `skills/procedural-blender-animation`
-- [three-d-body-animation](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/three-d-body-animation/SKILL.md) `skills/three-d-body-animation`
-- [three-d-finishing](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/three-d-finishing/SKILL.md) `skills/three-d-finishing`
-- [three-d-hands-contacts](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/three-d-hands-contacts/SKILL.md) `skills/three-d-hands-contacts`
-- [three-d-lookdev](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/three-d-lookdev/SKILL.md) `skills/three-d-lookdev`
-- [three-d-mise-en-scene](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/three-d-mise-en-scene/SKILL.md) `skills/three-d-mise-en-scene`
-- [three-d-modeling](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/three-d-modeling/SKILL.md) `skills/three-d-modeling`
-- [three-d-quality-review](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/three-d-quality-review/SKILL.md) `skills/three-d-quality-review`
-- [three-d-rigging](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/three-d-rigging/SKILL.md) `skills/three-d-rigging`
-- [three-d-staging](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/three-d-staging/SKILL.md) `skills/three-d-staging`
+- [genart](https://github.com/camilleroux/genart-skill/blob/main/skills/genart/SKILL.md) `skills/genart`: Craft long-form generative art for onchain platforms — Art Blocks, ABX, 256ART, Verse, Highlight, Plottables, bootloade…
 
 ## [Hype-yolo/claude-motion-skill](https://github.com/Hype-yolo/claude-motion-skill)
 
@@ -864,21 +793,21 @@ _Agent skills to direct, animate, review and deliver short 3D films in Blender t
 
 _Source-assisted animation Skill: 47 open-source cases, editable scenes and MP4 export. Public beta._
 
-- [animate](https://github.com/Hype-yolo/claude-motion-skill/blob/main/skills/claude-motion/assets/cases/animate/plugins/animate/skills/animate/SKILL.md) `skills/claude-motion/assets/cases/animate/plugins/animate/skills/animate`
-- [claude-motion](https://github.com/Hype-yolo/claude-motion-skill/blob/main/skills/claude-motion/SKILL.md) `skills/claude-motion`
+- [animate](https://github.com/Hype-yolo/claude-motion-skill/blob/main/skills/claude-motion/assets/cases/animate/plugins/animate/skills/animate/SKILL.md) `skills/claude-motion/assets/cases/animate/plugins/animate/skills/animate`: Make a short procedural animation in any style — an explainer, a history, a little story — as a single-file canvas vide…
+- [claude-motion](https://github.com/Hype-yolo/claude-motion-skill/blob/main/skills/claude-motion/SKILL.md) `skills/claude-motion`: 根据题目路由 Claude 相关开源动画案例，保留实际造型、材质与运动实现，改编为可编辑的新短片并导出 MP4。用于 Claude 感动画、素材库对标创作和代码动效；不用于实拍剪辑。
 
 ## [iart-ai/web-animation-skills](https://github.com/iart-ai/web-animation-skills)
 
-143 stars, 9 skills, MIT
+146 stars, 9 skills, MIT
 
 _Web animation skills for Claude Code — GSAP, SVG, Lottie, micro-interactions, page transitions, and 60fps performance, installed straight into your agent._
 
-- [60fps-animation](https://github.com/iart-ai/web-animation-skills/blob/main/skills/60fps-animation/SKILL.md) `skills/60fps-animation`
-- [accessible-animation](https://github.com/iart-ai/web-animation-skills/blob/main/skills/accessible-animation/SKILL.md) `skills/accessible-animation`
-- [ascii-animation](https://github.com/iart-ai/web-animation-skills/blob/main/skills/ascii-animation/SKILL.md) `skills/ascii-animation`
-- [glassmorphism](https://github.com/iart-ai/web-animation-skills/blob/main/skills/glassmorphism/SKILL.md) `skills/glassmorphism`
-- [gsap-web](https://github.com/iart-ai/web-animation-skills/blob/main/skills/gsap-web/SKILL.md) `skills/gsap-web`
-- [lottie-animation](https://github.com/iart-ai/web-animation-skills/blob/main/skills/lottie-animation/SKILL.md) `skills/lottie-animation`
-- [micro-interaction](https://github.com/iart-ai/web-animation-skills/blob/main/skills/micro-interaction/SKILL.md) `skills/micro-interaction`
-- [page-transition-animation](https://github.com/iart-ai/web-animation-skills/blob/main/skills/page-transition-animation/SKILL.md) `skills/page-transition-animation`
-- [svg-animation](https://github.com/iart-ai/web-animation-skills/blob/main/skills/svg-animation/SKILL.md) `skills/svg-animation`
+- [60fps-animation](https://github.com/iart-ai/web-animation-skills/blob/main/skills/60fps-animation/SKILL.md) `skills/60fps-animation`: This skill should be used when the user asks to "fix janky CSS animation", "make animation 60fps", "stop layout thrashi…
+- [accessible-animation](https://github.com/iart-ai/web-animation-skills/blob/main/skills/accessible-animation/SKILL.md) `skills/accessible-animation`: This skill should be used when the user asks to "respect prefers-reduced-motion", "honor reduced motion", "make my anim…
+- [ascii-animation](https://github.com/iart-ai/web-animation-skills/blob/main/skills/ascii-animation/SKILL.md) `skills/ascii-animation`: This skill should be used when the user asks to "make an ASCII animation", "build a terminal/CLI intro or loader", "con…
+- [glassmorphism](https://github.com/iart-ai/web-animation-skills/blob/main/skills/glassmorphism/SKILL.md) `skills/glassmorphism`: This skill should be used when the user asks to "add a glassmorphism effect", "frosted glass UI", "Apple liquid glass s…
+- [gsap-web](https://github.com/iart-ai/web-animation-skills/blob/main/skills/gsap-web/SKILL.md) `skills/gsap-web`: This skill should be used when the user asks to "build a scroll animation", "add ScrollTrigger", "pin a section while s…
+- [lottie-animation](https://github.com/iart-ai/web-animation-skills/blob/main/skills/lottie-animation/SKILL.md) `skills/lottie-animation`: This skill should be used when the user asks to "add a Lottie animation", "play a .lottie or .json animation", "integra…
+- [micro-interaction](https://github.com/iart-ai/web-animation-skills/blob/main/skills/micro-interaction/SKILL.md) `skills/micro-interaction`: This skill should be used when the user asks to "add a hover/press effect", "animate a toggle or switch", "build an ani…
+- [page-transition-animation](https://github.com/iart-ai/web-animation-skills/blob/main/skills/page-transition-animation/SKILL.md) `skills/page-transition-animation`: This skill should be used when the user asks to "animate page or route transitions", "add a page transition or crossfad…
+- [svg-animation](https://github.com/iart-ai/web-animation-skills/blob/main/skills/svg-animation/SKILL.md) `skills/svg-animation`: This skill should be used when the user asks to "animate an SVG", "make a line draw itself on", "do a stroke draw-on /…

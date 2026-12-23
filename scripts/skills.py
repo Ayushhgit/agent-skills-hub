@@ -1,7 +1,7 @@
 """Find, fetch and install skills from this monorepo.
 
     python scripts/skills.py list [category]            # categories and repos
-    python scripts/skills.py search <words>             # search skill names/paths (no download)
+    python scripts/skills.py search <words>             # search names, paths and descriptions (no download)
     python scripts/skills.py fetch <category|repo> ...  # shallow-init those submodules (alias: get)
     python scripts/skills.py install <skill> [--project | --target DIR] [--force] [--link]
     python scripts/skills.py install --pack design      # a hand-picked list from packs/design.txt
@@ -106,11 +106,12 @@ def cmd_search(a):
     hits = distinct(
         (r, s)
         for r, s in all_skills()
-        if all(w in f"{r['repo']} {s['path']}".lower() for w in words)
+        if all(w in f"{r['repo']} {s['path']} {s['name']} {s.get('description', '')}".lower() for w in words)
     )
     hits.sort(key=lambda x: (-x[0]["stars"], x[1]["name"]))
     for r, s in hits[: a.limit]:
-        print(f"{skill_id(r, s):<60} {r['stars']:>7}★  {s['path']}")
+        about = s.get("description") or s["path"]
+        print(f"{skill_id(r, s):<50} {r['stars']:>7}★  {about[:90]}")
     if len(hits) > a.limit:
         print(f"... {len(hits) - a.limit} more (use --limit)")
     if not hits:
@@ -126,6 +127,10 @@ def cmd_fetch(a):
 
 def folder(s):
     return s["path"].rsplit("/", 1)[0] if "/" in s["path"] else ""
+
+
+def basename(s):
+    return folder(s).rsplit("/", 1)[-1].lower()
 
 
 def distinct(cands):
@@ -149,10 +154,14 @@ def resolve(spec):
         cands = [(r, s) for r in repos for s in r["skills"] if folder(s).lower() == name.strip("/").lower()]
         if not cands:
             cands = [(r, s) for r in repos for s in r["skills"] if s["name"].lower() == name.lower()]
+        if not cands:  # the folder's own name, which a skill's frontmatter name can differ from
+            cands = [(r, s) for r in repos for s in r["skills"] if basename(s) == name.lower()]
         if not cands:
             cands = [(r, s) for r in repos for s in r["skills"] if name.lower() in s["path"].lower()]
     else:
         cands = [(r, s) for r, s in all_skills() if s["name"].lower() == spec.lower()]
+        if not cands:
+            cands = [(r, s) for r, s in all_skills() if basename(s) == spec.lower()]
         if not cands:
             # a repo that is itself a single skill (SKILL.md at its root)
             cands = [(r, s) for r in match_repo(spec) for s in r["skills"]]
@@ -266,9 +275,15 @@ def cmd_install(a):
         for r, s, dest, state in plan:
             note = {"new": "", "exists": "  (exists: skipped, --force replaces)", "replace": "  (replaces existing)"}[state]
             print(f"{dest.name:<40} {r['repo'] + ':' + s['name']:<60} {r['license']}{note}")
+            if s.get("n_scripts"):
+                print(f"{'':<40} bundles {s['n_scripts']} script(s): {', '.join(s['scripts'][:5])}"
+                      + (f" +{s['n_scripts'] - 5} more" if s["n_scripts"] > 5 else ""))
         renamed = sum(1 for r, s, dest, _ in plan if dest.name != s["name"])
+        scripted = sum(1 for _, s, _, _ in plan if s.get("n_scripts"))
         print(f"\n{len(plan)} skill(s) from {len({r['repo'] for r, *_ in plan})} repo(s) -> {base}"
               + (f"; {renamed} renamed to avoid a name clash" if renamed else ""))
+        if scripted:
+            print(f"{scripted} of them bundle scripts your agent may run: read them before installing.")
         for f in failed:
             print(f"not found: {f}")
         return

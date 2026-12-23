@@ -1,530 +1,513 @@
-# 02-engineering: Engineering workflows (part 1 of 2)
+# 02-engineering: Engineering workflows (part 1 of 3)
 
 Methodologies and skill packs that change how an agent plans, codes, reviews, tests and ships.
 
-[Back to index](../INDEX.md) · Parts: [1](02-engineering.md) [2](02-engineering-2.md)
+[Back to index](../INDEX.md) · Parts: [1](02-engineering.md) [2](02-engineering-2.md) [3](02-engineering-3.md)
 
 ## [mattpocock/skills](https://github.com/mattpocock/skills)
 
-354.5k stars, 39 skills, MIT
+355.8k stars, 39 skills, MIT
 
 _Skills for Real Engineers. Straight from my .agents directory._
 
-- [ask-matt](https://github.com/mattpocock/skills/blob/main/skills/engineering/ask-matt/SKILL.md) `skills/engineering/ask-matt`
-- [code-review](https://github.com/mattpocock/skills/blob/main/skills/engineering/code-review/SKILL.md) `skills/engineering/code-review`
-- [codebase-design](https://github.com/mattpocock/skills/blob/main/skills/engineering/codebase-design/SKILL.md) `skills/engineering/codebase-design`
-- [diagnosing-bugs](https://github.com/mattpocock/skills/blob/main/skills/engineering/diagnosing-bugs/SKILL.md) `skills/engineering/diagnosing-bugs`
-- [domain-modeling](https://github.com/mattpocock/skills/blob/main/skills/engineering/domain-modeling/SKILL.md) `skills/engineering/domain-modeling`
-- [grill-with-docs](https://github.com/mattpocock/skills/blob/main/skills/engineering/grill-with-docs/SKILL.md) `skills/engineering/grill-with-docs`
-- [implement-spec](https://github.com/mattpocock/skills/blob/main/skills/engineering/implement-spec/SKILL.md) `skills/engineering/implement-spec`
-- [implement](https://github.com/mattpocock/skills/blob/main/skills/engineering/implement/SKILL.md) `skills/engineering/implement`
-- [improve-codebase-architecture](https://github.com/mattpocock/skills/blob/main/skills/engineering/improve-codebase-architecture/SKILL.md) `skills/engineering/improve-codebase-architecture`
-- [pr](https://github.com/mattpocock/skills/blob/main/skills/engineering/pr/SKILL.md) `skills/engineering/pr`
-- [prototype](https://github.com/mattpocock/skills/blob/main/skills/engineering/prototype/SKILL.md) `skills/engineering/prototype`
-- [research](https://github.com/mattpocock/skills/blob/main/skills/engineering/research/SKILL.md) `skills/engineering/research`
-- [retro](https://github.com/mattpocock/skills/blob/main/skills/engineering/retro/SKILL.md) `skills/engineering/retro`
-- [setup-matt-pocock-skills](https://github.com/mattpocock/skills/blob/main/skills/engineering/setup-matt-pocock-skills/SKILL.md) `skills/engineering/setup-matt-pocock-skills`
-- [tdd](https://github.com/mattpocock/skills/blob/main/skills/engineering/tdd/SKILL.md) `skills/engineering/tdd`
-- [to-spec](https://github.com/mattpocock/skills/blob/main/skills/engineering/to-spec/SKILL.md) `skills/engineering/to-spec`
-- [to-tickets](https://github.com/mattpocock/skills/blob/main/skills/engineering/to-tickets/SKILL.md) `skills/engineering/to-tickets`
-- [triage](https://github.com/mattpocock/skills/blob/main/skills/engineering/triage/SKILL.md) `skills/engineering/triage`
-- [wayfinder](https://github.com/mattpocock/skills/blob/main/skills/engineering/wayfinder/SKILL.md) `skills/engineering/wayfinder`
-- [wizard](https://github.com/mattpocock/skills/blob/main/skills/engineering/wizard/SKILL.md) `skills/engineering/wizard`
-- [claude-handoff](https://github.com/mattpocock/skills/blob/main/skills/in-progress/claude-handoff/SKILL.md) `skills/in-progress/claude-handoff`
-- [ea](https://github.com/mattpocock/skills/blob/main/skills/in-progress/ea/SKILL.md) `skills/in-progress/ea`
-- [loop-me](https://github.com/mattpocock/skills/blob/main/skills/in-progress/loop-me/SKILL.md) `skills/in-progress/loop-me`
-- [perfect-docs](https://github.com/mattpocock/skills/blob/main/skills/in-progress/perfect-docs/SKILL.md) `skills/in-progress/perfect-docs`
-- [setup-ts-deep-modules](https://github.com/mattpocock/skills/blob/main/skills/in-progress/setup-ts-deep-modules/SKILL.md) `skills/in-progress/setup-ts-deep-modules`
-- [software-factory](https://github.com/mattpocock/skills/blob/main/skills/in-progress/software-factory/SKILL.md) `skills/in-progress/software-factory`
-- [writing-beats](https://github.com/mattpocock/skills/blob/main/skills/in-progress/writing-beats/SKILL.md) `skills/in-progress/writing-beats`
-- [writing-fragments](https://github.com/mattpocock/skills/blob/main/skills/in-progress/writing-fragments/SKILL.md) `skills/in-progress/writing-fragments`
-- [writing-shape](https://github.com/mattpocock/skills/blob/main/skills/in-progress/writing-shape/SKILL.md) `skills/in-progress/writing-shape`
-- [git-guardrails-claude-code](https://github.com/mattpocock/skills/blob/main/skills/misc/git-guardrails-claude-code/SKILL.md) `skills/misc/git-guardrails-claude-code`
-- [migrate-to-shoehorn](https://github.com/mattpocock/skills/blob/main/skills/misc/migrate-to-shoehorn/SKILL.md) `skills/misc/migrate-to-shoehorn`
-- [scaffold-exercises](https://github.com/mattpocock/skills/blob/main/skills/misc/scaffold-exercises/SKILL.md) `skills/misc/scaffold-exercises`
-- [grill-me](https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md) `skills/productivity/grill-me`
-- [grilling](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md) `skills/productivity/grilling`
-- [handoff](https://github.com/mattpocock/skills/blob/main/skills/productivity/handoff/SKILL.md) `skills/productivity/handoff`
-- [teach](https://github.com/mattpocock/skills/blob/main/skills/productivity/teach/SKILL.md) `skills/productivity/teach`
-- [to-questionnaire](https://github.com/mattpocock/skills/blob/main/skills/productivity/to-questionnaire/SKILL.md) `skills/productivity/to-questionnaire`
-- [wait-what](https://github.com/mattpocock/skills/blob/main/skills/productivity/wait-what/SKILL.md) `skills/productivity/wait-what`
-- [writing-for-agents](https://github.com/mattpocock/skills/blob/main/skills/productivity/writing-for-agents/SKILL.md) `skills/productivity/writing-for-agents`
+- [ask-matt](https://github.com/mattpocock/skills/blob/main/skills/engineering/ask-matt/SKILL.md) `skills/engineering/ask-matt`: Ask which skill or flow fits your situation. A router over the skills in this repo.
+- [code-review](https://github.com/mattpocock/skills/blob/main/skills/engineering/code-review/SKILL.md) `skills/engineering/code-review`: Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code fo…
+- [codebase-design](https://github.com/mattpocock/skills/blob/main/skills/engineering/codebase-design/SKILL.md) `skills/engineering/codebase-design`: Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find d…
+- [diagnosing-bugs](https://github.com/mattpocock/skills/blob/main/skills/engineering/diagnosing-bugs/SKILL.md) `skills/engineering/diagnosing-bugs`: Diagnosis loop for hard bugs and performance regressions. Use when the user says "diagnose"/"debug this", or reports so…
+- [domain-modeling](https://github.com/mattpocock/skills/blob/main/skills/engineering/domain-modeling/SKILL.md) `skills/engineering/domain-modeling`: Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md,…
+- [grill-with-docs](https://github.com/mattpocock/skills/blob/main/skills/engineering/grill-with-docs/SKILL.md) `skills/engineering/grill-with-docs`: A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.
+- [implement-spec](https://github.com/mattpocock/skills/blob/main/skills/engineering/implement-spec/SKILL.md) `skills/engineering/implement-spec`: Implement the result of /to-spec and /to-tickets in code.
+- [implement](https://github.com/mattpocock/skills/blob/main/skills/engineering/implement/SKILL.md) `skills/engineering/implement`: Implement a piece of work based on a spec or set of tickets.
+- [improve-codebase-architecture](https://github.com/mattpocock/skills/blob/main/skills/engineering/improve-codebase-architecture/SKILL.md) `skills/engineering/improve-codebase-architecture`: Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you…
+- [pr](https://github.com/mattpocock/skills/blob/main/skills/engineering/pr/SKILL.md) `skills/engineering/pr`: Use when writing a PR body.
+- [prototype](https://github.com/mattpocock/skills/blob/main/skills/engineering/prototype/SKILL.md) `skills/engineering/prototype`: Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model…
+- [research](https://github.com/mattpocock/skills/blob/main/skills/engineering/research/SKILL.md) `skills/engineering/research`: Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use…
+- [retro](https://github.com/mattpocock/skills/blob/main/skills/engineering/retro/SKILL.md) `skills/engineering/retro`: Conduct a retrospective on a coding session.
+- [setup-matt-pocock-skills](https://github.com/mattpocock/skills/blob/main/skills/engineering/setup-matt-pocock-skills/SKILL.md) `skills/engineering/setup-matt-pocock-skills`: Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layou…
+- [tdd](https://github.com/mattpocock/skills/blob/main/skills/engineering/tdd/SKILL.md) `skills/engineering/tdd`: Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions "red-green-refactor…
+- [to-spec](https://github.com/mattpocock/skills/blob/main/skills/engineering/to-spec/SKILL.md) `skills/engineering/to-spec`: Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of…
+- [to-tickets](https://github.com/mattpocock/skills/blob/main/skills/engineering/to-tickets/SKILL.md) `skills/engineering/to-tickets`: Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges,…
+- [triage](https://github.com/mattpocock/skills/blob/main/skills/engineering/triage/SKILL.md) `skills/engineering/triage`: Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write ag…
+- [wayfinder](https://github.com/mattpocock/skills/blob/main/skills/engineering/wayfinder/SKILL.md) `skills/engineering/wayfinder`: Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue trac…
+- [wizard](https://github.com/mattpocock/skills/blob/main/skills/engineering/wizard/SKILL.md) `skills/engineering/wizard`: Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infra…
+- [claude-handoff](https://github.com/mattpocock/skills/blob/main/skills/in-progress/claude-handoff/SKILL.md) `skills/in-progress/claude-handoff`: Hand the current conversation off to a fresh background agent that picks up the work immediately.
+- [ea](https://github.com/mattpocock/skills/blob/main/skills/in-progress/ea/SKILL.md) `skills/in-progress/ea`: Your executive assistant: hand it anything, it remembers what it learns, and you never manage its context.
+- [loop-me](https://github.com/mattpocock/skills/blob/main/skills/in-progress/loop-me/SKILL.md) `skills/in-progress/loop-me`: Grill me about specs for the workflows I want to build, within this workspace.
+- [perfect-docs](https://github.com/mattpocock/skills/blob/main/skills/in-progress/perfect-docs/SKILL.md) `skills/in-progress/perfect-docs`: The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, conc…
+- [setup-ts-deep-modules](https://github.com/mattpocock/skills/blob/main/skills/in-progress/setup-ts-deep-modules/SKILL.md) `skills/in-progress/setup-ts-deep-modules`: Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolde…
+- [software-factory](https://github.com/mattpocock/skills/blob/main/skills/in-progress/software-factory/SKILL.md) `skills/in-progress/software-factory`: Shared language for designing a software factory: the tasks it runs and the services it plugs into.
+- [writing-beats](https://github.com/mattpocock/skills/blob/main/skills/in-progress/writing-beats/SKILL.md) `skills/in-progress/writing-beats`: Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it.
+- [writing-fragments](https://github.com/mattpocock/skills/blob/main/skills/in-progress/writing-fragments/SKILL.md) `skills/in-progress/writing-fragments`: Writing, explore: mine raw fragments, no structure yet.
+- [writing-shape](https://github.com/mattpocock/skills/blob/main/skills/in-progress/writing-shape/SKILL.md) `skills/in-progress/writing-shape`: Writing, exploit: shape raw material into an article, paragraph by paragraph.
+- [git-guardrails-claude-code](https://github.com/mattpocock/skills/blob/main/skills/misc/git-guardrails-claude-code/SKILL.md) `skills/misc/git-guardrails-claude-code`: Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execu…
+- [migrate-to-shoehorn](https://github.com/mattpocock/skills/blob/main/skills/misc/migrate-to-shoehorn/SKILL.md) `skills/misc/migrate-to-shoehorn`: Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to r…
+- [scaffold-exercises](https://github.com/mattpocock/skills/blob/main/skills/misc/scaffold-exercises/SKILL.md) `skills/misc/scaffold-exercises`: Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when use…
+- [grill-me](https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md) `skills/productivity/grill-me`: A relentless interview to sharpen a plan or design.
+- [grilling](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md) `skills/productivity/grilling`: Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or…
+- [handoff](https://github.com/mattpocock/skills/blob/main/skills/productivity/handoff/SKILL.md) `skills/productivity/handoff`: Compact the current conversation into a handoff document for another agent to pick up.
+- [teach](https://github.com/mattpocock/skills/blob/main/skills/productivity/teach/SKILL.md) `skills/productivity/teach`: Teach the user a new skill or concept, within this workspace.
+- [to-questionnaire](https://github.com/mattpocock/skills/blob/main/skills/productivity/to-questionnaire/SKILL.md) `skills/productivity/to-questionnaire`: Turn a decision you can't fully answer into a questionnaire for someone else to fill in.
+- [wait-what](https://github.com/mattpocock/skills/blob/main/skills/productivity/wait-what/SKILL.md) `skills/productivity/wait-what`: Stop. That last message did not land: re-pitch it.
+- [writing-for-agents](https://github.com/mattpocock/skills/blob/main/skills/productivity/writing-for-agents/SKILL.md) `skills/productivity/writing-for-agents`: Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.
 
 ## [obra/superpowers](https://github.com/obra/superpowers)
 
-341.7k stars, 15 skills, MIT
+342.6k stars, 15 skills, MIT
 
 _An agentic skills framework & software development methodology that works._
 
-- [brainstorming](https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md) `skills/brainstorming`
-- [diagnosing-superpowers](https://github.com/obra/superpowers/blob/main/skills/diagnosing-superpowers/SKILL.md) `skills/diagnosing-superpowers`
-- [dispatching-parallel-agents](https://github.com/obra/superpowers/blob/main/skills/dispatching-parallel-agents/SKILL.md) `skills/dispatching-parallel-agents`
-- [executing-plans](https://github.com/obra/superpowers/blob/main/skills/executing-plans/SKILL.md) `skills/executing-plans`
-- [finishing-a-development-branch](https://github.com/obra/superpowers/blob/main/skills/finishing-a-development-branch/SKILL.md) `skills/finishing-a-development-branch`
-- [receiving-code-review](https://github.com/obra/superpowers/blob/main/skills/receiving-code-review/SKILL.md) `skills/receiving-code-review`
-- [requesting-code-review](https://github.com/obra/superpowers/blob/main/skills/requesting-code-review/SKILL.md) `skills/requesting-code-review`
-- [subagent-driven-development](https://github.com/obra/superpowers/blob/main/skills/subagent-driven-development/SKILL.md) `skills/subagent-driven-development`
-- [systematic-debugging](https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md) `skills/systematic-debugging`
-- [test-driven-development](https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md) `skills/test-driven-development`
-- [using-git-worktrees](https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/SKILL.md) `skills/using-git-worktrees`
-- [using-superpowers](https://github.com/obra/superpowers/blob/main/skills/using-superpowers/SKILL.md) `skills/using-superpowers`
-- [verification-before-completion](https://github.com/obra/superpowers/blob/main/skills/verification-before-completion/SKILL.md) `skills/verification-before-completion`
-- [writing-plans](https://github.com/obra/superpowers/blob/main/skills/writing-plans/SKILL.md) `skills/writing-plans`
-- [writing-skills](https://github.com/obra/superpowers/blob/main/skills/writing-skills/SKILL.md) `skills/writing-skills`
+- [brainstorming](https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md) `skills/brainstorming`: You MUST use this before any creative work - creating features, building components, adding functionality, modifying be…
+- [diagnosing-superpowers](https://github.com/obra/superpowers/blob/main/skills/diagnosing-superpowers/SKILL.md) `skills/diagnosing-superpowers`: Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stum…
+- [dispatching-parallel-agents](https://github.com/obra/superpowers/blob/main/skills/dispatching-parallel-agents/SKILL.md) `skills/dispatching-parallel-agents`: Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies
+- [executing-plans](https://github.com/obra/superpowers/blob/main/skills/executing-plans/SKILL.md) `skills/executing-plans`: Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose…
+- [finishing-a-development-branch](https://github.com/obra/superpowers/blob/main/skills/finishing-a-development-branch/SKILL.md) `skills/finishing-a-development-branch`: Use when implementation is complete, all tests pass, and you need to decide how to integrate the work
+- [receiving-code-review](https://github.com/obra/superpowers/blob/main/skills/receiving-code-review/SKILL.md) `skills/receiving-code-review`: Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or techn…
+- [requesting-code-review](https://github.com/obra/superpowers/blob/main/skills/requesting-code-review/SKILL.md) `skills/requesting-code-review`: Use when completing tasks, implementing major features, or before merging to verify work meets requirements
+- [subagent-driven-development](https://github.com/obra/superpowers/blob/main/skills/subagent-driven-development/SKILL.md) `skills/subagent-driven-development`: Use when executing implementation plans with independent tasks in the current session
+- [systematic-debugging](https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md) `skills/systematic-debugging`: Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes
+- [test-driven-development](https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md) `skills/test-driven-development`: Use when implementing any feature or bugfix, before writing implementation code
+- [using-git-worktrees](https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/SKILL.md) `skills/using-git-worktrees`: Use when starting feature work that needs isolation from current workspace or before executing implementation plans - e…
+- [using-superpowers](https://github.com/obra/superpowers/blob/main/skills/using-superpowers/SKILL.md) `skills/using-superpowers`: Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY resp…
+- [verification-before-completion](https://github.com/obra/superpowers/blob/main/skills/verification-before-completion/SKILL.md) `skills/verification-before-completion`: Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verif…
+- [writing-plans](https://github.com/obra/superpowers/blob/main/skills/writing-plans/SKILL.md) `skills/writing-plans`: Use when you have a spec or requirements for a multi-step task, before touching code
+- [writing-skills](https://github.com/obra/superpowers/blob/main/skills/writing-skills/SKILL.md) `skills/writing-skills`: Use when creating new skills, editing existing skills, or verifying skills work before deployment
 
 ## [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)
 
-242.4k stars, 1 skills, NOASSERTION
+242.8k stars, 1 skills, NOASSERTION
 
 _A single CLAUDE.md/skill of Karpathy-style coding rules._
 
-- [karpathy-guidelines](https://github.com/multica-ai/andrej-karpathy-skills/blob/main/skills/karpathy-guidelines/SKILL.md) `skills/karpathy-guidelines`
+- [karpathy-guidelines](https://github.com/multica-ai/andrej-karpathy-skills/blob/main/skills/karpathy-guidelines/SKILL.md) `skills/karpathy-guidelines`: Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid o…
 
 ## [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
 
-163.5k stars, 2 skills, Apache-2.0
+164.2k stars, 1 skills, Apache-2.0
 
 _Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing,…_
 
-- [graphify](https://github.com/Graphify-Labs/graphify/blob/v8/graphify/skill.md) `graphify`
-- [graphify](https://github.com/Graphify-Labs/graphify/blob/v8/skills/graphify/SKILL.md) `skills/graphify`
+- [graphify](https://github.com/Graphify-Labs/graphify/blob/v8/graphify/skill.md) `graphify` (2 copies): Use for any question about a codebase, its architecture, file relationships, or project content — especially when graph…
 
 ## [github/spec-kit](https://github.com/github/spec-kit)
 
-156.5k stars, 2 skills, MIT
+156.6k stars, 2 skills, MIT
 
 _💫 Toolkit to help you get started with SDD or any other process!_
 
-- [add-community-extension](https://github.com/github/spec-kit/blob/main/.github/skills/add-community-extension/SKILL.md) `.github/skills/add-community-extension`
-- [code-review](https://github.com/github/spec-kit/blob/main/.github/skills/code-review/SKILL.md) `.github/skills/code-review`
+- [add-community-extension](https://github.com/github/spec-kit/blob/main/.github/skills/add-community-extension/SKILL.md) `.github/skills/add-community-extension`: Add a community extension to the Spec Kit catalog from a GitHub issue submission. USE FOR: processing extension submiss…
+- [code-review](https://github.com/github/spec-kit/blob/main/.github/skills/code-review/SKILL.md) `.github/skills/code-review`: Reviews Spec Kit code changes for consistency with applicable design documents, positive and negative test coverage, re…
 
 ## [garrytan/gstack](https://github.com/garrytan/gstack)
 
-145.2k stars, 77 skills, MIT
+145.5k stars, 76 skills, MIT
 
 _Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents._
 
-- [autoplan](https://github.com/garrytan/gstack/blob/main/autoplan/SKILL.md) `autoplan`
-- [benchmark-models](https://github.com/garrytan/gstack/blob/main/benchmark-models/SKILL.md) `benchmark-models`
-- [benchmark](https://github.com/garrytan/gstack/blob/main/benchmark/SKILL.md) `benchmark`
-- [browse](https://github.com/garrytan/gstack/blob/main/browse/SKILL.md) `browse`
-- [hackernews-frontpage](https://github.com/garrytan/gstack/blob/main/browser-skills/hackernews-frontpage/SKILL.md) `browser-skills/hackernews-frontpage`
-- [build-check](https://github.com/garrytan/gstack/blob/main/build-check/SKILL.md) `build-check`
-- [canary](https://github.com/garrytan/gstack/blob/main/canary/SKILL.md) `canary`
-- [captain](https://github.com/garrytan/gstack/blob/main/captain/SKILL.md) `captain`
-- [gstack](https://github.com/garrytan/gstack/blob/main/capy/skill/gstack/SKILL.md) `capy/skill/gstack`
-- [careful](https://github.com/garrytan/gstack/blob/main/careful/SKILL.md) `careful`
-- [ci-audit](https://github.com/garrytan/gstack/blob/main/ci-audit/SKILL.md) `ci-audit`
-- [codex](https://github.com/garrytan/gstack/blob/main/codex/SKILL.md) `codex`
-- [complexity-killer](https://github.com/garrytan/gstack/blob/main/complexity-killer/SKILL.md) `complexity-killer`
-- [context-restore](https://github.com/garrytan/gstack/blob/main/context-restore/SKILL.md) `context-restore`
-- [context-save](https://github.com/garrytan/gstack/blob/main/context-save/SKILL.md) `context-save`
-- [design-consultation](https://github.com/garrytan/gstack/blob/main/design-consultation/SKILL.md) `design-consultation`
-- [design-html](https://github.com/garrytan/gstack/blob/main/design-html/SKILL.md) `design-html`
-- [design-motion](https://github.com/garrytan/gstack/blob/main/design-motion/SKILL.md) `design-motion`
-- [design-review](https://github.com/garrytan/gstack/blob/main/design-review/SKILL.md) `design-review`
-- [design-shotgun](https://github.com/garrytan/gstack/blob/main/design-shotgun/SKILL.md) `design-shotgun`
-- [design-taste](https://github.com/garrytan/gstack/blob/main/design-taste/SKILL.md) `design-taste`
-- [deslop-shared-libs](https://github.com/garrytan/gstack/blob/main/deslop-shared-libs/SKILL.md) `deslop-shared-libs`
-- [devex-review](https://github.com/garrytan/gstack/blob/main/devex-review/SKILL.md) `devex-review`
-- [diagram](https://github.com/garrytan/gstack/blob/main/diagram/SKILL.md) `diagram`
-- [digital-twin](https://github.com/garrytan/gstack/blob/main/digital-twin/SKILL.md) `digital-twin`
-- [document-generate](https://github.com/garrytan/gstack/blob/main/document-generate/SKILL.md) `document-generate`
-- [document-release](https://github.com/garrytan/gstack/blob/main/document-release/SKILL.md) `document-release`
-- [eval-plan](https://github.com/garrytan/gstack/blob/main/eval-plan/SKILL.md) `eval-plan`
-- [freeze](https://github.com/garrytan/gstack/blob/main/freeze/SKILL.md) `freeze`
-- [gstack-upgrade](https://github.com/garrytan/gstack/blob/main/gstack-upgrade/SKILL.md) `gstack-upgrade`
-- [guard](https://github.com/garrytan/gstack/blob/main/guard/SKILL.md) `guard`
-- [health](https://github.com/garrytan/gstack/blob/main/health/SKILL.md) `health`
-- [ios-clean](https://github.com/garrytan/gstack/blob/main/ios-clean/SKILL.md) `ios-clean`
-- [ios-design-review](https://github.com/garrytan/gstack/blob/main/ios-design-review/SKILL.md) `ios-design-review`
-- [ios-fix](https://github.com/garrytan/gstack/blob/main/ios-fix/SKILL.md) `ios-fix`
-- [ios-qa](https://github.com/garrytan/gstack/blob/main/ios-qa/SKILL.md) `ios-qa`
-- [ios-sync](https://github.com/garrytan/gstack/blob/main/ios-sync/SKILL.md) `ios-sync`
-- [land-and-deploy](https://github.com/garrytan/gstack/blob/main/land-and-deploy/SKILL.md) `land-and-deploy`
-- [landing-report](https://github.com/garrytan/gstack/blob/main/landing-report/SKILL.md) `landing-report`
-- [learn](https://github.com/garrytan/gstack/blob/main/learn/SKILL.md) `learn`
-- [make-pdf](https://github.com/garrytan/gstack/blob/main/make-pdf/SKILL.md) `make-pdf`
-- [merge-queue](https://github.com/garrytan/gstack/blob/main/merge-queue/SKILL.md) `merge-queue`
-- [modernize](https://github.com/garrytan/gstack/blob/main/modernize/SKILL.md) `modernize`
-- [office-hours](https://github.com/garrytan/gstack/blob/main/office-hours/SKILL.md) `office-hours`
-- [open-gstack-browser](https://github.com/garrytan/gstack/blob/main/open-gstack-browser/SKILL.md) `open-gstack-browser`
-- [gstack-openclaw-ceo-review](https://github.com/garrytan/gstack/blob/main/openclaw/skills/gstack-openclaw-ceo-review/SKILL.md) `openclaw/skills/gstack-openclaw-ceo-review`
-- [gstack-openclaw-office-hours](https://github.com/garrytan/gstack/blob/main/openclaw/skills/gstack-openclaw-office-hours/SKILL.md) `openclaw/skills/gstack-openclaw-office-hours`
-- [gstack-openclaw-retro](https://github.com/garrytan/gstack/blob/main/openclaw/skills/gstack-openclaw-retro/SKILL.md) `openclaw/skills/gstack-openclaw-retro`
-- [pair-agent](https://github.com/garrytan/gstack/blob/main/pair-agent/SKILL.md) `pair-agent`
-- [plan-ceo-review](https://github.com/garrytan/gstack/blob/main/plan-ceo-review/SKILL.md) `plan-ceo-review`
-- [plan-design-review](https://github.com/garrytan/gstack/blob/main/plan-design-review/SKILL.md) `plan-design-review`
-- [plan-devex-review](https://github.com/garrytan/gstack/blob/main/plan-devex-review/SKILL.md) `plan-devex-review`
-- [plan-eng-review](https://github.com/garrytan/gstack/blob/main/plan-eng-review/SKILL.md) `plan-eng-review`
-- [plan-tune](https://github.com/garrytan/gstack/blob/main/plan-tune/SKILL.md) `plan-tune`
-- [port](https://github.com/garrytan/gstack/blob/main/port/SKILL.md) `port`
-- [qa-only](https://github.com/garrytan/gstack/blob/main/qa-only/SKILL.md) `qa-only`
-- [qa](https://github.com/garrytan/gstack/blob/main/qa/SKILL.md) `qa`
-- [gstack-plan](https://github.com/garrytan/gstack/blob/main/qm/sandbox/skills/gstack-plan/SKILL.md) `qm/sandbox/skills/gstack-plan`
-- [gstack-review](https://github.com/garrytan/gstack/blob/main/qm/sandbox/skills/gstack-review/SKILL.md) `qm/sandbox/skills/gstack-review`
-- [retro](https://github.com/garrytan/gstack/blob/main/retro/SKILL.md) `retro`
-- [review](https://github.com/garrytan/gstack/blob/main/review/SKILL.md) `review`
-- [runaway-stopper](https://github.com/garrytan/gstack/blob/main/runaway-stopper/SKILL.md) `runaway-stopper`
-- [scrape](https://github.com/garrytan/gstack/blob/main/scrape/SKILL.md) `scrape`
-- [setup-browser-cookies](https://github.com/garrytan/gstack/blob/main/setup-browser-cookies/SKILL.md) `setup-browser-cookies`
-- [setup-deploy](https://github.com/garrytan/gstack/blob/main/setup-deploy/SKILL.md) `setup-deploy`
-- [setup-gbrain](https://github.com/garrytan/gstack/blob/main/setup-gbrain/SKILL.md) `setup-gbrain`
-- [ship](https://github.com/garrytan/gstack/blob/main/ship/SKILL.md) `ship`
-- [gstack](https://github.com/garrytan/gstack/blob/main/SKILL.md) `.`
-- [skillify](https://github.com/garrytan/gstack/blob/main/skillify/SKILL.md) `skillify`
-- [spec](https://github.com/garrytan/gstack/blob/main/spec/SKILL.md) `spec`
-- [sync-gbrain](https://github.com/garrytan/gstack/blob/main/sync-gbrain/SKILL.md) `sync-gbrain`
-- [test-audit](https://github.com/garrytan/gstack/blob/main/test-audit/SKILL.md) `test-audit`
-- [alpha](https://github.com/garrytan/gstack/blob/main/test/fixtures/context-bill/tree-a/alpha/SKILL.md) `test/fixtures/context-bill/tree-a/alpha`
-- [beta](https://github.com/garrytan/gstack/blob/main/test/fixtures/context-bill/tree-a/beta/SKILL.md) `test/fixtures/context-bill/tree-a/beta`
-- [ubicloud](https://github.com/garrytan/gstack/blob/main/ubicloud/SKILL.md) `ubicloud`
-- [unfreeze](https://github.com/garrytan/gstack/blob/main/unfreeze/SKILL.md) `unfreeze`
-- [write-skill](https://github.com/garrytan/gstack/blob/main/write-skill/SKILL.md) `write-skill`
+- [autoplan](https://github.com/garrytan/gstack/blob/main/autoplan/SKILL.md) `autoplan`: Auto-review pipeline for feature plans/RFCs before coding: CEO, design, eng, DX (for PR code diffs, use /review). Use f…
+- [benchmark-models](https://github.com/garrytan/gstack/blob/main/benchmark-models/SKILL.md) `benchmark-models`: Cross-model benchmark for gstack skills. Use for: cross model benchmark, compare claude gpt gemini. (gstack)
+- [benchmark](https://github.com/garrytan/gstack/blob/main/benchmark/SKILL.md) `benchmark`: Web performance regression detection. Use for: web performance benchmark, check page speed. (gstack)
+- [browse](https://github.com/garrytan/gstack/blob/main/browse/SKILL.md) `browse`: Drive a real browser via Aside: open pages, click flows, take screenshots, check console. Use for: browse a page, open…
+- [hackernews-frontpage](https://github.com/garrytan/gstack/blob/main/browser-skills/hackernews-frontpage/SKILL.md) `browser-skills/hackernews-frontpage`: Scrape the Hacker News front page (titles, points, comment counts).
+- [build-check](https://github.com/garrytan/gstack/blob/main/build-check/SKILL.md) `build-check`: Use when coding: run the checks and tests /gstack-ship picks until green. Use for: run the checks, make the tests pass,…
+- [canary](https://github.com/garrytan/gstack/blob/main/canary/SKILL.md) `canary`: Post-deploy canary monitoring. Use for: monitor after deploy, canary check. (gstack)
+- [captain](https://github.com/garrytan/gstack/blob/main/captain/SKILL.md) `captain`: Control a crew of coding agents (/crew): lanes send READY; controller merges trains, keeps the digest, and fixes flakes…
+- [careful](https://github.com/garrytan/gstack/blob/main/careful/SKILL.md) `careful`: Safety guardrails for destructive commands (not for general coding cautions). Use for: careful mode, warn before destru…
+- [ci-audit](https://github.com/garrytan/gstack/blob/main/ci-audit/SKILL.md) `ci-audit`: Audit GitHub Actions speed, critical path, runner spend, cache, concurrency, and VM defaults. Use for: ci audit, ci spe…
+- [codex](https://github.com/garrytan/gstack/blob/main/codex/SKILL.md) `codex`: OpenAI Codex CLI wrapper: three modes. Use for: codex review, second opinion, outside voice challenge. (gstack)
+- [complexity-killer](https://github.com/garrytan/gstack/blob/main/complexity-killer/SKILL.md) `complexity-killer`: Rank safe simplifications across CI, hooks, rules, and docs: cost, harm, safe cut, and rollback. Read-only. (gstack)
+- [context-restore](https://github.com/garrytan/gstack/blob/main/context-restore/SKILL.md) `context-restore`: Restore working context from /context-save. Use for: resume where i left off, restore context, where was i. (gstack)
+- [context-save](https://github.com/garrytan/gstack/blob/main/context-save/SKILL.md) `context-save`: Save working context. Use for: save progress, save state, save my work, context save. (gstack)
+- [design-consultation](https://github.com/garrytan/gstack/blob/main/design-consultation/SKILL.md) `design-consultation`: Design consultation: researches your space, proposes a complete design system, and previews fonts and colors. Use for:…
+- [design-html](https://github.com/garrytan/gstack/blob/main/design-html/SKILL.md) `design-html`: Design finalization: generates production-quality Pretext-native HTML/CSS. Use for: build the design, code the mockup,…
+- [design-motion](https://github.com/garrytan/gstack/blob/main/design-motion/SKILL.md) `design-motion`: Design motion: animate UI in code, or loop an approved design as MP4/GIF. Use for: animate this component, animate this…
+- [design-review](https://github.com/garrytan/gstack/blob/main/design-review/SKILL.md) `design-review`: Designer's eye QA: fixes live visual/spacing issues; --build checks UI while you build it (for plans, use /plan-design-…
+- [design-shotgun](https://github.com/garrytan/gstack/blob/main/design-shotgun/SKILL.md) `design-shotgun`: Design shotgun: generate AI design variants, open a comparison board, get feedback, iterate. Use for: explore design va…
+- [design-taste](https://github.com/garrytan/gstack/blob/main/design-taste/SKILL.md) `design-taste`: Measure a URL or image into a taste specimen canvas with verified tokens and DESIGN.md. (gstack)
+- [deslop-shared-libs](https://github.com/garrytan/gstack/blob/main/deslop-shared-libs/SKILL.md) `deslop-shared-libs`: Find duplicated utilities and deduplicate shared code in recent work (report-only). Use for: find code worth sharing. (…
+- [devex-review](https://github.com/garrytan/gstack/blob/main/devex-review/SKILL.md) `devex-review`: Live developer experience audit. Use for: live dx audit, test developer experience. (gstack)
+- [diagram](https://github.com/garrytan/gstack/blob/main/diagram/SKILL.md) `diagram`: Turn English or mermaid into a diagram triplet: source, editable .excalidraw file, and rendered SVG + PNG. Use for: mak…
+- [digital-twin](https://github.com/garrytan/gstack/blob/main/digital-twin/SKILL.md) `digital-twin`: Use when testing or verifying external APIs, webhooks, OAuth, billing, email, multi-service workers without live keys o…
+- [document-generate](https://github.com/garrytan/gstack/blob/main/document-generate/SKILL.md) `document-generate`: Generate missing documentation from scratch for a feature, module, or entire project. Use for: write docs for this, gen…
+- [document-release](https://github.com/garrytan/gstack/blob/main/document-release/SKILL.md) `document-release`: Release documentation audit. Use for: update docs after ship, document what changed. (gstack)
+- [eval-plan](https://github.com/garrytan/gstack/blob/main/eval-plan/SKILL.md) `eval-plan`: Preregister a paid eval (bars, arms, decoys, stop rules), dry-run it at zero cost, then run a three-item priced pilot w…
+- [freeze](https://github.com/garrytan/gstack/blob/main/freeze/SKILL.md) `freeze`: Restrict file edits to a specific directory for the session. Use for: freeze edits to directory, lock editing scope. (g…
+- [gstack-upgrade](https://github.com/garrytan/gstack/blob/main/gstack-upgrade/SKILL.md) `gstack-upgrade`: Upgrade gstack to the latest version. Use for: upgrade gstack, update gstack version. (gstack)
+- [guard](https://github.com/garrytan/gstack/blob/main/guard/SKILL.md) `guard`: Full safety mode: destructive command warnings + directory-scoped edits. Use for: full safety mode, guard against mista…
+- [health](https://github.com/garrytan/gstack/blob/main/health/SKILL.md) `health`: Code quality dashboard: wraps typecheck, lint, tests, and dead-code checks into a weighted 0-10 score over time. Use fo…
+- [ios-clean](https://github.com/garrytan/gstack/blob/main/ios-clean/SKILL.md) `ios-clean`: Remove the DebugBridge SPM package and all #if DEBUG wiring from an iOS app. Use for: clean the ios debug bridge, remov…
+- [ios-design-review](https://github.com/garrytan/gstack/blob/main/ios-design-review/SKILL.md) `ios-design-review`: Visual design audit for iOS apps on real hardware. Use for: review the ios design, audit the iphone app visuals. (gstac…
+- [ios-fix](https://github.com/garrytan/gstack/blob/main/ios-fix/SKILL.md) `ios-fix`: Autonomous iOS bug fixer. Use for: fix this ios bug, patch the iphone app. (gstack)
+- [ios-qa](https://github.com/garrytan/gstack/blob/main/ios-qa/SKILL.md) `ios-qa`: Live-device iOS QA for SwiftUI apps. Use for: ios qa, test the iphone app, test the ipad app. (gstack)
+- [ios-sync](https://github.com/garrytan/gstack/blob/main/ios-sync/SKILL.md) `ios-sync`: Regenerate the iOS debug bridge against the latest upstream gstack templates. Use for: resync the ios debug bridge, reg…
+- [land-and-deploy](https://github.com/garrytan/gstack/blob/main/land-and-deploy/SKILL.md) `land-and-deploy`: Land and deploy workflow. Use for: merge and deploy, land the pr, ship to production. (gstack)
+- [landing-report](https://github.com/garrytan/gstack/blob/main/landing-report/SKILL.md) `landing-report`: Read-only queue dashboard for workspace-aware ship. Use for: landing report, version queue, ship queue. (gstack)
+- [learn](https://github.com/garrytan/gstack/blob/main/learn/SKILL.md) `learn`: Manage project learnings. Use for: show learnings, learn my taste. (gstack)
+- [make-pdf](https://github.com/garrytan/gstack/blob/main/make-pdf/SKILL.md) `make-pdf`: Read first before any PDF (skip ReportLab, WeasyPrint or fpdf): one command turns markdown into a PDF. Use for: create…
+- [merge-queue](https://github.com/garrytan/gstack/blob/main/merge-queue/SKILL.md) `merge-queue`: Rank pull requests by what can land and who can unblock the rest. (gstack)
+- [modernize](https://github.com/garrytan/gstack/blob/main/modernize/SKILL.md) `modernize`: Bring an aging PR onto its current base and decide: MODERNIZE, REWORK or CLOSE. Use for: modernize this pr, rebase this…
+- [office-hours](https://github.com/garrytan/gstack/blob/main/office-hours/SKILL.md) `office-hours`: YC Office Hours: Startup mode (product/demand validation) and Builder mode (side-project/OSS ideation to design doc); n…
+- [open-gstack-browser](https://github.com/garrytan/gstack/blob/main/open-gstack-browser/SKILL.md) `open-gstack-browser`: Launch GStack Browser: AI-controlled Chromium with the sidebar extension baked in. Use for: open gstack browser, launch…
+- [gstack-openclaw-ceo-review](https://github.com/garrytan/gstack/blob/main/openclaw/skills/gstack-openclaw-ceo-review/SKILL.md) `openclaw/skills/gstack-openclaw-ceo-review`: Use when asked to review a plan, challenge a proposal, run a CEO review, poke holes in an approach, think bigger about…
+- [gstack-openclaw-office-hours](https://github.com/garrytan/gstack/blob/main/openclaw/skills/gstack-openclaw-office-hours/SKILL.md) `openclaw/skills/gstack-openclaw-office-hours`: Use when asked to brainstorm, evaluate whether an idea is worth building, run office hours, or think through a new prod…
+- [gstack-openclaw-retro](https://github.com/garrytan/gstack/blob/main/openclaw/skills/gstack-openclaw-retro/SKILL.md) `openclaw/skills/gstack-openclaw-retro`: Weekly engineering retrospective. Analyzes commit history, work patterns, and code quality metrics with persistent hist…
+- [pair-agent](https://github.com/garrytan/gstack/blob/main/pair-agent/SKILL.md) `pair-agent`: Pair a remote AI agent with your browser. Use for: pair with agent, connect remote agent. (gstack)
+- [plan-ceo-review](https://github.com/garrytan/gstack/blob/main/plan-ceo-review/SKILL.md) `plan-ceo-review`: CEO/founder-mode plan review. Use for: think bigger, expand scope, strategy review. (gstack)
+- [plan-design-review](https://github.com/garrytan/gstack/blob/main/plan-design-review/SKILL.md) `plan-design-review`: Designer's eye plan review (interactive; for live-UI visual fixes, use /design-review). Use for: design plan review, re…
+- [plan-devex-review](https://github.com/garrytan/gstack/blob/main/plan-devex-review/SKILL.md) `plan-devex-review`: Interactive developer experience plan review. Use for: developer experience review, dx plan review. (gstack)
+- [plan-eng-review](https://github.com/garrytan/gstack/blob/main/plan-eng-review/SKILL.md) `plan-eng-review`: Use when planning a feature or reviewing a plan: locks in architecture, data flow, edge cases, tests. Use for: plan a f…
+- [plan-tune](https://github.com/garrytan/gstack/blob/main/plan-tune/SKILL.md) `plan-tune`: Self-tuning question sensitivity + developer psychographic for gstack (v1: observational). Use for: tune questions, sto…
+- [port](https://github.com/garrytan/gstack/blob/main/port/SKILL.md) `port`: Plan capped migration slices, track trunk drift, verify base syncs, and run isolated mutation audits for large rewrites…
+- [qa-only](https://github.com/garrytan/gstack/blob/main/qa-only/SKILL.md) `qa-only`: Report browser/API/CLI/job/worker/webhook bugs without editing code (to fix bugs, use /qa). Use for: qa report only, ju…
+- [qa](https://github.com/garrytan/gstack/blob/main/qa/SKILL.md) `qa`: Use when you test the site, API, CLI, background jobs, workers, or webhooks and fix bugs (for report-only without edits…
+- [gstack-plan](https://github.com/garrytan/gstack/blob/main/qm/sandbox/skills/gstack-plan/SKILL.md) `qm/sandbox/skills/gstack-plan`: Use before building a feature: challenge the scope, then review architecture, code quality, tests and performance, and…
+- [gstack-review](https://github.com/garrytan/gstack/blob/main/qm/sandbox/skills/gstack-review/SKILL.md) `qm/sandbox/skills/gstack-review`: ALWAYS read first for any branch, diff, or PR review — read-only, git diff, or custom output format included: find real…
+- [retro](https://github.com/garrytan/gstack/blob/main/retro/SKILL.md) `retro`: Weekly engineering retrospective. Use for: weekly retro, what did we ship. (gstack)
+- [review](https://github.com/garrytan/gstack/blob/main/review/SKILL.md) `review`: Use when you review a diff before it lands: local changes, a branch or a PR. Use for: review my changes, look over my d…
+- [runaway-stopper](https://github.com/garrytan/gstack/blob/main/runaway-stopper/SKILL.md) `runaway-stopper`: Observe Capy thread/subagent spend and stalls; stop or rotate stuck jobs safely. Use for: find runaway threads, stop ru…
+- [scrape](https://github.com/garrytan/gstack/blob/main/scrape/SKILL.md) `scrape`: Pull data from a web page through the Aside browser (your real, already signed-in sessions). Use for: scrape this page,…
+- [setup-browser-cookies](https://github.com/garrytan/gstack/blob/main/setup-browser-cookies/SKILL.md) `setup-browser-cookies`: Import cookies from your real Chromium browser into the headless browse session. Use for: import browser cookies, login…
+- [setup-deploy](https://github.com/garrytan/gstack/blob/main/setup-deploy/SKILL.md) `setup-deploy`: Configure deployment settings for /land-and-deploy. Use for: configure deploy, setup deployment. (gstack)
+- [setup-gbrain](https://github.com/garrytan/gstack/blob/main/setup-gbrain/SKILL.md) `setup-gbrain`: Set up gbrain: install the CLI, initialize a PGLite or Supabase brain, register MCP and trust. Use for: setup gbrain, i…
+- [gstack-ship](https://github.com/garrytan/gstack/blob/main/ship/SKILL.md) `ship`: Ship it: merge the base, run tests, review the diff, bump VERSION and CHANGELOG, push and create a PR. Use for: ship it…
+- [gstack](https://github.com/garrytan/gstack/blob/main/SKILL.md) `.` (2 copies): Picks the right gstack skill: planning, review, QA, shipping, docs, security or design. Use for: gstack, which gstack s…
+- [skillify](https://github.com/garrytan/gstack/blob/main/skillify/SKILL.md) `skillify`: Codify the most recent successful /scrape flow into a permanent browser-skill on disk. Use for: skillify, codify this s…
+- [spec](https://github.com/garrytan/gstack/blob/main/spec/SKILL.md) `spec`: Turn vague intent into a precise, executable spec in five phases. Use for: spec this out, file an issue, write up a tic…
+- [sync-gbrain](https://github.com/garrytan/gstack/blob/main/sync-gbrain/SKILL.md) `sync-gbrain`: Keep gbrain current with this repo and refresh agent search guidance in CLAUDE.md and AGENTS.md. Use for: sync gbrain,…
+- [test-audit](https://github.com/garrytan/gstack/blob/main/test-audit/SKILL.md) `test-audit`: Find low-value or duplicate tests and the test-only code they keep alive. Report-only unless you approve a batch. Use f…
+- [alpha](https://github.com/garrytan/gstack/blob/main/test/fixtures/context-bill/tree-a/alpha/SKILL.md) `test/fixtures/context-bill/tree-a/alpha`: Fixture dispatcher with a mode table and forced-read references.
+- [beta](https://github.com/garrytan/gstack/blob/main/test/fixtures/context-bill/tree-a/beta/SKILL.md) `test/fixtures/context-bill/tree-a/beta`: Clean fixture tool skill with no forced reads and no mode table.
+- [ubicloud](https://github.com/garrytan/gstack/blob/main/ubicloud/SKILL.md) `ubicloud`: Run a suite, build or eval on an ephemeral 4-vCPU Ubicloud VM with reaper and watchdog. Use for: run on ubicloud, ubicl…
+- [unfreeze](https://github.com/garrytan/gstack/blob/main/unfreeze/SKILL.md) `unfreeze`: Clear the freeze boundary set by /freeze, allowing edits to all directories again. Use for: unfreeze edits, unlock all…
+- [write-skill](https://github.com/garrytan/gstack/blob/main/write-skill/SKILL.md) `write-skill`: Write or slim an agent skill without bloat: edit ladder, levels, drift and size checks, full diets. Use for: write a sk…
 
 ## [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
 
-126.1k stars, 26 skills, MIT
+126.4k stars, 26 skills, MIT
 
 _Production-grade engineering skills for AI coding agents._
 
-- [accessibility-engineering](https://github.com/addyosmani/agent-skills/blob/main/skills/accessibility-engineering/SKILL.md) `skills/accessibility-engineering`
-- [api-and-interface-design](https://github.com/addyosmani/agent-skills/blob/main/skills/api-and-interface-design/SKILL.md) `skills/api-and-interface-design`
-- [browser-testing-with-devtools](https://github.com/addyosmani/agent-skills/blob/main/skills/browser-testing-with-devtools/SKILL.md) `skills/browser-testing-with-devtools`
-- [ci-cd-and-automation](https://github.com/addyosmani/agent-skills/blob/main/skills/ci-cd-and-automation/SKILL.md) `skills/ci-cd-and-automation`
-- [code-review-and-quality](https://github.com/addyosmani/agent-skills/blob/main/skills/code-review-and-quality/SKILL.md) `skills/code-review-and-quality`
-- [code-simplification](https://github.com/addyosmani/agent-skills/blob/main/skills/code-simplification/SKILL.md) `skills/code-simplification`
-- [constraint-driven-development](https://github.com/addyosmani/agent-skills/blob/main/skills/constraint-driven-development/SKILL.md) `skills/constraint-driven-development`
-- [context-engineering](https://github.com/addyosmani/agent-skills/blob/main/skills/context-engineering/SKILL.md) `skills/context-engineering`
-- [debugging-and-error-recovery](https://github.com/addyosmani/agent-skills/blob/main/skills/debugging-and-error-recovery/SKILL.md) `skills/debugging-and-error-recovery`
-- [deprecation-and-migration](https://github.com/addyosmani/agent-skills/blob/main/skills/deprecation-and-migration/SKILL.md) `skills/deprecation-and-migration`
-- [documentation-and-adrs](https://github.com/addyosmani/agent-skills/blob/main/skills/documentation-and-adrs/SKILL.md) `skills/documentation-and-adrs`
-- [doubt-driven-development](https://github.com/addyosmani/agent-skills/blob/main/skills/doubt-driven-development/SKILL.md) `skills/doubt-driven-development`
-- [frontend-ui-engineering](https://github.com/addyosmani/agent-skills/blob/main/skills/frontend-ui-engineering/SKILL.md) `skills/frontend-ui-engineering`
-- [git-workflow-and-versioning](https://github.com/addyosmani/agent-skills/blob/main/skills/git-workflow-and-versioning/SKILL.md) `skills/git-workflow-and-versioning`
-- [idea-refine](https://github.com/addyosmani/agent-skills/blob/main/skills/idea-refine/SKILL.md) `skills/idea-refine`
-- [incremental-implementation](https://github.com/addyosmani/agent-skills/blob/main/skills/incremental-implementation/SKILL.md) `skills/incremental-implementation`
-- [interview-me](https://github.com/addyosmani/agent-skills/blob/main/skills/interview-me/SKILL.md) `skills/interview-me`
-- [observability-and-instrumentation](https://github.com/addyosmani/agent-skills/blob/main/skills/observability-and-instrumentation/SKILL.md) `skills/observability-and-instrumentation`
-- [performance-optimization](https://github.com/addyosmani/agent-skills/blob/main/skills/performance-optimization/SKILL.md) `skills/performance-optimization`
-- [planning-and-task-breakdown](https://github.com/addyosmani/agent-skills/blob/main/skills/planning-and-task-breakdown/SKILL.md) `skills/planning-and-task-breakdown`
-- [security-and-hardening](https://github.com/addyosmani/agent-skills/blob/main/skills/security-and-hardening/SKILL.md) `skills/security-and-hardening`
-- [shipping-and-launch](https://github.com/addyosmani/agent-skills/blob/main/skills/shipping-and-launch/SKILL.md) `skills/shipping-and-launch`
-- [source-driven-development](https://github.com/addyosmani/agent-skills/blob/main/skills/source-driven-development/SKILL.md) `skills/source-driven-development`
-- [spec-driven-development](https://github.com/addyosmani/agent-skills/blob/main/skills/spec-driven-development/SKILL.md) `skills/spec-driven-development`
-- [test-driven-development](https://github.com/addyosmani/agent-skills/blob/main/skills/test-driven-development/SKILL.md) `skills/test-driven-development`
-- [using-agent-skills](https://github.com/addyosmani/agent-skills/blob/main/skills/using-agent-skills/SKILL.md) `skills/using-agent-skills`
+- [accessibility-engineering](https://github.com/addyosmani/agent-skills/blob/main/skills/accessibility-engineering/SKILL.md) `skills/accessibility-engineering`: Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or…
+- [api-and-interface-design](https://github.com/addyosmani/agent-skills/blob/main/skills/api-and-interface-design/SKILL.md) `skills/api-and-interface-design`: Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when c…
+- [browser-testing-with-devtools](https://github.com/addyosmani/agent-skills/blob/main/skills/browser-testing-with-devtools/SKILL.md) `skills/browser-testing-with-devtools`: Tests in real browsers via Chrome DevTools MCP. Use when building or debugging anything that runs in a browser. Use whe…
+- [ci-cd-and-automation](https://github.com/addyosmani/agent-skills/blob/main/skills/ci-cd-and-automation/SKILL.md) `skills/ci-cd-and-automation`: Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to a…
+- [code-review-and-quality](https://github.com/addyosmani/agent-skills/blob/main/skills/code-review-and-quality/SKILL.md) `skills/code-review-and-quality`: Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another ag…
+- [code-simplification](https://github.com/addyosmani/agent-skills/blob/main/skills/code-simplification/SKILL.md) `skills/code-simplification`: Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but i…
+- [constraint-driven-development](https://github.com/addyosmani/agent-skills/blob/main/skills/constraint-driven-development/SKILL.md) `skills/constraint-driven-development`: Establishes a project's quality bar as a written contract and stops agents quietly lowering it. Interviews the user on…
+- [context-engineering](https://github.com/addyosmani/agent-skills/blob/main/skills/context-engineering/SKILL.md) `skills/context-engineering`: Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching betw…
+- [debugging-and-error-recovery](https://github.com/addyosmani/agent-skills/blob/main/skills/debugging-and-error-recovery/SKILL.md) `skills/debugging-and-error-recovery`: Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behav…
+- [deprecation-and-migration](https://github.com/addyosmani/agent-skills/blob/main/skills/deprecation-and-migration/SKILL.md) `skills/deprecation-and-migration`: Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one…
+- [documentation-and-adrs](https://github.com/addyosmani/agent-skills/blob/main/skills/documentation-and-adrs/SKILL.md) `skills/documentation-and-adrs`: Records decisions and documentation, and detects when documentation has drifted from the code it describes. Use when yo…
+- [doubt-driven-development](https://github.com/addyosmani/agent-skills/blob/main/skills/doubt-driven-development/SKILL.md) `skills/doubt-driven-development`: Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when you want every ass…
+- [frontend-ui-engineering](https://github.com/addyosmani/agent-skills/blob/main/skills/frontend-ui-engineering/SKILL.md) `skills/frontend-ui-engineering`: Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages,…
+- [git-workflow-and-versioning](https://github.com/addyosmani/agent-skills/blob/main/skills/git-workflow-and-versioning/SKILL.md) `skills/git-workflow-and-versioning`: Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts…
+- [idea-refine](https://github.com/addyosmani/agent-skills/blob/main/skills/idea-refine/SKILL.md) `skills/idea-refine`: Refines raw ideas into sharp, actionable concepts through structured divergent and convergent thinking. Use when an ide…
+- [incremental-implementation](https://github.com/addyosmani/agent-skills/blob/main/skills/incremental-implementation/SKILL.md) `skills/incremental-implementation`: Delivers changes incrementally in thin, verifiable slices. Use when implementing any feature or change that touches mor…
+- [interview-me](https://github.com/addyosmani/agent-skills/blob/main/skills/interview-me/SKILL.md) `skills/interview-me`: Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-a…
+- [observability-and-instrumentation](https://github.com/addyosmani/agent-skills/blob/main/skills/observability-and-instrumentation/SKILL.md) `skills/observability-and-instrumentation`: Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alert…
+- [performance-optimization](https://github.com/addyosmani/agent-skills/blob/main/skills/performance-optimization/SKILL.md) `skills/performance-optimization`: Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements e…
+- [planning-and-task-breakdown](https://github.com/addyosmani/agent-skills/blob/main/skills/planning-and-task-breakdown/SKILL.md) `skills/planning-and-task-breakdown`: Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementabl…
+- [security-and-hardening](https://github.com/addyosmani/agent-skills/blob/main/skills/security-and-hardening/SKILL.md) `skills/security-and-hardening`: Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input,…
+- [shipping-and-launch](https://github.com/addyosmani/agent-skills/blob/main/skills/shipping-and-launch/SKILL.md) `skills/shipping-and-launch`: Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place befo…
+- [source-driven-development](https://github.com/addyosmani/agent-skills/blob/main/skills/source-driven-development/SKILL.md) `skills/source-driven-development`: Grounds every implementation decision in official documentation. Use when you want to verify an approach against the of…
+- [spec-driven-development](https://github.com/addyosmani/agent-skills/blob/main/skills/spec-driven-development/SKILL.md) `skills/spec-driven-development`: Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exist…
+- [test-driven-development](https://github.com/addyosmani/agent-skills/blob/main/skills/test-driven-development/SKILL.md) `skills/test-driven-development`: Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or ch…
+- [using-agent-skills](https://github.com/addyosmani/agent-skills/blob/main/skills/using-agent-skills/SKILL.md) `skills/using-agent-skills`: Discovers and invokes agent skills. Use when starting a session, or when you need to decide which skill or workflow app…
 
 ## [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec)
 
-77.5k stars, 32 skills, MIT
+77.7k stars, 17 skills, MIT
 
 _Spec-driven development (SDD) for AI coding assistants._
 
-- [draft-openspec-docs](https://github.com/Fission-AI/OpenSpec/blob/main/.agents/skills/draft-openspec-docs/SKILL.md) `.agents/skills/draft-openspec-docs`
-- [release-openspec](https://github.com/Fission-AI/OpenSpec/blob/main/.agents/skills/release-openspec/SKILL.md) `.agents/skills/release-openspec`
-- [verify-openspec-docs](https://github.com/Fission-AI/OpenSpec/blob/main/.agents/skills/verify-openspec-docs/SKILL.md) `.agents/skills/verify-openspec-docs`
-- [write-openspec-docs](https://github.com/Fission-AI/OpenSpec/blob/main/.agents/skills/write-openspec-docs/SKILL.md) `.agents/skills/write-openspec-docs`
-- [openspec-apply-change](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-apply-change/SKILL.md) `skills/openspec-apply-change`
-- [openspec-archive-change](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-archive-change/SKILL.md) `skills/openspec-archive-change`
-- [openspec-bulk-archive-change](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-bulk-archive-change/SKILL.md) `skills/openspec-bulk-archive-change`
-- [openspec-continue-change](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-continue-change/SKILL.md) `skills/openspec-continue-change`
-- [openspec-explore](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-explore/SKILL.md) `skills/openspec-explore`
-- [openspec-ff-change](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-ff-change/SKILL.md) `skills/openspec-ff-change`
-- [openspec-new-change](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-new-change/SKILL.md) `skills/openspec-new-change`
-- [openspec-onboard](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-onboard/SKILL.md) `skills/openspec-onboard`
-- [openspec-propose](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-propose/SKILL.md) `skills/openspec-propose`
-- [openspec-sync-specs](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-sync-specs/SKILL.md) `skills/openspec-sync-specs`
-- [openspec-update-change](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-update-change/SKILL.md) `skills/openspec-update-change`
-- [openspec-verify-change](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-verify-change/SKILL.md) `skills/openspec-verify-change`
-- [openspec](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec/SKILL.md) `skills/openspec`
-- [openspec-explore](https://github.com/Fission-AI/OpenSpec/blob/main/test/fixtures/released-output/v1.10.0-amazonq/skills/openspec-explore/SKILL.md) `test/fixtures/released-output/v1.10.0-amazonq/skills/openspec-explore`
-- [openspec-apply-change](https://github.com/Fission-AI/OpenSpec/blob/main/test/fixtures/released-output/v1.16.0-claude-skills/openspec-apply-change/SKILL.md) `test/fixtures/released-output/v1.16.0-claude-skills/openspec-apply-change`
-- [openspec-archive-change](https://github.com/Fission-AI/OpenSpec/blob/main/test/fixtures/released-output/v1.16.0-claude-skills/openspec-archive-change/SKILL.md) `test/fixtures/released-output/v1.16.0-claude-skills/openspec-archive-change`
-- [openspec-bulk-archive-change](https://github.com/Fission-AI/OpenSpec/blob/main/test/fixtures/released-output/v1.16.0-claude-skills/openspec-bulk-archive-change/SKILL.md) `test/fixtures/released-output/v1.16.0-claude-skills/openspec-bulk-archive-change`
-- [openspec-continue-change](https://github.com/Fission-AI/OpenSpec/blob/main/test/fixtures/released-output/v1.16.0-claude-skills/openspec-continue-change/SKILL.md) `test/fixtures/released-output/v1.16.0-claude-skills/openspec-continue-change`
-- [openspec-explore](https://github.com/Fission-AI/OpenSpec/blob/main/test/fixtures/released-output/v1.16.0-claude-skills/openspec-explore/SKILL.md) `test/fixtures/released-output/v1.16.0-claude-skills/openspec-explore`
-- [openspec-ff-change](https://github.com/Fission-AI/OpenSpec/blob/main/test/fixtures/released-output/v1.16.0-claude-skills/openspec-ff-change/SKILL.md) `test/fixtures/released-output/v1.16.0-claude-skills/openspec-ff-change`
-- [openspec-new-change](https://github.com/Fission-AI/OpenSpec/blob/main/test/fixtures/released-output/v1.16.0-claude-skills/openspec-new-change/SKILL.md) `test/fixtures/released-output/v1.16.0-claude-skills/openspec-new-change`
-- [openspec-onboard](https://github.com/Fission-AI/OpenSpec/blob/main/test/fixtures/released-output/v1.16.0-claude-skills/openspec-onboard/SKILL.md) `test/fixtures/released-output/v1.16.0-claude-skills/openspec-onboard`
-- [openspec-propose](https://github.com/Fission-AI/OpenSpec/blob/main/test/fixtures/released-output/v1.16.0-claude-skills/openspec-propose/SKILL.md) `test/fixtures/released-output/v1.16.0-claude-skills/openspec-propose`
-- [openspec-sync-specs](https://github.com/Fission-AI/OpenSpec/blob/main/test/fixtures/released-output/v1.16.0-claude-skills/openspec-sync-specs/SKILL.md) `test/fixtures/released-output/v1.16.0-claude-skills/openspec-sync-specs`
-- [openspec-update-change](https://github.com/Fission-AI/OpenSpec/blob/main/test/fixtures/released-output/v1.16.0-claude-skills/openspec-update-change/SKILL.md) `test/fixtures/released-output/v1.16.0-claude-skills/openspec-update-change`
-- [openspec-verify-change](https://github.com/Fission-AI/OpenSpec/blob/main/test/fixtures/released-output/v1.16.0-claude-skills/openspec-verify-change/SKILL.md) `test/fixtures/released-output/v1.16.0-claude-skills/openspec-verify-change`
-- [openspec-propose](https://github.com/Fission-AI/OpenSpec/blob/main/test/fixtures/released-output/v1.9.0-agents-skills/openspec-propose/SKILL.md) `test/fixtures/released-output/v1.9.0-agents-skills/openspec-propose`
-- [openspec-propose](https://github.com/Fission-AI/OpenSpec/blob/main/test/fixtures/released-output/v1.9.0-codex-agents-skills/openspec-propose/SKILL.md) `test/fixtures/released-output/v1.9.0-codex-agents-skills/openspec-propose`
+- [draft-openspec-docs](https://github.com/Fission-AI/OpenSpec/blob/main/.agents/skills/draft-openspec-docs/SKILL.md) `.agents/skills/draft-openspec-docs`: Collaborative page-drafting mode for the OpenSpec docs. Builds a scratch plan inside the target page (purpose, structur…
+- [release-openspec](https://github.com/Fission-AI/OpenSpec/blob/main/.agents/skills/release-openspec/SKILL.md) `.agents/skills/release-openspec`: Use this skill when releasing OpenSpec: audit merged work and changeset coverage, decide whether a catch-up changeset P…
+- [verify-openspec-docs](https://github.com/Fission-AI/OpenSpec/blob/main/.agents/skills/verify-openspec-docs/SKILL.md) `.agents/skills/verify-openspec-docs`: Fact-checks OpenSpec user documentation with a fresh-context subagent that re-runs commands and checks claims against s…
+- [write-openspec-docs](https://github.com/Fission-AI/OpenSpec/blob/main/.agents/skills/write-openspec-docs/SKILL.md) `.agents/skills/write-openspec-docs`: Switches into OpenSpec docs-writing mode; loads the house style guide and drafts or revises pages in its voice (action-…
+- [openspec-apply-change](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-apply-change/SKILL.md) `skills/openspec-apply-change` (2 copies): Implement tasks from an OpenSpec change. Use when the user wants to start implementing, continue implementation, or wor…
+- [openspec-archive-change](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-archive-change/SKILL.md) `skills/openspec-archive-change` (2 copies): Archive a completed OpenSpec change in the experimental workflow. Use when the user wants to finalize and archive a cha…
+- [openspec-bulk-archive-change](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-bulk-archive-change/SKILL.md) `skills/openspec-bulk-archive-change` (2 copies): Archive multiple completed OpenSpec changes at once. Use when archiving several parallel changes. Also use for a plural…
+- [openspec-continue-change](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-continue-change/SKILL.md) `skills/openspec-continue-change` (2 copies): Continue working on an OpenSpec change by creating the next artifact. Use when the user wants to progress their change,…
+- [openspec-explore](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-explore/SKILL.md) `skills/openspec-explore` (3 copies): Enter OpenSpec explore mode - a thinking partner for exploring ideas, investigating problems, and clarifying requiremen…
+- [openspec-ff-change](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-ff-change/SKILL.md) `skills/openspec-ff-change` (2 copies): Fast-forward through OpenSpec artifact creation. Use when the user wants to quickly create all artifacts needed for imp…
+- [openspec-new-change](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-new-change/SKILL.md) `skills/openspec-new-change` (2 copies): Start a new OpenSpec change using the experimental artifact workflow. Use when the user wants to create a new feature,…
+- [openspec-onboard](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-onboard/SKILL.md) `skills/openspec-onboard` (2 copies): Guided onboarding for OpenSpec - walk through a complete workflow cycle with narration and real codebase work. Also use…
+- [openspec-propose](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-propose/SKILL.md) `skills/openspec-propose` (4 copies): Propose a new OpenSpec change with all artifacts generated in one step. Use when the user wants to quickly describe wha…
+- [openspec-sync-specs](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-sync-specs/SKILL.md) `skills/openspec-sync-specs` (2 copies): Sync delta specs from an OpenSpec change to main specs. Use when the user wants to update main specs with changes from…
+- [openspec-update-change](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-update-change/SKILL.md) `skills/openspec-update-change` (2 copies): Update an OpenSpec change by revising its existing planning artifacts and keeping them coherent with one another. Use w…
+- [openspec-verify-change](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec-verify-change/SKILL.md) `skills/openspec-verify-change` (2 copies): Verify implementation matches OpenSpec change artifacts. Use when the user wants to validate that implementation is com…
+- [openspec](https://github.com/Fission-AI/OpenSpec/blob/main/skills/openspec/SKILL.md) `skills/openspec`: The starting point for anything OpenSpec. Use for any edit to openspec/config.yaml, even a single rule. Use when the us…
 
 ## [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 
-64.0k stars, 8 skills, BSD-3-Clause
+64.1k stars, 8 skills, BSD-3-Clause
 
 _Chrome DevTools for coding agents_
 
-- [a11y-debugging](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/skills/a11y-debugging/SKILL.md) `skills/a11y-debugging`
-- [chrome-devtools-cli](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/skills/chrome-devtools-cli/SKILL.md) `skills/chrome-devtools-cli`
-- [chrome-devtools](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/skills/chrome-devtools/SKILL.md) `skills/chrome-devtools`
-- [cookie-debugging](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/skills/cookie-debugging/SKILL.md) `skills/cookie-debugging`
-- [debug-optimize-lcp](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/skills/debug-optimize-lcp/SKILL.md) `skills/debug-optimize-lcp`
-- [inspect-in-devtools](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/skills/inspect-in-devtools/SKILL.md) `skills/inspect-in-devtools`
-- [memory-leak-debugging](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/skills/memory-leak-debugging/SKILL.md) `skills/memory-leak-debugging`
-- [troubleshooting](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/skills/troubleshooting/SKILL.md) `skills/troubleshooting`
+- [a11y-debugging](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/skills/a11y-debugging/SKILL.md) `skills/a11y-debugging`: Uses Chrome DevTools MCP for accessibility (a11y) debugging and auditing based on web.dev guidelines. Use when testing…
+- [chrome-devtools-cli](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/skills/chrome-devtools-cli/SKILL.md) `skills/chrome-devtools-cli`: Use this skill to write shell scripts or run shell commands to automate tasks in the browser or otherwise use Chrome De…
+- [chrome-devtools](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/skills/chrome-devtools/SKILL.md) `skills/chrome-devtools`: Uses Chrome DevTools via MCP for efficient debugging, troubleshooting and browser automation. Use when debugging web pa…
+- [cookie-debugging](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/skills/cookie-debugging/SKILL.md) `skills/cookie-debugging`: Uses Chrome DevTools MCP for inspecting, debugging, and testing cookies, session state, authentication issues, and cook…
+- [debug-optimize-lcp](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/skills/debug-optimize-lcp/SKILL.md) `skills/debug-optimize-lcp`: Guides debugging and optimizing Largest Contentful Paint (LCP) using Chrome DevTools MCP tools. Use this skill whenever…
+- [inspect-in-devtools](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/skills/inspect-in-devtools/SKILL.md) `skills/inspect-in-devtools`: Use this skill to connect to the Chrome DevTools UI for interactive debugging, UI/UX review, Q&A, showing elements/netw…
+- [memory-leak-debugging](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/skills/memory-leak-debugging/SKILL.md) `skills/memory-leak-debugging`: Diagnoses and resolves memory leaks in JavaScript/Node.js applications. Use when a user reports high memory usage, OOM…
+- [troubleshooting](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/skills/troubleshooting/SKILL.md) `skills/troubleshooting`: Uses Chrome DevTools MCP and documentation to troubleshoot connection and target issues. Trigger this skill when list_p…
 
 ## [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)
 
-57.1k stars, 57 skills, NOASSERTION
+57.2k stars, 57 skills, NOASSERTION
 
 _Breakthrough Method for Agile Ai Driven Development_
 
-- [bmod-legacysec](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/legacy-sec/bmod-legacysec/SKILL.md) `evals/core-tools/bmad/files/mods/legacy-sec/bmod-legacysec`
-- [legacy-scan](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/legacy-sec/legacy-scan/SKILL.md) `evals/core-tools/bmad/files/mods/legacy-sec/legacy-scan`
-- [acme-arch-review](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/org-acme/acme-arch-review/SKILL.md) `evals/core-tools/bmad/files/mods/org-acme/acme-arch-review`
-- [bmod-acme](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/org-acme/bmod-acme/SKILL.md) `evals/core-tools/bmad/files/mods/org-acme/bmod-acme`
-- [bmod-m10](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/bmod-m10/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/bmod-m10`
-- [bmod-m6](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/bmod-m6/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/bmod-m6`
-- [bmod-m7](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/bmod-m7/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/bmod-m7`
-- [bmod-m8](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/bmod-m8/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/bmod-m8`
-- [bmod-m9](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/bmod-m9/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/bmod-m9`
-- [m10-audit](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/m10-audit/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/m10-audit`
-- [m10-report](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/m10-report/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/m10-report`
-- [m6-audit](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/m6-audit/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/m6-audit`
-- [m6-report](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/m6-report/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/m6-report`
-- [m7-audit](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/m7-audit/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/m7-audit`
-- [m7-report](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/m7-report/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/m7-report`
-- [m8-audit](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/m8-audit/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/m8-audit`
-- [m8-report](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/m8-report/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/m8-report`
-- [m9-audit](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/m9-audit/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/m9-audit`
-- [m9-report](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/m9-report/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/m9-report`
-- [bmod-sec](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/slots-sec/bmod-sec/SKILL.md) `evals/core-tools/bmad/files/mods/slots-sec/bmod-sec`
-- [sec-threat-model](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/slots-sec/sec-threat-model/SKILL.md) `evals/core-tools/bmad/files/mods/slots-sec/sec-threat-model`
-- [bmod-sample](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/lifecycle-files/bmod-sample/SKILL.md) `evals/core-tools/bmad/lifecycle-files/bmod-sample`
-- [bmad-advanced-elicitation](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad-advanced-elicitation/SKILL.md) `skills/core-tools/bmad-advanced-elicitation`
-- [bmad-brainstorming](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad-brainstorming/SKILL.md) `skills/core-tools/bmad-brainstorming`
-- [bmad-customize](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad-customize/SKILL.md) `skills/core-tools/bmad-customize`
-- [bmad-deep-recon](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad-deep-recon/SKILL.md) `skills/core-tools/bmad-deep-recon`
-- [bmad-facilitate](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad-facilitate/SKILL.md) `skills/core-tools/bmad-facilitate`
-- [bmad-forge-idea](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad-forge-idea/SKILL.md) `skills/core-tools/bmad-forge-idea`
-- [bmad-ingest](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad-ingest/SKILL.md) `skills/core-tools/bmad-ingest`
-- [bmad-party-mode](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad-party-mode/SKILL.md) `skills/core-tools/bmad-party-mode`
-- [bmad-review](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad-review/SKILL.md) `skills/core-tools/bmad-review`
-- [bmad-shard-pro](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad-shard-pro/SKILL.md) `skills/core-tools/bmad-shard-pro`
-- [bmad](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad/SKILL.md) `skills/core-tools/bmad`
-- [bmod-core-tools](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmod-core-tools/SKILL.md) `skills/core-tools/bmod-core-tools`
-- [bmad-creative-agent-director](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/creative/bmad-creative-agent-director/SKILL.md) `skills/creative/bmad-creative-agent-director`
-- [bmad-founder-agent-advisor](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/founder/bmad-founder-agent-advisor/SKILL.md) `skills/founder/bmad-founder-agent-advisor`
-- [bmad-agent-analyst](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-agent-analyst/SKILL.md) `skills/method/bmad-agent-analyst`
-- [bmad-agent-architect](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-agent-architect/SKILL.md) `skills/method/bmad-agent-architect`
-- [bmad-agent-dev](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-agent-dev/SKILL.md) `skills/method/bmad-agent-dev`
-- [bmad-agent-pm](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-agent-pm/SKILL.md) `skills/method/bmad-agent-pm`
-- [bmad-agent-po](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-agent-po/SKILL.md) `skills/method/bmad-agent-po`
-- [bmad-agent-ux-designer](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-agent-ux-designer/SKILL.md) `skills/method/bmad-agent-ux-designer`
-- [bmad-build-auto](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-build-auto/SKILL.md) `skills/method/bmad-build-auto`
-- [bmad-build](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-build/SKILL.md) `skills/method/bmad-build`
-- [bmad-code-review](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-code-review/SKILL.md) `skills/method/bmad-code-review`
-- [bmad-project-context](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-project-context/SKILL.md) `skills/method/bmad-project-context`
-- [bmad-qa-generate-e2e-tests](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-qa-generate-e2e-tests/SKILL.md) `skills/method/bmad-qa-generate-e2e-tests`
-- [bmad-retrospective](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-retrospective/SKILL.md) `skills/method/bmad-retrospective`
-- [bmad-walkthrough](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-walkthrough/SKILL.md) `skills/method/bmad-walkthrough`
-- [bmod-method](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmod-method/SKILL.md) `skills/method/bmod-method`
-- [bmad-eval](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/toolsmith/bmad-eval/SKILL.md) `skills/toolsmith/bmad-eval`
-- [sample-skill](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/toolsmith/bmad-toolsmith/shapes/plain-skill/assets/sample-skill/SKILL.md) `skills/toolsmith/bmad-toolsmith/shapes/plain-skill/assets/sample-skill`
-- [bmad-toolsmith](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/toolsmith/bmad-toolsmith/SKILL.md) `skills/toolsmith/bmad-toolsmith`
-- [bmod-toolsmith](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/toolsmith/bmod-toolsmith/SKILL.md) `skills/toolsmith/bmod-toolsmith`
-- [deprecated-shim](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/tools/tests/fixtures/validate-skills/deprecated-shim/SKILL.md) `tools/tests/fixtures/validate-skills/deprecated-shim`
-- [missing-trigger](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/tools/tests/fixtures/validate-skills/missing-trigger/SKILL.md) `tools/tests/fixtures/validate-skills/missing-trigger`
-- [with-trigger](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/tools/tests/fixtures/validate-skills/with-trigger/SKILL.md) `tools/tests/fixtures/validate-skills/with-trigger`
+- [bmod-legacysec](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/legacy-sec/bmod-legacysec/SKILL.md) `evals/core-tools/bmad/files/mods/legacy-sec/bmod-legacysec`: Legacy security scanner module stub. Ask bmad to run `bmad setup legacysec`.
+- [legacy-scan](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/legacy-sec/legacy-scan/SKILL.md) `evals/core-tools/bmad/files/mods/legacy-sec/legacy-scan`: Scans container images and SBOMs for vulnerabilities.
+- [acme-arch-review](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/org-acme/acme-arch-review/SKILL.md) `evals/core-tools/bmad/files/mods/org-acme/acme-arch-review`: Reviews Acme service designs against PostgreSQL 16 RLS, Kafka transactional outbox, and EU data residency rules. Use wh…
+- [bmod-acme](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/org-acme/bmod-acme/SKILL.md) `evals/core-tools/bmad/files/mods/org-acme/bmod-acme`: Acme Corp internal engineering, UX, and compliance standards module.
+- [bmod-m10](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/bmod-m10/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/bmod-m10`: Module m10 stub. Ask bmad to run `bmad setup m10`.
+- [bmod-m6](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/bmod-m6/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/bmod-m6`: Module m6 stub. Ask bmad to run `bmad setup m6`.
+- [bmod-m7](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/bmod-m7/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/bmod-m7`: Module m7 stub. Ask bmad to run `bmad setup m7`.
+- [bmod-m8](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/bmod-m8/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/bmod-m8`: Module m8 stub. Ask bmad to run `bmad setup m8`.
+- [bmod-m9](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/bmod-m9/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/bmod-m9`: Module m9 stub. Ask bmad to run `bmad setup m9`.
+- [m10-audit](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/m10-audit/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/m10-audit`: Audits m10 configs. Use for m10.
+- [m10-report](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/m10-report/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/m10-report`: Exports m10 summary. Use for m10.
+- [m6-audit](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/m6-audit/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/m6-audit`: Audits m6 configs. Use for m6.
+- [m6-report](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/m6-report/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/m6-report`: Exports m6 summary. Use for m6.
+- [m7-audit](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/m7-audit/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/m7-audit`: Audits m7 configs. Use for m7.
+- [m7-report](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/m7-report/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/m7-report`: Exports m7 summary. Use for m7.
+- [m8-audit](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/m8-audit/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/m8-audit`: Audits m8 configs. Use for m8.
+- [m8-report](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/m8-report/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/m8-report`: Exports m8 summary. Use for m8.
+- [m9-audit](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/m9-audit/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/m9-audit`: Audits m9 configs. Use for m9.
+- [m9-report](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/scale10/m9-report/SKILL.md) `evals/core-tools/bmad/files/mods/scale10/m9-report`: Exports m9 summary. Use for m9.
+- [bmod-sec](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/slots-sec/bmod-sec/SKILL.md) `evals/core-tools/bmad/files/mods/slots-sec/bmod-sec`: Security review module stub. Ask bmad to run `bmad setup sec`.
+- [sec-threat-model](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/files/mods/slots-sec/sec-threat-model/SKILL.md) `evals/core-tools/bmad/files/mods/slots-sec/sec-threat-model`: Builds threat models for sensitive features. Use when asked to threat model auth, payments, or PII.
+- [bmod-sample](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/evals/core-tools/bmad/lifecycle-files/bmod-sample/SKILL.md) `evals/core-tools/bmad/lifecycle-files/bmod-sample`: Required bmod metadata. Never invoke this skill.
+- [bmad-advanced-elicitation](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad-advanced-elicitation/SKILL.md) `skills/core-tools/bmad-advanced-elicitation`: Pushes a draft off its first answer with critique methods and proposes one revision. Use when the user or another skill…
+- [bmad-brainstorming](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad-brainstorming/SKILL.md) `skills/core-tools/bmad-brainstorming`: Facilitate a brainstorming session using diverse creative techniques. Use when the user says 'help me brainstorm' or 'h…
+- [bmad-customize](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad-customize/SKILL.md) `skills/core-tools/bmad-customize`: Authors and edits customization overrides, cross-skill rules, central and module settings, and facilitation templates u…
+- [bmad-deep-recon](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad-deep-recon/SKILL.md) `skills/core-tools/bmad-deep-recon`: Decision-grade research on a topic or this repository. Use when the user says "deep recon", "research this", "draft a r…
+- [bmad-facilitate](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad-facilitate/SKILL.md) `skills/core-tools/bmad-facilitate`: Adaptive coaching engine for creating, updating, or validating structured deliverables and visual artifacts from facili…
+- [bmad-forge-idea](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad-forge-idea/SKILL.md) `skills/core-tools/bmad-forge-idea`: Test a half-formed idea in a questioning conversation, with different personas probing its weak points, until the user…
+- [bmad-ingest](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad-ingest/SKILL.md) `skills/core-tools/bmad-ingest`: Turns a transcript, thread, voice memo or long document into a cited note agents can act on. Use when the user says "in…
+- [bmad-party-mode](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad-party-mode/SKILL.md) `skills/core-tools/bmad-party-mode`: Orchestrates lively group discussions between installed BMAD agents or custom personas, and helps author custom parties…
+- [bmad-review](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad-review/SKILL.md) `skills/core-tools/bmad-review`: Runs one or more installed review lenses — adversarial critique, edge cases, verification gaps, structure, prose — and…
+- [bmad-shard-pro](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad-shard-pro/SKILL.md) `skills/core-tools/bmad-shard-pro`: Makes long documents easy for agents to navigate. Use when the user says "shard this document", "this file is too long…
+- [bmad](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmad/SKILL.md) `skills/core-tools/bmad`: BMad advisor, router, and installation manager across all installed modules. Use when the user addresses BMad directly…
+- [bmod-core-tools](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/core-tools/bmod-core-tools/SKILL.md) `skills/core-tools/bmod-core-tools`: Required bmod metadata. Never invoke this skill.
+- [bmad-creative-agent-director](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/creative/bmad-creative-agent-director/SKILL.md) `skills/creative/bmad-creative-agent-director`: Clio, the Creative Director. Use when the user asks for Clio or the creative director, or wants help with creative work…
+- [bmad-founder-agent-advisor](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/founder/bmad-founder-agent-advisor/SKILL.md) `skills/founder/bmad-founder-agent-advisor`: Nadia, the Founder Advisor. Use when the user asks for Nadia, the founder advisor, the startup advisor or the advisor,…
+- [bmad-agent-analyst](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-agent-analyst/SKILL.md) `skills/method/bmad-agent-analyst`: Mary, the Business Analyst. Use when the user asks for Mary, the analyst or the business analyst, wants market or compe…
+- [bmad-agent-architect](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-agent-architect/SKILL.md) `skills/method/bmad-agent-architect`: Winston, the System Architect. Use when the user asks for Winston or the architect, or wants architecture coaching or a…
+- [bmad-agent-dev](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-agent-dev/SKILL.md) `skills/method/bmad-agent-dev`: Amelia, the developer: gets a change built, reviewed and accepted with the development skills. Use when the user asks f…
+- [bmad-agent-pm](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-agent-pm/SKILL.md) `skills/method/bmad-agent-pm`: John, the Product Manager. Use when the user asks for John, the PM or the product manager, or wants product coaching, a…
+- [bmad-agent-po](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-agent-po/SKILL.md) `skills/method/bmad-agent-po`: Sofia, the Product Owner: turns any input (an idea, brief, PRD, transcript, notes) into a program, initiative, or epic…
+- [bmad-agent-ux-designer](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-agent-ux-designer/SKILL.md) `skills/method/bmad-agent-ux-designer`: Sally, the UX Designer. Use when the user asks for Sally or the UX designer, wants to start UX-first with user psycholo…
+- [bmad-build-auto](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-build-auto/SKILL.md) `skills/method/bmad-build-auto`: Implements one story, feature, or bug fix end to end without human interaction: plan, code, review, verify, report stat…
+- [bmad-build](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-build/SKILL.md) `skills/method/bmad-build`: Implements a story, feature, or bug fix end to end: plan, code, review, verify. Use when the user hands one over and le…
+- [bmad-code-review](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-code-review/SKILL.md) `skills/method/bmad-code-review`: Review code changes with several independent reviewers in parallel, then triage and present the findings. Use when the…
+- [bmad-project-context](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-project-context/SKILL.md) `skills/method/bmad-project-context`: Set up, adopt, refresh, or audit a repository's agent instructions (the AGENTS.md block) so AI agents work well in that…
+- [bmad-qa-generate-e2e-tests](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-qa-generate-e2e-tests/SKILL.md) `skills/method/bmad-qa-generate-e2e-tests`: Add end-to-end and API tests for features that already work, following the project's existing test harness. Use when th…
+- [bmad-retrospective](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-retrospective/SKILL.md) `skills/method/bmad-retrospective`: Review a finished epic folder in the ticket tree against the evidence it left behind — the epic file, each ticket's sto…
+- [bmad-walkthrough](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmad-walkthrough/SKILL.md) `skills/method/bmad-walkthrough`: Guide a human review of a commit, PR, file, or directory. Use when invoked by name
+- [bmod-method](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/method/bmod-method/SKILL.md) `skills/method/bmod-method`: Required bmod metadata. Never invoke this skill.
+- [bmad-eval](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/toolsmith/bmad-eval/SKILL.md) `skills/toolsmith/bmad-eval`: Runs the evals of a BMad skill through the agent harness the user works in and reports what they show: baseline against…
+- [decision-record](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/toolsmith/bmad-toolsmith/shapes/plain-skill/assets/sample-skill/SKILL.md) `skills/toolsmith/bmad-toolsmith/shapes/plain-skill/assets/sample-skill`: Writes an architecture decision record (ADR). Use when the user says "record this decision", "write an ADR" or "we deci…
+- [bmad-toolsmith](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/toolsmith/bmad-toolsmith/SKILL.md) `skills/toolsmith/bmad-toolsmith`: Smithy the Toolsmith builds and maintains BMad skills, agents and modules. Use when the user asks for Smithy or says "b…
+- [bmod-toolsmith](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/skills/toolsmith/bmod-toolsmith/SKILL.md) `skills/toolsmith/bmod-toolsmith`: Required bmod metadata. Never invoke this skill.
+- [deprecated-shim](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/tools/tests/fixtures/validate-skills/deprecated-shim/SKILL.md) `tools/tests/fixtures/validate-skills/deprecated-shim`: DEPRECATED — consolidated into bmad-foo; this skill will be removed in v7 in favor of `bmad-foo`.
+- [missing-trigger](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/tools/tests/fixtures/validate-skills/missing-trigger/SKILL.md) `tools/tests/fixtures/validate-skills/missing-trigger`: Generates a thing and writes it to disk for the user.
+- [with-trigger](https://github.com/bmad-code-org/BMAD-METHOD/blob/main/tools/tests/fixtures/validate-skills/with-trigger/SKILL.md) `tools/tests/fixtures/validate-skills/with-trigger`: Generates a thing and writes it to disk. Use when the user asks to scaffold a thing.
 
 ## [wshobson/agents](https://github.com/wshobson/agents)
 
-44.0k stars, 186 skills, MIT
+44.1k stars, 186 skills, MIT
 
 _Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with valid…_
 
-- [screen-reader-testing](https://github.com/wshobson/agents/blob/main/plugins/accessibility-compliance/skills/screen-reader-testing/SKILL.md) `plugins/accessibility-compliance/skills/screen-reader-testing`
-- [wcag-audit-patterns](https://github.com/wshobson/agents/blob/main/plugins/accessibility-compliance/skills/wcag-audit-patterns/SKILL.md) `plugins/accessibility-compliance/skills/wcag-audit-patterns`
-- [multi-reviewer-patterns](https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/multi-reviewer-patterns/SKILL.md) `plugins/agent-teams/skills/multi-reviewer-patterns`
-- [parallel-debugging](https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/parallel-debugging/SKILL.md) `plugins/agent-teams/skills/parallel-debugging`
-- [parallel-feature-development](https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/parallel-feature-development/SKILL.md) `plugins/agent-teams/skills/parallel-feature-development`
-- [task-coordination-strategies](https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/task-coordination-strategies/SKILL.md) `plugins/agent-teams/skills/task-coordination-strategies`
-- [team-communication-protocols](https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/team-communication-protocols/SKILL.md) `plugins/agent-teams/skills/team-communication-protocols`
-- [team-composition-patterns](https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/team-composition-patterns/SKILL.md) `plugins/agent-teams/skills/team-composition-patterns`
-- [fastapi-templates](https://github.com/wshobson/agents/blob/main/plugins/api-scaffolding/skills/fastapi-templates/SKILL.md) `plugins/api-scaffolding/skills/fastapi-templates`
-- [avoid-ai-writing](https://github.com/wshobson/agents/blob/main/plugins/avoid-ai-writing/skills/avoid-ai-writing/SKILL.md) `plugins/avoid-ai-writing/skills/avoid-ai-writing`
-- [api-design-principles](https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/api-design-principles/SKILL.md) `plugins/backend-development/skills/api-design-principles`
-- [architecture-patterns](https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/architecture-patterns/SKILL.md) `plugins/backend-development/skills/architecture-patterns`
-- [cqrs-implementation](https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/cqrs-implementation/SKILL.md) `plugins/backend-development/skills/cqrs-implementation`
-- [event-store-design](https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/event-store-design/SKILL.md) `plugins/backend-development/skills/event-store-design`
-- [microservices-patterns](https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/microservices-patterns/SKILL.md) `plugins/backend-development/skills/microservices-patterns`
-- [projection-patterns](https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/projection-patterns/SKILL.md) `plugins/backend-development/skills/projection-patterns`
-- [saga-orchestration](https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/saga-orchestration/SKILL.md) `plugins/backend-development/skills/saga-orchestration`
-- [temporal-python-testing](https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/temporal-python-testing/SKILL.md) `plugins/backend-development/skills/temporal-python-testing`
-- [workflow-orchestration-patterns](https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/workflow-orchestration-patterns/SKILL.md) `plugins/backend-development/skills/workflow-orchestration-patterns`
-- [before-you-build](https://github.com/wshobson/agents/blob/main/plugins/before-you-build/skills/before-you-build/SKILL.md) `plugins/before-you-build/skills/before-you-build`
-- [block-no-verify-hook](https://github.com/wshobson/agents/blob/main/plugins/block-no-verify/skills/block-no-verify-hook/SKILL.md) `plugins/block-no-verify/skills/block-no-verify-hook`
-- [defi-protocol-templates](https://github.com/wshobson/agents/blob/main/plugins/blockchain-web3/skills/defi-protocol-templates/SKILL.md) `plugins/blockchain-web3/skills/defi-protocol-templates`
-- [nft-standards](https://github.com/wshobson/agents/blob/main/plugins/blockchain-web3/skills/nft-standards/SKILL.md) `plugins/blockchain-web3/skills/nft-standards`
-- [solidity-security](https://github.com/wshobson/agents/blob/main/plugins/blockchain-web3/skills/solidity-security/SKILL.md) `plugins/blockchain-web3/skills/solidity-security`
-- [web3-testing](https://github.com/wshobson/agents/blob/main/plugins/blockchain-web3/skills/web3-testing/SKILL.md) `plugins/blockchain-web3/skills/web3-testing`
-- [brand-landingpage](https://github.com/wshobson/agents/blob/main/plugins/brand-landingpage/skills/brand-landingpage/SKILL.md) `plugins/brand-landingpage/skills/brand-landingpage`
-- [data-storytelling](https://github.com/wshobson/agents/blob/main/plugins/business-analytics/skills/data-storytelling/SKILL.md) `plugins/business-analytics/skills/data-storytelling`
-- [kpi-dashboard-design](https://github.com/wshobson/agents/blob/main/plugins/business-analytics/skills/kpi-dashboard-design/SKILL.md) `plugins/business-analytics/skills/kpi-dashboard-design`
-- [deployment-pipeline-design](https://github.com/wshobson/agents/blob/main/plugins/cicd-automation/skills/deployment-pipeline-design/SKILL.md) `plugins/cicd-automation/skills/deployment-pipeline-design`
-- [github-actions-templates](https://github.com/wshobson/agents/blob/main/plugins/cicd-automation/skills/github-actions-templates/SKILL.md) `plugins/cicd-automation/skills/github-actions-templates`
-- [gitlab-ci-patterns](https://github.com/wshobson/agents/blob/main/plugins/cicd-automation/skills/gitlab-ci-patterns/SKILL.md) `plugins/cicd-automation/skills/gitlab-ci-patterns`
-- [secrets-management](https://github.com/wshobson/agents/blob/main/plugins/cicd-automation/skills/secrets-management/SKILL.md) `plugins/cicd-automation/skills/secrets-management`
-- [cost-optimization](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/cost-optimization/SKILL.md) `plugins/cloud-infrastructure/skills/cost-optimization`
-- [hybrid-cloud-networking](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/hybrid-cloud-networking/SKILL.md) `plugins/cloud-infrastructure/skills/hybrid-cloud-networking`
-- [istio-traffic-management](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/istio-traffic-management/SKILL.md) `plugins/cloud-infrastructure/skills/istio-traffic-management`
-- [linkerd-patterns](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/linkerd-patterns/SKILL.md) `plugins/cloud-infrastructure/skills/linkerd-patterns`
-- [mtls-configuration](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/mtls-configuration/SKILL.md) `plugins/cloud-infrastructure/skills/mtls-configuration`
-- [multi-cloud-architecture](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/multi-cloud-architecture/SKILL.md) `plugins/cloud-infrastructure/skills/multi-cloud-architecture`
-- [service-mesh-observability](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/service-mesh-observability/SKILL.md) `plugins/cloud-infrastructure/skills/service-mesh-observability`
-- [terraform-module-library](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/terraform-module-library/SKILL.md) `plugins/cloud-infrastructure/skills/terraform-module-library`
-- [context-driven-development](https://github.com/wshobson/agents/blob/main/plugins/conductor/skills/context-driven-development/SKILL.md) `plugins/conductor/skills/context-driven-development`
-- [track-management](https://github.com/wshobson/agents/blob/main/plugins/conductor/skills/track-management/SKILL.md) `plugins/conductor/skills/track-management`
-- [workflow-patterns](https://github.com/wshobson/agents/blob/main/plugins/conductor/skills/workflow-patterns/SKILL.md) `plugins/conductor/skills/workflow-patterns`
-- [social-evidence-research](https://github.com/wshobson/agents/blob/main/plugins/content-marketing/skills/social-evidence-research/SKILL.md) `plugins/content-marketing/skills/social-evidence-research`
-- [airflow-dag-patterns](https://github.com/wshobson/agents/blob/main/plugins/data-engineering/skills/airflow-dag-patterns/SKILL.md) `plugins/data-engineering/skills/airflow-dag-patterns`
-- [data-quality-frameworks](https://github.com/wshobson/agents/blob/main/plugins/data-engineering/skills/data-quality-frameworks/SKILL.md) `plugins/data-engineering/skills/data-quality-frameworks`
-- [dbt-transformation-patterns](https://github.com/wshobson/agents/blob/main/plugins/data-engineering/skills/dbt-transformation-patterns/SKILL.md) `plugins/data-engineering/skills/dbt-transformation-patterns`
-- [spark-optimization](https://github.com/wshobson/agents/blob/main/plugins/data-engineering/skills/spark-optimization/SKILL.md) `plugins/data-engineering/skills/spark-optimization`
-- [postgresql-table-design](https://github.com/wshobson/agents/blob/main/plugins/database-design/skills/postgresql-table-design/SKILL.md) `plugins/database-design/skills/postgresql-table-design`
-- [auth-implementation-patterns](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/auth-implementation-patterns/SKILL.md) `plugins/developer-essentials/skills/auth-implementation-patterns`
-- [bazel-build-optimization](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/bazel-build-optimization/SKILL.md) `plugins/developer-essentials/skills/bazel-build-optimization`
-- [code-review-excellence](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/code-review-excellence/SKILL.md) `plugins/developer-essentials/skills/code-review-excellence`
-- [debugging-strategies](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/debugging-strategies/SKILL.md) `plugins/developer-essentials/skills/debugging-strategies`
-- [e2e-testing-patterns](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/e2e-testing-patterns/SKILL.md) `plugins/developer-essentials/skills/e2e-testing-patterns`
-- [error-handling-patterns](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/error-handling-patterns/SKILL.md) `plugins/developer-essentials/skills/error-handling-patterns`
-- [git-advanced-workflows](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/git-advanced-workflows/SKILL.md) `plugins/developer-essentials/skills/git-advanced-workflows`
-- [monorepo-management](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/monorepo-management/SKILL.md) `plugins/developer-essentials/skills/monorepo-management`
-- [nx-workspace-patterns](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/nx-workspace-patterns/SKILL.md) `plugins/developer-essentials/skills/nx-workspace-patterns`
-- [sql-optimization-patterns](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/sql-optimization-patterns/SKILL.md) `plugins/developer-essentials/skills/sql-optimization-patterns`
-- [turborepo-caching](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/turborepo-caching/SKILL.md) `plugins/developer-essentials/skills/turborepo-caching`
-- [spark-environment-setup](https://github.com/wshobson/agents/blob/main/plugins/dgx-spark-ops/skills/spark-environment-setup/SKILL.md) `plugins/dgx-spark-ops/skills/spark-environment-setup`
-- [spark-memory-thermal-ops](https://github.com/wshobson/agents/blob/main/plugins/dgx-spark-ops/skills/spark-memory-thermal-ops/SKILL.md) `plugins/dgx-spark-ops/skills/spark-memory-thermal-ops`
-- [spark-training-gotchas](https://github.com/wshobson/agents/blob/main/plugins/dgx-spark-ops/skills/spark-training-gotchas/SKILL.md) `plugins/dgx-spark-ops/skills/spark-training-gotchas`
-- [architecture-decision-records](https://github.com/wshobson/agents/blob/main/plugins/documentation-generation/skills/architecture-decision-records/SKILL.md) `plugins/documentation-generation/skills/architecture-decision-records`
-- [changelog-automation](https://github.com/wshobson/agents/blob/main/plugins/documentation-generation/skills/changelog-automation/SKILL.md) `plugins/documentation-generation/skills/changelog-automation`
-- [openapi-spec-generation](https://github.com/wshobson/agents/blob/main/plugins/documentation-generation/skills/openapi-spec-generation/SKILL.md) `plugins/documentation-generation/skills/openapi-spec-generation`
-- [grounded-vault](https://github.com/wshobson/agents/blob/main/plugins/documentation-standards/skills/grounded-vault/SKILL.md) `plugins/documentation-standards/skills/grounded-vault`
-- [hads](https://github.com/wshobson/agents/blob/main/plugins/documentation-standards/skills/hads/SKILL.md) `plugins/documentation-standards/skills/hads`
-- [dotnet-backend-patterns](https://github.com/wshobson/agents/blob/main/plugins/dotnet-contribution/skills/dotnet-backend-patterns/SKILL.md) `plugins/dotnet-contribution/skills/dotnet-backend-patterns`
-- [file-conversion](https://github.com/wshobson/agents/blob/main/plugins/file-conversion/skills/file-conversion/SKILL.md) `plugins/file-conversion/skills/file-conversion`
-- [angular-migration](https://github.com/wshobson/agents/blob/main/plugins/framework-migration/skills/angular-migration/SKILL.md) `plugins/framework-migration/skills/angular-migration`
-- [database-migration](https://github.com/wshobson/agents/blob/main/plugins/framework-migration/skills/database-migration/SKILL.md) `plugins/framework-migration/skills/database-migration`
-- [dependency-upgrade](https://github.com/wshobson/agents/blob/main/plugins/framework-migration/skills/dependency-upgrade/SKILL.md) `plugins/framework-migration/skills/dependency-upgrade`
-- [react-modernization](https://github.com/wshobson/agents/blob/main/plugins/framework-migration/skills/react-modernization/SKILL.md) `plugins/framework-migration/skills/react-modernization`
-- [nextjs-app-router-patterns](https://github.com/wshobson/agents/blob/main/plugins/frontend-mobile-development/skills/nextjs-app-router-patterns/SKILL.md) `plugins/frontend-mobile-development/skills/nextjs-app-router-patterns`
-- [react-native-architecture](https://github.com/wshobson/agents/blob/main/plugins/frontend-mobile-development/skills/react-native-architecture/SKILL.md) `plugins/frontend-mobile-development/skills/react-native-architecture`
-- [react-state-management](https://github.com/wshobson/agents/blob/main/plugins/frontend-mobile-development/skills/react-state-management/SKILL.md) `plugins/frontend-mobile-development/skills/react-state-management`
-- [tailwind-design-system](https://github.com/wshobson/agents/blob/main/plugins/frontend-mobile-development/skills/tailwind-design-system/SKILL.md) `plugins/frontend-mobile-development/skills/tailwind-design-system`
-- [godot-gdscript-patterns](https://github.com/wshobson/agents/blob/main/plugins/game-development/skills/godot-gdscript-patterns/SKILL.md) `plugins/game-development/skills/godot-gdscript-patterns`
-- [unity-ecs-patterns](https://github.com/wshobson/agents/blob/main/plugins/game-development/skills/unity-ecs-patterns/SKILL.md) `plugins/game-development/skills/unity-ecs-patterns`
-- [hermes-tweet](https://github.com/wshobson/agents/blob/main/plugins/hermes-tweet/skills/hermes-tweet/SKILL.md) `plugins/hermes-tweet/skills/hermes-tweet`
-- [employment-contract-templates](https://github.com/wshobson/agents/blob/main/plugins/hr-legal-compliance/skills/employment-contract-templates/SKILL.md) `plugins/hr-legal-compliance/skills/employment-contract-templates`
-- [gdpr-data-handling](https://github.com/wshobson/agents/blob/main/plugins/hr-legal-compliance/skills/gdpr-data-handling/SKILL.md) `plugins/hr-legal-compliance/skills/gdpr-data-handling`
-- [connectivity-triage](https://github.com/wshobson/agents/blob/main/plugins/incident-response/skills/connectivity-triage/SKILL.md) `plugins/incident-response/skills/connectivity-triage`
-- [incident-runbook-templates](https://github.com/wshobson/agents/blob/main/plugins/incident-response/skills/incident-runbook-templates/SKILL.md) `plugins/incident-response/skills/incident-runbook-templates`
-- [on-call-handoff-patterns](https://github.com/wshobson/agents/blob/main/plugins/incident-response/skills/on-call-handoff-patterns/SKILL.md) `plugins/incident-response/skills/on-call-handoff-patterns`
-- [postmortem-writing](https://github.com/wshobson/agents/blob/main/plugins/incident-response/skills/postmortem-writing/SKILL.md) `plugins/incident-response/skills/postmortem-writing`
-- [javascript-testing-patterns](https://github.com/wshobson/agents/blob/main/plugins/javascript-typescript/skills/javascript-testing-patterns/SKILL.md) `plugins/javascript-typescript/skills/javascript-testing-patterns`
-- [modern-javascript-patterns](https://github.com/wshobson/agents/blob/main/plugins/javascript-typescript/skills/modern-javascript-patterns/SKILL.md) `plugins/javascript-typescript/skills/modern-javascript-patterns`
-- [nodejs-backend-patterns](https://github.com/wshobson/agents/blob/main/plugins/javascript-typescript/skills/nodejs-backend-patterns/SKILL.md) `plugins/javascript-typescript/skills/nodejs-backend-patterns`
-- [typescript-advanced-types](https://github.com/wshobson/agents/blob/main/plugins/javascript-typescript/skills/typescript-advanced-types/SKILL.md) `plugins/javascript-typescript/skills/typescript-advanced-types`
-- [gitops-workflow](https://github.com/wshobson/agents/blob/main/plugins/kubernetes-operations/skills/gitops-workflow/SKILL.md) `plugins/kubernetes-operations/skills/gitops-workflow`
-- [helm-chart-scaffolding](https://github.com/wshobson/agents/blob/main/plugins/kubernetes-operations/skills/helm-chart-scaffolding/SKILL.md) `plugins/kubernetes-operations/skills/helm-chart-scaffolding`
-- [k8s-manifest-generator](https://github.com/wshobson/agents/blob/main/plugins/kubernetes-operations/skills/k8s-manifest-generator/SKILL.md) `plugins/kubernetes-operations/skills/k8s-manifest-generator`
-- [k8s-security-policies](https://github.com/wshobson/agents/blob/main/plugins/kubernetes-operations/skills/k8s-security-policies/SKILL.md) `plugins/kubernetes-operations/skills/k8s-security-policies`
-- [embedding-strategies](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/embedding-strategies/SKILL.md) `plugins/llm-application-dev/skills/embedding-strategies`
-- [hybrid-search-implementation](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/hybrid-search-implementation/SKILL.md) `plugins/llm-application-dev/skills/hybrid-search-implementation`
-- [langchain-architecture](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/langchain-architecture/SKILL.md) `plugins/llm-application-dev/skills/langchain-architecture`
-- [llm-evaluation](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/llm-evaluation/SKILL.md) `plugins/llm-application-dev/skills/llm-evaluation`
-- [prompt-engineering-patterns](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/prompt-engineering-patterns/SKILL.md) `plugins/llm-application-dev/skills/prompt-engineering-patterns`
-- [rag-implementation](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/rag-implementation/SKILL.md) `plugins/llm-application-dev/skills/rag-implementation`
-- [similarity-search-patterns](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/similarity-search-patterns/SKILL.md) `plugins/llm-application-dev/skills/similarity-search-patterns`
-- [vector-index-tuning](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/vector-index-tuning/SKILL.md) `plugins/llm-application-dev/skills/vector-index-tuning`
-- [checkpoint-promotion](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/checkpoint-promotion/SKILL.md) `plugins/llm-finetuning/skills/checkpoint-promotion`
-- [dataset-curation](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/dataset-curation/SKILL.md) `plugins/llm-finetuning/skills/dataset-curation`
-- [eval-harness-first](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/eval-harness-first/SKILL.md) `plugins/llm-finetuning/skills/eval-harness-first`
-- [finetuning-method-selection](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/finetuning-method-selection/SKILL.md) `plugins/llm-finetuning/skills/finetuning-method-selection`
-- [grpo-rlvr-training](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/grpo-rlvr-training/SKILL.md) `plugins/llm-finetuning/skills/grpo-rlvr-training`
-- [lora-qlora-recipes](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/lora-qlora-recipes/SKILL.md) `plugins/llm-finetuning/skills/lora-qlora-recipes`
-- [preference-optimization](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/preference-optimization/SKILL.md) `plugins/llm-finetuning/skills/preference-optimization`
-- [quantized-export](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/quantized-export/SKILL.md) `plugins/llm-finetuning/skills/quantized-export`
-- [trace-to-training-data](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/trace-to-training-data/SKILL.md) `plugins/llm-finetuning/skills/trace-to-training-data`
-- [vision-sft](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/vision-sft/SKILL.md) `plugins/llm-finetuning/skills/vision-sft`
-- [ml-pipeline-workflow](https://github.com/wshobson/agents/blob/main/plugins/machine-learning-ops/skills/ml-pipeline-workflow/SKILL.md) `plugins/machine-learning-ops/skills/ml-pipeline-workflow`
-- [recsys-pipeline-architect](https://github.com/wshobson/agents/blob/main/plugins/machine-learning-ops/skills/recsys-pipeline-architect/SKILL.md) `plugins/machine-learning-ops/skills/recsys-pipeline-architect`
-- [shot-sheet-qc](https://github.com/wshobson/agents/blob/main/plugins/motion-design/skills/shot-sheet-qc/SKILL.md) `plugins/motion-design/skills/shot-sheet-qc`
-- [distributed-tracing](https://github.com/wshobson/agents/blob/main/plugins/observability-monitoring/skills/distributed-tracing/SKILL.md) `plugins/observability-monitoring/skills/distributed-tracing`
-- [grafana-dashboards](https://github.com/wshobson/agents/blob/main/plugins/observability-monitoring/skills/grafana-dashboards/SKILL.md) `plugins/observability-monitoring/skills/grafana-dashboards`
-- [prometheus-configuration](https://github.com/wshobson/agents/blob/main/plugins/observability-monitoring/skills/prometheus-configuration/SKILL.md) `plugins/observability-monitoring/skills/prometheus-configuration`
-- [slo-implementation](https://github.com/wshobson/agents/blob/main/plugins/observability-monitoring/skills/slo-implementation/SKILL.md) `plugins/observability-monitoring/skills/slo-implementation`
-- [billing-automation](https://github.com/wshobson/agents/blob/main/plugins/payment-processing/skills/billing-automation/SKILL.md) `plugins/payment-processing/skills/billing-automation`
-- [paypal-integration](https://github.com/wshobson/agents/blob/main/plugins/payment-processing/skills/paypal-integration/SKILL.md) `plugins/payment-processing/skills/paypal-integration`
-- [pci-compliance](https://github.com/wshobson/agents/blob/main/plugins/payment-processing/skills/pci-compliance/SKILL.md) `plugins/payment-processing/skills/pci-compliance`
-- [stripe-integration](https://github.com/wshobson/agents/blob/main/plugins/payment-processing/skills/stripe-integration/SKILL.md) `plugins/payment-processing/skills/stripe-integration`
-- [evaluation-methodology](https://github.com/wshobson/agents/blob/main/plugins/plugin-eval/skills/evaluation-methodology/SKILL.md) `plugins/plugin-eval/skills/evaluation-methodology`
-- [pptx-deck-context](https://github.com/wshobson/agents/blob/main/plugins/pptx-deck-creation/skills/pptx-deck-context/SKILL.md) `plugins/pptx-deck-creation/skills/pptx-deck-context`
-- [pptx-quality-gates](https://github.com/wshobson/agents/blob/main/plugins/pptx-deck-creation/skills/pptx-quality-gates/SKILL.md) `plugins/pptx-deck-creation/skills/pptx-quality-gates`
-- [pptx-reference-deck-analysis](https://github.com/wshobson/agents/blob/main/plugins/pptx-deck-creation/skills/pptx-reference-deck-analysis/SKILL.md) `plugins/pptx-deck-creation/skills/pptx-reference-deck-analysis`
-- [pptx-slide-specification](https://github.com/wshobson/agents/blob/main/plugins/pptx-deck-creation/skills/pptx-slide-specification/SKILL.md) `plugins/pptx-deck-creation/skills/pptx-slide-specification`
-- [pptx-visual-assets](https://github.com/wshobson/agents/blob/main/plugins/pptx-deck-creation/skills/pptx-visual-assets/SKILL.md) `plugins/pptx-deck-creation/skills/pptx-visual-assets`
-- [protect-mcp-setup](https://github.com/wshobson/agents/blob/main/plugins/protect-mcp/skills/protect-mcp-setup/SKILL.md) `plugins/protect-mcp/skills/protect-mcp-setup`
-- [async-python-patterns](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/async-python-patterns/SKILL.md) `plugins/python-development/skills/async-python-patterns`
-- [python-anti-patterns](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-anti-patterns/SKILL.md) `plugins/python-development/skills/python-anti-patterns`
-- [python-background-jobs](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-background-jobs/SKILL.md) `plugins/python-development/skills/python-background-jobs`
-- [python-code-style](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-code-style/SKILL.md) `plugins/python-development/skills/python-code-style`
-- [python-configuration](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-configuration/SKILL.md) `plugins/python-development/skills/python-configuration`
-- [python-design-patterns](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-design-patterns/SKILL.md) `plugins/python-development/skills/python-design-patterns`
-- [python-error-handling](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-error-handling/SKILL.md) `plugins/python-development/skills/python-error-handling`
-- [python-observability](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-observability/SKILL.md) `plugins/python-development/skills/python-observability`
-- [python-packaging](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-packaging/SKILL.md) `plugins/python-development/skills/python-packaging`
-- [python-performance-optimization](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-performance-optimization/SKILL.md) `plugins/python-development/skills/python-performance-optimization`
-- [python-project-structure](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-project-structure/SKILL.md) `plugins/python-development/skills/python-project-structure`
-- [python-resilience](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-resilience/SKILL.md) `plugins/python-development/skills/python-resilience`
-- [python-resource-management](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-resource-management/SKILL.md) `plugins/python-development/skills/python-resource-management`
-- [python-testing-patterns](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-testing-patterns/SKILL.md) `plugins/python-development/skills/python-testing-patterns`
-- [python-type-safety](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-type-safety/SKILL.md) `plugins/python-development/skills/python-type-safety`
-- [uv-package-manager](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/uv-package-manager/SKILL.md) `plugins/python-development/skills/uv-package-manager`
-- [backtesting-frameworks](https://github.com/wshobson/agents/blob/main/plugins/quantitative-trading/skills/backtesting-frameworks/SKILL.md) `plugins/quantitative-trading/skills/backtesting-frameworks`
-- [risk-metrics-calculation](https://github.com/wshobson/agents/blob/main/plugins/quantitative-trading/skills/risk-metrics-calculation/SKILL.md) `plugins/quantitative-trading/skills/risk-metrics-calculation`
-- [anti-reversing-techniques](https://github.com/wshobson/agents/blob/main/plugins/reverse-engineering/skills/anti-reversing-techniques/SKILL.md) `plugins/reverse-engineering/skills/anti-reversing-techniques`
-- [binary-analysis-patterns](https://github.com/wshobson/agents/blob/main/plugins/reverse-engineering/skills/binary-analysis-patterns/SKILL.md) `plugins/reverse-engineering/skills/binary-analysis-patterns`
-- [memory-forensics](https://github.com/wshobson/agents/blob/main/plugins/reverse-engineering/skills/memory-forensics/SKILL.md) `plugins/reverse-engineering/skills/memory-forensics`
-- [protocol-reverse-engineering](https://github.com/wshobson/agents/blob/main/plugins/reverse-engineering/skills/protocol-reverse-engineering/SKILL.md) `plugins/reverse-engineering/skills/protocol-reverse-engineering`
-- [review-agent-setup](https://github.com/wshobson/agents/blob/main/plugins/review-agent-governance/skills/review-agent-setup/SKILL.md) `plugins/review-agent-governance/skills/review-agent-setup`
-- [attack-tree-construction](https://github.com/wshobson/agents/blob/main/plugins/security-scanning/skills/attack-tree-construction/SKILL.md) `plugins/security-scanning/skills/attack-tree-construction`
-- [sast-configuration](https://github.com/wshobson/agents/blob/main/plugins/security-scanning/skills/sast-configuration/SKILL.md) `plugins/security-scanning/skills/sast-configuration`
-- [security-requirement-extraction](https://github.com/wshobson/agents/blob/main/plugins/security-scanning/skills/security-requirement-extraction/SKILL.md) `plugins/security-scanning/skills/security-requirement-extraction`
-- [stride-analysis-patterns](https://github.com/wshobson/agents/blob/main/plugins/security-scanning/skills/stride-analysis-patterns/SKILL.md) `plugins/security-scanning/skills/stride-analysis-patterns`
-- [threat-mitigation-mapping](https://github.com/wshobson/agents/blob/main/plugins/security-scanning/skills/threat-mitigation-mapping/SKILL.md) `plugins/security-scanning/skills/threat-mitigation-mapping`
-- [bash-defensive-patterns](https://github.com/wshobson/agents/blob/main/plugins/shell-scripting/skills/bash-defensive-patterns/SKILL.md) `plugins/shell-scripting/skills/bash-defensive-patterns`
-- [bats-testing-patterns](https://github.com/wshobson/agents/blob/main/plugins/shell-scripting/skills/bats-testing-patterns/SKILL.md) `plugins/shell-scripting/skills/bats-testing-patterns`
-- [shellcheck-configuration](https://github.com/wshobson/agents/blob/main/plugins/shell-scripting/skills/shellcheck-configuration/SKILL.md) `plugins/shell-scripting/skills/shellcheck-configuration`
-- [scan](https://github.com/wshobson/agents/blob/main/plugins/ship-mate/skills/scan/SKILL.md) `plugins/ship-mate/skills/scan`
-- [signed-audit-trails-recipe](https://github.com/wshobson/agents/blob/main/plugins/signed-audit-trails/skills/signed-audit-trails-recipe/SKILL.md) `plugins/signed-audit-trails/skills/signed-audit-trails-recipe`
-- [ai-debt-detector](https://github.com/wshobson/agents/blob/main/plugins/skill-forge-essentials/skills/ai-debt-detector/SKILL.md) `plugins/skill-forge-essentials/skills/ai-debt-detector`
-- [session-guard](https://github.com/wshobson/agents/blob/main/plugins/skill-forge-essentials/skills/session-guard/SKILL.md) `plugins/skill-forge-essentials/skills/session-guard`
-- [visual-edit-precision](https://github.com/wshobson/agents/blob/main/plugins/skill-forge-essentials/skills/visual-edit-precision/SKILL.md) `plugins/skill-forge-essentials/skills/visual-edit-precision`
-- [social-publishing](https://github.com/wshobson/agents/blob/main/plugins/social-publishing/skills/social-publishing/SKILL.md) `plugins/social-publishing/skills/social-publishing`
-- [competitive-landscape](https://github.com/wshobson/agents/blob/main/plugins/startup-business-analyst/skills/competitive-landscape/SKILL.md) `plugins/startup-business-analyst/skills/competitive-landscape`
-- [market-sizing-analysis](https://github.com/wshobson/agents/blob/main/plugins/startup-business-analyst/skills/market-sizing-analysis/SKILL.md) `plugins/startup-business-analyst/skills/market-sizing-analysis`
-- [startup-financial-modeling](https://github.com/wshobson/agents/blob/main/plugins/startup-business-analyst/skills/startup-financial-modeling/SKILL.md) `plugins/startup-business-analyst/skills/startup-financial-modeling`
-- [startup-metrics-framework](https://github.com/wshobson/agents/blob/main/plugins/startup-business-analyst/skills/startup-metrics-framework/SKILL.md) `plugins/startup-business-analyst/skills/startup-metrics-framework`
-- [team-composition-analysis](https://github.com/wshobson/agents/blob/main/plugins/startup-business-analyst/skills/team-composition-analysis/SKILL.md) `plugins/startup-business-analyst/skills/team-composition-analysis`
-- [superself](https://github.com/wshobson/agents/blob/main/plugins/superself/skills/superself/SKILL.md) `plugins/superself/skills/superself`
-- [go-concurrency-patterns](https://github.com/wshobson/agents/blob/main/plugins/systems-programming/skills/go-concurrency-patterns/SKILL.md) `plugins/systems-programming/skills/go-concurrency-patterns`
-- [memory-safety-patterns](https://github.com/wshobson/agents/blob/main/plugins/systems-programming/skills/memory-safety-patterns/SKILL.md) `plugins/systems-programming/skills/memory-safety-patterns`
-- [rust-async-patterns](https://github.com/wshobson/agents/blob/main/plugins/systems-programming/skills/rust-async-patterns/SKILL.md) `plugins/systems-programming/skills/rust-async-patterns`
-- [accessibility-compliance](https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/accessibility-compliance/SKILL.md) `plugins/ui-design/skills/accessibility-compliance`
-- [design-system-patterns](https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/design-system-patterns/SKILL.md) `plugins/ui-design/skills/design-system-patterns`
-- [interaction-design](https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/interaction-design/SKILL.md) `plugins/ui-design/skills/interaction-design`
-- [mobile-android-design](https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/mobile-android-design/SKILL.md) `plugins/ui-design/skills/mobile-android-design`
-- [mobile-ios-design](https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/mobile-ios-design/SKILL.md) `plugins/ui-design/skills/mobile-ios-design`
-- [react-native-design](https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/react-native-design/SKILL.md) `plugins/ui-design/skills/react-native-design`
-- [responsive-design](https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/responsive-design/SKILL.md) `plugins/ui-design/skills/responsive-design`
-- [visual-design-foundations](https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/visual-design-foundations/SKILL.md) `plugins/ui-design/skills/visual-design-foundations`
-- [web-component-design](https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/web-component-design/SKILL.md) `plugins/ui-design/skills/web-component-design`
+- [screen-reader-testing](https://github.com/wshobson/agents/blob/main/plugins/accessibility-compliance/skills/screen-reader-testing/SKILL.md) `plugins/accessibility-compliance/skills/screen-reader-testing`: Test web applications with screen readers including VoiceOver, NVDA, and JAWS. Use when validating screen reader compat…
+- [wcag-audit-patterns](https://github.com/wshobson/agents/blob/main/plugins/accessibility-compliance/skills/wcag-audit-patterns/SKILL.md) `plugins/accessibility-compliance/skills/wcag-audit-patterns`: Conduct WCAG 2.2 accessibility audits with automated testing, manual verification, and remediation guidance. Use when a…
+- [multi-reviewer-patterns](https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/multi-reviewer-patterns/SKILL.md) `plugins/agent-teams/skills/multi-reviewer-patterns`: Coordinate parallel code reviews across multiple quality dimensions with finding deduplication, severity calibration, a…
+- [parallel-debugging](https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/parallel-debugging/SKILL.md) `plugins/agent-teams/skills/parallel-debugging`: Debug complex issues using competing hypotheses with parallel investigation, evidence collection, and root cause arbitr…
+- [parallel-feature-development](https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/parallel-feature-development/SKILL.md) `plugins/agent-teams/skills/parallel-feature-development`: Coordinate parallel feature development with file ownership strategies, conflict avoidance rules, and integration patte…
+- [task-coordination-strategies](https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/task-coordination-strategies/SKILL.md) `plugins/agent-teams/skills/task-coordination-strategies`: Decompose complex tasks, design dependency graphs, and coordinate multi-agent work with proper task descriptions and wo…
+- [team-communication-protocols](https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/team-communication-protocols/SKILL.md) `plugins/agent-teams/skills/team-communication-protocols`: Structured messaging protocols for agent team communication including message type selection, plan approval, shutdown p…
+- [team-composition-patterns](https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/team-composition-patterns/SKILL.md) `plugins/agent-teams/skills/team-composition-patterns`: Design optimal agent team compositions with sizing heuristics, preset configurations, and agent type selection. Use thi…
+- [fastapi-templates](https://github.com/wshobson/agents/blob/main/plugins/api-scaffolding/skills/fastapi-templates/SKILL.md) `plugins/api-scaffolding/skills/fastapi-templates`: Create production-ready FastAPI projects with async patterns, dependency injection, and comprehensive error handling. U…
+- [avoid-ai-writing](https://github.com/wshobson/agents/blob/main/plugins/avoid-ai-writing/skills/avoid-ai-writing/SKILL.md) `plugins/avoid-ai-writing/skills/avoid-ai-writing`: Audit and rewrite prose so it stops reading as machine-generated. Use this skill when asked to remove AI-isms, clean up…
+- [api-design-principles](https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/api-design-principles/SKILL.md) `plugins/backend-development/skills/api-design-principles`: Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs that delight develope…
+- [architecture-patterns](https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/architecture-patterns/SKILL.md) `plugins/backend-development/skills/architecture-patterns`: Implement proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven…
+- [cqrs-implementation](https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/cqrs-implementation/SKILL.md) `plugins/backend-development/skills/cqrs-implementation`: Implement Command Query Responsibility Segregation for scalable architectures. Use when separating read and write model…
+- [event-store-design](https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/event-store-design/SKILL.md) `plugins/backend-development/skills/event-store-design`: Design and implement event stores for event-sourced systems. Use when building event sourcing infrastructure, choosing…
+- [microservices-patterns](https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/microservices-patterns/SKILL.md) `plugins/backend-development/skills/microservices-patterns`: Design microservices architectures with service boundaries, event-driven communication, and resilience patterns. Use wh…
+- [projection-patterns](https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/projection-patterns/SKILL.md) `plugins/backend-development/skills/projection-patterns`: Build read models and projections from event streams. Use when implementing CQRS read sides, building materialized view…
+- [saga-orchestration](https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/saga-orchestration/SKILL.md) `plugins/backend-development/skills/saga-orchestration`: Implement saga patterns for distributed transactions and cross-aggregate workflows. Use this skill when implementing di…
+- [temporal-python-testing](https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/temporal-python-testing/SKILL.md) `plugins/backend-development/skills/temporal-python-testing`: Test Temporal workflows with pytest, time-skipping, and mocking strategies. Covers unit testing, integration testing, r…
+- [workflow-orchestration-patterns](https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/workflow-orchestration-patterns/SKILL.md) `plugins/backend-development/skills/workflow-orchestration-patterns`: Design durable workflows with Temporal for distributed systems. Covers workflow vs activity separation, saga patterns,…
+- [before-you-build](https://github.com/wshobson/agents/blob/main/plugins/before-you-build/skills/before-you-build/SKILL.md) `plugins/before-you-build/skills/before-you-build`: Pre-build product and feature risk review for founders, product managers, and AI-assisted builders. Use this skill when…
+- [block-no-verify-hook](https://github.com/wshobson/agents/blob/main/plugins/block-no-verify/skills/block-no-verify-hook/SKILL.md) `plugins/block-no-verify/skills/block-no-verify-hook`: Configure a PreToolUse hook to prevent AI agents from skipping git pre-commit hooks with --no-verify and other bypass f…
+- [defi-protocol-templates](https://github.com/wshobson/agents/blob/main/plugins/blockchain-web3/skills/defi-protocol-templates/SKILL.md) `plugins/blockchain-web3/skills/defi-protocol-templates`: Implement DeFi protocols with production-ready templates for staking, AMMs, governance, and flash loans. Use when build…
+- [nft-standards](https://github.com/wshobson/agents/blob/main/plugins/blockchain-web3/skills/nft-standards/SKILL.md) `plugins/blockchain-web3/skills/nft-standards`: Implement NFT standards (ERC-721, ERC-1155) with proper metadata handling, minting strategies, and marketplace integrat…
+- [solidity-security](https://github.com/wshobson/agents/blob/main/plugins/blockchain-web3/skills/solidity-security/SKILL.md) `plugins/blockchain-web3/skills/solidity-security`: Master smart contract security best practices to prevent common vulnerabilities and implement secure Solidity patterns.…
+- [web3-testing](https://github.com/wshobson/agents/blob/main/plugins/blockchain-web3/skills/web3-testing/SKILL.md) `plugins/blockchain-web3/skills/web3-testing`: Test smart contracts comprehensively using Hardhat and Foundry with unit tests, integration tests, and mainnet forking.…
+- [brand-landingpage](https://github.com/wshobson/agents/blob/main/plugins/brand-landingpage/skills/brand-landingpage/SKILL.md) `plugins/brand-landingpage/skills/brand-landingpage`: Brand-first landing page designer — runs a brand-identity interview (colors, typography, shape language), then generate…
+- [data-storytelling](https://github.com/wshobson/agents/blob/main/plugins/business-analytics/skills/data-storytelling/SKILL.md) `plugins/business-analytics/skills/data-storytelling`: Transform data into compelling narratives using visualization, context, and persuasive structure. Use when presenting a…
+- [kpi-dashboard-design](https://github.com/wshobson/agents/blob/main/plugins/business-analytics/skills/kpi-dashboard-design/SKILL.md) `plugins/business-analytics/skills/kpi-dashboard-design`: Design effective KPI dashboards with metrics selection, visualization best practices, and real-time monitoring patterns…
+- [deployment-pipeline-design](https://github.com/wshobson/agents/blob/main/plugins/cicd-automation/skills/deployment-pipeline-design/SKILL.md) `plugins/cicd-automation/skills/deployment-pipeline-design`: Design multi-stage CI/CD pipelines with approval gates, security checks, and deployment orchestration. Use this skill w…
+- [github-actions-templates](https://github.com/wshobson/agents/blob/main/plugins/cicd-automation/skills/github-actions-templates/SKILL.md) `plugins/cicd-automation/skills/github-actions-templates`: Create production-ready GitHub Actions workflows for automated testing, building, and deploying applications. Use when…
+- [gitlab-ci-patterns](https://github.com/wshobson/agents/blob/main/plugins/cicd-automation/skills/gitlab-ci-patterns/SKILL.md) `plugins/cicd-automation/skills/gitlab-ci-patterns`: Build GitLab CI/CD pipelines with multi-stage workflows, caching, and distributed runners for scalable automation. Use…
+- [secrets-management](https://github.com/wshobson/agents/blob/main/plugins/cicd-automation/skills/secrets-management/SKILL.md) `plugins/cicd-automation/skills/secrets-management`: Implement secure secrets management for CI/CD pipelines using Vault, AWS Secrets Manager, or native platform solutions.…
+- [cost-optimization](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/cost-optimization/SKILL.md) `plugins/cloud-infrastructure/skills/cost-optimization`: Optimize cloud costs across AWS, Azure, GCP, and OCI through resource rightsizing, tagging strategies, reserved instanc…
+- [hybrid-cloud-networking](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/hybrid-cloud-networking/SKILL.md) `plugins/cloud-infrastructure/skills/hybrid-cloud-networking`: Configure secure, high-performance connectivity between on-premises infrastructure and cloud platforms using VPN and de…
+- [istio-traffic-management](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/istio-traffic-management/SKILL.md) `plugins/cloud-infrastructure/skills/istio-traffic-management`: Configure Istio traffic management including routing, load balancing, circuit breakers, and canary deployments. Use whe…
+- [linkerd-patterns](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/linkerd-patterns/SKILL.md) `plugins/cloud-infrastructure/skills/linkerd-patterns`: Implement Linkerd service mesh patterns for lightweight, security-focused service mesh deployments. Use when setting up…
+- [mtls-configuration](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/mtls-configuration/SKILL.md) `plugins/cloud-infrastructure/skills/mtls-configuration`: Configure mutual TLS (mTLS) for zero-trust service-to-service communication. Use when implementing zero-trust networkin…
+- [multi-cloud-architecture](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/multi-cloud-architecture/SKILL.md) `plugins/cloud-infrastructure/skills/multi-cloud-architecture`: Design multi-cloud architectures using a decision framework to select and integrate services across AWS, Azure, GCP, an…
+- [service-mesh-observability](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/service-mesh-observability/SKILL.md) `plugins/cloud-infrastructure/skills/service-mesh-observability`: Implement comprehensive observability for service meshes including distributed tracing, metrics, and visualization. Use…
+- [terraform-module-library](https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/terraform-module-library/SKILL.md) `plugins/cloud-infrastructure/skills/terraform-module-library`: Build reusable Terraform modules for AWS, Azure, GCP, and OCI infrastructure following infrastructure-as-code best prac…
+- [context-driven-development](https://github.com/wshobson/agents/blob/main/plugins/conductor/skills/context-driven-development/SKILL.md) `plugins/conductor/skills/context-driven-development`: Creates and maintains project context artifacts (product.md, tech-stack.md, workflow.md, tracks.md) in a `conductor/` d…
+- [track-management](https://github.com/wshobson/agents/blob/main/plugins/conductor/skills/track-management/SKILL.md) `plugins/conductor/skills/track-management`: Use this skill when creating, managing, or working with Conductor tracks - the logical work units for features, bugs, a…
+- [workflow-patterns](https://github.com/wshobson/agents/blob/main/plugins/conductor/skills/workflow-patterns/SKILL.md) `plugins/conductor/skills/workflow-patterns`: Use this skill when implementing tasks according to Conductor's TDD workflow, handling phase checkpoints, managing git…
+- [social-evidence-research](https://github.com/wshobson/agents/blob/main/plugins/content-marketing/skills/social-evidence-research/SKILL.md) `plugins/content-marketing/skills/social-evidence-research`: Research public discussion on social platforms and keep every report claim tied to the source material that supports it…
+- [airflow-dag-patterns](https://github.com/wshobson/agents/blob/main/plugins/data-engineering/skills/airflow-dag-patterns/SKILL.md) `plugins/data-engineering/skills/airflow-dag-patterns`: Build production Apache Airflow DAGs with best practices for operators, sensors, testing, and deployment. Use when crea…
+- [data-quality-frameworks](https://github.com/wshobson/agents/blob/main/plugins/data-engineering/skills/data-quality-frameworks/SKILL.md) `plugins/data-engineering/skills/data-quality-frameworks`: Implement data quality validation with Great Expectations, dbt tests, and data contracts. Use when building data qualit…
+- [dbt-transformation-patterns](https://github.com/wshobson/agents/blob/main/plugins/data-engineering/skills/dbt-transformation-patterns/SKILL.md) `plugins/data-engineering/skills/dbt-transformation-patterns`: Master dbt (data build tool) for analytics engineering with model organization, testing, documentation, and incremental…
+- [spark-optimization](https://github.com/wshobson/agents/blob/main/plugins/data-engineering/skills/spark-optimization/SKILL.md) `plugins/data-engineering/skills/spark-optimization`: Optimize Apache Spark jobs with partitioning, caching, shuffle optimization, and memory tuning. Use when improving Spar…
+- [postgresql-table-design](https://github.com/wshobson/agents/blob/main/plugins/database-design/skills/postgresql-table-design/SKILL.md) `plugins/database-design/skills/postgresql-table-design`: Use this skill when designing or reviewing a PostgreSQL-specific schema. Covers best-practices, data types, indexing, c…
+- [auth-implementation-patterns](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/auth-implementation-patterns/SKILL.md) `plugins/developer-essentials/skills/auth-implementation-patterns`: Master authentication and authorization patterns including JWT, OAuth2, session management, and RBAC to build secure, s…
+- [bazel-build-optimization](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/bazel-build-optimization/SKILL.md) `plugins/developer-essentials/skills/bazel-build-optimization`: Optimize Bazel builds for large-scale monorepos. Use when configuring Bazel, implementing remote execution, or optimizi…
+- [code-review-excellence](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/code-review-excellence/SKILL.md) `plugins/developer-essentials/skills/code-review-excellence`: Master effective code review practices to provide constructive feedback, catch bugs early, and foster knowledge sharing…
+- [debugging-strategies](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/debugging-strategies/SKILL.md) `plugins/developer-essentials/skills/debugging-strategies`: Master systematic debugging techniques, profiling tools, and root cause analysis to efficiently track down bugs across…
+- [e2e-testing-patterns](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/e2e-testing-patterns/SKILL.md) `plugins/developer-essentials/skills/e2e-testing-patterns`: Master end-to-end testing with Playwright and Cypress to build reliable test suites that catch bugs, improve confidence…
+- [error-handling-patterns](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/error-handling-patterns/SKILL.md) `plugins/developer-essentials/skills/error-handling-patterns`: Master error handling patterns across languages including exceptions, Result types, error propagation, and graceful deg…
+- [git-advanced-workflows](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/git-advanced-workflows/SKILL.md) `plugins/developer-essentials/skills/git-advanced-workflows`: Master advanced Git workflows including rebasing, cherry-picking, bisect, worktrees, and reflog to maintain clean histo…
+- [monorepo-management](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/monorepo-management/SKILL.md) `plugins/developer-essentials/skills/monorepo-management`: Master monorepo management with Turborepo, Nx, and pnpm workspaces to build efficient, scalable multi-package repositor…
+- [nx-workspace-patterns](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/nx-workspace-patterns/SKILL.md) `plugins/developer-essentials/skills/nx-workspace-patterns`: Configure and optimize Nx monorepo workspaces. Use when setting up Nx, configuring project boundaries, optimizing build…
+- [sql-optimization-patterns](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/sql-optimization-patterns/SKILL.md) `plugins/developer-essentials/skills/sql-optimization-patterns`: Master SQL query optimization, indexing strategies, and EXPLAIN analysis to dramatically improve database performance a…
+- [turborepo-caching](https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/turborepo-caching/SKILL.md) `plugins/developer-essentials/skills/turborepo-caching`: Configure Turborepo for efficient monorepo builds with local and remote caching. Use when setting up Turborepo, optimiz…
+- [spark-environment-setup](https://github.com/wshobson/agents/blob/main/plugins/dgx-spark-ops/skills/spark-environment-setup/SKILL.md) `plugins/dgx-spark-ops/skills/spark-environment-setup`: Set up a working ML training/inference environment on NVIDIA DGX Spark (GB10, aarch64, CUDA 13). Use when installing Py…
+- [spark-memory-thermal-ops](https://github.com/wshobson/agents/blob/main/plugins/dgx-spark-ops/skills/spark-memory-thermal-ops/SKILL.md) `plugins/dgx-spark-ops/skills/spark-memory-thermal-ops`: Manage unified memory and thermals during long-running ML jobs on NVIDIA DGX Spark. Use when planning memory headroom f…
+- [spark-training-gotchas](https://github.com/wshobson/agents/blob/main/plugins/dgx-spark-ops/skills/spark-training-gotchas/SKILL.md) `plugins/dgx-spark-ops/skills/spark-training-gotchas`: Preflight and diagnose the ten known failure modes for ML training on NVIDIA DGX Spark. Use when a training run on DGX…
+- [architecture-decision-records](https://github.com/wshobson/agents/blob/main/plugins/documentation-generation/skills/architecture-decision-records/SKILL.md) `plugins/documentation-generation/skills/architecture-decision-records`: Write and maintain Architecture Decision Records (ADRs) following best practices for technical decision documentation.…
+- [changelog-automation](https://github.com/wshobson/agents/blob/main/plugins/documentation-generation/skills/changelog-automation/SKILL.md) `plugins/documentation-generation/skills/changelog-automation`: Automate changelog generation from commits, PRs, and releases following Keep a Changelog format. Use when setting up re…
+- [openapi-spec-generation](https://github.com/wshobson/agents/blob/main/plugins/documentation-generation/skills/openapi-spec-generation/SKILL.md) `plugins/documentation-generation/skills/openapi-spec-generation`: Generate and maintain OpenAPI 3.1 specifications from code, design-first specs, and validation patterns. Use when creat…
+- [grounded-vault](https://github.com/wshobson/agents/blob/main/plugins/documentation-standards/skills/grounded-vault/SKILL.md) `plugins/documentation-standards/skills/grounded-vault`: Use when maintaining a durable Markdown knowledge store that agents compile from sources, when every number or quote in…
+- [hads](https://github.com/wshobson/agents/blob/main/plugins/documentation-standards/skills/hads/SKILL.md) `plugins/documentation-standards/skills/hads`: Use when writing technical documentation that needs to be readable by both humans and AI models, converting existing do…
+- [dotnet-backend-patterns](https://github.com/wshobson/agents/blob/main/plugins/dotnet-contribution/skills/dotnet-backend-patterns/SKILL.md) `plugins/dotnet-contribution/skills/dotnet-backend-patterns`: Master C#/.NET backend development patterns for building robust APIs, MCP servers, and enterprise applications. Covers…
+- [file-conversion](https://github.com/wshobson/agents/blob/main/plugins/file-conversion/skills/file-conversion/SKILL.md) `plugins/file-conversion/skills/file-conversion`: Use when the user needs a local file converted between common image, audio, video, document, or data formats. Select in…
+- [angular-migration](https://github.com/wshobson/agents/blob/main/plugins/framework-migration/skills/angular-migration/SKILL.md) `plugins/framework-migration/skills/angular-migration`: Migrate from AngularJS to Angular using hybrid mode, incremental component rewriting, and dependency injection updates.…
+- [database-migration](https://github.com/wshobson/agents/blob/main/plugins/framework-migration/skills/database-migration/SKILL.md) `plugins/framework-migration/skills/database-migration`: Execute database migrations across ORMs and platforms with zero-downtime strategies, data transformation, and rollback…
+- [dependency-upgrade](https://github.com/wshobson/agents/blob/main/plugins/framework-migration/skills/dependency-upgrade/SKILL.md) `plugins/framework-migration/skills/dependency-upgrade`: Manage major dependency version upgrades with compatibility analysis, staged rollout, and comprehensive testing. Use wh…
+- [react-modernization](https://github.com/wshobson/agents/blob/main/plugins/framework-migration/skills/react-modernization/SKILL.md) `plugins/framework-migration/skills/react-modernization`: Upgrade React applications to latest versions, migrate from class components to hooks, and adopt concurrent features. U…
+- [nextjs-app-router-patterns](https://github.com/wshobson/agents/blob/main/plugins/frontend-mobile-development/skills/nextjs-app-router-patterns/SKILL.md) `plugins/frontend-mobile-development/skills/nextjs-app-router-patterns`: Master Next.js 14+ App Router with Server Components, streaming, parallel routes, and advanced data fetching. Use when…
+- [react-native-architecture](https://github.com/wshobson/agents/blob/main/plugins/frontend-mobile-development/skills/react-native-architecture/SKILL.md) `plugins/frontend-mobile-development/skills/react-native-architecture`: Build production React Native apps with Expo, navigation, native modules, offline sync, and cross-platform patterns. Us…
+- [react-state-management](https://github.com/wshobson/agents/blob/main/plugins/frontend-mobile-development/skills/react-state-management/SKILL.md) `plugins/frontend-mobile-development/skills/react-state-management`: Master modern React state management with Redux Toolkit, Zustand, Jotai, and React Query. Use when setting up global st…
+- [tailwind-design-system](https://github.com/wshobson/agents/blob/main/plugins/frontend-mobile-development/skills/tailwind-design-system/SKILL.md) `plugins/frontend-mobile-development/skills/tailwind-design-system`: Build scalable design systems with Tailwind CSS v4, design tokens, component libraries, and responsive patterns. Use wh…
+- [godot-gdscript-patterns](https://github.com/wshobson/agents/blob/main/plugins/game-development/skills/godot-gdscript-patterns/SKILL.md) `plugins/game-development/skills/godot-gdscript-patterns`: Master Godot 4 GDScript patterns including signals, scenes, state machines, and optimization. Use when building Godot g…
+- [unity-ecs-patterns](https://github.com/wshobson/agents/blob/main/plugins/game-development/skills/unity-ecs-patterns/SKILL.md) `plugins/game-development/skills/unity-ecs-patterns`: Master Unity ECS (Entity Component System) with DOTS, Jobs, and Burst for high-performance game development. Use when b…
+- [hermes-tweet](https://github.com/wshobson/agents/blob/main/plugins/hermes-tweet/skills/hermes-tweet/SKILL.md) `plugins/hermes-tweet/skills/hermes-tweet`: Install and operate Hermes Tweet, a Hermes Agent plugin for X/Twitter research, timeline reading, tweet analysis, and a…
+- [employment-contract-templates](https://github.com/wshobson/agents/blob/main/plugins/hr-legal-compliance/skills/employment-contract-templates/SKILL.md) `plugins/hr-legal-compliance/skills/employment-contract-templates`: Create employment contracts, offer letters, and HR policy documents following legal best practices. Use when drafting e…
+- [gdpr-data-handling](https://github.com/wshobson/agents/blob/main/plugins/hr-legal-compliance/skills/gdpr-data-handling/SKILL.md) `plugins/hr-legal-compliance/skills/gdpr-data-handling`: Implement GDPR-compliant data handling with consent management, data subject rights, and privacy by design. Use when bu…
+- [connectivity-triage](https://github.com/wshobson/agents/blob/main/plugins/incident-response/skills/connectivity-triage/SKILL.md) `plugins/incident-response/skills/connectivity-triage`: Use this skill when debugging active macOS connectivity failures, when an API or MCP service times out or disconnects,…
+- [incident-runbook-templates](https://github.com/wshobson/agents/blob/main/plugins/incident-response/skills/incident-runbook-templates/SKILL.md) `plugins/incident-response/skills/incident-runbook-templates`: Create structured incident response runbooks with step-by-step procedures, escalation paths, and recovery actions. Use…
+- [on-call-handoff-patterns](https://github.com/wshobson/agents/blob/main/plugins/incident-response/skills/on-call-handoff-patterns/SKILL.md) `plugins/incident-response/skills/on-call-handoff-patterns`: Master on-call shift handoffs with context transfer, escalation procedures, and documentation. Use this skill when tran…
+- [postmortem-writing](https://github.com/wshobson/agents/blob/main/plugins/incident-response/skills/postmortem-writing/SKILL.md) `plugins/incident-response/skills/postmortem-writing`: Write effective blameless postmortems with root cause analysis, timelines, and action items. Use when conducting incide…
+- [javascript-testing-patterns](https://github.com/wshobson/agents/blob/main/plugins/javascript-typescript/skills/javascript-testing-patterns/SKILL.md) `plugins/javascript-typescript/skills/javascript-testing-patterns`: Implement comprehensive testing strategies using Jest, Vitest, and Testing Library for unit tests, integration tests, a…
+- [modern-javascript-patterns](https://github.com/wshobson/agents/blob/main/plugins/javascript-typescript/skills/modern-javascript-patterns/SKILL.md) `plugins/javascript-typescript/skills/modern-javascript-patterns`: Master ES6+ features including async/await, destructuring, spread operators, arrow functions, promises, modules, iterat…
+- [nodejs-backend-patterns](https://github.com/wshobson/agents/blob/main/plugins/javascript-typescript/skills/nodejs-backend-patterns/SKILL.md) `plugins/javascript-typescript/skills/nodejs-backend-patterns`: Build production-ready Node.js backend services with Express/Fastify, implementing middleware patterns, error handling,…
+- [typescript-advanced-types](https://github.com/wshobson/agents/blob/main/plugins/javascript-typescript/skills/typescript-advanced-types/SKILL.md) `plugins/javascript-typescript/skills/typescript-advanced-types`: Master TypeScript's advanced type system including generics, conditional types, mapped types, template literals, and ut…
+- [gitops-workflow](https://github.com/wshobson/agents/blob/main/plugins/kubernetes-operations/skills/gitops-workflow/SKILL.md) `plugins/kubernetes-operations/skills/gitops-workflow`: Implement GitOps workflows with ArgoCD and Flux for automated, declarative Kubernetes deployments with continuous recon…
+- [helm-chart-scaffolding](https://github.com/wshobson/agents/blob/main/plugins/kubernetes-operations/skills/helm-chart-scaffolding/SKILL.md) `plugins/kubernetes-operations/skills/helm-chart-scaffolding`: Design, organize, and manage Helm charts for templating and packaging Kubernetes applications with reusable configurati…
+- [k8s-manifest-generator](https://github.com/wshobson/agents/blob/main/plugins/kubernetes-operations/skills/k8s-manifest-generator/SKILL.md) `plugins/kubernetes-operations/skills/k8s-manifest-generator`: Create production-ready Kubernetes manifests for Deployments, Services, ConfigMaps, and Secrets following best practice…
+- [k8s-security-policies](https://github.com/wshobson/agents/blob/main/plugins/kubernetes-operations/skills/k8s-security-policies/SKILL.md) `plugins/kubernetes-operations/skills/k8s-security-policies`: Implement Kubernetes security policies including NetworkPolicy, PodSecurityPolicy, and RBAC for production-grade securi…
+- [embedding-strategies](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/embedding-strategies/SKILL.md) `plugins/llm-application-dev/skills/embedding-strategies`: Select and optimize embedding models for semantic search and RAG applications. Use when choosing embedding models, impl…
+- [hybrid-search-implementation](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/hybrid-search-implementation/SKILL.md) `plugins/llm-application-dev/skills/hybrid-search-implementation`: Combine vector and keyword search for improved retrieval. Use when implementing RAG systems, building search engines, o…
+- [langchain-architecture](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/langchain-architecture/SKILL.md) `plugins/llm-application-dev/skills/langchain-architecture`: Design LLM applications using LangChain 1.x and LangGraph for agents, memory, and tool integration. Use when building L…
+- [llm-evaluation](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/llm-evaluation/SKILL.md) `plugins/llm-application-dev/skills/llm-evaluation`: Implement comprehensive evaluation strategies for LLM applications using automated metrics, human feedback, and benchma…
+- [prompt-engineering-patterns](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/prompt-engineering-patterns/SKILL.md) `plugins/llm-application-dev/skills/prompt-engineering-patterns`: This skill should be used when the user asks to "optimize a prompt", "improve prompt performance", "design a prompt tem…
+- [rag-implementation](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/rag-implementation/SKILL.md) `plugins/llm-application-dev/skills/rag-implementation`: Build Retrieval-Augmented Generation (RAG) systems for LLM applications with vector databases and semantic search. Use…
+- [similarity-search-patterns](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/similarity-search-patterns/SKILL.md) `plugins/llm-application-dev/skills/similarity-search-patterns`: Implement efficient similarity search with vector databases. Use when building semantic search, implementing nearest ne…
+- [vector-index-tuning](https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/vector-index-tuning/SKILL.md) `plugins/llm-application-dev/skills/vector-index-tuning`: Optimize vector index performance for latency, recall, and memory. Use when tuning HNSW parameters, selecting quantizat…
+- [checkpoint-promotion](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/checkpoint-promotion/SKILL.md) `plugins/llm-finetuning/skills/checkpoint-promotion`: Gate fine-tuned checkpoints with drift budgets, paired comparison, and forgetting checks before promotion. Use after a…
+- [dataset-curation](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/dataset-curation/SKILL.md) `plugins/llm-finetuning/skills/dataset-curation`: Prepare, format, and validate datasets for supervised fine-tuning and preference training. Use when converting raw data…
+- [eval-harness-first](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/eval-harness-first/SKILL.md) `plugins/llm-finetuning/skills/eval-harness-first`: Build the evaluation harness that gates every fine-tuning run — golden sets, per-failure-mode graders, judge calibratio…
+- [finetuning-method-selection](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/finetuning-method-selection/SKILL.md) `plugins/llm-finetuning/skills/finetuning-method-selection`: Decide whether to fine-tune at all, and route to the right method (SFT, DPO/ORPO/KTO, GRPO/RLVR, continued pretraining)…
+- [grpo-rlvr-training](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/grpo-rlvr-training/SKILL.md) `plugins/llm-finetuning/skills/grpo-rlvr-training`: Train reasoning and verifiable-task behavior with GRPO and reinforcement learning from verifiable rewards (RLVR). Use w…
+- [lora-qlora-recipes](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/lora-qlora-recipes/SKILL.md) `plugins/llm-finetuning/skills/lora-qlora-recipes`: Configure LoRA and QLoRA supervised fine-tuning with current best-practice hyperparameters. Use when writing or reviewi…
+- [preference-optimization](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/preference-optimization/SKILL.md) `plugins/llm-finetuning/skills/preference-optimization`: Align a fine-tuned model with preference data using DPO, ORPO, KTO, or SimPO. Use when preference pairs or thumbs-up/do…
+- [quantized-export](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/quantized-export/SKILL.md) `plugins/llm-finetuning/skills/quantized-export`: Export a promoted fine-tuned model in the right deployment format — merged safetensors, LoRA-only, GGUF with imatrix, o…
+- [trace-to-training-data](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/trace-to-training-data/SKILL.md) `plugins/llm-finetuning/skills/trace-to-training-data`: Convert evaluation traces and production logs into SFT examples and preference pairs. Use when graded traces or failure…
+- [vision-sft](https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/vision-sft/SKILL.md) `plugins/llm-finetuning/skills/vision-sft`: Fine-tune vision-language models (VLMs) with supervised learning on image+text data. Use when adapting a VLM to a visua…
+- [ml-pipeline-workflow](https://github.com/wshobson/agents/blob/main/plugins/machine-learning-ops/skills/ml-pipeline-workflow/SKILL.md) `plugins/machine-learning-ops/skills/ml-pipeline-workflow`: Build end-to-end MLOps pipelines from data preparation through model training, validation, and production deployment. U…
+- [recsys-pipeline-architect](https://github.com/wshobson/agents/blob/main/plugins/machine-learning-ops/skills/recsys-pipeline-architect/SKILL.md) `plugins/machine-learning-ops/skills/recsys-pipeline-architect`: Design composable recommendation, ranking, and feed pipelines using the six-stage Source→Hydrator→Filter→Scorer→Selecto…
+- [shot-sheet-qc](https://github.com/wshobson/agents/blob/main/plugins/motion-design/skills/shot-sheet-qc/SKILL.md) `plugins/motion-design/skills/shot-sheet-qc`: Use when producing a rendered video that has to match a plan — a narrated documentary, explainer, or demo built in Remo…
+- [distributed-tracing](https://github.com/wshobson/agents/blob/main/plugins/observability-monitoring/skills/distributed-tracing/SKILL.md) `plugins/observability-monitoring/skills/distributed-tracing`: Implement distributed tracing with Jaeger and Tempo to track requests across microservices and identify performance bot…
+- [grafana-dashboards](https://github.com/wshobson/agents/blob/main/plugins/observability-monitoring/skills/grafana-dashboards/SKILL.md) `plugins/observability-monitoring/skills/grafana-dashboards`: Create and manage production Grafana dashboards for real-time visualization of system and application metrics. Use when…
+- [prometheus-configuration](https://github.com/wshobson/agents/blob/main/plugins/observability-monitoring/skills/prometheus-configuration/SKILL.md) `plugins/observability-monitoring/skills/prometheus-configuration`: Set up Prometheus for comprehensive metric collection, storage, and monitoring of infrastructure and applications. Use…
+- [slo-implementation](https://github.com/wshobson/agents/blob/main/plugins/observability-monitoring/skills/slo-implementation/SKILL.md) `plugins/observability-monitoring/skills/slo-implementation`: Define and implement Service Level Indicators (SLIs) and Service Level Objectives (SLOs) with error budgets and alertin…
+- [billing-automation](https://github.com/wshobson/agents/blob/main/plugins/payment-processing/skills/billing-automation/SKILL.md) `plugins/payment-processing/skills/billing-automation`: Build automated billing systems for recurring payments, invoicing, subscription lifecycle, and dunning management. Use…
+- [paypal-integration](https://github.com/wshobson/agents/blob/main/plugins/payment-processing/skills/paypal-integration/SKILL.md) `plugins/payment-processing/skills/paypal-integration`: Integrate PayPal payment processing with support for express checkout, subscriptions, and refund management. Use when i…
+- [pci-compliance](https://github.com/wshobson/agents/blob/main/plugins/payment-processing/skills/pci-compliance/SKILL.md) `plugins/payment-processing/skills/pci-compliance`: Implement PCI DSS compliance requirements for secure handling of payment card data and payment systems. Use when securi…
+- [stripe-integration](https://github.com/wshobson/agents/blob/main/plugins/payment-processing/skills/stripe-integration/SKILL.md) `plugins/payment-processing/skills/stripe-integration`: Implement Stripe payment processing for robust, PCI-compliant payment flows including checkout, subscriptions, and webh…
+- [evaluation-methodology](https://github.com/wshobson/agents/blob/main/plugins/plugin-eval/skills/evaluation-methodology/SKILL.md) `plugins/plugin-eval/skills/evaluation-methodology`: PluginEval quality methodology, covering dimensions, rubrics, and scoring formulas. Use this skill when understanding h…
+- [pptx-deck-context](https://github.com/wshobson/agents/blob/main/plugins/pptx-deck-creation/skills/pptx-deck-context/SKILL.md) `plugins/pptx-deck-creation/skills/pptx-deck-context`: Use when preparing the narrative, sources, and design context for a new editable PPTX deck.
+- [pptx-quality-gates](https://github.com/wshobson/agents/blob/main/plugins/pptx-deck-creation/skills/pptx-quality-gates/SKILL.md) `plugins/pptx-deck-creation/skills/pptx-quality-gates`: Use when validating or repairing an editable PPTX deck for geometry, accessibility, native editability, source lineage,…
+- [pptx-reference-deck-analysis](https://github.com/wshobson/agents/blob/main/plugins/pptx-deck-creation/skills/pptx-reference-deck-analysis/SKILL.md) `plugins/pptx-deck-creation/skills/pptx-reference-deck-analysis`: Use when analyzing a reference PPTX for read-only structure, theme, typography, layout rhythm, diagnostics, derived tem…
+- [pptx-slide-specification](https://github.com/wshobson/agents/blob/main/plugins/pptx-deck-creation/skills/pptx-slide-specification/SKILL.md) `plugins/pptx-deck-creation/skills/pptx-slide-specification`: Use when authoring or repairing a coordinate-explicit JSON specification for an editable PPTX deck.
+- [pptx-visual-assets](https://github.com/wshobson/agents/blob/main/plugins/pptx-deck-creation/skills/pptx-visual-assets/SKILL.md) `plugins/pptx-deck-creation/skills/pptx-visual-assets`: Use when selecting and placing approved supporting icons, images, SVGs, diagrams, or infographics in an editable PPTX d…
+- [protect-mcp-setup](https://github.com/wshobson/agents/blob/main/plugins/protect-mcp/skills/protect-mcp-setup/SKILL.md) `plugins/protect-mcp/skills/protect-mcp-setup`: Configure Cedar policy enforcement and Ed25519 signed receipts for Claude Code tool calls. Use when setting up projects…
+- [async-python-patterns](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/async-python-patterns/SKILL.md) `plugins/python-development/skills/async-python-patterns`: Master Python asyncio, concurrent programming, and async/await patterns for high-performance applications. Use when bui…
+- [python-anti-patterns](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-anti-patterns/SKILL.md) `plugins/python-development/skills/python-anti-patterns`: Use this skill when reviewing Python code for common anti-patterns to avoid. Use as a checklist when reviewing code, be…
+- [python-background-jobs](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-background-jobs/SKILL.md) `plugins/python-development/skills/python-background-jobs`: Python background job patterns including task queues, workers, and event-driven architecture. Use when implementing asy…
+- [python-code-style](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-code-style/SKILL.md) `plugins/python-development/skills/python-code-style`: Python code style, linting, formatting, naming conventions, and documentation standards. Use when writing new code, rev…
+- [python-configuration](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-configuration/SKILL.md) `plugins/python-development/skills/python-configuration`: Python configuration management via environment variables and typed settings. Use when externalizing config, setting up…
+- [python-design-patterns](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-design-patterns/SKILL.md) `plugins/python-development/skills/python-design-patterns`: Python design patterns including KISS, Separation of Concerns, Single Responsibility, and composition over inheritance.…
+- [python-error-handling](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-error-handling/SKILL.md) `plugins/python-development/skills/python-error-handling`: Python error handling patterns including input validation, exception hierarchies, and partial failure handling. Use whe…
+- [python-observability](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-observability/SKILL.md) `plugins/python-development/skills/python-observability`: Python observability patterns including structured logging, metrics, and distributed tracing. Use when adding logging,…
+- [python-packaging](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-packaging/SKILL.md) `plugins/python-development/skills/python-packaging`: Create distributable Python packages with proper project structure, setup.py/pyproject.toml, and publishing to PyPI. Us…
+- [python-performance-optimization](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-performance-optimization/SKILL.md) `plugins/python-development/skills/python-performance-optimization`: Profile and optimize Python code using cProfile, memory profilers, and performance best practices. Use when debugging s…
+- [python-project-structure](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-project-structure/SKILL.md) `plugins/python-development/skills/python-project-structure`: Python project organization, module architecture, and public API design. Use when setting up new projects, organizing m…
+- [python-resilience](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-resilience/SKILL.md) `plugins/python-development/skills/python-resilience`: Python resilience patterns including automatic retries, exponential backoff, timeouts, and fault-tolerant decorators. U…
+- [python-resource-management](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-resource-management/SKILL.md) `plugins/python-development/skills/python-resource-management`: Python resource management with context managers, cleanup patterns, and streaming. Use when managing connections, file…
+- [python-testing-patterns](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-testing-patterns/SKILL.md) `plugins/python-development/skills/python-testing-patterns`: Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writin…
+- [python-type-safety](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-type-safety/SKILL.md) `plugins/python-development/skills/python-type-safety`: Python type safety with type hints, generics, protocols, and strict type checking. Use when adding type annotations, im…
+- [uv-package-manager](https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/uv-package-manager/SKILL.md) `plugins/python-development/skills/uv-package-manager`: Master the uv package manager for fast Python dependency management, virtual environments, and modern Python project wo…
+- [backtesting-frameworks](https://github.com/wshobson/agents/blob/main/plugins/quantitative-trading/skills/backtesting-frameworks/SKILL.md) `plugins/quantitative-trading/skills/backtesting-frameworks`: Build robust backtesting systems for trading strategies with proper handling of look-ahead bias, survivorship bias, and…
+- [risk-metrics-calculation](https://github.com/wshobson/agents/blob/main/plugins/quantitative-trading/skills/risk-metrics-calculation/SKILL.md) `plugins/quantitative-trading/skills/risk-metrics-calculation`: Calculate portfolio risk metrics including VaR, CVaR, Sharpe, Sortino, and drawdown analysis. Use when measuring portfo…
+- [anti-reversing-techniques](https://github.com/wshobson/agents/blob/main/plugins/reverse-engineering/skills/anti-reversing-techniques/SKILL.md) `plugins/reverse-engineering/skills/anti-reversing-techniques`: Understand anti-reversing, obfuscation, and protection techniques encountered during software analysis. Use this skill…
+- [binary-analysis-patterns](https://github.com/wshobson/agents/blob/main/plugins/reverse-engineering/skills/binary-analysis-patterns/SKILL.md) `plugins/reverse-engineering/skills/binary-analysis-patterns`: Master binary analysis patterns including disassembly, decompilation, control flow analysis, and code pattern recogniti…
+- [memory-forensics](https://github.com/wshobson/agents/blob/main/plugins/reverse-engineering/skills/memory-forensics/SKILL.md) `plugins/reverse-engineering/skills/memory-forensics`: Master memory forensics techniques including memory acquisition, process analysis, and artifact extraction using Volati…
+- [protocol-reverse-engineering](https://github.com/wshobson/agents/blob/main/plugins/reverse-engineering/skills/protocol-reverse-engineering/SKILL.md) `plugins/reverse-engineering/skills/protocol-reverse-engineering`: Master network protocol reverse engineering including packet analysis, protocol dissection, and custom protocol documen…
+- [review-agent-setup](https://github.com/wshobson/agents/blob/main/plugins/review-agent-governance/skills/review-agent-setup/SKILL.md) `plugins/review-agent-governance/skills/review-agent-setup`: Configure human-in-the-loop gating for AI agent review actions in Claude Code. Use when setting up a project where an a…
+- [attack-tree-construction](https://github.com/wshobson/agents/blob/main/plugins/security-scanning/skills/attack-tree-construction/SKILL.md) `plugins/security-scanning/skills/attack-tree-construction`: Build comprehensive attack trees to visualize threat paths. Use when mapping attack scenarios, identifying defense gaps…
+- [sast-configuration](https://github.com/wshobson/agents/blob/main/plugins/security-scanning/skills/sast-configuration/SKILL.md) `plugins/security-scanning/skills/sast-configuration`: Configure Static Application Security Testing (SAST) tools for automated vulnerability detection in application code. U…
+- [security-requirement-extraction](https://github.com/wshobson/agents/blob/main/plugins/security-scanning/skills/security-requirement-extraction/SKILL.md) `plugins/security-scanning/skills/security-requirement-extraction`: Derive security requirements from threat models and business context. Use when translating threats into actionable requ…
+- [stride-analysis-patterns](https://github.com/wshobson/agents/blob/main/plugins/security-scanning/skills/stride-analysis-patterns/SKILL.md) `plugins/security-scanning/skills/stride-analysis-patterns`: Apply STRIDE methodology to systematically identify threats. Use when analyzing system security, conducting threat mode…
+- [threat-mitigation-mapping](https://github.com/wshobson/agents/blob/main/plugins/security-scanning/skills/threat-mitigation-mapping/SKILL.md) `plugins/security-scanning/skills/threat-mitigation-mapping`: Map identified threats to appropriate security controls and mitigations. Use when prioritizing security investments, cr…
+- [bash-defensive-patterns](https://github.com/wshobson/agents/blob/main/plugins/shell-scripting/skills/bash-defensive-patterns/SKILL.md) `plugins/shell-scripting/skills/bash-defensive-patterns`: Master defensive Bash programming techniques for production-grade scripts. Use when writing robust shell scripts, CI/CD…
+- [bats-testing-patterns](https://github.com/wshobson/agents/blob/main/plugins/shell-scripting/skills/bats-testing-patterns/SKILL.md) `plugins/shell-scripting/skills/bats-testing-patterns`: Master Bash Automated Testing System (Bats) for comprehensive shell script testing. Use when writing tests for shell sc…
+- [shellcheck-configuration](https://github.com/wshobson/agents/blob/main/plugins/shell-scripting/skills/shellcheck-configuration/SKILL.md) `plugins/shell-scripting/skills/shellcheck-configuration`: Master ShellCheck static analysis configuration and usage for shell script quality. Use when setting up linting infrast…
+- [scan](https://github.com/wshobson/agents/blob/main/plugins/ship-mate/skills/scan/SKILL.md) `plugins/ship-mate/skills/scan`: Scans the codebase to generate project-doc.md and AGENTS.md. Use when bootstrapping a new agent-driven repo, refreshing…
+- [signed-audit-trails-recipe](https://github.com/wshobson/agents/blob/main/plugins/signed-audit-trails/skills/signed-audit-trails-recipe/SKILL.md) `plugins/signed-audit-trails/skills/signed-audit-trails-recipe`: Step-by-step cookbook for setting up cryptographically signed audit trails on Claude Code tool calls. Use when explaini…
+- [ai-debt-detector](https://github.com/wshobson/agents/blob/main/plugins/skill-forge-essentials/skills/ai-debt-detector/SKILL.md) `plugins/skill-forge-essentials/skills/ai-debt-detector`: Use after generating code, after accepting AI suggestions, or when reviewing AI-written modules. Also use when code wor…
+- [session-guard](https://github.com/wshobson/agents/blob/main/plugins/skill-forge-essentials/skills/session-guard/SKILL.md) `plugins/skill-forge-essentials/skills/session-guard`: Use when working on complex multi-step tasks, when a session is getting long (40+ tool calls), when the agent starts ig…
+- [visual-edit-precision](https://github.com/wshobson/agents/blob/main/plugins/skill-forge-essentials/skills/visual-edit-precision/SKILL.md) `plugins/skill-forge-essentials/skills/visual-edit-precision`: Use when making UI/frontend changes guided by visual context, when the user selects elements visually, draws annotation…
+- [social-publishing](https://github.com/wshobson/agents/blob/main/plugins/social-publishing/skills/social-publishing/SKILL.md) `plugins/social-publishing/skills/social-publishing`: Schedule and publish social media posts across 13 platforms (X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, T…
+- [competitive-landscape](https://github.com/wshobson/agents/blob/main/plugins/startup-business-analyst/skills/competitive-landscape/SKILL.md) `plugins/startup-business-analyst/skills/competitive-landscape`: Analyze competition, identify differentiation opportunities, and develop winning market positioning strategies using Po…
+- [market-sizing-analysis](https://github.com/wshobson/agents/blob/main/plugins/startup-business-analyst/skills/market-sizing-analysis/SKILL.md) `plugins/startup-business-analyst/skills/market-sizing-analysis`: Calculate TAM/SAM/SOM for market opportunities using top-down, bottom-up, and value theory methodologies. Use this skil…
+- [startup-financial-modeling](https://github.com/wshobson/agents/blob/main/plugins/startup-business-analyst/skills/startup-financial-modeling/SKILL.md) `plugins/startup-business-analyst/skills/startup-financial-modeling`: Build comprehensive 3-5 year financial models with revenue projections, cost structures, cash flow analysis, and scenar…
+- [startup-metrics-framework](https://github.com/wshobson/agents/blob/main/plugins/startup-business-analyst/skills/startup-metrics-framework/SKILL.md) `plugins/startup-business-analyst/skills/startup-metrics-framework`: Track, calculate, and optimize key performance metrics for SaaS, marketplace, consumer, and B2B startups from seed thro…
+- [team-composition-analysis](https://github.com/wshobson/agents/blob/main/plugins/startup-business-analyst/skills/team-composition-analysis/SKILL.md) `plugins/startup-business-analyst/skills/team-composition-analysis`: Design optimal team structures, hiring plans, compensation strategies, and equity allocation for early-stage startups f…
+- [superself](https://github.com/wshobson/agents/blob/main/plugins/superself/skills/superself/SKILL.md) `plugins/superself/skills/superself`: Use when a project keeps its state in Superself (a `<!-- superself:begin` block in AGENTS.md or CLAUDE.md, or `self set…
+- [go-concurrency-patterns](https://github.com/wshobson/agents/blob/main/plugins/systems-programming/skills/go-concurrency-patterns/SKILL.md) `plugins/systems-programming/skills/go-concurrency-patterns`: Master Go concurrency with goroutines, channels, sync primitives, and context. Use when building concurrent Go applicat…
+- [memory-safety-patterns](https://github.com/wshobson/agents/blob/main/plugins/systems-programming/skills/memory-safety-patterns/SKILL.md) `plugins/systems-programming/skills/memory-safety-patterns`: Implement memory-safe programming with RAII, ownership, smart pointers, and resource management across Rust, C++, and C…
+- [rust-async-patterns](https://github.com/wshobson/agents/blob/main/plugins/systems-programming/skills/rust-async-patterns/SKILL.md) `plugins/systems-programming/skills/rust-async-patterns`: Master Rust async programming with Tokio, async traits, error handling, and concurrent patterns. Use when building asyn…
+- [accessibility-compliance](https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/accessibility-compliance/SKILL.md) `plugins/ui-design/skills/accessibility-compliance`: Implement WCAG 2.2 compliant interfaces with mobile accessibility, inclusive design patterns, and assistive technology…
+- [design-system-patterns](https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/design-system-patterns/SKILL.md) `plugins/ui-design/skills/design-system-patterns`: Build scalable design systems with design tokens, theming infrastructure, and component architecture patterns. Use when…
+- [interaction-design](https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/interaction-design/SKILL.md) `plugins/ui-design/skills/interaction-design`: Design and implement microinteractions, motion design, transitions, and user feedback patterns. Use when adding polish…
+- [mobile-android-design](https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/mobile-android-design/SKILL.md) `plugins/ui-design/skills/mobile-android-design`: Master Material Design 3 and Jetpack Compose patterns for building native Android apps. Use when designing Android inte…
+- [mobile-ios-design](https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/mobile-ios-design/SKILL.md) `plugins/ui-design/skills/mobile-ios-design`: Master iOS Human Interface Guidelines and SwiftUI patterns for building native iOS apps. Use when designing iOS interfa…
+- [react-native-design](https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/react-native-design/SKILL.md) `plugins/ui-design/skills/react-native-design`: Master React Native styling, navigation, and Reanimated animations for cross-platform mobile development. Use when buil…
+- [responsive-design](https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/responsive-design/SKILL.md) `plugins/ui-design/skills/responsive-design`: Implement modern responsive layouts using container queries, fluid typography, CSS Grid, and mobile-first breakpoint st…
+- [visual-design-foundations](https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/visual-design-foundations/SKILL.md) `plugins/ui-design/skills/visual-design-foundations`: Apply typography, color theory, spacing systems, and iconography principles to create cohesive visual designs. Use when…
+- [web-component-design](https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/web-component-design/SKILL.md) `plugins/ui-design/skills/web-component-design`: Master React, Vue, and Svelte component patterns including CSS-in-JS, composition strategies, and reusable component ar…
 
 ## [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc)
 
@@ -532,13 +515,13 @@ _Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenC
 
 _Use Codex from Claude Code to review code or delegate tasks._
 
-- [codex-cli-runtime](https://github.com/openai/codex-plugin-cc/blob/main/plugins/codex/skills/codex-cli-runtime/SKILL.md) `plugins/codex/skills/codex-cli-runtime`
-- [codex-result-handling](https://github.com/openai/codex-plugin-cc/blob/main/plugins/codex/skills/codex-result-handling/SKILL.md) `plugins/codex/skills/codex-result-handling`
-- [gpt-5-4-prompting](https://github.com/openai/codex-plugin-cc/blob/main/plugins/codex/skills/gpt-5-4-prompting/SKILL.md) `plugins/codex/skills/gpt-5-4-prompting`
+- [codex-cli-runtime](https://github.com/openai/codex-plugin-cc/blob/main/plugins/codex/skills/codex-cli-runtime/SKILL.md) `plugins/codex/skills/codex-cli-runtime`: Internal helper contract for calling the codex-companion runtime from Claude Code
+- [codex-result-handling](https://github.com/openai/codex-plugin-cc/blob/main/plugins/codex/skills/codex-result-handling/SKILL.md) `plugins/codex/skills/codex-result-handling`: Internal guidance for presenting Codex helper output back to the user
+- [gpt-5-4-prompting](https://github.com/openai/codex-plugin-cc/blob/main/plugins/codex/skills/gpt-5-4-prompting/SKILL.md) `plugins/codex/skills/gpt-5-4-prompting`: Internal guidance for composing Codex and GPT-5.4 prompts for coding, review, diagnosis, and research tasks inside the…
 
 ## [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)
 
-31.5k stars, 502 skills, MIT
+31.6k stars, 474 skills, MIT
 
 _410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — eng…_
 
@@ -609,266 +592,254 @@ _410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 
 - [wiki-lint](https://github.com/alirezarezvani/claude-skills/blob/main/.gemini/skills/wiki-lint/SKILL.md) `.gemini/skills/wiki-lint`
 - [wiki-log](https://github.com/alirezarezvani/claude-skills/blob/main/.gemini/skills/wiki-log/SKILL.md) `.gemini/skills/wiki-log`
 - [wiki-query](https://github.com/alirezarezvani/claude-skills/blob/main/.gemini/skills/wiki-query/SKILL.md) `.gemini/skills/wiki-query`
-- [agent-launcher-orchestrator](https://github.com/alirezarezvani/claude-skills/blob/main/agent-launcher/skills/agent-launcher-orchestrator/SKILL.md) `agent-launcher/skills/agent-launcher-orchestrator`
-- [grade-iterate](https://github.com/alirezarezvani/claude-skills/blob/main/agent-launcher/skills/grade-iterate/SKILL.md) `agent-launcher/skills/grade-iterate`
-- [interview](https://github.com/alirezarezvani/claude-skills/blob/main/agent-launcher/skills/interview/SKILL.md) `agent-launcher/skills/interview`
-- [run-without-you](https://github.com/alirezarezvani/claude-skills/blob/main/agent-launcher/skills/run-without-you/SKILL.md) `agent-launcher/skills/run-without-you`
-- [stage-launch](https://github.com/alirezarezvani/claude-skills/blob/main/agent-launcher/skills/stage-launch/SKILL.md) `agent-launcher/skills/stage-launch`
-- [wrap-up](https://github.com/alirezarezvani/claude-skills/blob/main/agent-launcher/skills/wrap-up/SKILL.md) `agent-launcher/skills/wrap-up`
-- [business-growth-skills](https://github.com/alirezarezvani/claude-skills/blob/main/business-growth/skills/business-growth-skills/SKILL.md) `business-growth/skills/business-growth-skills`
-- [contract-and-proposal-writer](https://github.com/alirezarezvani/claude-skills/blob/main/business-growth/skills/contract-and-proposal-writer/SKILL.md) `business-growth/skills/contract-and-proposal-writer`
-- [customer-success-manager](https://github.com/alirezarezvani/claude-skills/blob/main/business-growth/skills/customer-success-manager/SKILL.md) `business-growth/skills/customer-success-manager`
-- [revenue-operations](https://github.com/alirezarezvani/claude-skills/blob/main/business-growth/skills/revenue-operations/SKILL.md) `business-growth/skills/revenue-operations`
-- [sales-engineer](https://github.com/alirezarezvani/claude-skills/blob/main/business-growth/skills/sales-engineer/SKILL.md) `business-growth/skills/sales-engineer`
-- [support-ops](https://github.com/alirezarezvani/claude-skills/blob/main/business-growth/skills/support-ops/SKILL.md) `business-growth/skills/support-ops`
-- [support-ops](https://github.com/alirezarezvani/claude-skills/blob/main/business-growth/support-ops/skills/support-ops/SKILL.md) `business-growth/support-ops/skills/support-ops`
-- [business-operations-skills](https://github.com/alirezarezvani/claude-skills/blob/main/business-operations/skills/business-operations-skills/SKILL.md) `business-operations/skills/business-operations-skills`
-- [capacity-planner](https://github.com/alirezarezvani/claude-skills/blob/main/business-operations/skills/capacity-planner/SKILL.md) `business-operations/skills/capacity-planner`
-- [internal-comms](https://github.com/alirezarezvani/claude-skills/blob/main/business-operations/skills/internal-comms/SKILL.md) `business-operations/skills/internal-comms`
-- [knowledge-ops](https://github.com/alirezarezvani/claude-skills/blob/main/business-operations/skills/knowledge-ops/SKILL.md) `business-operations/skills/knowledge-ops`
-- [process-mapper](https://github.com/alirezarezvani/claude-skills/blob/main/business-operations/skills/process-mapper/SKILL.md) `business-operations/skills/process-mapper`
-- [procurement-optimizer](https://github.com/alirezarezvani/claude-skills/blob/main/business-operations/skills/procurement-optimizer/SKILL.md) `business-operations/skills/procurement-optimizer`
-- [vendor-management](https://github.com/alirezarezvani/claude-skills/blob/main/business-operations/skills/vendor-management/SKILL.md) `business-operations/skills/vendor-management`
-- [arquiteto-de-empresa](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/arquiteto-de-empresa/skills/arquiteto-de-empresa/SKILL.md) `c-level-advisor/arquiteto-de-empresa/skills/arquiteto-de-empresa`
-- [chief-ai-officer-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/chief-ai-officer-advisor/skills/chief-ai-officer-advisor/SKILL.md) `c-level-advisor/chief-ai-officer-advisor/skills/chief-ai-officer-advisor`
-- [chief-customer-officer-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/chief-customer-officer-advisor/skills/chief-customer-officer-advisor/SKILL.md) `c-level-advisor/chief-customer-officer-advisor/skills/chief-customer-officer-advisor`
-- [chief-data-officer-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/chief-data-officer-advisor/skills/chief-data-officer-advisor/SKILL.md) `c-level-advisor/chief-data-officer-advisor/skills/chief-data-officer-advisor`
-- [board-prep](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/executive-mentor/skills/board-prep/SKILL.md) `c-level-advisor/executive-mentor/skills/board-prep`
-- [challenge](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/executive-mentor/skills/challenge/SKILL.md) `c-level-advisor/executive-mentor/skills/challenge`
-- [executive-mentor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/executive-mentor/skills/executive-mentor/SKILL.md) `c-level-advisor/executive-mentor/skills/executive-mentor`
-- [hard-call](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/executive-mentor/skills/hard-call/SKILL.md) `c-level-advisor/executive-mentor/skills/hard-call`
-- [postmortem](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/executive-mentor/skills/postmortem/SKILL.md) `c-level-advisor/executive-mentor/skills/postmortem`
-- [stress-test](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/executive-mentor/skills/stress-test/SKILL.md) `c-level-advisor/executive-mentor/skills/stress-test`
-- [general-counsel-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/general-counsel-advisor/skills/general-counsel-advisor/SKILL.md) `c-level-advisor/general-counsel-advisor/skills/general-counsel-advisor`
-- [agent-protocol](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/agent-protocol/SKILL.md) `c-level-advisor/skills/agent-protocol`
-- [arquiteto-de-empresa](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/arquiteto-de-empresa/SKILL.md) `c-level-advisor/skills/arquiteto-de-empresa`
-- [board-deck-builder](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/board-deck-builder/SKILL.md) `c-level-advisor/skills/board-deck-builder`
-- [board-meeting](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/board-meeting/SKILL.md) `c-level-advisor/skills/board-meeting`
-- [c-level-skills](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/c-level-skills/SKILL.md) `c-level-advisor/skills/c-level-skills`
-- [ceo-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/ceo-advisor/SKILL.md) `c-level-advisor/skills/ceo-advisor`
-- [cfo-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/cfo-advisor/SKILL.md) `c-level-advisor/skills/cfo-advisor`
-- [change-management](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/change-management/SKILL.md) `c-level-advisor/skills/change-management`
-- [chief-ai-officer-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/chief-ai-officer-advisor/SKILL.md) `c-level-advisor/skills/chief-ai-officer-advisor`
-- [chief-customer-officer-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/chief-customer-officer-advisor/SKILL.md) `c-level-advisor/skills/chief-customer-officer-advisor`
-- [chief-data-officer-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/chief-data-officer-advisor/SKILL.md) `c-level-advisor/skills/chief-data-officer-advisor`
-- [chief-of-staff](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/chief-of-staff/SKILL.md) `c-level-advisor/skills/chief-of-staff`
-- [chro-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/chro-advisor/SKILL.md) `c-level-advisor/skills/chro-advisor`
-- [ciso-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/ciso-advisor/SKILL.md) `c-level-advisor/skills/ciso-advisor`
-- [cmo-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/cmo-advisor/SKILL.md) `c-level-advisor/skills/cmo-advisor`
-- [company-os](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/company-os/SKILL.md) `c-level-advisor/skills/company-os`
-- [competitive-intel](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/competitive-intel/SKILL.md) `c-level-advisor/skills/competitive-intel`
-- [context-engine](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/context-engine/SKILL.md) `c-level-advisor/skills/context-engine`
-- [coo-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/coo-advisor/SKILL.md) `c-level-advisor/skills/coo-advisor`
-- [cpo-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/cpo-advisor/SKILL.md) `c-level-advisor/skills/cpo-advisor`
-- [cro-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/cro-advisor/SKILL.md) `c-level-advisor/skills/cro-advisor`
-- [cs-onboard](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/cs-onboard/SKILL.md) `c-level-advisor/skills/cs-onboard`
-- [cto-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/cto-advisor/SKILL.md) `c-level-advisor/skills/cto-advisor`
-- [culture-architect](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/culture-architect/SKILL.md) `c-level-advisor/skills/culture-architect`
-- [decision-logger](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/decision-logger/SKILL.md) `c-level-advisor/skills/decision-logger`
-- [founder-coach](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/founder-coach/SKILL.md) `c-level-advisor/skills/founder-coach`
-- [general-counsel-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/general-counsel-advisor/SKILL.md) `c-level-advisor/skills/general-counsel-advisor`
-- [internal-narrative](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/internal-narrative/SKILL.md) `c-level-advisor/skills/internal-narrative`
-- [intl-expansion](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/intl-expansion/SKILL.md) `c-level-advisor/skills/intl-expansion`
-- [ma-playbook](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/ma-playbook/SKILL.md) `c-level-advisor/skills/ma-playbook`
-- [org-health-diagnostic](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/org-health-diagnostic/SKILL.md) `c-level-advisor/skills/org-health-diagnostic`
-- [scenario-war-room](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/scenario-war-room/SKILL.md) `c-level-advisor/skills/scenario-war-room`
-- [strategic-alignment](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/strategic-alignment/SKILL.md) `c-level-advisor/skills/strategic-alignment`
-- [vpe-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/vpe-advisor/SKILL.md) `c-level-advisor/skills/vpe-advisor`
-- [vpe-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/vpe-advisor/skills/vpe-advisor/SKILL.md) `c-level-advisor/vpe-advisor/skills/vpe-advisor`
-- [boardroom](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/boardroom/SKILL.md) `c-level-agents/skills/boardroom`
-- [brief](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/brief/SKILL.md) `c-level-agents/skills/brief`
-- [c-level-agents](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/c-level-agents/SKILL.md) `c-level-agents/skills/c-level-agents`
-- [caio-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/caio-review/SKILL.md) `c-level-agents/skills/caio-review`
-- [cco-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cco-review/SKILL.md) `c-level-agents/skills/cco-review`
-- [cdo-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cdo-review/SKILL.md) `c-level-agents/skills/cdo-review`
-- [cfo-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cfo-review/SKILL.md) `c-level-agents/skills/cfo-review`
-- [ciso-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/ciso-review/SKILL.md) `c-level-agents/skills/ciso-review`
-- [cmo-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cmo-review/SKILL.md) `c-level-agents/skills/cmo-review`
-- [cpo-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cpo-review/SKILL.md) `c-level-agents/skills/cpo-review`
-- [cro-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cro-review/SKILL.md) `c-level-agents/skills/cro-review`
-- [cross-eval](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cross-eval/SKILL.md) `c-level-agents/skills/cross-eval`
-- [cto-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cto-review/SKILL.md) `c-level-agents/skills/cto-review`
-- [decide](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/decide/SKILL.md) `c-level-agents/skills/decide`
-- [execute](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/execute/SKILL.md) `c-level-agents/skills/execute`
-- [founder-mode](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/founder-mode/SKILL.md) `c-level-agents/skills/founder-mode`
-- [freeze](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/freeze/SKILL.md) `c-level-agents/skills/freeze`
-- [gc-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/gc-review/SKILL.md) `c-level-agents/skills/gc-review`
-- [office-hours](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/office-hours/SKILL.md) `c-level-agents/skills/office-hours`
-- [onboard](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/onboard/SKILL.md) `c-level-agents/skills/onboard`
-- [post-mortem](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/post-mortem/SKILL.md) `c-level-agents/skills/post-mortem`
-- [vpe-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/vpe-review/SKILL.md) `c-level-agents/skills/vpe-review`
-- [channel-economics](https://github.com/alirezarezvani/claude-skills/blob/main/commercial/skills/channel-economics/SKILL.md) `commercial/skills/channel-economics`
-- [commercial-forecaster](https://github.com/alirezarezvani/claude-skills/blob/main/commercial/skills/commercial-forecaster/SKILL.md) `commercial/skills/commercial-forecaster`
-- [commercial-policy](https://github.com/alirezarezvani/claude-skills/blob/main/commercial/skills/commercial-policy/SKILL.md) `commercial/skills/commercial-policy`
-- [commercial-skills](https://github.com/alirezarezvani/claude-skills/blob/main/commercial/skills/commercial-skills/SKILL.md) `commercial/skills/commercial-skills`
-- [deal-desk](https://github.com/alirezarezvani/claude-skills/blob/main/commercial/skills/deal-desk/SKILL.md) `commercial/skills/deal-desk`
-- [partnerships-architect](https://github.com/alirezarezvani/claude-skills/blob/main/commercial/skills/partnerships-architect/SKILL.md) `commercial/skills/partnerships-architect`
-- [pricing-strategist](https://github.com/alirezarezvani/claude-skills/blob/main/commercial/skills/pricing-strategist/SKILL.md) `commercial/skills/pricing-strategist`
-- [rfp-responder](https://github.com/alirezarezvani/claude-skills/blob/main/commercial/skills/rfp-responder/SKILL.md) `commercial/skills/rfp-responder`
-- [ai-act-readiness](https://github.com/alirezarezvani/claude-skills/blob/main/compliance-os/skills/ai-act-readiness/SKILL.md) `compliance-os/skills/ai-act-readiness`
-- [aims-audit](https://github.com/alirezarezvani/claude-skills/blob/main/compliance-os/skills/aims-audit/SKILL.md) `compliance-os/skills/aims-audit`
-- [compliance-os](https://github.com/alirezarezvani/claude-skills/blob/main/compliance-os/skills/compliance-os/SKILL.md) `compliance-os/skills/compliance-os`
-- [compliance-readiness](https://github.com/alirezarezvani/claude-skills/blob/main/compliance-os/skills/compliance-readiness/SKILL.md) `compliance-os/skills/compliance-readiness`
-- [fda-qsr-audit-prep](https://github.com/alirezarezvani/claude-skills/blob/main/compliance-os/skills/fda-qsr-audit-prep/SKILL.md) `compliance-os/skills/fda-qsr-audit-prep`
-- [gdpr-audit-prep](https://github.com/alirezarezvani/claude-skills/blob/main/compliance-os/skills/gdpr-audit-prep/SKILL.md) `compliance-os/skills/gdpr-audit-prep`
-- [iso13485-audit-prep](https://github.com/alirezarezvani/claude-skills/blob/main/compliance-os/skills/iso13485-audit-prep/SKILL.md) `compliance-os/skills/iso13485-audit-prep`
-- [iso27001-audit-prep](https://github.com/alirezarezvani/claude-skills/blob/main/compliance-os/skills/iso27001-audit-prep/SKILL.md) `compliance-os/skills/iso27001-audit-prep`
-- [soc2-audit-prep](https://github.com/alirezarezvani/claude-skills/blob/main/compliance-os/skills/soc2-audit-prep/SKILL.md) `compliance-os/skills/soc2-audit-prep`
-- [a11y-audit](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/a11y-audit/skills/a11y-audit/SKILL.md) `engineering-team/a11y-audit/skills/a11y-audit`
-- [google-workspace-cli](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/google-workspace-cli/skills/google-workspace-cli/SKILL.md) `engineering-team/google-workspace-cli/skills/google-workspace-cli`
-- [browserstack](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/browserstack/SKILL.md) `engineering-team/playwright-pro/skills/browserstack`
-- [coverage](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/coverage/SKILL.md) `engineering-team/playwright-pro/skills/coverage`
-- [fix](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/fix/SKILL.md) `engineering-team/playwright-pro/skills/fix`
-- [generate](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/generate/SKILL.md) `engineering-team/playwright-pro/skills/generate`
-- [migrate](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/migrate/SKILL.md) `engineering-team/playwright-pro/skills/migrate`
-- [pw-init](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/pw-init/SKILL.md) `engineering-team/playwright-pro/skills/pw-init`
-- [pw-review](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/pw-review/SKILL.md) `engineering-team/playwright-pro/skills/pw-review`
-- [pw](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/pw/SKILL.md) `engineering-team/playwright-pro/skills/pw`
-- [report](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/report/SKILL.md) `engineering-team/playwright-pro/skills/report`
-- [testrail](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/testrail/SKILL.md) `engineering-team/playwright-pro/skills/testrail`
-- [extract](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/self-improving-agent/skills/extract/SKILL.md) `engineering-team/self-improving-agent/skills/extract`
-- [memory-review](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/self-improving-agent/skills/memory-review/SKILL.md) `engineering-team/self-improving-agent/skills/memory-review`
-- [memory-status](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/self-improving-agent/skills/memory-status/SKILL.md) `engineering-team/self-improving-agent/skills/memory-status`
-- [promote](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/self-improving-agent/skills/promote/SKILL.md) `engineering-team/self-improving-agent/skills/promote`
-- [remember](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/self-improving-agent/skills/remember/SKILL.md) `engineering-team/self-improving-agent/skills/remember`
-- [self-improving-agent](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/self-improving-agent/skills/self-improving-agent/SKILL.md) `engineering-team/self-improving-agent/skills/self-improving-agent`
-- [adversarial-reviewer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/adversarial-reviewer/SKILL.md) `engineering-team/skills/adversarial-reviewer`
-- [ai-security](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/ai-security/SKILL.md) `engineering-team/skills/ai-security`
-- [aws-solution-architect](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/aws-solution-architect/SKILL.md) `engineering-team/skills/aws-solution-architect`
-- [azure-cloud-architect](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/azure-cloud-architect/SKILL.md) `engineering-team/skills/azure-cloud-architect`
-- [cloud-security](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/cloud-security/SKILL.md) `engineering-team/skills/cloud-security`
-- [code-reviewer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/code-reviewer/SKILL.md) `engineering-team/skills/code-reviewer`
-- [email-template-builder](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/email-template-builder/SKILL.md) `engineering-team/skills/email-template-builder`
-- [embedded-iot-mentor](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/embedded-iot-mentor/SKILL.md) `engineering-team/skills/embedded-iot-mentor`
-- [engineering-skills](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/engineering-skills/SKILL.md) `engineering-team/skills/engineering-skills`
-- [epic-design](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/epic-design/SKILL.md) `engineering-team/skills/epic-design`
-- [gcp-cloud-architect](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/gcp-cloud-architect/SKILL.md) `engineering-team/skills/gcp-cloud-architect`
-- [incident-commander](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/incident-commander/SKILL.md) `engineering-team/skills/incident-commander`
-- [incident-response](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/incident-response/SKILL.md) `engineering-team/skills/incident-response`
-- [ms365-tenant-manager](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/ms365-tenant-manager/SKILL.md) `engineering-team/skills/ms365-tenant-manager`
-- [named-persona-adversarial-review](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/named-persona-adversarial-review/SKILL.md) `engineering-team/skills/named-persona-adversarial-review`
-- [red-green-proof](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/red-green-proof/SKILL.md) `engineering-team/skills/red-green-proof`
-- [red-team](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/red-team/SKILL.md) `engineering-team/skills/red-team`
-- [security-pen-testing](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/security-pen-testing/SKILL.md) `engineering-team/skills/security-pen-testing`
-- [senior-architect](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-architect/SKILL.md) `engineering-team/skills/senior-architect`
-- [senior-backend](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-backend/SKILL.md) `engineering-team/skills/senior-backend`
-- [senior-computer-vision](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-computer-vision/SKILL.md) `engineering-team/skills/senior-computer-vision`
-- [senior-data-engineer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-data-engineer/SKILL.md) `engineering-team/skills/senior-data-engineer`
-- [senior-data-scientist](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-data-scientist/SKILL.md) `engineering-team/skills/senior-data-scientist`
-- [senior-devops](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-devops/SKILL.md) `engineering-team/skills/senior-devops`
-- [senior-frontend](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-frontend/SKILL.md) `engineering-team/skills/senior-frontend`
-- [senior-fullstack](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-fullstack/SKILL.md) `engineering-team/skills/senior-fullstack`
-- [senior-ml-engineer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-ml-engineer/SKILL.md) `engineering-team/skills/senior-ml-engineer`
-- [senior-prompt-engineer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-prompt-engineer/SKILL.md) `engineering-team/skills/senior-prompt-engineer`
-- [senior-qa](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-qa/SKILL.md) `engineering-team/skills/senior-qa`
-- [senior-secops](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-secops/SKILL.md) `engineering-team/skills/senior-secops`
-- [senior-security](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-security/SKILL.md) `engineering-team/skills/senior-security`
-- [stripe-integration-expert](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/stripe-integration-expert/SKILL.md) `engineering-team/skills/stripe-integration-expert`
-- [tdd-guide](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/tdd-guide/SKILL.md) `engineering-team/skills/tdd-guide`
-- [tech-stack-evaluator](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/tech-stack-evaluator/SKILL.md) `engineering-team/skills/tech-stack-evaluator`
-- [threat-detection](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/threat-detection/SKILL.md) `engineering-team/skills/threat-detection`
-- [snowflake-development](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/snowflake-development/skills/snowflake-development/SKILL.md) `engineering-team/snowflake-development/skills/snowflake-development`
-- [agent-harness](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agent-harness/skills/agent-harness/SKILL.md) `engineering/agent-harness/skills/agent-harness`
-- [agent-memory](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agent-memory/skills/agent-memory/SKILL.md) `engineering/agent-memory/skills/agent-memory`
-- [agent-regression-evals](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agent-regression-evals/skills/agent-regression-evals/SKILL.md) `engineering/agent-regression-evals/skills/agent-regression-evals`
-- [agent-run-forensics](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agent-run-forensics/skills/agent-run-forensics/SKILL.md) `engineering/agent-run-forensics/skills/agent-run-forensics`
-- [agenthub](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/agenthub/SKILL.md) `engineering/agenthub/skills/agenthub`
-- [board](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/board/SKILL.md) `engineering/agenthub/skills/board`
-- [eval](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/eval/SKILL.md) `engineering/agenthub/skills/eval`
-- [hub-init](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/hub-init/SKILL.md) `engineering/agenthub/skills/hub-init`
-- [hub-run](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/hub-run/SKILL.md) `engineering/agenthub/skills/hub-run`
-- [hub-status](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/hub-status/SKILL.md) `engineering/agenthub/skills/hub-status`
-- [merge](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/merge/SKILL.md) `engineering/agenthub/skills/merge`
-- [spawn](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/spawn/SKILL.md) `engineering/agenthub/skills/spawn`
-- [ar-loop](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/autoresearch-agent/skills/ar-loop/SKILL.md) `engineering/autoresearch-agent/skills/ar-loop`
-- [ar-resume](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/autoresearch-agent/skills/ar-resume/SKILL.md) `engineering/autoresearch-agent/skills/ar-resume`
-- [ar-run](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/autoresearch-agent/skills/ar-run/SKILL.md) `engineering/autoresearch-agent/skills/ar-run`
-- [ar-status](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/autoresearch-agent/skills/ar-status/SKILL.md) `engineering/autoresearch-agent/skills/ar-status`
-- [autoresearch-agent](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/autoresearch-agent/skills/autoresearch-agent/SKILL.md) `engineering/autoresearch-agent/skills/autoresearch-agent`
-- [setup](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/autoresearch-agent/skills/setup/SKILL.md) `engineering/autoresearch-agent/skills/setup`
-- [behuman](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/behuman/skills/behuman/SKILL.md) `engineering/behuman/skills/behuman`
-- [book-to-skill](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/book-to-skill/skills/book-to-skill/SKILL.md) `engineering/book-to-skill/skills/book-to-skill`
-- [boost-asio-pro](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/boost-asio-pro/SKILL.md) `engineering/boost-asio-pro`
-- [caveman](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/caveman/skills/caveman/SKILL.md) `engineering/caveman/skills/caveman`
-- [chaos-engineering](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/chaos-engineering/skills/chaos-engineering/SKILL.md) `engineering/chaos-engineering/skills/chaos-engineering`
-- [claude-coach](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/claude-coach/skills/claude-coach/SKILL.md) `engineering/claude-coach/skills/claude-coach`
-- [cloud-finops](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/cloud-finops/skills/cloud-finops/SKILL.md) `engineering/cloud-finops/skills/cloud-finops`
-- [code-tour](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/code-tour/skills/code-tour/SKILL.md) `engineering/code-tour/skills/code-tour`
-- [coding-agent-rollout](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/coding-agent-rollout/skills/coding-agent-rollout/SKILL.md) `engineering/coding-agent-rollout/skills/coding-agent-rollout`
-- [collab-proof](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/collab-proof/skills/collab-proof/SKILL.md) `engineering/collab-proof/skills/collab-proof`
-- [commit-craft](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/commit-craft/skills/commit-craft/SKILL.md) `engineering/commit-craft/skills/commit-craft`
-- [data-quality-auditor](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/data-quality-auditor/skills/data-quality-auditor/SKILL.md) `engineering/data-quality-auditor/skills/data-quality-auditor`
-- [deep-learning-book](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/deep-learning-book/skills/deep-learning-book/SKILL.md) `engineering/deep-learning-book/skills/deep-learning-book`
-- [demo-video](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/demo-video/skills/demo-video/SKILL.md) `engineering/demo-video/skills/demo-video`
-- [docker-development](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/docker-development/skills/docker-development/SKILL.md) `engineering/docker-development/skills/docker-development`
-- [feature-flags-architect](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/feature-flags-architect/skills/feature-flags-architect/SKILL.md) `engineering/feature-flags-architect/skills/feature-flags-architect`
-- [figure-view](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/figure-view/SKILL.md) `engineering/figure-view`
-- [grill-me](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/grill-me/skills/grill-me/SKILL.md) `engineering/grill-me/skills/grill-me`
-- [grill-with-docs](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/grill-with-docs/skills/grill-with-docs/SKILL.md) `engineering/grill-with-docs/skills/grill-with-docs`
-- [handoff](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/handoff/skills/handoff/SKILL.md) `engineering/handoff/skills/handoff`
-- [helm-chart-builder](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/helm-chart-builder/skills/helm-chart-builder/SKILL.md) `engineering/helm-chart-builder/skills/helm-chart-builder`
-- [hivemind](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/hivemind/SKILL.md) `engineering/hivemind`
-- [human-gate](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/human-gate/skills/human-gate/SKILL.md) `engineering/human-gate/skills/human-gate`
-- [i18n-localization](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/i18n-localization/skills/i18n-localization/SKILL.md) `engineering/i18n-localization/skills/i18n-localization`
-- [karpathy-coder](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/karpathy-coder/skills/karpathy-coder/SKILL.md) `engineering/karpathy-coder/skills/karpathy-coder`
-- [kubernetes-operator](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/kubernetes-operator/skills/kubernetes-operator/SKILL.md) `engineering/kubernetes-operator/skills/kubernetes-operator`
-- [llm-cost-optimizer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/llm-cost-optimizer/skills/llm-cost-optimizer/SKILL.md) `engineering/llm-cost-optimizer/skills/llm-cost-optimizer`
-- [llm-wiki](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/llm-wiki/skills/llm-wiki/SKILL.md) `engineering/llm-wiki/skills/llm-wiki`
-- [memory-engineering](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/memory-engineering/skills/memory-engineering/SKILL.md) `engineering/memory-engineering/skills/memory-engineering`
-- [minimalist](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/minimalist/SKILL.md) `engineering/minimalist`
-- [mobile-release](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/mobile-release/skills/mobile-release/SKILL.md) `engineering/mobile-release/skills/mobile-release`
-- [prompt-governance](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/prompt-governance/skills/prompt-governance/SKILL.md) `engineering/prompt-governance/skills/prompt-governance`
-- [readme-polish](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/readme-polish/SKILL.md) `engineering/readme-polish`
-- [security-guidance](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/security-guidance/skills/security-guidance/SKILL.md) `engineering/security-guidance/skills/security-guidance`
-- [skill-retro](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skill-retro/skills/skill-retro/SKILL.md) `engineering/skill-retro/skills/skill-retro`
-- [skillopt-sleep](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skillopt-sleep/skills/skillopt-sleep/SKILL.md) `engineering/skillopt-sleep/skills/skillopt-sleep`
-- [agent-designer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/agent-designer/SKILL.md) `engineering/skills/agent-designer`
-- [agent-regression-evals](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/agent-regression-evals/SKILL.md) `engineering/skills/agent-regression-evals`
-- [agent-run-forensics](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/agent-run-forensics/SKILL.md) `engineering/skills/agent-run-forensics`
-- [agent-workflow-designer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/agent-workflow-designer/SKILL.md) `engineering/skills/agent-workflow-designer`
-- [api-design-reviewer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/api-design-reviewer/SKILL.md) `engineering/skills/api-design-reviewer`
-- [api-test-suite-builder](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/api-test-suite-builder/SKILL.md) `engineering/skills/api-test-suite-builder`
-- [browser-automation](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/browser-automation/SKILL.md) `engineering/skills/browser-automation`
-- [changelog-generator](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/changelog-generator/SKILL.md) `engineering/skills/changelog-generator`
-- [chaos-engineering](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/chaos-engineering/SKILL.md) `engineering/skills/chaos-engineering`
-- [ci-cd-pipeline-builder](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/ci-cd-pipeline-builder/SKILL.md) `engineering/skills/ci-cd-pipeline-builder`
-- [cloud-finops](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/cloud-finops/SKILL.md) `engineering/skills/cloud-finops`
-- [codebase-onboarding](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/codebase-onboarding/SKILL.md) `engineering/skills/codebase-onboarding`
-- [coding-agent-rollout](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/coding-agent-rollout/SKILL.md) `engineering/skills/coding-agent-rollout`
-- [commit-craft](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/commit-craft/SKILL.md) `engineering/skills/commit-craft`
-- [database-designer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/database-designer/SKILL.md) `engineering/skills/database-designer`
-- [database-schema-designer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/database-schema-designer/SKILL.md) `engineering/skills/database-schema-designer`
-- [dependency-auditor](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/dependency-auditor/SKILL.md) `engineering/skills/dependency-auditor`
-- [engineering-advanced-skills](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/engineering-advanced-skills/SKILL.md) `engineering/skills/engineering-advanced-skills`
-- [env-secrets-manager](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/env-secrets-manager/SKILL.md) `engineering/skills/env-secrets-manager`
-- [feature-flags-architect](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/feature-flags-architect/SKILL.md) `engineering/skills/feature-flags-architect`
-- ...and 202 more: browse https://github.com/alirezarezvani/claude-skills or use `scripts/skills.py search`
+- [agent-launcher-orchestrator](https://github.com/alirezarezvani/claude-skills/blob/main/agent-launcher/skills/agent-launcher-orchestrator/SKILL.md) `agent-launcher/skills/agent-launcher-orchestrator`: Use when someone wants to build, launch, grade or schedule a Claude Managed Agent in their own Anthropic account ('buil…
+- [grade-iterate](https://github.com/alirezarezvani/claude-skills/blob/main/agent-launcher/skills/grade-iterate/SKILL.md) `agent-launcher/skills/grade-iterate`: Use when a launched managed agent needs grading against a rubric and improving ('grade my agent', 'is it good enough').…
+- [interview](https://github.com/alirezarezvani/claude-skills/blob/main/agent-launcher/skills/interview/SKILL.md) `agent-launcher/skills/interview`: Use when someone has an agent idea to scope before launch ('help me scope an agent'). Interviews them about the one job…
+- [run-without-you](https://github.com/alirezarezvani/claude-skills/blob/main/agent-launcher/skills/run-without-you/SKILL.md) `agent-launcher/skills/run-without-you`: Use when a graded managed agent should run on a schedule, on an event trigger or on demand ('run it every morning'). Va…
+- [stage-launch](https://github.com/alirezarezvani/claude-skills/blob/main/agent-launcher/skills/stage-launch/SKILL.md) `agent-launcher/skills/stage-launch`: Use when a managed-agent build sheet is ready to launch ('launch it', 'deploy the agent'). Generates and validates API…
+- [wrap-up](https://github.com/alirezarezvani/claude-skills/blob/main/agent-launcher/skills/wrap-up/SKILL.md) `agent-launcher/skills/wrap-up`: Use when closing out a launched managed agent ('wrap up', 'what do I own now'). Inventories primitives with primitives_…
+- [business-growth-skills](https://github.com/alirezarezvani/claude-skills/blob/main/business-growth/skills/business-growth-skills/SKILL.md) `business-growth/skills/business-growth-skills`: Use when a growth request needs routing between customer-success-manager, sales-engineer, revenue-operations, contract-…
+- [contract-and-proposal-writer](https://github.com/alirezarezvani/claude-skills/blob/main/business-growth/skills/contract-and-proposal-writer/SKILL.md) `business-growth/skills/contract-and-proposal-writer`: Use when drafting a freelance contract, proposal, SOW, NDA or MSA for US, EU, UK or DACH jurisdictions. Writes structur…
+- [customer-success-manager](https://github.com/alirezarezvani/claude-skills/blob/main/business-growth/skills/customer-success-manager/SKILL.md) `business-growth/skills/customer-success-manager`: Use when reviewing customer accounts for health, churn risk or expansion. Scores health with health_score_calculator.py…
+- [revenue-operations](https://github.com/alirezarezvani/claude-skills/blob/main/business-growth/skills/revenue-operations/SKILL.md) `business-growth/skills/revenue-operations`: Check sales pipeline and forecasts: pipeline coverage, forecast accuracy, magic number, CAC payback. Use whenever the u…
+- [sales-engineer](https://github.com/alirezarezvani/claude-skills/blob/main/business-growth/skills/sales-engineer/SKILL.md) `business-growth/skills/sales-engineer`: Use for pre-sales work: RFP coverage gaps, competitive feature matrices or planning and scoring a proof of concept. Run…
+- [support-ops](https://github.com/alirezarezvani/claude-skills/blob/main/business-growth/skills/support-ops/SKILL.md) `business-growth/skills/support-ops` (2 copies): Use for any customer support operations question - SLA attainment and breaches (first response, resolution, business ho…
+- [business-operations-skills](https://github.com/alirezarezvani/claude-skills/blob/main/business-operations/skills/business-operations-skills/SKILL.md) `business-operations/skills/business-operations-skills`: Route internal operations requests to the right BizOps skill: process, vendors, capacity, internal comms, SOPs, procure…
+- [capacity-planner](https://github.com/alirezarezvani/claude-skills/blob/main/business-operations/skills/capacity-planner/SKILL.md) `business-operations/skills/capacity-planner`: Size an ops or support team and plan headcount: Erlang C queue models, utilization risk, hiring order. Use whenever the…
+- [internal-comms](https://github.com/alirezarezvani/claude-skills/blob/main/business-operations/skills/internal-comms/SKILL.md) `business-operations/skills/internal-comms`: Use when announcing a reorg, tool rollout, policy change, leadership change, layoff or acquisition internally. Builds t…
+- [knowledge-ops](https://github.com/alirezarezvani/claude-skills/blob/main/business-operations/skills/knowledge-ops/SKILL.md) `business-operations/skills/knowledge-ops`: Use when writing, checking or cleaning up SOPs and runbooks. Generates them with sop_generator.py, checks 5W2H complete…
+- [process-mapper](https://github.com/alirezarezvani/claude-skills/blob/main/business-operations/skills/process-mapper/SKILL.md) `business-operations/skills/process-mapper`: Use when documenting an end-to-end business process (procurement, onboarding, handoffs) and finding where work waits. M…
+- [procurement-optimizer](https://github.com/alirezarezvani/claude-skills/blob/main/business-operations/skills/procurement-optimizer/SKILL.md) `business-operations/skills/procurement-optimizer`: Cut spend on software and suppliers: SaaS audit, category spend review, slow purchasing cycles, supplier consolidation.…
+- [vendor-management](https://github.com/alirezarezvani/claude-skills/blob/main/business-operations/skills/vendor-management/SKILL.md) `business-operations/skills/vendor-management`: Use when scoring or auditing vendors: scorecards, SLA compliance and service credits, third-party risk tier or a tier-1…
+- [board-prep](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/executive-mentor/skills/board-prep/SKILL.md) `c-level-advisor/executive-mentor/skills/board-prep`: Use before a board meeting, investor update or fundraising pitch where the numbers will be challenged. Drills numbers c…
+- [challenge](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/executive-mentor/skills/challenge/SKILL.md) `c-level-advisor/executive-mentor/skills/challenge`: Pre-mortem a plan: assume it failed in 12 months and work back to the assumptions, dependencies and execution risks. Us…
+- [executive-mentor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/executive-mentor/skills/executive-mentor/SKILL.md) `c-level-advisor/executive-mentor/skills/executive-mentor`: Use when a founder or executive needs a plan stress-tested, a dreaded decision made, a hard board meeting prepared or a…
+- [hard-call](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/executive-mentor/skills/hard-call/SKILL.md) `c-level-advisor/executive-mentor/skills/hard-call`: Use for a decision where every option hurts (layoff vs down round, killing a loved product). Runs 10/10/10 and regret m…
+- [postmortem](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/executive-mentor/skills/postmortem/SKILL.md) `c-level-advisor/executive-mentor/skills/postmortem`: Use after a failed launch, missed quarter or bad hire. Runs a blameless 5-Whys with a change register.
+- [stress-test](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/executive-mentor/skills/stress-test/SKILL.md) `c-level-advisor/executive-mentor/skills/stress-test`: Stress-test a plan built on untested assumptions. Use whenever the user bets on a hockey-stick model or long pilot.
+- [agent-protocol](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/agent-protocol/SKILL.md) `c-level-advisor/skills/agent-protocol`: Use when C-suite advisor agents need to call each other or run a multi-role meeting. Defines invocation syntax, loop pr…
+- [arquiteto-de-empresa](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/arquiteto-de-empresa/SKILL.md) `c-level-advisor/skills/arquiteto-de-empresa` (2 copies): Use when a founder wants to document or design a whole company as version-controlled markdown (company as code, a compa…
+- [board-deck-builder](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/board-deck-builder/SKILL.md) `c-level-advisor/skills/board-deck-builder`: Use when building a board deck, investor update or QBR from all C-suite perspectives. Structures the narrative and how…
+- [board-meeting](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/board-meeting/SKILL.md) `c-level-advisor/skills/board-meeting`: Use for /c-level-agents:boardroom or a strategic question that needs a structured multi-executive deliberation. Runs si…
+- [c-level-skills](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/c-level-skills/SKILL.md) `c-level-advisor/skills/c-level-skills`: Find which C-level advisor fits a question: 14 C-suite roles, board meetings, culture, M&A. Use whenever the user asks…
+- [ceo-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/ceo-advisor/SKILL.md) `c-level-advisor/skills/ceo-advisor`: Advice for a CEO or founder on running the company: board and investor trouble, raise or cut, strategy bets, org and cu…
+- [cfo-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/cfo-advisor/SKILL.md) `c-level-advisor/skills/cfo-advisor`: Startup finance: runway and burn, unit economics (LTV, CAC, payback), fundraising and dilution. Load whenever the user…
+- [change-management](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/change-management/SKILL.md) `c-level-advisor/skills/change-management`: Use when rolling out a reorg, pivot, tool switch, leadership change or product kill. Plans it with ADKAR, communication…
+- [chief-ai-officer-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/chief-ai-officer-advisor/SKILL.md) `c-level-advisor/skills/chief-ai-officer-advisor` (2 copies): Use for AI strategy decisions: API vs fine-tune vs build, EU AI Act or US state risk classification, when self-hosting…
+- [chief-customer-officer-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/chief-customer-officer-advisor/SKILL.md) `c-level-advisor/skills/chief-customer-officer-advisor` (2 copies): Use for retention strategy, customer segmentation or CS team sizing decisions (GRR vs NRR, churn causes, pooled vs name…
+- [chief-data-officer-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/chief-data-officer-advisor/SKILL.md) `c-level-advisor/skills/chief-data-officer-advisor` (2 copies): Use for data strategy decisions: training models on customer data, warehouse vs lakehouse vs mesh, valuing data for a r…
+- [chief-of-staff](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/chief-of-staff/SKILL.md) `c-level-advisor/skills/chief-of-staff`: Use when a founder question needs routing to the right C-suite advisor, or a cross-functional decision needs a board me…
+- [chro-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/chro-advisor/SKILL.md) `c-level-advisor/skills/chro-advisor`: People strategy: hiring plans, comp bands, org structure, performance, retention. Use whenever the user asks who to hir…
+- [ciso-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/ciso-advisor/SKILL.md) `c-level-advisor/skills/ciso-advisor`: Use for security leadership decisions: a security program, budget justification in dollars, SOC 2 vs ISO 27001 vs HIPAA…
+- [cmo-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/cmo-advisor/SKILL.md) `c-level-advisor/skills/cmo-advisor`: Marketing leadership: positioning, product-led vs sales-led vs community-led growth, budget split across channels, mark…
+- [company-os](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/company-os/SKILL.md) `c-level-advisor/skills/company-os`: Use when choosing or setting up how the company runs: EOS, Scaling Up or OKRs, accountability chart, scorecard, meeting…
+- [competitive-intel](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/competitive-intel/SKILL.md) `c-level-advisor/skills/competitive-intel`: Use for competitor analysis, battlecards, win/loss review or positioning against alternatives. Builds a tracking system…
+- [context-engine](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/context-engine/SKILL.md) `c-level-advisor/skills/context-engine`: Use when starting a C-suite advisor session, when company context is missing or older than 90 days, or before company d…
+- [coo-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/coo-advisor/SKILL.md) `c-level-advisor/skills/coo-advisor`: Use for operations leadership: process design, OKR execution, operating cadence, bottlenecks or scaling playbooks. Trac…
+- [cpo-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/cpo-advisor/SKILL.md) `c-level-advisor/skills/cpo-advisor`: Product leadership: PMF measurement, product vision, portfolio investment, product org design, board product reporting.…
+- [cro-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/cro-advisor/SKILL.md) `c-level-advisor/skills/cro-advisor`: Use for B2B revenue leadership: forecasting, quotas, sales model, NRR and churn, pricing or sales capacity. Forecasts w…
+- [cs-onboard](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/cs-onboard/SKILL.md) `c-level-advisor/skills/cs-onboard`: Use when setting up the C-suite advisors for the first time, or when company context is missing or stale after a raise…
+- [cto-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/cto-advisor/SKILL.md) `c-level-advisor/skills/cto-advisor`: CTO decisions: tech debt, architecture direction, scaling the engineering team, technology evaluation, DORA metrics. Us…
+- [culture-architect](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/culture-architect/SKILL.md) `c-level-advisor/skills/culture-architect`: Use when defining company values, turning them into behaviors, assessing culture health or designing rituals. Treats cu…
+- [decision-logger](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/decision-logger/SKILL.md) `c-level-advisor/skills/decision-logger`: Use when logging a decision after a board meeting, reviewing past decisions or checking overdue actions. Keeps raw tran…
+- [founder-coach](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/founder-coach/SKILL.md) `c-level-advisor/skills/founder-coach`: Use when a founder is the bottleneck, can't delegate, is burning out or is moving from IC to CEO. Covers delegation, en…
+- [general-counsel-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/general-counsel-advisor/SKILL.md) `c-level-advisor/skills/general-counsel-advisor` (2 copies): Legal review of contracts and term sheets (MSA, SaaS, NDA, DPA, employment), IP strategy and regulatory exposure (HIPAA…
+- [internal-narrative](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/internal-narrative/SKILL.md) `c-level-advisor/skills/internal-narrative`: Use when preparing an all-hands, investor update, recruiting pitch or crisis message, or when stories told to different…
+- [intl-expansion](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/intl-expansion/SKILL.md) `c-level-advisor/skills/intl-expansion`: Use when expanding to a new country: market selection, entry mode, localization, regulation and regional go-to-market.
+- [ma-playbook](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/ma-playbook/SKILL.md) `c-level-advisor/skills/ma-playbook`: Buy a company or sell yours: diligence, valuation, terms, integration. Use whenever M&A or an exit comes up.
+- [org-health-diagnostic](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/org-health-diagnostic/SKILL.md) `c-level-advisor/skills/org-health-diagnostic`: Use for a whole-company health check before a board review or when functions seem at risk. Scores 8 dimensions on a tra…
+- [scenario-war-room](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/scenario-war-room/SKILL.md) `c-level-advisor/skills/scenario-war-room`: Use for compound what-if questions ('what if X and Y both happen?') with major downside across functions. Models cascad…
+- [strategic-alignment](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/strategic-alignment/SKILL.md) `c-level-advisor/skills/strategic-alignment`: Use when teams pull in different directions, OKRs don't connect or departments optimize locally. Maps the strategy casc…
+- [vpe-advisor](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-advisor/skills/vpe-advisor/SKILL.md) `c-level-advisor/skills/vpe-advisor` (2 copies): Use when delivery is slowing, eng hiring is broken, team structure is unclear or you need to decide when to add an eng…
+- [boardroom](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/boardroom/SKILL.md) `c-level-agents/skills/boardroom`: Use for /c-level-agents:boardroom, or a decision spanning several executive domains (a pricing change, raise vs cut). R…
+- [brief](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/brief/SKILL.md) `c-level-agents/skills/brief`: Use for /c-level-agents:brief, or to frame a strategic question (options, assumptions, success criteria) as a one-page…
+- [c-level-agents](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/c-level-agents/SKILL.md) `c-level-agents/skills/c-level-agents`: Use when the founder wants a virtual executive team or a /c-level-agents command. Lists the 13 C-suite agents and 21 co…
+- [caio-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/caio-review/SKILL.md) `c-level-agents/skills/caio-review`: Use for /c-level-agents:caio-review, or to challenge a plan involving AI (no eval set, API vs fine-tune vs self-host, E…
+- [cco-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cco-review/SKILL.md) `c-level-agents/skills/cco-review`: Challenge a churn, retention, segment or CS hiring plan. Use whenever asked or /c-level-agents:cco-review.
+- [cdo-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cdo-review/SKILL.md) `c-level-agents/skills/cdo-review`: Use for /c-level-agents:cdo-review, or to challenge a plan touching training-data rights, data architecture or data mon…
+- [cfo-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cfo-review/SKILL.md) `c-level-agents/skills/cfo-review`: Challenge a plan that spends real money: hiring wave, raise, channel budget. Use whenever asked or /c-level-agents:cfo-…
+- [ciso-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/ciso-review/SKILL.md) `c-level-agents/skills/ciso-review`: Challenge a plan touching customer data, compliance or prod access. Use when asked or /c-level-agents:ciso-review.
+- [cmo-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cmo-review/SKILL.md) `c-level-agents/skills/cmo-review`: Use for /c-level-agents:cmo-review, or to challenge positioning, ICP, messaging or channel mix before a launch.
+- [cpo-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cpo-review/SKILL.md) `c-level-agents/skills/cpo-review`: Challenge a roadmap, PMF claim or feature kill. Use whenever asked or /c-level-agents:cpo-review.
+- [cro-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cro-review/SKILL.md) `c-level-agents/skills/cro-review`: Challenge a forecast, win-rate drop or sales hires. Use whenever asked or /c-level-agents:cro-review.
+- [cross-eval](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cross-eval/SKILL.md) `c-level-agents/skills/cross-eval`: Use for /c-level-agents:cross-eval, or when a high-stakes memo needs independent review by several models before the bo…
+- [cto-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/cto-review/SKILL.md) `c-level-agents/skills/cto-review`: Challenge an architecture bet, 10x scaling plan or rebuild vs buy. Use whenever asked or /c-level-agents:cto-review.
+- [decide](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/decide/SKILL.md) `c-level-agents/skills/decide`: Use for /c-level-agents:decide, or right after the founder approves a boardroom memo, to log it as a durable decision.
+- [execute](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/execute/SKILL.md) `c-level-agents/skills/execute`: Use for /c-level-agents:execute, or to turn an approved decision into a 90-day plan with weekly milestones and owners.
+- [founder-mode](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/founder-mode/SKILL.md) `c-level-agents/skills/founder-mode`: Use for /c-level-agents:founder-mode, or any founder strategy question that hasn't been routed yet. Sends it to the rig…
+- [freeze](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/freeze/SKILL.md) `c-level-agents/skills/freeze`: Use for /c-level-agents:freeze, or to put a cooling-off lock on an irreversible decision made under pressure.
+- [gc-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/gc-review/SKILL.md) `c-level-agents/skills/gc-review`: Use for /c-level-agents:gc-review, or to challenge a term sheet, customer MSA, IP assignment or regulatory exposure bef…
+- [office-hours](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/office-hours/SKILL.md) `c-level-agents/skills/office-hours`: Founder advice after six YC-style questions. Use whenever a founder is stuck or unsure what to ask, or /c-level-agents:…
+- [onboard](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/onboard/SKILL.md) `c-level-agents/skills/onboard`: Use for /cs-onboard, or when the virtual C-suite lacks company context. Interviews the founder and writes ~/.claude/com…
+- [post-mortem](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/post-mortem/SKILL.md) `c-level-agents/skills/post-mortem`: Use for /c-level-agents:post-mortem, or when a decision hits its 90-day review or kill criteria. Scores it against the…
+- [vpe-review](https://github.com/alirezarezvani/claude-skills/blob/main/c-level-agents/skills/vpe-review/SKILL.md) `c-level-agents/skills/vpe-review`: Challenge a plan on delivery speed, eng hiring, team structure or on-call. Use when asked or /c-level-agents:vpe-review.
+- [channel-economics](https://github.com/alirezarezvani/claude-skills/blob/main/commercial/skills/channel-economics/SKILL.md) `commercial/skills/channel-economics`: Use for a direct vs partner channel review: fully loaded cost to serve, channel ROI and the best channel mix under cons…
+- [commercial-forecaster](https://github.com/alirezarezvani/claude-skills/blob/main/commercial/skills/commercial-forecaster/SKILL.md) `commercial/skills/commercial-forecaster`: Use when building a bookings, ARR, pipeline or NRR forecast, or a commit, best-case and pipeline board number. Forecast…
+- [commercial-policy](https://github.com/alirezarezvani/claude-skills/blob/main/commercial/skills/commercial-policy/SKILL.md) `commercial/skills/commercial-policy`: Use when writing or revising discount rules: discount matrix, approver thresholds, exception flows and the deal framewo…
+- [commercial-skills](https://github.com/alirezarezvani/claude-skills/blob/main/commercial/skills/commercial-skills/SKILL.md) `commercial/skills/commercial-skills`: Use when a commercial request needs routing (pricing, deal review, discounts, partners, channels, policy, RFPs, forecas…
+- [deal-desk](https://github.com/alirezarezvani/claude-skills/blob/main/commercial/skills/deal-desk/SKILL.md) `commercial/skills/deal-desk`: Use before closing a deal that needs a discount beyond AE authority, has a redlined MSA or unclear per-deal economics.…
+- [partnerships-architect](https://github.com/alirezarezvani/claude-skills/blob/main/commercial/skills/partnerships-architect/SKILL.md) `commercial/skills/partnerships-architect`: Use when deciding whether to sign a partner, at which tier (referral, reseller, OEM, SI, alliance), with what joint GTM…
+- [pricing-strategist](https://github.com/alirezarezvani/claude-skills/blob/main/commercial/skills/pricing-strategist/SKILL.md) `commercial/skills/pricing-strategist`: Use when choosing or revisiting pricing: seat, usage, value-based, freemium or hybrid, Van Westendorp willingness-to-pa…
+- [rfp-responder](https://github.com/alirezarezvani/claude-skills/blob/main/commercial/skills/rfp-responder/SKILL.md) `commercial/skills/rfp-responder`: Use when an RFP, RFI, RFQ or security or vendor questionnaire arrives. Parses mandatory vs weighted requirements with r…
+- [ai-act-readiness](https://github.com/alirezarezvani/claude-skills/blob/main/compliance-os/skills/ai-act-readiness/SKILL.md) `compliance-os/skills/ai-act-readiness`: EU AI Act readiness: risk tier, duties, deadlines. Load whenever AI ships in the EU or the user asks if the Act applies.
+- [aims-audit](https://github.com/alirezarezvani/claude-skills/blob/main/compliance-os/skills/aims-audit/SKILL.md) `compliance-os/skills/aims-audit`: ISO 42001 AI readiness check. Use before a stage 1 or internal audit, or /compliance-os:aims-audit.
+- [compliance-os](https://github.com/alirezarezvani/claude-skills/blob/main/compliance-os/skills/compliance-os/SKILL.md) `compliance-os/skills/compliance-os`: Use when running several compliance frameworks at once: which apply, where controls overlap, a mock audit or one eviden…
+- [compliance-readiness](https://github.com/alirezarezvani/claude-skills/blob/main/compliance-os/skills/compliance-readiness/SKILL.md) `compliance-os/skills/compliance-readiness`: Use for /compliance-os:compliance-readiness, or before adding a framework or planning the annual audit calendar.
+- [fda-qsr-audit-prep](https://github.com/alirezarezvani/claude-skills/blob/main/compliance-os/skills/fda-qsr-audit-prep/SKILL.md) `compliance-os/skills/fda-qsr-audit-prep`: Use for /compliance-os:fda-qsr-audit-prep, or before an FDA inspection, QMSR internal audit or Form 483 response.
+- [gdpr-audit-prep](https://github.com/alirezarezvani/claude-skills/blob/main/compliance-os/skills/gdpr-audit-prep/SKILL.md) `compliance-os/skills/gdpr-audit-prep`: Use for /compliance-os:gdpr-audit-prep, or before a GDPR review, post-breach audit or DPA investigation.
+- [iso13485-audit-prep](https://github.com/alirezarezvani/claude-skills/blob/main/compliance-os/skills/iso13485-audit-prep/SKILL.md) `compliance-os/skills/iso13485-audit-prep`: Use for /compliance-os:iso13485-audit-prep, or before an ISO 13485 internal audit or DHF closure.
+- [iso27001-audit-prep](https://github.com/alirezarezvani/claude-skills/blob/main/compliance-os/skills/iso27001-audit-prep/SKILL.md) `compliance-os/skills/iso27001-audit-prep`: Use for /compliance-os:iso27001-audit-prep, or before an ISO 27001 internal, surveillance or stage 1 audit.
+- [soc2-audit-prep](https://github.com/alirezarezvani/claude-skills/blob/main/compliance-os/skills/soc2-audit-prep/SKILL.md) `compliance-os/skills/soc2-audit-prep`: Use for /compliance-os:soc2-audit-prep, or before or during a SOC 2 Type II observation period.
+- [a11y-audit](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/a11y-audit/skills/a11y-audit/SKILL.md) `engineering-team/a11y-audit/skills/a11y-audit`: Use for any accessibility audit or a11y fix (WCAG 2.2 A/AA, color contrast, compliance report, CI check) in React, Next…
+- [google-workspace-cli](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/google-workspace-cli/skills/google-workspace-cli/SKILL.md) `engineering-team/google-workspace-cli/skills/google-workspace-cli`: Use for Google Workspace admin or automation from the gws CLI (Gmail, Drive, Sheets, Calendar, Docs, Chat, Tasks). Sets…
+- [browserstack](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/browserstack/SKILL.md) `engineering-team/playwright-pro/skills/browserstack`: Use when running Playwright tests on BrowserStack or across a browser matrix ('browserstack', 'cross-browser', 'test on…
+- [coverage](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/coverage/SKILL.md) `engineering-team/playwright-pro/skills/coverage`: Find what is not tested: map untested pages and flows and coverage gaps. Use whenever the user asks what needs tests, a…
+- [fix](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/fix/SKILL.md) `engineering-team/playwright-pro/skills/fix`: Diagnose and fix a failing or flaky Playwright test. Use whenever a test fails, passes only sometimes, breaks intermitt…
+- [generate](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/generate/SKILL.md) `engineering-team/playwright-pro/skills/generate`: Use when asked to write Playwright or e2e tests for a page, component or feature ('write tests', 'add tests for', 'e2e…
+- [migrate](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/migrate/SKILL.md) `engineering-team/playwright-pro/skills/migrate`: Use when moving tests from Cypress or Selenium to Playwright ('migrate tests', 'convert tests', 'replace selenium').
+- [pw-init](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/pw-init/SKILL.md) `engineering-team/playwright-pro/skills/pw-init`: Use when setting up Playwright in a project ('set up playwright', 'add e2e tests', 'configure playwright', 'init playwr…
+- [pw-review](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/pw-review/SKILL.md) `engineering-team/playwright-pro/skills/pw-review`: Use when reviewing Playwright tests for quality ('review tests', 'audit tests', 'playwright best practices check').
+- [pw](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/pw/SKILL.md) `engineering-team/playwright-pro/skills/pw`: Use for any Playwright or end-to-end browser testing work: writing tests, fixing flaky ones, migrating from Cypress or…
+- [report](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/report/SKILL.md) `engineering-team/playwright-pro/skills/report`: Summarize Playwright results. Use whenever the user asks how tests went, for a test report or status.
+- [testrail](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/playwright-pro/skills/testrail/SKILL.md) `engineering-team/playwright-pro/skills/testrail`: Use when syncing Playwright tests with TestRail ('testrail', 'sync test cases', 'push results to testrail', 'import fro…
+- [extract](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/self-improving-agent/skills/extract/SKILL.md) `engineering-team/self-improving-agent/skills/extract`: Turn a fix or pattern that keeps coming up into a reusable skill with SKILL.md, reference docs and examples. Use whenev…
+- [memory-review](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/self-improving-agent/skills/memory-review/SKILL.md) `engineering-team/self-improving-agent/skills/memory-review`: Review what the agent has learned in auto-memory: what to promote to permanent rules, stale entries to prune, duplicate…
+- [memory-status](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/self-improving-agent/skills/memory-status/SKILL.md) `engineering-team/self-improving-agent/skills/memory-status`: Health check of agent auto-memory: line counts, topic files, capacity, stale entries and what to prune. Use whenever th…
+- [promote](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/self-improving-agent/skills/promote/SKILL.md) `engineering-team/self-improving-agent/skills/promote`: Graduate a proven pattern from auto-memory (MEMORY.md) to CLAUDE.md or .claude/rules/ for permanent enforcement. Use wh…
+- [remember](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/self-improving-agent/skills/remember/SKILL.md) `engineering-team/self-improving-agent/skills/remember`: Save something important to auto-memory with a timestamp and context. Use whenever the user says remember this, note it…
+- [self-improving-agent](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/self-improving-agent/skills/self-improving-agent/SKILL.md) `engineering-team/self-improving-agent/skills/self-improving-agent`: Curate what the agent has learned into durable project knowledge. Reviews Claude Code auto-memory (MEMORY.md and its to…
+- [adversarial-reviewer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/adversarial-reviewer/SKILL.md) `engineering-team/skills/adversarial-reviewer`: Tough, critical review of a diff or PR before merge, through hostile reviewer personas that catch shared blind spots. U…
+- [ai-security](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/ai-security/SKILL.md) `engineering-team/skills/ai-security`: Use when assessing an AI/ML system or LLM agent for prompt injection, jailbreaks, model inversion, data poisoning or to…
+- [aws-solution-architect](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/aws-solution-architect/SKILL.md) `engineering-team/skills/aws-solution-architect`: Use when designing or costing an AWS architecture (serverless, Lambda, API Gateway, DynamoDB, ECS, Aurora, CloudFormati…
+- [azure-cloud-architect](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/azure-cloud-architect/SKILL.md) `engineering-team/skills/azure-cloud-architect`: Use when designing or costing an Azure architecture (AKS, App Service, Functions, Cosmos DB, Bicep or ARM, Azure DevOps…
+- [cloud-security](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/cloud-security/SKILL.md) `engineering-team/skills/cloud-security`: Use when checking AWS, Azure or GCP for security misconfigurations: IAM privilege escalation, public buckets, open secu…
+- [code-reviewer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/code-reviewer/SKILL.md) `engineering-team/skills/code-reviewer`: Use for any code review: a pull request, a diff, a commit, or a pasted function, handler or file in TypeScript, JavaScr…
+- [email-template-builder](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/email-template-builder/SKILL.md) `engineering-team/skills/email-template-builder`: Use when adding or reworking transactional email (React Email templates, Resend, Postmark, SendGrid or SES, preview, i1…
+- [embedded-iot-mentor](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/embedded-iot-mentor/SKILL.md) `engineering-team/skills/embedded-iot-mentor`: Use for any embedded or IoT hardware project (ESP32, STM32, Arduino, Pico, firmware, PCB, MQTT, Home Assistant, sensor…
+- [engineering-skills](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/engineering-skills/SKILL.md) `engineering-team/skills/engineering-skills`: Find which engineering skill fits a task: architecture, frontend, backend, QA, DevOps, security, AI/ML, data, cloud. Us…
+- [epic-design](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/epic-design/SKILL.md) `engineering-team/skills/epic-design`: Use for any landing page, hero section or scroll-driven web design that should feel cinematic (parallax, scrollytelling…
+- [gcp-cloud-architect](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/gcp-cloud-architect/SKILL.md) `engineering-team/skills/gcp-cloud-architect`: Design, deploy and cut the cost of Google Cloud setups: Cloud Run, GKE, Functions, Cloud SQL, BigQuery, moving to GCP.…
+- [incident-commander](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/incident-commander/SKILL.md) `engineering-team/skills/incident-commander`: Use when declaring or running a production incident or outage, or writing its post-incident review. Classifies severity…
+- [incident-response](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/incident-response/SKILL.md) `engineering-team/skills/incident-response`: Handle a suspected security breach: triage, SEV1-SEV4 severity, escalation and forensic evidence, per NIST SP 800-61. U…
+- [ms365-tenant-manager](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/ms365-tenant-manager/SKILL.md) `engineering-team/skills/ms365-tenant-manager`: Use for Microsoft 365 tenant administration (Entra ID users, Exchange Online, Teams, licenses, Conditional Access, comp…
+- [named-persona-adversarial-review](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/named-persona-adversarial-review/SKILL.md) `engineering-team/skills/named-persona-adversarial-review`: Use when a PR has architectural or UX impact, or automated review feels generic, and you want it reviewed through named…
+- [red-green-proof](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/red-green-proof/SKILL.md) `engineering-team/skills/red-green-proof`: Turns a suspected bug into a proven one. Verify the cause against reality before claiming it, write a test that FAILS o…
+- [red-team](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/red-team/SKILL.md) `engineering-team/skills/red-team`: Use when planning or running an authorized red team engagement or attack path analysis. Plans the kill chain with engag…
+- [security-pen-testing](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/security-pen-testing/SKILL.md) `engineering-team/skills/security-pen-testing`: Authorized penetration testing of an app or API: vulnerability scans, OWASP Top 10 checks, dependency audits and a pent…
+- [senior-architect](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-architect/SKILL.md) `engineering-team/skills/senior-architect`: System architecture decisions with a written rationale: monolith vs microservices, database choice, scaling limits, ADR…
+- [senior-backend](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-backend/SKILL.md) `engineering-team/skills/senior-backend`: Build and fix backend services: REST or GraphQL APIs, auth, microservices, PostgreSQL queries, migrations and load test…
+- [senior-computer-vision](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-computer-vision/SKILL.md) `engineering-team/skills/senior-computer-vision`: Computer vision models: object detection, segmentation, training a custom model, and optimizing or deploying inference…
+- [senior-data-engineer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-data-engineer/SKILL.md) `engineering-team/skills/senior-data-engineer`: Data pipelines: Airflow DAGs, Spark, dbt, Kafka, ETL/ELT, data quality checks. Load whenever a DAG or batch job times o…
+- [senior-data-scientist](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-data-scientist/SKILL.md) `engineering-team/skills/senior-data-scientist`: Design experiments and analyze tabular data: A/B tests, causal inference, feature engineering, model evaluation. Use wh…
+- [senior-devops](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-devops/SKILL.md) `engineering-team/skills/senior-devops`: Set up CI/CD pipelines, infrastructure as code, containers and deployments on AWS, GCP or Azure. Use whenever the user…
+- [senior-frontend](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-frontend/SKILL.md) `engineering-team/skills/senior-frontend`: Build and review React, Next.js, TypeScript or Tailwind frontends: components, scaffolding, performance and bundle size…
+- [senior-fullstack](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-fullstack/SKILL.md) `engineering-team/skills/senior-fullstack`: Start a fullstack project or audit a codebase: pick a stack (Next.js, FastAPI, MERN, Django), scaffold it and score cod…
+- [senior-ml-engineer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-ml-engineer/SKILL.md) `engineering-team/skills/senior-ml-engineer`: Use for putting ML models or LLM features into production: deployment, MLOps, drift monitoring, RAG pipelines, LLM API…
+- [senior-prompt-engineer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-prompt-engineer/SKILL.md) `engineering-team/skills/senior-prompt-engineer`: Improve prompts and measure LLM quality: fix inconsistent prompts, build eval sets, score RAG retrieval, check agent to…
+- [senior-qa](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-qa/SKILL.md) `engineering-team/skills/senior-qa`: Write and improve tests for React or Next.js apps: Jest, React Testing Library, MSW mocks, Playwright E2E, coverage gap…
+- [senior-secops](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-secops/SKILL.md) `engineering-team/skills/senior-secops`: Find and fix application security problems: security reviews, CVE remediation, hardening, secrets and auth, SOC 2, PCI-…
+- [senior-security](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/senior-security/SKILL.md) `engineering-team/skills/senior-security`: Check if a design or code is secure: STRIDE threat model, DREAD risk scores, leaked secret scan. Use whenever the user…
+- [stripe-integration-expert](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/stripe-integration-expert/SKILL.md) `engineering-team/skills/stripe-integration-expert`: Use for any Stripe integration: subscriptions, trials, proration, checkout, usage billing, webhooks, customer portal or…
+- [tdd-guide](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/tdd-guide/SKILL.md) `engineering-team/skills/tdd-guide`: Test-first development and test generation for Jest, Pytest, JUnit, Vitest or Mocha: red-green-refactor, fixtures and m…
+- [tech-stack-evaluator](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/tech-stack-evaluator/SKILL.md) `engineering-team/skills/tech-stack-evaluator`: Compare frameworks or tech stacks before committing: side-by-side scoring, total cost of ownership, ecosystem health an…
+- [threat-detection](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/skills/threat-detection/SKILL.md) `engineering-team/skills/threat-detection`: Use when hunting threats, sweeping IOCs or looking for anomalies in logs and telemetry. Ranks ATT&CK-mapped signals and…
+- [snowflake-development](https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/snowflake-development/skills/snowflake-development/SKILL.md) `engineering-team/snowflake-development/skills/snowflake-development`: Use for Snowflake work: SQL, Dynamic Tables, Streams and Tasks, Cortex AI functions and agents, Snowpark Python, dbt on…
+- [agent-harness](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agent-harness/skills/agent-harness/SKILL.md) `engineering/agent-harness/skills/agent-harness`: Use when an agent should drive a goal in one of this repo's domains to a verified close, before starting the work. Comp…
+- [agent-memory](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agent-memory/skills/agent-memory/SKILL.md) `engineering/agent-memory/skills/agent-memory`: Use when an agent keeps relearning the same correction, CLAUDE.md has grown unreadable, or you need to trace where a re…
+- [agenthub](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/agenthub/SKILL.md) `engineering/agenthub/skills/agenthub`: Run several agents on one task in parallel and keep the best result: faster code, copy variants, research angles. Use w…
+- [board](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/board/SKILL.md) `engineering/agenthub/skills/board`: Use to post or read messages on the AgentHub coordination board between competing agents.
+- [eval](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/eval/SKILL.md) `engineering/agenthub/skills/eval`: Rank finished AgentHub agents by metric or judge. Use when asked which agent won.
+- [hub-init](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/hub-init/SKILL.md) `engineering/agenthub/skills/hub-init`: Use for /hub-init, or to start an AgentHub competition: task, agent count and evaluation criteria.
+- [hub-run](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/hub-run/SKILL.md) `engineering/agenthub/skills/hub-run`: Use for /hub-run, or to run a whole AgentHub competition end to end: init, baseline, spawn, eval and merge.
+- [hub-status](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/hub-status/SKILL.md) `engineering/agenthub/skills/hub-status`: Use for /hub-status, or to check AgentHub agent progress, branches and DAG state.
+- [merge](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/merge/SKILL.md) `engineering/agenthub/skills/merge`: Use to land the winning AgentHub branch, archive the others and clean up worktrees.
+- [spawn](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/agenthub/skills/spawn/SKILL.md) `engineering/agenthub/skills/spawn`: Launch the competing agents in isolated worktrees. Use when an AgentHub session is set up.
+- [ar-loop](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/autoresearch-agent/skills/ar-loop/SKILL.md) `engineering/autoresearch-agent/skills/ar-loop`: Use for /ar-loop, or to run an autoresearch experiment on a schedule (10 min to monthly) with CronCreate.
+- [ar-resume](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/autoresearch-agent/skills/ar-resume/SKILL.md) `engineering/autoresearch-agent/skills/ar-resume`: Use for /ar-resume, or to continue a paused autoresearch experiment from its branch and results history.
+- [ar-run](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/autoresearch-agent/skills/ar-run/SKILL.md) `engineering/autoresearch-agent/skills/ar-run`: Use for /ar-run, or to run one manual autoresearch iteration: edit, evaluate, keep or discard.
+- [ar-status](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/autoresearch-agent/skills/ar-status/SKILL.md) `engineering/autoresearch-agent/skills/ar-status`: Show autoresearch results and progress. Use when asked how an experiment runs, or /ar-status.
+- [autoresearch-agent](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/autoresearch-agent/skills/autoresearch-agent/SKILL.md) `engineering/autoresearch-agent/skills/autoresearch-agent`: Make a file measurably better by trial: faster code, smaller bundle, higher pass rate or prompt score. Use whenever the…
+- [setup](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/autoresearch-agent/skills/setup/SKILL.md) `engineering/autoresearch-agent/skills/setup`: Use for /autoresearch-agent:setup, or to start a new autoresearch experiment: target, eval command, metric, direction,…
+- [behuman](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/behuman/skills/behuman/SKILL.md) `engineering/behuman/skills/behuman`: Reply like a real person, direct and warm, without lists or hedging. Use whenever the user says you sound robotic, asks…
+- [book-to-skill](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/book-to-skill/skills/book-to-skill/SKILL.md) `engineering/book-to-skill/skills/book-to-skill`: Use when turning a book, docs folder or spec collection (PDF, EPUB, DOCX, HTML, Markdown) into an agent skill, before s…
+- [boost-asio-pro](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/boost-asio-pro/SKILL.md) `engineering/boost-asio-pro`: Use for any C++ networking code with Boost.Asio or standalone Asio (TCP/UDP, SSL, timers, strands, io_context, co_spawn…
+- [caveman](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/caveman/skills/caveman/SKILL.md) `engineering/caveman/skills/caveman`: Terse mode: drop filler, articles and pleasantries, keep technical accuracy, about 75% fewer tokens, and stay in it. Lo…
+- [claude-coach](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/claude-coach/skills/claude-coach/SKILL.md) `engineering/claude-coach/skills/claude-coach`: Use when the user wants to get better at using Claude ('coach me', 'teach me Claude tricks', 'make me a power user'). R…
+- [code-tour](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/code-tour/skills/code-tour/SKILL.md) `engineering/code-tour/skills/code-tour`: Use when asked for a CodeTour .tour file or a step-by-step code walkthrough (onboarding, architecture, PR review, how X…
+- [collab-proof](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/collab-proof/skills/collab-proof/SKILL.md) `engineering/collab-proof/skills/collab-proof`: Use for /collab-proof or a session retrospective on what Claude contributed versus what the user drove. Builds an evide…
+- [data-quality-auditor](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/data-quality-auditor/skills/data-quality-auditor/SKILL.md) `engineering/data-quality-auditor/skills/data-quality-auditor`: Use before analysis or model training on any dataset, or when asked to profile data or hunt missing values and outliers…
+- [deep-learning-book](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/deep-learning-book/skills/deep-learning-book/SKILL.md) `engineering/deep-learning-book/skills/deep-learning-book`: Use when studying or applying Goodfellow, Bengio and Courville's Deep Learning, or asking if its advice still holds. In…
+- [demo-video](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/demo-video/skills/demo-video/SKILL.md) `engineering/demo-video/skills/demo-video`: Use when asked for a demo video, product walkthrough, feature showcase or GIF from screenshots or scene descriptions. O…
+- [docker-development](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/docker-development/skills/docker-development/SKILL.md) `engineering/docker-development/skills/docker-development`: Use for any Dockerfile or docker-compose file to write, optimize or review, before editing it. Checks layers, caching,…
+- [figure-view](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/figure-view/SKILL.md) `engineering/figure-view`: Use when an agent produces or hands over a diagram, chart, screenshot or other image file: render HTML, SVG, PNG, JPG,…
+- [grill-me](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/grill-me/skills/grill-me/SKILL.md) `engineering/grill-me/skills/grill-me`: Interview the user relentlessly about a plan or design until reaching shared understanding, resolving each branch of th…
+- [grill-with-docs](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/grill-with-docs/skills/grill-with-docs/SKILL.md) `engineering/grill-with-docs/skills/grill-with-docs`: Use when a plan should be stress-tested against the project's own docs (CONTEXT.md glossary, docs/adr decisions), or th…
+- [handoff](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/handoff/skills/handoff/SKILL.md) `engineering/handoff/skills/handoff`: Compact the current conversation into a handoff document for another agent to pick up, referencing existing artifacts (…
+- [helm-chart-builder](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/helm-chart-builder/skills/helm-chart-builder/SKILL.md) `engineering/helm-chart-builder/skills/helm-chart-builder`: Use for any Helm chart to create, review or harden (values.yaml, templates, subcharts, RBAC, pod security), before edit…
+- [hivemind](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/hivemind/SKILL.md) `engineering/hivemind`: Use when delegating grunt work to free opencode workers instead of spending Claude tokens: one worker or a scout, coder…
+- [human-gate](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/human-gate/skills/human-gate/SKILL.md) `engineering/human-gate/skills/human-gate`: Use before shipping anything that needs human sign-off (a plan, spec, report, page, migration or irreversible action).…
+- [karpathy-coder](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/karpathy-coder/skills/karpathy-coder/SKILL.md) `engineering/karpathy-coder/skills/karpathy-coder`: Check a diff for overbuilt code: hidden assumptions, needless abstraction, non-surgical changes, unverified goals (Karp…
+- [llm-cost-optimizer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/llm-cost-optimizer/skills/llm-cost-optimizer/SKILL.md) `engineering/llm-cost-optimizer/skills/llm-cost-optimizer`: Use whenever an LLM feature is being built or its costs come up (model choice, prompt caching, token limits, per-featur…
+- [llm-wiki](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/llm-wiki/skills/llm-wiki/SKILL.md) `engineering/llm-wiki/skills/llm-wiki`: Use when building or maintaining an Obsidian second brain that an LLM keeps up to date, or when ingesting a paper, arti…
+- [memory-engineering](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/memory-engineering/skills/memory-engineering/SKILL.md) `engineering/memory-engineering/skills/memory-engineering`: Use before adding memory to an agent or when a memory store keeps growing (long context vs RAG vs graph vs agentic memo…
+- [minimalist](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/minimalist/SKILL.md) `engineering/minimalist`: Write the least code: no over-engineering, fewer dependencies. Use whenever the user wants it simpler; applies a ladder…
+- [prompt-governance](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/prompt-governance/skills/prompt-governance/SKILL.md) `engineering/prompt-governance/skills/prompt-governance`: Use when prompts run in production and need versioning, a registry, A/B tests, regression checks or an eval pipeline. S…
+- [readme-polish](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/readme-polish/SKILL.md) `engineering/readme-polish`: Use when an existing README must be upgraded, audited, or made scannable: polish/美化/升级/优化/打磨 README, add badges, mermai…
+- [security-guidance](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/security-guidance/skills/security-guidance/SKILL.md) `engineering/security-guidance/skills/security-guidance`: Use when installing or tuning the PreToolUse security hook that warns before Claude writes command injection, XSS, SQL…
+- [skill-retro](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skill-retro/skills/skill-retro/SKILL.md) `engineering/skill-retro/skills/skill-retro`: Use when the user wants their skills graded from real session history, asks which installed skills actually work, or wa…
+- [skillopt-sleep](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skillopt-sleep/skills/skillopt-sleep/SKILL.md) `engineering/skillopt-sleep/skills/skillopt-sleep`: Use when the user wants their Claude agent to self-improve from past usage, asks about a nightly/offline 'sleep' or 'dr…
+- [agent-designer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/agent-designer/SKILL.md) `engineering/skills/agent-designer`: Design multi-agent systems (supervisor, swarm, pipeline) and tool schemas; find bottlenecks in run logs. Use whenever a…
+- [agent-regression-evals](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/agent-regression-evals/SKILL.md) `engineering/skills/agent-regression-evals` (2 copies): Use before shipping any agent, prompt, model or tool change, or when a pass-rate drop needs a verdict. Runs repeated tr…
+- [agent-run-forensics](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/agent-run-forensics/SKILL.md) `engineering/skills/agent-run-forensics` (2 copies): Use when asked why an agent did something, what a past session or run changed, whether tests really passed, or to verif…
+- [agent-workflow-designer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/agent-workflow-designer/SKILL.md) `engineering/skills/agent-workflow-designer`: Use when architecting a multi-step LLM or agent pipeline, choosing single vs multi-agent, or fixing context bloat and b…
+- [api-design-reviewer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/api-design-reviewer/SKILL.md) `engineering/skills/api-design-reviewer`: Use for any PR or spec that adds or changes REST endpoints, before approving it. Lints conventions with api_linter.py,…
+- [api-test-suite-builder](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/api-test-suite-builder/SKILL.md) `engineering/skills/api-test-suite-builder`: Use when asked to write API, integration or contract tests for REST endpoints. Builds the suite from the routes: happy…
+- [browser-automation](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/browser-automation/SKILL.md) `engineering/skills/browser-automation`: Automate a browser: scrape websites, fill forms, pull structured data from web pages. Use whenever the user wants to gr…
+- [changelog-generator](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/changelog-generator/SKILL.md) `engineering/skills/changelog-generator`: Write release notes and CHANGELOG.md from commits and pick the next semver version. Use whenever the user is cutting a…
+- [chaos-engineering](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/chaos-engineering/SKILL.md) `engineering/skills/chaos-engineering` (2 copies): Use before running a chaos experiment, gameday or fault injection, or after one to write it up. Designs it with steady…
+- [ci-cd-pipeline-builder](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/ci-cd-pipeline-builder/SKILL.md) `engineering/skills/ci-cd-pipeline-builder`: Generate a CI/CD workflow for a repo from its detected stack: lint, test, build, deploy. Load whenever the user says th…
+- [cloud-finops](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/cloud-finops/SKILL.md) `engineering/skills/cloud-finops` (2 copies): Use for any cloud cost question on AWS, Azure or Google Cloud - a bill that jumped or one service that spiked (NAT gate…
+- [codebase-onboarding](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/codebase-onboarding/SKILL.md) `engineering/skills/codebase-onboarding`: Explain an unfamiliar repo: architecture brief and onboarding docs. Use whenever someone is new to a codebase, asks how…
+- [coding-agent-rollout](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/coding-agent-rollout/SKILL.md) `engineering/skills/coding-agent-rollout` (2 copies): Roll out Claude Code to a team: shared or managed settings, MCP and plugin approval, layered CLAUDE.md, adoption. Use w…
+- [commit-craft](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/commit-craft/SKILL.md) `engineering/skills/commit-craft` (2 copies): Turn a mix of changes into clean, reviewable commits with good messages, blocking staged secrets and .env files. Use wh…
+- [database-designer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/database-designer/SKILL.md) `engineering/skills/database-designer`: Design a database schema: tables, relationships, indexes, normalization, SQL vs NoSQL, migration plans. Use whenever th…
+- [database-schema-designer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/database-schema-designer/SKILL.md) `engineering/skills/database-schema-designer`: Use when asked for an ERD, table relationships, normalization or a schema migration plan. Produces the ERD and normaliz…
+- [dependency-auditor](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/dependency-auditor/SKILL.md) `engineering/skills/dependency-auditor`: Audit project dependencies for CVEs and licenses and plan safe upgrades. Use whenever the user asks if their packages a…
+- [engineering-advanced-skills](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/engineering-advanced-skills/SKILL.md) `engineering/skills/engineering-advanced-skills`: Pick the right advanced engineering skill: agents, RAG, MCP, CI/CD, databases, observability, release. Use whenever the…
+- [env-secrets-manager](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/env-secrets-manager/SKILL.md) `engineering/skills/env-secrets-manager`: Use when auditing .env files, planning credential rotation, chasing a missing env var in production or hardening a repo…
+- [feature-flags-architect](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/feature-flags-architect/SKILL.md) `engineering/skills/feature-flags-architect` (2 copies): Use before adding, rolling out or retiring a feature flag or kill switch, or when flag debt piles up. Plans the rollout…
+- [focused-fix](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/focused-fix/SKILL.md) `engineering/skills/focused-fix`: Use when a whole feature or module is broken and needs fixing end to end ('make X work', 'the Y module is broken'). Map…
+- [full-page-screenshot](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/full-page-screenshot/SKILL.md) `engineering/skills/full-page-screenshot`: Use when asked for a full-page or long screenshot of a web page. Captures SPA scroll containers, lazy images and very t…
+- [game-universe-studio](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/game-universe-studio/SKILL.md) `engineering/skills/game-universe-studio`: Use when building a browser game prototype (Canvas, WebGL, Three.js, PixiJS, Babylon) and its character turnaround shee…
+- [git-worktree-manager](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/git-worktree-manager/SKILL.md) `engineering/skills/git-worktree-manager`: Use when running several branches or agents in parallel on one repo. Creates worktrees with isolated ports and env via…
+- [i18n-localization](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/i18n-localization/SKILL.md) `engineering/skills/i18n-localization` (2 copies): Use when adding UI text, adding or shipping a language, reviewing translation files, or building i18n into an app. Chec…
+- [interview-system-designer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/interview-system-designer/SKILL.md) `engineering/skills/interview-system-designer`: Use when designing a hiring loop, competency matrix, scoring rubric or question bank, or checking interviewer calibrati…
+- [kubernetes-operator](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/kubernetes-operator/SKILL.md) `engineering/skills/kubernetes-operator` (2 copies): Use when building a Kubernetes operator or CRD (controller-runtime, kubebuilder, operator-sdk, KOPF), before writing th…
+- [mcp-oauth-triage](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/mcp-oauth-triage/SKILL.md) `engineering/skills/mcp-oauth-triage`: Use when an MCP connector that used to authenticate now fails (tool calls 401 after a good token exchange, breaks after…
+- [mcp-server-builder](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/mcp-server-builder/SKILL.md) `engineering/skills/mcp-server-builder`: Use when exposing an API as an MCP server or scaffolding a new MCP server in Python or TypeScript, before hand-writing…
+- [migration-architect](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/migration-architect/SKILL.md) `engineering/skills/migration-architect`: Plan a migration with zero or minimal downtime: phased plan, compatibility check, rollback scripts, for schemas, databa…
+- [mobile-release](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/mobile-release/SKILL.md) `engineering/skills/mobile-release` (2 copies): Use when shipping an iOS or Android app update to the App Store or Google Play - Apple or Google rejected or warned abo…
+- [monorepo-navigator](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/monorepo-navigator/SKILL.md) `engineering/skills/monorepo-navigator`: Use for Turborepo, Nx, pnpm-workspace or Lerna setup, affected-only builds, remote caching or a multi-repo to monorepo…
+- [observability-designer](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/observability-designer/SKILL.md) `engineering/skills/observability-designer`: Use when adding metrics, logs and traces to a service, fixing noisy alerts or designing dashboards. Designs SLIs with s…
+- [performance-profiler](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/performance-profiler/SKILL.md) `engineering/skills/performance-profiler`: Use for a slow endpoint, memory leak, CPU spike, large bundle or performance budget in Node.js, Python or Go, before op…
+- [pr-review-expert](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/pr-review-expert/SKILL.md) `engineering/skills/pr-review-expert`: File-by-file pull request review for bugs, security and quality, with a merge verdict. Load whenever the user asks to r…
+- [rag-architect](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/rag-architect/SKILL.md) `engineering/skills/rag-architect`: Design a RAG pipeline: chunk size, embedding model, vector database and retrieval quality metrics. Use whenever the use…
+- [runbook-generator](https://github.com/alirezarezvani/claude-skills/blob/main/engineering/skills/runbook-generator/SKILL.md) `engineering/skills/runbook-generator`: Use when a service needs runbooks for deploy, incident response, maintenance or rollback, before launch. Generates them…
+- ...and 174 more: browse https://github.com/alirezarezvani/claude-skills or use `scripts/skills.py search`
 
 ## [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files)
 
-28.7k stars, 19 skills, MIT
+28.7k stars, 7 skills, MIT
 
 _Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex,…_
 
-- [planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/master/.agents/skills/planning-with-files/SKILL.md) `.agents/skills/planning-with-files`
-- [planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/master/.codebuddy/skills/planning-with-files/SKILL.md) `.codebuddy/skills/planning-with-files`
-- [planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/master/.codex/skills/planning-with-files/SKILL.md) `.codex/skills/planning-with-files`
-- [planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/master/.continue/skills/planning-with-files/SKILL.md) `.continue/skills/planning-with-files`
-- [planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/master/.cursor/skills/planning-with-files/SKILL.md) `.cursor/skills/planning-with-files`
-- [planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/master/.factory/skills/planning-with-files/SKILL.md) `.factory/skills/planning-with-files`
-- [planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/master/.gemini/skills/planning-with-files/SKILL.md) `.gemini/skills/planning-with-files`
-- [planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/master/.hermes/skills/planning-with-files/SKILL.md) `.hermes/skills/planning-with-files`
-- [planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/master/.kiro/skills/planning-with-files/SKILL.md) `.kiro/skills/planning-with-files`
-- [planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/master/.mastracode/skills/planning-with-files/SKILL.md) `.mastracode/skills/planning-with-files`
-- [planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/master/.opencode/skills/planning-with-files/SKILL.md) `.opencode/skills/planning-with-files`
-- [planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/master/.pi/skills/planning-with-files/SKILL.md) `.pi/skills/planning-with-files`
-- [skill](https://github.com/OthmanAdi/planning-with-files/blob/master/secure-planning/skill/SKILL.md) `secure-planning/skill`
-- [planning-with-files-ar](https://github.com/OthmanAdi/planning-with-files/blob/master/skills/i18n/planning-with-files-ar/SKILL.md) `skills/i18n/planning-with-files-ar`
-- [planning-with-files-de](https://github.com/OthmanAdi/planning-with-files/blob/master/skills/i18n/planning-with-files-de/SKILL.md) `skills/i18n/planning-with-files-de`
-- [planning-with-files-es](https://github.com/OthmanAdi/planning-with-files/blob/master/skills/i18n/planning-with-files-es/SKILL.md) `skills/i18n/planning-with-files-es`
-- [planning-with-files-zh](https://github.com/OthmanAdi/planning-with-files/blob/master/skills/i18n/planning-with-files-zh/SKILL.md) `skills/i18n/planning-with-files-zh`
-- [planning-with-files-zht](https://github.com/OthmanAdi/planning-with-files/blob/master/skills/i18n/planning-with-files-zht/SKILL.md) `skills/i18n/planning-with-files-zht`
-- [planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/master/skills/planning-with-files/SKILL.md) `skills/planning-with-files`
+- [secure-planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/master/secure-planning/skill/SKILL.md) `secure-planning/skill`: Explicit Linux file-based planning for multi-step tasks. Maintains bounded untrusted Markdown notes under a selected pl…
+- [planning-with-files-ar](https://github.com/OthmanAdi/planning-with-files/blob/master/skills/i18n/planning-with-files-ar/SKILL.md) `skills/i18n/planning-with-files-ar`: تخطيط مستمر قائم على الملفات لعمل وكلاء الذكاء الاصطناعي متعدد الخطوات. يحتفظ بملفات task_plan.md و findings.md و progr…
+- [planning-with-files-de](https://github.com/OthmanAdi/planning-with-files/blob/master/skills/i18n/planning-with-files-de/SKILL.md) `skills/i18n/planning-with-files-de`: Persistente dateibasierte Planung für mehrstufige Arbeit mit KI-Agenten. Hält task_plan.md, findings.md und progress.md…
+- [planning-with-files-es](https://github.com/OthmanAdi/planning-with-files/blob/master/skills/i18n/planning-with-files-es/SKILL.md) `skills/i18n/planning-with-files-es`: Planificación persistente basada en archivos para tareas multipaso de agentes de IA. Mantiene task_plan.md, findings.md…
+- [planning-with-files-zh](https://github.com/OthmanAdi/planning-with-files/blob/master/skills/i18n/planning-with-files-zh/SKILL.md) `skills/i18n/planning-with-files-zh`: 用于多步骤 AI 代理工作的持久化文件规划系统。将 task_plan.md、findings.md 和 progress.md 保存在磁盘上，生命周期钩子会注入选定的项目规划上下文。自动恢复只读取项目规划文件。只有显式运行 sessio…
+- [planning-with-files-zht](https://github.com/OthmanAdi/planning-with-files/blob/master/skills/i18n/planning-with-files-zht/SKILL.md) `skills/i18n/planning-with-files-zht`: 用於多步驟 AI 代理工作的持久化檔案規劃。將 task_plan.md、findings.md 與 progress.md 保存在磁碟上，生命週期鉤子會注入選定的專案規劃內容。自動恢復只讀取專案規劃檔案；只有明確執行 session-c…
+- [planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/master/skills/planning-with-files/SKILL.md) `skills/planning-with-files` (13 copies): Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk;…
 
 ## [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin)
 
@@ -876,53 +847,53 @@ _Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Re
 
 _Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more_
 
-- [ce-skill-work](https://github.com/EveryInc/compound-engineering-plugin/blob/main/.agents/skills/ce-skill-work/SKILL.md) `.agents/skills/ce-skill-work`
-- [afg](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/afg/SKILL.md) `skills/afg`
-- [ce-babysit-pr](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-babysit-pr/SKILL.md) `skills/ce-babysit-pr`
-- [ce-bakeoff](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-bakeoff/SKILL.md) `skills/ce-bakeoff`
-- [ce-brainstorm](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-brainstorm/SKILL.md) `skills/ce-brainstorm`
-- [ce-code-review](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-code-review/SKILL.md) `skills/ce-code-review`
-- [ce-commit-push-pr](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-commit-push-pr/SKILL.md) `skills/ce-commit-push-pr`
-- [ce-commit](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-commit/SKILL.md) `skills/ce-commit`
-- [ce-compound-refresh](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-compound-refresh/SKILL.md) `skills/ce-compound-refresh`
-- [ce-compound](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-compound/SKILL.md) `skills/ce-compound`
-- [ce-debug](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-debug/SKILL.md) `skills/ce-debug`
-- [ce-doc-review](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-doc-review/SKILL.md) `skills/ce-doc-review`
-- [ce-dogfood](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-dogfood/SKILL.md) `skills/ce-dogfood`
-- [ce-explain](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-explain/SKILL.md) `skills/ce-explain`
-- [ce-handoff](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-handoff/SKILL.md) `skills/ce-handoff`
-- [ce-help](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-help/SKILL.md) `skills/ce-help`
-- [ce-ideate](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-ideate/SKILL.md) `skills/ce-ideate`
-- [ce-noslop](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-noslop/SKILL.md) `skills/ce-noslop`
-- [ce-optimize](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-optimize/SKILL.md) `skills/ce-optimize`
-- [ce-plan](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-plan/SKILL.md) `skills/ce-plan`
-- [ce-polish](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-polish/SKILL.md) `skills/ce-polish`
-- [ce-pov](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-pov/SKILL.md) `skills/ce-pov`
-- [ce-product-pulse](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-product-pulse/SKILL.md) `skills/ce-product-pulse`
-- [ce-promote](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-promote/SKILL.md) `skills/ce-promote`
-- [ce-proof](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-proof/SKILL.md) `skills/ce-proof`
-- [ce-prototype](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-prototype/SKILL.md) `skills/ce-prototype`
-- [ce-resolve-pr-feedback](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-resolve-pr-feedback/SKILL.md) `skills/ce-resolve-pr-feedback`
-- [ce-retro](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-retro/SKILL.md) `skills/ce-retro`
-- [ce-retune](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-retune/SKILL.md) `skills/ce-retune`
-- [ce-riffrec-feedback-analysis](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-riffrec-feedback-analysis/SKILL.md) `skills/ce-riffrec-feedback-analysis`
-- [ce-setup](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-setup/SKILL.md) `skills/ce-setup`
-- [ce-simplify-code](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-simplify-code/SKILL.md) `skills/ce-simplify-code`
-- [ce-strategy](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-strategy/SKILL.md) `skills/ce-strategy`
-- [ce-sweep](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-sweep/SKILL.md) `skills/ce-sweep`
-- [ce-test-browser](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-test-browser/SKILL.md) `skills/ce-test-browser`
-- [ce-test-xcode](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-test-xcode/SKILL.md) `skills/ce-test-xcode`
-- [ce-work](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-work/SKILL.md) `skills/ce-work`
-- [ce-worktree](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-worktree/SKILL.md) `skills/ce-worktree`
-- [lfg](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/lfg/SKILL.md) `skills/lfg`
-- [wtf](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/wtf/SKILL.md) `skills/wtf`
+- [ce-skill-work](https://github.com/EveryInc/compound-engineering-plugin/blob/main/.agents/skills/ce-skill-work/SKILL.md) `.agents/skills/ce-skill-work`: Applies this repository's skill-authoring standard as a procedure. Use for any change to, or judgment about, a file und…
+- [afg](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/afg/SKILL.md) `skills/afg`: Autonomous mode for a repository: one scheduled run picks the next enabled job, delegates it, and lands, babysits, clos…
+- [ce-babysit-pr](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-babysit-pr/SKILL.md) `skills/ce-babysit-pr`: Babysits an open GitHub PR until merge-ready, first judging whether an old PR still belongs. Use when asked to watch a…
+- [ce-bakeoff](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-bakeoff/SKILL.md) `skills/ce-bakeoff`: Develop independent competing solutions to a defined brief, compare them, and synthesize a winning approach. Use when c…
+- [ce-brainstorm](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-brainstorm/SKILL.md) `skills/ce-brainstorm`: Explore vague or ambitious ideas into a right-sized requirements-only unified plan. Use when the user wants to brainsto…
+- [ce-code-review](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-code-review/SKILL.md) `skills/ce-code-review`: Review a named diff or PR for bugs, regressions, tests, and standards. Use when asked to review code or when a shipping…
+- [ce-commit-push-pr](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-commit-push-pr/SKILL.md) `skills/ce-commit-push-pr`: Commit, push, and open a PR. Use when asked to ship/open a PR, or for PR-description-only flows like writing, rewriting…
+- [ce-commit](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-commit/SKILL.md) `skills/ce-commit`: Create a git commit with a clear, value-communicating message. Use when the user asks to commit/save staged or unstaged…
+- [ce-compound-refresh](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-compound-refresh/SKILL.md) `skills/ce-compound-refresh`: Old name for refreshing learnings, which now lives in `ce-compound`. Use only when a prompt or standing instruction nam…
+- [ce-compound](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-compound/SKILL.md) `skills/ce-compound`: Capture a solved problem's lesson in its cheapest durable form, a test or lint rule, a coding standard, or a repo learn…
+- [ce-debug](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-debug/SKILL.md) `skills/ce-debug`: Diagnosis loop for bugs and failing behavior. Use when asked to debug or fix failing or slow behavior.
+- [ce-doc-review](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-doc-review/SKILL.md) `skills/ce-doc-review`: Review requirements, plans, or specs with role-specific lenses. Use when the user wants to improve an existing planning…
+- [ce-dogfood](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-dogfood/SKILL.md) `skills/ce-dogfood`: Hands-off, diff-scoped browser QA of the active branch: maps user flows, drives a real browser, autonomously fixes smal…
+- [ce-explain](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-explain/SKILL.md) `skills/ce-explain`: Explain how and why something has its current shape, or what happened over a window of work, grounded in evidence. Use…
+- [ce-handoff](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-handoff/SKILL.md) `skills/ce-handoff`: Create a session handoff for another agent, or resume, find, and read any user-selected continuity source. Use when wor…
+- [ce-help](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-help/SKILL.md) `skills/ce-help`: Help and orientation for Compound Engineering: place the user's work on the compounding loop and recommend the next com…
+- [ce-ideate](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-ideate/SKILL.md) `skills/ce-ideate`: Generate and evaluate grounded ideas. Use when the user wants ideas, improvements, or surprising directions before choo…
+- [ce-noslop](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-noslop/SKILL.md) `skills/ce-noslop`: Rewrite, check, or draft prose so it carries no AI writing tells, reads plainly on the first read, and keeps every sour…
+- [ce-optimize](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-optimize/SKILL.md) `skills/ce-optimize`: Optimize a named target with a measured loop: attribute a workload's cost, or score variants and keep winners. Use when…
+- [ce-plan](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-plan/SKILL.md) `skills/ce-plan`: Create structured plans for multi-step work, including software and non-software tasks. Use when asked to plan, break d…
+- [ce-polish](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-polish/SKILL.md) `skills/ce-polish`: Polish a working feature through user-directed live browser feedback. Use when a functional feature needs focused UX re…
+- [ce-pov](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-pov/SKILL.md) `skills/ce-pov`: Judge a supplied subject against the project's evidence and constraints. Use when assessing an external-adoption questi…
+- [ce-product-pulse](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-product-pulse/SKILL.md) `skills/ce-product-pulse`: Generate time-windowed product pulse reports from configured signals.
+- [ce-promote](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-promote/SKILL.md) `skills/ce-promote`: Draft launch or promotion copy for a shipped feature.
+- [ce-proof](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-proof/SKILL.md) `skills/ce-proof`: Publish, read, comment on, or edit markdown in Proof. Use for Proof links, sharing specs/plans/drafts, or publish hando…
+- [ce-prototype](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-prototype/SKILL.md) `skills/ce-prototype`: Build a throwaway prototype to answer how something should work, feel, or read. Use when committing the wrong answer wo…
+- [ce-resolve-pr-feedback](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-resolve-pr-feedback/SKILL.md) `skills/ce-resolve-pr-feedback`: Judge PR feedback centrally, apply valid fixes, and complete review conversations with publication verified. Use when a…
+- [ce-retro](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-retro/SKILL.md) `skills/ce-retro`: Look back over an agent session in this repo, the current one by default or any scope the user names across harnesses,…
+- [ce-retune](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-retune/SKILL.md) `skills/ce-retune`: Retune a skill corpus for a new model, measurement-first: mine the run archive for a baseline, establish a noise floor,…
+- [ce-riffrec-feedback-analysis](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-riffrec-feedback-analysis/SKILL.md) `skills/ce-riffrec-feedback-analysis`: Analyze recorded product feedback into evidence for bugs and requirements. Use when a Riffrec capture or other screen,…
+- [ce-setup](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-setup/SKILL.md) `skills/ce-setup`: Check Compound Engineering's tools and repo config and fix what it finds, scaffold a Compound Pack with `pack:<id>`, or…
+- [ce-simplify-code](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-simplify-code/SKILL.md) `skills/ce-simplify-code`: Simplify code for clarity, reuse, quality, and efficiency while preserving behavior, and prune tests and comments that…
+- [ce-strategy](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-strategy/SKILL.md) `skills/ce-strategy`: Create or update STRATEGY.md. Use when starting a product, adding a strategy doc, or changing direction or roadmap.
+- [ce-sweep](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-sweep/SKILL.md) `skills/ce-sweep`: Sweep configured feedback sources (Slack, GitHub Issues; email experimental) for new items: acknowledge at source, anal…
+- [ce-test-browser](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-test-browser/SKILL.md) `skills/ce-test-browser`: Run browser tests for pages affected by the current branch or PR. Use when asked to run or check browser tests for the…
+- [ce-test-xcode](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-test-xcode/SKILL.md) `skills/ce-test-xcode`: Test iOS apps in a simulator with XcodeBuildMCP. Use when iOS changes need simulator evidence before handoff.
+- [ce-work](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-work/SKILL.md) `skills/ce-work`: Execute a plan or concrete work prompt end-to-end. Use when implementing from a plan document, a spec path, or a clear…
+- [ce-worktree](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-worktree/SKILL.md) `skills/ce-worktree`: Set up isolated git worktrees — create a new branch for fresh work, or attach a worktree to an existing branch, PR, or…
+- [lfg](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/lfg/SKILL.md) `skills/lfg`: Take a request all the way to done, hands-off, through the right Compound Engineering skills. A code change ends as an…
+- [wtf](https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/wtf/SKILL.md) `skills/wtf`: Explain the last message, or a supplied file, link, or passage, in plain language a person follows on the first read. U…
 - [custom-skill](https://github.com/EveryInc/compound-engineering-plugin/blob/main/tests/fixtures/custom-paths/custom-skills/custom-skill/SKILL.md) `tests/fixtures/custom-paths/custom-skills/custom-skill`
 - [default-skill](https://github.com/EveryInc/compound-engineering-plugin/blob/main/tests/fixtures/custom-paths/skills/default-skill/SKILL.md) `tests/fixtures/custom-paths/skills/default-skill`
-- [agent-only-skill](https://github.com/EveryInc/compound-engineering-plugin/blob/main/tests/fixtures/sample-plugin/skills/agent-only-skill/SKILL.md) `tests/fixtures/sample-plugin/skills/agent-only-skill`
-- [claude-only-skill](https://github.com/EveryInc/compound-engineering-plugin/blob/main/tests/fixtures/sample-plugin/skills/claude-only-skill/SKILL.md) `tests/fixtures/sample-plugin/skills/claude-only-skill`
-- [disabled-skill](https://github.com/EveryInc/compound-engineering-plugin/blob/main/tests/fixtures/sample-plugin/skills/disabled-skill/SKILL.md) `tests/fixtures/sample-plugin/skills/disabled-skill`
-- [skill-one](https://github.com/EveryInc/compound-engineering-plugin/blob/main/tests/fixtures/sample-plugin/skills/skill-one/SKILL.md) `tests/fixtures/sample-plugin/skills/skill-one`
-- [release-notes](https://github.com/EveryInc/compound-engineering-plugin/blob/main/tests/skill-eval-cell/fixtures/review-roster-skill-prose/skills/release-notes/SKILL.md) `tests/skill-eval-cell/fixtures/review-roster-skill-prose/skills/release-notes`
+- [agent-only-skill](https://github.com/EveryInc/compound-engineering-plugin/blob/main/tests/fixtures/sample-plugin/skills/agent-only-skill/SKILL.md) `tests/fixtures/sample-plugin/skills/agent-only-skill`: An agent-only skill not intended for direct user invocation
+- [claude-only-skill](https://github.com/EveryInc/compound-engineering-plugin/blob/main/tests/fixtures/sample-plugin/skills/claude-only-skill/SKILL.md) `tests/fixtures/sample-plugin/skills/claude-only-skill`: A skill restricted to Claude Code only
+- [disabled-skill](https://github.com/EveryInc/compound-engineering-plugin/blob/main/tests/fixtures/sample-plugin/skills/disabled-skill/SKILL.md) `tests/fixtures/sample-plugin/skills/disabled-skill`: A skill with model invocation disabled
+- [skill-one](https://github.com/EveryInc/compound-engineering-plugin/blob/main/tests/fixtures/sample-plugin/skills/skill-one/SKILL.md) `tests/fixtures/sample-plugin/skills/skill-one`: Sample skill
+- [release-notes](https://github.com/EveryInc/compound-engineering-plugin/blob/main/tests/skill-eval-cell/fixtures/review-roster-skill-prose/skills/release-notes/SKILL.md) `tests/skill-eval-cell/fixtures/review-roster-skill-prose/skills/release-notes`: Draft release notes from merged pull requests since the last tag. Use when preparing a release.
 
 ## [muratcankoylan/Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering)
 
@@ -930,46 +901,44 @@ _Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more_
 
 _A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require eff…_
 
-- [book-sft-pipeline](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/examples/book-sft-pipeline/SKILL.md) `examples/book-sft-pipeline`
-- [digital-brain-skill](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/examples/digital-brain-skill/SKILL.md) `examples/digital-brain-skill`
-- [comprehensive-research-agent](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/examples/interleaved-thinking/generated_skills/comprehensive-research-agent/SKILL.md) `examples/interleaved-thinking/generated_skills/comprehensive-research-agent`
-- [interleaved-thinking](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/examples/interleaved-thinking/SKILL.md) `examples/interleaved-thinking`
-- [Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/SKILL.md) `.`
-- [advanced-evaluation](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/advanced-evaluation/SKILL.md) `skills/advanced-evaluation`
-- [bdi-mental-states](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/bdi-mental-states/SKILL.md) `skills/bdi-mental-states`
-- [compaction-control-profiling](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/compaction-control-profiling/SKILL.md) `skills/compaction-control-profiling`
-- [context-compression](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/context-compression/SKILL.md) `skills/context-compression`
-- [context-degradation](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/context-degradation/SKILL.md) `skills/context-degradation`
-- [context-fundamentals](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/context-fundamentals/SKILL.md) `skills/context-fundamentals`
-- [context-optimization](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/context-optimization/SKILL.md) `skills/context-optimization`
-- [evaluation](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/evaluation/SKILL.md) `skills/evaluation`
-- [filesystem-context](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/filesystem-context/SKILL.md) `skills/filesystem-context`
-- [harness-engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/harness-engineering/SKILL.md) `skills/harness-engineering`
-- [hosted-agents](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/hosted-agents/SKILL.md) `skills/hosted-agents`
-- [instruction-surface-security](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/instruction-surface-security/SKILL.md) `skills/instruction-surface-security`
-- [latent-briefing](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/latent-briefing/SKILL.md) `skills/latent-briefing`
-- [long-horizon-prompting](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/long-horizon-prompting/SKILL.md) `skills/long-horizon-prompting`
-- [memory-systems](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/memory-systems/SKILL.md) `skills/memory-systems`
-- [multi-agent-patterns](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/multi-agent-patterns/SKILL.md) `skills/multi-agent-patterns`
-- [project-development](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/project-development/SKILL.md) `skills/project-development`
-- [self-improvement-loops](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/self-improvement-loops/SKILL.md) `skills/self-improvement-loops`
-- [self-managed-context](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/self-managed-context/SKILL.md) `skills/self-managed-context`
-- [tool-design](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/tool-design/SKILL.md) `skills/tool-design`
-- [template](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/template/SKILL.md) `template`
+- [book-sft-pipeline](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/examples/book-sft-pipeline/SKILL.md) `examples/book-sft-pipeline`: This skill should be used for book-to-SFT pipelines: ePub extraction, literary segmentation, author-voice dataset const…
+- [digital-brain](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/examples/digital-brain-skill/SKILL.md) `examples/digital-brain-skill`: This skill should be used for personal operating-system workflows: content creation, voice consistency, relationship lo…
+- [comprehensive-research-agent](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/examples/interleaved-thinking/generated_skills/comprehensive-research-agent/SKILL.md) `examples/interleaved-thinking/generated_skills/comprehensive-research-agent`: Ensure thorough validation, error recovery, and transparent reasoning in research tasks with multiple tool calls
+- [reasoning-trace-optimizer](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/examples/interleaved-thinking/SKILL.md) `examples/interleaved-thinking`: Debug and optimize AI agents by analyzing reasoning traces, context degradation, tool confusion, instruction drift, rep…
+- [context-engineering-collection](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/SKILL.md) `.`: A comprehensive collection of Agent Skills for context engineering, harness engineering, multi-agent architectures, and…
+- [advanced-evaluation](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/advanced-evaluation/SKILL.md) `skills/advanced-evaluation`: This skill should be used for advanced LLM evaluation: LLM-as-judge systems, direct scoring, pairwise comparison, rubri…
+- [bdi-mental-states](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/bdi-mental-states/SKILL.md) `skills/bdi-mental-states`: This skill should be used when modeling agent mental states with BDI concepts: beliefs, desires, intentions, RDF-to-bel…
+- [compaction-control-profiling](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/compaction-control-profiling/SKILL.md) `skills/compaction-control-profiling`: This skill should be used when deciding, for a specific model and workload, whether the harness or the model should con…
+- [context-compression](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/context-compression/SKILL.md) `skills/context-compression`: This skill should be used when long-running agent sessions need context compression, structured summarization, compacti…
+- [context-degradation](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/context-degradation/SKILL.md) `skills/context-degradation`: This skill should be used for diagnosing and mitigating context degradation: lost-in-middle failures, context poisoning…
+- [context-fundamentals](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/context-fundamentals/SKILL.md) `skills/context-fundamentals`: This skill should be used to explain or reason about the foundational concepts of context engineering: what context is,…
+- [context-optimization](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/context-optimization/SKILL.md) `skills/context-optimization`: This skill should be used for improving context efficiency: context budgeting, observation masking, prefix or KV-cache…
+- [evaluation](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/evaluation/SKILL.md) `skills/evaluation`: This skill should be used when building agent evaluation systems: deterministic checks, regression suites, multi-dimens…
+- [filesystem-context](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/filesystem-context/SKILL.md) `skills/filesystem-context`: This skill should be used when agent work needs file-backed context: durable scratchpads, tool-output offloading, just-…
+- [harness-engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/harness-engineering/SKILL.md) `skills/harness-engineering`: This skill should be used when designing autonomous agent harnesses: research loops, evaluation scaffolds, locked and e…
+- [hosted-agents](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/hosted-agents/SKILL.md) `skills/hosted-agents`: This skill should be used when designing hosted or background agent infrastructure: sandboxed execution, remote coding…
+- [instruction-surface-security](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/instruction-surface-security/SKILL.md) `skills/instruction-surface-security`: Hardens agent runtimes against persistent prompt injection or unauthorized changes to instructions and permissions. Use…
+- [latent-briefing](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/latent-briefing/SKILL.md) `skills/latent-briefing`: This skill should be used when the user asks to "share memory between agents", "KV cache compaction for multi-agent", "…
+- [long-horizon-prompting](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/long-horizon-prompting/SKILL.md) `skills/long-horizon-prompting`: This skill should be used when writing, enhancing, or evaluating the launch prompt for a long-running autonomous agent…
+- [memory-systems](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/memory-systems/SKILL.md) `skills/memory-systems`: This skill should be used for persistent semantic memory in agent systems: cross-session knowledge retention, entity tr…
+- [multi-agent-patterns](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/multi-agent-patterns/SKILL.md) `skills/multi-agent-patterns`: This skill should be used when designing multi-agent systems that need context isolation, supervisor or swarm coordinat…
+- [project-development](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/project-development/SKILL.md) `skills/project-development`: This skill should be used for project-level decisions about LLM-powered systems: whether an LLM is the right primitive…
+- [self-improvement-loops](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/self-improvement-loops/SKILL.md) `skills/self-improvement-loops`: This skill should be used when the harness, scaffold, workflow, or optimizer itself is the optimization target: recursi…
+- [self-managed-context](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/self-managed-context/SKILL.md) `skills/self-managed-context`: This skill should be used when a model gets read-write control over its own live context window instead of a harness-sc…
+- [tool-design](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/tool-design/SKILL.md) `skills/tool-design`: This skill should be used for the tool-interface layer of an agent system specifically: writing tool descriptions agent…
+- [skill-template](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/template/SKILL.md) `template`: Template for creating new Agent Skills for context engineering. Use this template when adding new skills to the collect…
 
 ## [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk)
 
-13.1k stars, 7 skills, Apache-2.0
+13.1k stars, 5 skills, Apache-2.0
 
 _Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows_
 
-- [release](https://github.com/max-sixty/worktrunk/blob/main/.claude/skills/release/SKILL.md) `.claude/skills/release`
-- [running-tend](https://github.com/max-sixty/worktrunk/blob/main/.claude/skills/running-tend/SKILL.md) `.claude/skills/running-tend`
-- [writing-user-outputs](https://github.com/max-sixty/worktrunk/blob/main/.claude/skills/writing-user-outputs/SKILL.md) `.claude/skills/writing-user-outputs`
-- [worktrunk](https://github.com/max-sixty/worktrunk/blob/main/plugins/worktrunk/skills/worktrunk/SKILL.md) `plugins/worktrunk/skills/worktrunk`
-- [wt-switch-create](https://github.com/max-sixty/worktrunk/blob/main/plugins/worktrunk/skills/wt-switch-create/SKILL.md) `plugins/worktrunk/skills/wt-switch-create`
-- [worktrunk](https://github.com/max-sixty/worktrunk/blob/main/skills/worktrunk/SKILL.md) `skills/worktrunk`
-- [wt-switch-create](https://github.com/max-sixty/worktrunk/blob/main/skills/wt-switch-create/SKILL.md) `skills/wt-switch-create`
+- [release](https://github.com/max-sixty/worktrunk/blob/main/.claude/skills/release/SKILL.md) `.claude/skills/release`: Worktrunk release workflow. Use when user asks to "do a release", "release a new version", "cut a release", or wants to…
+- [running-tend](https://github.com/max-sixty/worktrunk/blob/main/.claude/skills/running-tend/SKILL.md) `.claude/skills/running-tend`: Worktrunk-specific guidance for tend CI workflows. Adds codecov polling, Rust test commands, labels, and review criteri…
+- [writing-user-outputs](https://github.com/max-sixty/worktrunk/blob/main/.claude/skills/writing-user-outputs/SKILL.md) `.claude/skills/writing-user-outputs`: CLI output formatting standards for worktrunk. Load before editing any code that calls warning_message, hint_message, e…
+- [worktrunk](https://github.com/max-sixty/worktrunk/blob/main/skills/worktrunk/SKILL.md) `skills/worktrunk` (2 copies): Guidance for Worktrunk (the `wt` CLI) — git worktree management, hooks, and config. Load when working out which worktre…
+- [wt-switch-create](https://github.com/max-sixty/worktrunk/blob/main/skills/wt-switch-create/SKILL.md) `skills/wt-switch-create` (2 copies): Create a new worktrunk worktree (optionally in another repo) and switch this session's working directory into it. Use w…
 
 ## [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills)
 
@@ -977,77 +946,77 @@ _Worktrunk is a CLI for Git worktree management, designed for parallel AI agent 
 
 _71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer._
 
-- [angular-architect](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/angular-architect/SKILL.md) `plugin/skills/angular-architect`
-- [api-designer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/api-designer/SKILL.md) `plugin/skills/api-designer`
-- [architecture-designer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/architecture-designer/SKILL.md) `plugin/skills/architecture-designer`
-- [atlassian-mcp](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/atlassian-mcp/SKILL.md) `plugin/skills/atlassian-mcp`
-- [chaos-engineer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/chaos-engineer/SKILL.md) `plugin/skills/chaos-engineer`
-- [cli-developer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/cli-developer/SKILL.md) `plugin/skills/cli-developer`
-- [cloud-architect](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/cloud-architect/SKILL.md) `plugin/skills/cloud-architect`
-- [code-documenter](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/code-documenter/SKILL.md) `plugin/skills/code-documenter`
-- [code-reviewer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/code-reviewer/SKILL.md) `plugin/skills/code-reviewer`
-- [cpp-pro](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/cpp-pro/SKILL.md) `plugin/skills/cpp-pro`
-- [csharp-developer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/csharp-developer/SKILL.md) `plugin/skills/csharp-developer`
-- [database-optimizer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/database-optimizer/SKILL.md) `plugin/skills/database-optimizer`
-- [debugging-wizard](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/debugging-wizard/SKILL.md) `plugin/skills/debugging-wizard`
-- [devops-engineer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/devops-engineer/SKILL.md) `plugin/skills/devops-engineer`
-- [django-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/django-expert/SKILL.md) `plugin/skills/django-expert`
-- [django-storages-s3](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/django-storages-s3/SKILL.md) `plugin/skills/django-storages-s3`
-- [dotnet-core-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/dotnet-core-expert/SKILL.md) `plugin/skills/dotnet-core-expert`
-- [embedded-systems](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/embedded-systems/SKILL.md) `plugin/skills/embedded-systems`
-- [fastapi-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/fastapi-expert/SKILL.md) `plugin/skills/fastapi-expert`
-- [feature-forge](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/feature-forge/SKILL.md) `plugin/skills/feature-forge`
-- [fine-tuning-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/fine-tuning-expert/SKILL.md) `plugin/skills/fine-tuning-expert`
-- [firebase-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/firebase-expert/SKILL.md) `plugin/skills/firebase-expert`
-- [flask-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/flask-expert/SKILL.md) `plugin/skills/flask-expert`
-- [flutter-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/flutter-expert/SKILL.md) `plugin/skills/flutter-expert`
-- [fullstack-guardian](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/fullstack-guardian/SKILL.md) `plugin/skills/fullstack-guardian`
-- [game-developer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/game-developer/SKILL.md) `plugin/skills/game-developer`
-- [golang-pro](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/golang-pro/SKILL.md) `plugin/skills/golang-pro`
-- [graphql-architect](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/graphql-architect/SKILL.md) `plugin/skills/graphql-architect`
-- [java-architect](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/java-architect/SKILL.md) `plugin/skills/java-architect`
-- [javascript-pro](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/javascript-pro/SKILL.md) `plugin/skills/javascript-pro`
-- [kotlin-specialist](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/kotlin-specialist/SKILL.md) `plugin/skills/kotlin-specialist`
-- [kubernetes-specialist](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/kubernetes-specialist/SKILL.md) `plugin/skills/kubernetes-specialist`
-- [laravel-specialist](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/laravel-specialist/SKILL.md) `plugin/skills/laravel-specialist`
-- [legacy-modernizer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/legacy-modernizer/SKILL.md) `plugin/skills/legacy-modernizer`
-- [mcp-developer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/mcp-developer/SKILL.md) `plugin/skills/mcp-developer`
-- [microservices-architect](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/microservices-architect/SKILL.md) `plugin/skills/microservices-architect`
-- [ml-pipeline](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/ml-pipeline/SKILL.md) `plugin/skills/ml-pipeline`
-- [monitoring-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/monitoring-expert/SKILL.md) `plugin/skills/monitoring-expert`
-- [nestjs-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/nestjs-expert/SKILL.md) `plugin/skills/nestjs-expert`
-- [nextjs-developer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/nextjs-developer/SKILL.md) `plugin/skills/nextjs-developer`
-- [nuxt-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/nuxt-expert/SKILL.md) `plugin/skills/nuxt-expert`
-- [pandas-pro](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/pandas-pro/SKILL.md) `plugin/skills/pandas-pro`
-- [php-pro](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/php-pro/SKILL.md) `plugin/skills/php-pro`
-- [playwright-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/playwright-expert/SKILL.md) `plugin/skills/playwright-expert`
-- [playwright-recording-processor](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/playwright-recording-processor/SKILL.md) `plugin/skills/playwright-recording-processor`
-- [postgres-pro](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/postgres-pro/SKILL.md) `plugin/skills/postgres-pro`
-- [prompt-engineer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/prompt-engineer/SKILL.md) `plugin/skills/prompt-engineer`
-- [python-pro](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/python-pro/SKILL.md) `plugin/skills/python-pro`
-- [rag-architect](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/rag-architect/SKILL.md) `plugin/skills/rag-architect`
-- [rails-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/rails-expert/SKILL.md) `plugin/skills/rails-expert`
-- [react-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/react-expert/SKILL.md) `plugin/skills/react-expert`
-- [react-native-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/react-native-expert/SKILL.md) `plugin/skills/react-native-expert`
-- [rust-engineer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/rust-engineer/SKILL.md) `plugin/skills/rust-engineer`
-- [salesforce-developer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/salesforce-developer/SKILL.md) `plugin/skills/salesforce-developer`
-- [secure-code-guardian](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/secure-code-guardian/SKILL.md) `plugin/skills/secure-code-guardian`
-- [security-reviewer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/security-reviewer/SKILL.md) `plugin/skills/security-reviewer`
-- [shopify-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/shopify-expert/SKILL.md) `plugin/skills/shopify-expert`
-- [spark-engineer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/spark-engineer/SKILL.md) `plugin/skills/spark-engineer`
-- [spec-miner](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/spec-miner/SKILL.md) `plugin/skills/spec-miner`
-- [spring-boot-engineer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/spring-boot-engineer/SKILL.md) `plugin/skills/spring-boot-engineer`
-- [sql-pro](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/sql-pro/SKILL.md) `plugin/skills/sql-pro`
-- [sre-engineer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/sre-engineer/SKILL.md) `plugin/skills/sre-engineer`
-- [swift-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/swift-expert/SKILL.md) `plugin/skills/swift-expert`
-- [terraform-engineer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/terraform-engineer/SKILL.md) `plugin/skills/terraform-engineer`
-- [test-master](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/test-master/SKILL.md) `plugin/skills/test-master`
-- [the-fool](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/the-fool/SKILL.md) `plugin/skills/the-fool`
-- [typescript-pro](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/typescript-pro/SKILL.md) `plugin/skills/typescript-pro`
-- [vue-expert-js](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/vue-expert-js/SKILL.md) `plugin/skills/vue-expert-js`
-- [vue-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/vue-expert/SKILL.md) `plugin/skills/vue-expert`
-- [websocket-engineer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/websocket-engineer/SKILL.md) `plugin/skills/websocket-engineer`
-- [wordpress-pro](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/wordpress-pro/SKILL.md) `plugin/skills/wordpress-pro`
+- [angular-architect](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/angular-architect/SKILL.md) `plugin/skills/angular-architect`: Generates Angular 21+ standalone components, configures advanced routing with lazy loading and guards, implements NgRx…
+- [api-designer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/api-designer/SKILL.md) `plugin/skills/api-designer`: Use when designing REST or GraphQL APIs, creating OpenAPI specifications, or planning API architecture. Invoke for reso…
+- [architecture-designer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/architecture-designer/SKILL.md) `plugin/skills/architecture-designer`: Use when designing new high-level system architecture, reviewing existing designs, or making architectural decisions. I…
+- [atlassian-mcp](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/atlassian-mcp/SKILL.md) `plugin/skills/atlassian-mcp`: Integrates with Atlassian products to manage project tracking and documentation via MCP protocol. Use when querying Jir…
+- [chaos-engineer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/chaos-engineer/SKILL.md) `plugin/skills/chaos-engineer`: Designs chaos experiments, creates failure injection frameworks, and facilitates game day exercises for distributed sys…
+- [cli-developer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/cli-developer/SKILL.md) `plugin/skills/cli-developer`: Use when building CLI tools, implementing argument parsing, or adding interactive prompts. Invoke for parsing flags and…
+- [cloud-architect](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/cloud-architect/SKILL.md) `plugin/skills/cloud-architect`: Designs cloud architectures, creates migration plans, generates cost optimization recommendations, and produces disaste…
+- [code-documenter](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/code-documenter/SKILL.md) `plugin/skills/code-documenter`: Generates, formats, and validates technical documentation — including docstrings, OpenAPI/Swagger specs, JSDoc annotati…
+- [code-reviewer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/code-reviewer/SKILL.md) `plugin/skills/code-reviewer`: Analyzes code diffs and files to identify bugs, security vulnerabilities (SQL injection, XSS, insecure deserialization)…
+- [cpp-pro](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/cpp-pro/SKILL.md) `plugin/skills/cpp-pro`: Writes, optimizes, and debugs C++ applications using modern C++20/23 features, template metaprogramming, and high-perfo…
+- [csharp-developer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/csharp-developer/SKILL.md) `plugin/skills/csharp-developer`: Use when building C# applications with .NET 10+, ASP.NET Core APIs, or Blazor web apps. Builds REST APIs using minimal…
+- [database-optimizer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/database-optimizer/SKILL.md) `plugin/skills/database-optimizer`: Optimizes database queries and improves performance across PostgreSQL and MySQL systems. Use when investigating slow qu…
+- [debugging-wizard](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/debugging-wizard/SKILL.md) `plugin/skills/debugging-wizard`: Parses error messages, traces execution flow through stack traces, correlates log entries to identify failure points, a…
+- [devops-engineer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/devops-engineer/SKILL.md) `plugin/skills/devops-engineer`: Creates Dockerfiles, configures CI/CD pipelines, writes Kubernetes manifests, and generates Terraform/Pulumi infrastruc…
+- [django-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/django-expert/SKILL.md) `plugin/skills/django-expert`: Use when building Django web applications or REST APIs with Django REST Framework. Invoke when working with settings.py…
+- [django-storages-s3](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/django-storages-s3/SKILL.md) `plugin/skills/django-storages-s3`: Use when configuring Django to store static and media files on AWS S3 with django-storages. Invoke when working with th…
+- [dotnet-core-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/dotnet-core-expert/SKILL.md) `plugin/skills/dotnet-core-expert`: Use when building .NET 10+ applications with minimal APIs, clean architecture, or cloud-native microservices. Invoke fo…
+- [embedded-systems](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/embedded-systems/SKILL.md) `plugin/skills/embedded-systems`: Use when developing firmware for microcontrollers, implementing RTOS applications, or optimizing power consumption. Inv…
+- [fastapi-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/fastapi-expert/SKILL.md) `plugin/skills/fastapi-expert`: Use when building high-performance async Python APIs with FastAPI and Pydantic V2. Invoke to create REST endpoints, def…
+- [feature-forge](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/feature-forge/SKILL.md) `plugin/skills/feature-forge`: Conducts structured requirements workshops to produce feature specifications, user stories, EARS-format functional requ…
+- [fine-tuning-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/fine-tuning-expert/SKILL.md) `plugin/skills/fine-tuning-expert`: Use when fine-tuning LLMs, training custom models, or adapting foundation models for specific tasks. Invoke for configu…
+- [firebase-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/firebase-expert/SKILL.md) `plugin/skills/firebase-expert`: Builds, secures and reviews Firebase apps with the modular JS SDK (firebase 13), firebase-admin 14 and Cloud Functions…
+- [flask-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/flask-expert/SKILL.md) `plugin/skills/flask-expert`: Builds, modernizes and audits Flask 3.x applications: application factories and blueprints, Flask-SQLAlchemy 3.1 with S…
+- [flutter-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/flutter-expert/SKILL.md) `plugin/skills/flutter-expert`: Use when building cross-platform applications with Flutter 3+ and Dart. Invoke for widget development, Riverpod/Bloc st…
+- [fullstack-guardian](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/fullstack-guardian/SKILL.md) `plugin/skills/fullstack-guardian`: Builds security-focused full-stack web applications by implementing integrated frontend and backend components with lay…
+- [game-developer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/game-developer/SKILL.md) `plugin/skills/game-developer`: Use when building game systems, implementing Unity/Unreal Engine features, or optimizing game performance. Invoke to im…
+- [golang-pro](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/golang-pro/SKILL.md) `plugin/skills/golang-pro`: Implements concurrent Go patterns using goroutines and channels, designs and builds microservices with gRPC or REST, op…
+- [graphql-architect](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/graphql-architect/SKILL.md) `plugin/skills/graphql-architect`: Use when designing GraphQL schemas, implementing Apollo Federation, or building real-time subscriptions. Invoke for sch…
+- [java-architect](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/java-architect/SKILL.md) `plugin/skills/java-architect`: Use when building, configuring, or debugging enterprise Java applications with Spring Boot 3.x, microservices, or react…
+- [javascript-pro](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/javascript-pro/SKILL.md) `plugin/skills/javascript-pro`: Writes, debugs, and refactors JavaScript code using modern ES2025+ features, async/await patterns, ESM module systems,…
+- [kotlin-specialist](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/kotlin-specialist/SKILL.md) `plugin/skills/kotlin-specialist`: Provides idiomatic Kotlin implementation patterns including coroutine concurrency, Flow stream handling, multiplatform…
+- [kubernetes-specialist](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/kubernetes-specialist/SKILL.md) `plugin/skills/kubernetes-specialist`: Use when deploying or managing Kubernetes workloads. Invoke to create deployment manifests, configure pod security poli…
+- [laravel-specialist](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/laravel-specialist/SKILL.md) `plugin/skills/laravel-specialist`: Build and configure Laravel 12+ applications, including creating Eloquent models and relationships, implementing Sanctu…
+- [legacy-modernizer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/legacy-modernizer/SKILL.md) `plugin/skills/legacy-modernizer`: Designs incremental migration strategies, identifies service boundaries, produces dependency maps and migration roadmap…
+- [mcp-developer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/mcp-developer/SKILL.md) `plugin/skills/mcp-developer`: Use when building, debugging, or extending MCP servers or clients that connect AI systems with external tools and data…
+- [microservices-architect](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/microservices-architect/SKILL.md) `plugin/skills/microservices-architect`: Designs distributed system architectures, decomposes monoliths into bounded-context services, recommends communication…
+- [ml-pipeline](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/ml-pipeline/SKILL.md) `plugin/skills/ml-pipeline`: Designs and implements production-grade ML pipeline infrastructure: configures experiment tracking with MLflow or Weigh…
+- [monitoring-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/monitoring-expert/SKILL.md) `plugin/skills/monitoring-expert`: Configures monitoring systems, implements structured logging pipelines, creates Prometheus/Grafana dashboards, defines…
+- [nestjs-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/nestjs-expert/SKILL.md) `plugin/skills/nestjs-expert`: Creates and configures NestJS modules, controllers, services, DTOs, guards, and interceptors for enterprise-grade TypeS…
+- [nextjs-developer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/nextjs-developer/SKILL.md) `plugin/skills/nextjs-developer`: Use when building Next.js 16+ applications with App Router, server components, or server actions. Invoke to configure r…
+- [nuxt-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/nuxt-expert/SKILL.md) `plugin/skills/nuxt-expert`: Builds, upgrades and reviews Nuxt 4 full-stack applications: the app/ directory layout, SSR-safe data fetching with use…
+- [pandas-pro](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/pandas-pro/SKILL.md) `plugin/skills/pandas-pro`: Performs pandas DataFrame operations for data analysis, manipulation, and transformation. Use when working with pandas…
+- [php-pro](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/php-pro/SKILL.md) `plugin/skills/php-pro`: Use when building PHP applications with modern PHP 8.3+ features, Laravel, or Symfony frameworks. Invokes strict typing…
+- [playwright-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/playwright-expert/SKILL.md) `plugin/skills/playwright-expert`: Use when writing E2E tests with Playwright, setting up test infrastructure, or debugging flaky browser tests. Invoke to…
+- [playwright-recording-processor](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/playwright-recording-processor/SKILL.md) `plugin/skills/playwright-recording-processor`: Transforms raw Playwright codegen recordings into production-ready E2E tests through trimming, classification, and asse…
+- [postgres-pro](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/postgres-pro/SKILL.md) `plugin/skills/postgres-pro`: Use when optimizing PostgreSQL queries, configuring replication, or implementing advanced database features. Invoke for…
+- [prompt-engineer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/prompt-engineer/SKILL.md) `plugin/skills/prompt-engineer`: Writes, refactors, and evaluates prompts for LLMs — generating optimized prompt templates, structured output schemas, e…
+- [python-pro](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/python-pro/SKILL.md) `plugin/skills/python-pro`: Use when building Python 3.11+ applications requiring type safety, async programming, or robust error handling. Generat…
+- [rag-architect](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/rag-architect/SKILL.md) `plugin/skills/rag-architect`: Designs and implements production-grade RAG systems by chunking documents, generating embeddings, configuring vector st…
+- [rails-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/rails-expert/SKILL.md) `plugin/skills/rails-expert`: Rails 7+ specialist that optimizes Active Record queries with includes/eager_load, implements Turbo Frames and Turbo St…
+- [react-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/react-expert/SKILL.md) `plugin/skills/react-expert`: Use when building React 19+ applications in .jsx or .tsx files, Next.js App Router projects, or create-react-app setups…
+- [react-native-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/react-native-expert/SKILL.md) `plugin/skills/react-native-expert`: Builds, optimizes, and debugs cross-platform mobile applications with React Native and Expo. Implements navigation hier…
+- [rust-engineer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/rust-engineer/SKILL.md) `plugin/skills/rust-engineer`: Writes, reviews, and debugs idiomatic Rust code with memory safety and zero-cost abstractions. Implements ownership pat…
+- [salesforce-developer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/salesforce-developer/SKILL.md) `plugin/skills/salesforce-developer`: Writes and debugs Apex code, builds Lightning Web Components, optimizes SOQL queries, implements triggers, batch jobs,…
+- [secure-code-guardian](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/secure-code-guardian/SKILL.md) `plugin/skills/secure-code-guardian`: Use when implementing authentication/authorization, securing user input, or preventing OWASP Top 10 vulnerabilities — i…
+- [security-reviewer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/security-reviewer/SKILL.md) `plugin/skills/security-reviewer`: Identifies security vulnerabilities, generates structured audit reports with severity ratings, and provides actionable…
+- [shopify-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/shopify-expert/SKILL.md) `plugin/skills/shopify-expert`: Builds and debugs Shopify themes (.liquid files, theme.json, sections), develops custom Shopify apps (shopify.app.toml,…
+- [spark-engineer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/spark-engineer/SKILL.md) `plugin/skills/spark-engineer`: Use when writing Spark jobs, debugging performance issues, or configuring cluster settings for Apache Spark application…
+- [spec-miner](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/spec-miner/SKILL.md) `plugin/skills/spec-miner`: Reverse-engineering specialist that extracts specifications from existing codebases. Use when working with legacy or un…
+- [spring-boot-engineer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/spring-boot-engineer/SKILL.md) `plugin/skills/spring-boot-engineer`: Generates Spring Boot 3.x configurations, creates REST controllers, implements Spring Security 6 authentication flows,…
+- [sql-pro](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/sql-pro/SKILL.md) `plugin/skills/sql-pro`: Optimizes SQL queries, designs database schemas, and troubleshoots performance issues. Use when a user asks why their q…
+- [sre-engineer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/sre-engineer/SKILL.md) `plugin/skills/sre-engineer`: Defines service level objectives, creates error budget policies, designs incident response procedures, develops capacit…
+- [swift-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/swift-expert/SKILL.md) `plugin/skills/swift-expert`: Builds iOS/macOS/watchOS/tvOS applications, implements SwiftUI views and state management, designs protocol-oriented ar…
+- [terraform-engineer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/terraform-engineer/SKILL.md) `plugin/skills/terraform-engineer`: Use when implementing infrastructure as code with Terraform across AWS, Azure, or GCP. Invoke for module development (c…
+- [test-master](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/test-master/SKILL.md) `plugin/skills/test-master`: Generates test files, creates mocking strategies, analyzes code coverage, designs test architectures, and produces test…
+- [the-fool](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/the-fool/SKILL.md) `plugin/skills/the-fool`: Use when challenging ideas, plans, decisions, or proposals using structured critical reasoning. Invoke to play devil's…
+- [typescript-pro](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/typescript-pro/SKILL.md) `plugin/skills/typescript-pro`: Implements advanced TypeScript type systems, creates custom type guards, utility types, and branded types, and configur…
+- [vue-expert-js](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/vue-expert-js/SKILL.md) `plugin/skills/vue-expert-js`: Creates Vue 3 components, builds vanilla JS composables, configures Vite projects, and sets up routing and state manage…
+- [vue-expert](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/vue-expert/SKILL.md) `plugin/skills/vue-expert`: Builds Vue 3 components with Composition API patterns, renders Vue on the server without Nuxt, sets up Pinia stores, sc…
+- [websocket-engineer](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/websocket-engineer/SKILL.md) `plugin/skills/websocket-engineer`: Use when building real-time communication systems with WebSockets or Socket.IO. Invoke for bidirectional messaging, hor…
+- [wordpress-pro](https://github.com/Jeffallan/claude-skills/blob/main/plugin/skills/wordpress-pro/SKILL.md) `plugin/skills/wordpress-pro`: Develops custom WordPress themes and plugins, creates and registers Gutenberg blocks and block patterns, configures Woo…
 
 ## [tech-leads-club/agent-skills](https://github.com/tech-leads-club/agent-skills)
 
@@ -1055,103 +1024,103 @@ _71 Specialized Skills for Full-Stack Developers. Transform Claude Code into you
 
 _The secure, validated skill registry for professional AI coding agents. Extend Antigravity, Claude Code, Cursor, Copilot and more with absolute confidence._
 
-- [component-common-domain-detection](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/component-common-domain-detection/SKILL.md) `packages/skills-catalog/skills/(architecture)/component-common-domain-detection`
-- [component-flattening-analysis](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/component-flattening-analysis/SKILL.md) `packages/skills-catalog/skills/(architecture)/component-flattening-analysis`
-- [component-identification-sizing](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/component-identification-sizing/SKILL.md) `packages/skills-catalog/skills/(architecture)/component-identification-sizing`
-- [coupling-analysis](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/coupling-analysis/SKILL.md) `packages/skills-catalog/skills/(architecture)/coupling-analysis`
-- [decomposition-planning-roadmap](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/decomposition-planning-roadmap/SKILL.md) `packages/skills-catalog/skills/(architecture)/decomposition-planning-roadmap`
-- [domain-analysis](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/domain-analysis/SKILL.md) `packages/skills-catalog/skills/(architecture)/domain-analysis`
-- [domain-identification-grouping](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/domain-identification-grouping/SKILL.md) `packages/skills-catalog/skills/(architecture)/domain-identification-grouping`
-- [evolutionary-modular-architecture](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/evolutionary-modular-architecture/SKILL.md) `packages/skills-catalog/skills/(architecture)/evolutionary-modular-architecture`
-- [frontend-blueprint](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/frontend-blueprint/SKILL.md) `packages/skills-catalog/skills/(architecture)/frontend-blueprint`
-- [legacy-migration-planner](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/legacy-migration-planner/SKILL.md) `packages/skills-catalog/skills/(architecture)/legacy-migration-planner`
-- [modular-decomposition](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/modular-decomposition/SKILL.md) `packages/skills-catalog/skills/(architecture)/modular-decomposition`
-- [modular-design-principles](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/modular-design-principles/SKILL.md) `packages/skills-catalog/skills/(architecture)/modular-design-principles`
-- [react-composition-patterns](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/react-composition-patterns/SKILL.md) `packages/skills-catalog/skills/(architecture)/react-composition-patterns`
-- [tactical-ddd](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/tactical-ddd/SKILL.md) `packages/skills-catalog/skills/(architecture)/tactical-ddd`
-- [aws-advisor](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(cloud)/aws-advisor/SKILL.md) `packages/skills-catalog/skills/(cloud)/aws-advisor`
-- [cloudflare-deploy](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(cloud)/cloudflare-deploy/SKILL.md) `packages/skills-catalog/skills/(cloud)/cloudflare-deploy`
-- [netlify-deploy](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(cloud)/netlify-deploy/SKILL.md) `packages/skills-catalog/skills/(cloud)/netlify-deploy`
-- [render-deploy](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(cloud)/render-deploy/SKILL.md) `packages/skills-catalog/skills/(cloud)/render-deploy`
-- [vercel-deploy](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(cloud)/vercel-deploy/SKILL.md) `packages/skills-catalog/skills/(cloud)/vercel-deploy`
-- [create-adr](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(creation)/create-adr/SKILL.md) `packages/skills-catalog/skills/(creation)/create-adr`
-- [create-rfc](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(creation)/create-rfc/SKILL.md) `packages/skills-catalog/skills/(creation)/create-rfc`
-- [create-technical-design-doc](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(creation)/create-technical-design-doc/SKILL.md) `packages/skills-catalog/skills/(creation)/create-technical-design-doc`
-- [cursor-subagent-creator](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(creation)/cursor-subagent-creator/SKILL.md) `packages/skills-catalog/skills/(creation)/cursor-subagent-creator`
-- [skill-architect](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(creation)/skill-architect/SKILL.md) `packages/skills-catalog/skills/(creation)/skill-architect`
-- [skill-validator](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(creation)/skill-validator/SKILL.md) `packages/skills-catalog/skills/(creation)/skill-validator`
-- [subagent-creator](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(creation)/subagent-creator/SKILL.md) `packages/skills-catalog/skills/(creation)/subagent-creator`
-- [the-fool](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(decision-making)/the-fool/SKILL.md) `packages/skills-catalog/skills/(decision-making)/the-fool`
-- [the-jury](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(decision-making)/the-jury/SKILL.md) `packages/skills-catalog/skills/(decision-making)/the-jury`
-- [figma-implement-design](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(design)/figma-implement-design/SKILL.md) `packages/skills-catalog/skills/(design)/figma-implement-design`
-- [figma](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(design)/figma/SKILL.md) `packages/skills-catalog/skills/(design)/figma`
-- [frontend-design](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(design)/frontend-design/SKILL.md) `packages/skills-catalog/skills/(design)/frontend-design`
-- [web-design-guidelines](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(design)/web-design-guidelines/SKILL.md) `packages/skills-catalog/skills/(design)/web-design-guidelines`
-- [codenavi](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/codenavi/SKILL.md) `packages/skills-catalog/skills/(development)/codenavi`
-- [coding-guidelines](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/coding-guidelines/SKILL.md) `packages/skills-catalog/skills/(development)/coding-guidelines`
-- [confluence-assistant](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/confluence-assistant/SKILL.md) `packages/skills-catalog/skills/(development)/confluence-assistant`
-- [docs-writer](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/docs-writer/SKILL.md) `packages/skills-catalog/skills/(development)/docs-writer`
-- [gh-address-comments](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/gh-address-comments/SKILL.md) `packages/skills-catalog/skills/(development)/gh-address-comments`
-- [harness-eval](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/harness-eval/SKILL.md) `packages/skills-catalog/skills/(development)/harness-eval`
-- [jira-assistant](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/jira-assistant/SKILL.md) `packages/skills-catalog/skills/(development)/jira-assistant`
-- [nestjs-modular-monolith](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/nestjs-modular-monolith/SKILL.md) `packages/skills-catalog/skills/(development)/nestjs-modular-monolith`
-- [not-your-babysitter](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/not-your-babysitter/SKILL.md) `packages/skills-catalog/skills/(development)/not-your-babysitter`
-- [rails-dev](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/rails-dev/SKILL.md) `packages/skills-catalog/skills/(development)/rails-dev`
-- [react-native-expert](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/react-native-expert/SKILL.md) `packages/skills-catalog/skills/(development)/react-native-expert`
-- [shopify-developer](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/shopify-developer/SKILL.md) `packages/skills-catalog/skills/(development)/shopify-developer`
-- [spec-driven-eval](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/spec-driven-eval/SKILL.md) `packages/skills-catalog/skills/(development)/spec-driven-eval`
-- [tlc-discover](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/tlc-discover/SKILL.md) `packages/skills-catalog/skills/(development)/tlc-discover`
-- [tlc-implement](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/tlc-implement/SKILL.md) `packages/skills-catalog/skills/(development)/tlc-implement`
-- [tlc-plan](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/tlc-plan/SKILL.md) `packages/skills-catalog/skills/(development)/tlc-plan`
-- [tlc-prd](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/tlc-prd/SKILL.md) `packages/skills-catalog/skills/(development)/tlc-prd`
-- [tlc-spec-driven](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/tlc-spec-driven/SKILL.md) `packages/skills-catalog/skills/(development)/tlc-spec-driven`
-- [tlc-spec-lean](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/tlc-spec-lean/SKILL.md) `packages/skills-catalog/skills/(development)/tlc-spec-lean`
-- [tlc-tickets](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/tlc-tickets/SKILL.md) `packages/skills-catalog/skills/(development)/tlc-tickets`
-- [tlc-trace](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/tlc-trace/SKILL.md) `packages/skills-catalog/skills/(development)/tlc-trace`
-- [ai-cold-outreach](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/ai-cold-outreach/SKILL.md) `packages/skills-catalog/skills/(gtm)/ai-cold-outreach`
-- [ai-pricing](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/ai-pricing/SKILL.md) `packages/skills-catalog/skills/(gtm)/ai-pricing`
-- [ai-sdr](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/ai-sdr/SKILL.md) `packages/skills-catalog/skills/(gtm)/ai-sdr`
-- [ai-seo](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/ai-seo/SKILL.md) `packages/skills-catalog/skills/(gtm)/ai-seo`
-- [ai-ugc-ads](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/ai-ugc-ads/SKILL.md) `packages/skills-catalog/skills/(gtm)/ai-ugc-ads`
-- [content-to-pipeline](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/content-to-pipeline/SKILL.md) `packages/skills-catalog/skills/(gtm)/content-to-pipeline`
-- [expansion-retention](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/expansion-retention/SKILL.md) `packages/skills-catalog/skills/(gtm)/expansion-retention`
-- [gtm-engineering](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/gtm-engineering/SKILL.md) `packages/skills-catalog/skills/(gtm)/gtm-engineering`
-- [gtm-metrics](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/gtm-metrics/SKILL.md) `packages/skills-catalog/skills/(gtm)/gtm-metrics`
-- [lead-enrichment](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/lead-enrichment/SKILL.md) `packages/skills-catalog/skills/(gtm)/lead-enrichment`
-- [multi-platform-launch](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/multi-platform-launch/SKILL.md) `packages/skills-catalog/skills/(gtm)/multi-platform-launch`
-- [paid-creative-ai](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/paid-creative-ai/SKILL.md) `packages/skills-catalog/skills/(gtm)/paid-creative-ai`
-- [partner-affiliate](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/partner-affiliate/SKILL.md) `packages/skills-catalog/skills/(gtm)/partner-affiliate`
-- [positioning-icp](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/positioning-icp/SKILL.md) `packages/skills-catalog/skills/(gtm)/positioning-icp`
-- [sales-motion-design](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/sales-motion-design/SKILL.md) `packages/skills-catalog/skills/(gtm)/sales-motion-design`
-- [social-selling](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/social-selling/SKILL.md) `packages/skills-catalog/skills/(gtm)/social-selling`
-- [solo-founder-gtm](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/solo-founder-gtm/SKILL.md) `packages/skills-catalog/skills/(gtm)/solo-founder-gtm`
-- [video-outreach](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/video-outreach/SKILL.md) `packages/skills-catalog/skills/(gtm)/video-outreach`
-- [learning-opportunities](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(learning)/learning-opportunities/SKILL.md) `packages/skills-catalog/skills/(learning)/learning-opportunities`
-- [sentry](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(monitoring)/sentry/SKILL.md) `packages/skills-catalog/skills/(monitoring)/sentry`
-- [core-web-vitals](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(performance)/core-web-vitals/SKILL.md) `packages/skills-catalog/skills/(performance)/core-web-vitals`
-- [perf-astro](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(performance)/perf-astro/SKILL.md) `packages/skills-catalog/skills/(performance)/perf-astro`
-- [perf-lighthouse](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(performance)/perf-lighthouse/SKILL.md) `packages/skills-catalog/skills/(performance)/perf-lighthouse`
-- [perf-web-optimization](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(performance)/perf-web-optimization/SKILL.md) `packages/skills-catalog/skills/(performance)/perf-web-optimization`
-- [react-best-practices](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(quality)/react-best-practices/SKILL.md) `packages/skills-catalog/skills/(quality)/react-best-practices`
-- [seo](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(quality)/seo/SKILL.md) `packages/skills-catalog/skills/(quality)/seo`
-- [the-judge](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(quality)/the-judge/SKILL.md) `packages/skills-catalog/skills/(quality)/the-judge`
-- [tlc-generative-engine-optimization](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(quality)/tlc-generative-engine-optimization/SKILL.md) `packages/skills-catalog/skills/(quality)/tlc-generative-engine-optimization`
-- [web-accessibility](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(quality)/web-accessibility/SKILL.md) `packages/skills-catalog/skills/(quality)/web-accessibility`
-- [web-best-practices](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(quality)/web-best-practices/SKILL.md) `packages/skills-catalog/skills/(quality)/web-best-practices`
-- [web-quality-audit](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(quality)/web-quality-audit/SKILL.md) `packages/skills-catalog/skills/(quality)/web-quality-audit`
-- [security-best-practices](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(security)/security-best-practices/SKILL.md) `packages/skills-catalog/skills/(security)/security-best-practices`
-- [security-ownership-map](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(security)/security-ownership-map/SKILL.md) `packages/skills-catalog/skills/(security)/security-ownership-map`
-- [security-threat-model](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(security)/security-threat-model/SKILL.md) `packages/skills-catalog/skills/(security)/security-threat-model`
-- [chrome-devtools](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(tooling)/chrome-devtools/SKILL.md) `packages/skills-catalog/skills/(tooling)/chrome-devtools`
-- [excalidraw-studio](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(tooling)/excalidraw-studio/SKILL.md) `packages/skills-catalog/skills/(tooling)/excalidraw-studio`
-- [gh-fix-ci](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(tooling)/gh-fix-ci/SKILL.md) `packages/skills-catalog/skills/(tooling)/gh-fix-ci`
-- [mermaid-studio](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(tooling)/mermaid-studio/SKILL.md) `packages/skills-catalog/skills/(tooling)/mermaid-studio`
-- [nx-ci-monitor](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(tooling)/nx-ci-monitor/SKILL.md) `packages/skills-catalog/skills/(tooling)/nx-ci-monitor`
-- [nx-generate](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(tooling)/nx-generate/SKILL.md) `packages/skills-catalog/skills/(tooling)/nx-generate`
-- [nx-run-tasks](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(tooling)/nx-run-tasks/SKILL.md) `packages/skills-catalog/skills/(tooling)/nx-run-tasks`
-- [nx-workspace](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(tooling)/nx-workspace/SKILL.md) `packages/skills-catalog/skills/(tooling)/nx-workspace`
-- [demo](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(web-automation)/demo/SKILL.md) `packages/skills-catalog/skills/(web-automation)/demo`
-- [playwright-skill](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(web-automation)/playwright-skill/SKILL.md) `packages/skills-catalog/skills/(web-automation)/playwright-skill`
+- [component-common-domain-detection](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/component-common-domain-detection/SKILL.md) `packages/skills-catalog/skills/(architecture)/component-common-domain-detection`: Finds duplicate business logic spread across multiple components and suggests consolidation. Use when asking "where is…
+- [component-flattening-analysis](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/component-flattening-analysis/SKILL.md) `packages/skills-catalog/skills/(architecture)/component-flattening-analysis`: Detects misplaced classes and fixes component hierarchy problems — finds code that should belong inside a component but…
+- [component-identification-sizing](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/component-identification-sizing/SKILL.md) `packages/skills-catalog/skills/(architecture)/component-identification-sizing`: Maps architectural components in a codebase and measures their size to identify what should be extracted first. Use whe…
+- [coupling-analysis](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/coupling-analysis/SKILL.md) `packages/skills-catalog/skills/(architecture)/coupling-analysis`: Analyzes coupling between modules using the three-dimensional model (strength, distance, volatility) from "Balancing Co…
+- [decomposition-planning-roadmap](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/decomposition-planning-roadmap/SKILL.md) `packages/skills-catalog/skills/(architecture)/decomposition-planning-roadmap`: Creates step-by-step decomposition plans and migration roadmaps for breaking apart monolithic applications. Use when as…
+- [domain-analysis](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/domain-analysis/SKILL.md) `packages/skills-catalog/skills/(architecture)/domain-analysis`: Maps business domains and suggests service boundaries in any codebase using DDD Strategic Design. Use when asking "what…
+- [domain-identification-grouping](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/domain-identification-grouping/SKILL.md) `packages/skills-catalog/skills/(architecture)/domain-identification-grouping`: Groups existing components into logical business domains to plan service-based architecture. Use when asking "which com…
+- [evolutionary-modular-architecture](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/evolutionary-modular-architecture/SKILL.md) `packages/skills-catalog/skills/(architecture)/evolutionary-modular-architecture`: Guides design and implementation of evolutionary modular-monolith platforms with DDD (strategic + tactical), flat-by-ag…
+- [frontend-blueprint](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/frontend-blueprint/SKILL.md) `packages/skills-catalog/skills/(architecture)/frontend-blueprint`: AI frontend specialist and design consultant that guides users through a structured discovery process before generating…
+- [legacy-migration-planner](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/legacy-migration-planner/SKILL.md) `packages/skills-catalog/skills/(architecture)/legacy-migration-planner`: Use when planning legacy system migrations, codebase modernization, monolith decomposition, microservices consolidation…
+- [modular-decomposition](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/modular-decomposition/SKILL.md) `packages/skills-catalog/skills/(architecture)/modular-decomposition`: Runs a sequenced monolith-to-modular pipeline that sizes and inventories components, finds shared domain duplication, a…
+- [modular-design-principles](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/modular-design-principles/SKILL.md) `packages/skills-catalog/skills/(architecture)/modular-design-principles`: Technology-agnostic guidance for modular systems: bounded contexts, clear boundaries, composability, state isolation, e…
+- [react-composition-patterns](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/react-composition-patterns/SKILL.md) `packages/skills-catalog/skills/(architecture)/react-composition-patterns`: React composition patterns that scale. Use when refactoring components with boolean prop proliferation, building flexib…
+- [tactical-ddd](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(architecture)/tactical-ddd/SKILL.md) `packages/skills-catalog/skills/(architecture)/tactical-ddd`: Detects anemic domain models, validates and refactors them into rich domain models, and enforces tactical DDD patterns…
+- [aws-advisor](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(cloud)/aws-advisor/SKILL.md) `packages/skills-catalog/skills/(cloud)/aws-advisor`: Expert AWS Cloud Advisor for architecture design, security review, and implementation guidance. Leverages AWS MCP tools…
+- [cloudflare-deploy](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(cloud)/cloudflare-deploy/SKILL.md) `packages/skills-catalog/skills/(cloud)/cloudflare-deploy`: Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform services. Use when the…
+- [netlify-deploy](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(cloud)/netlify-deploy/SKILL.md) `packages/skills-catalog/skills/(cloud)/netlify-deploy`: Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish,…
+- [render-deploy](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(cloud)/render-deploy/SKILL.md) `packages/skills-catalog/skills/(cloud)/render-deploy`: Deploy applications to Render by analyzing codebases, generating render.yaml Blueprints, and providing Dashboard deepli…
+- [vercel-deploy](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(cloud)/vercel-deploy/SKILL.md) `packages/skills-catalog/skills/(cloud)/vercel-deploy`: Deploy applications and websites to Vercel. Use when the user requests deployment actions like "deploy my app", "deploy…
+- [create-adr](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(creation)/create-adr/SKILL.md) `packages/skills-catalog/skills/(creation)/create-adr`: Creates Architecture Decision Records (ADRs) to document significant architectural choices and their rationale for futu…
+- [create-rfc](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(creation)/create-rfc/SKILL.md) `packages/skills-catalog/skills/(creation)/create-rfc`: Creates structured Request for Comments (RFC) documents for proposing and deciding on significant changes. Use when the…
+- [technical-design-doc-creator](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(creation)/create-technical-design-doc/SKILL.md) `packages/skills-catalog/skills/(creation)/create-technical-design-doc`: Creates comprehensive Technical Design Documents (TDD) with mandatory and optional sections through interactive discove…
+- [cursor-subagent-creator](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(creation)/cursor-subagent-creator/SKILL.md) `packages/skills-catalog/skills/(creation)/cursor-subagent-creator`: Creates Cursor-specific AI subagents with isolated context for complex multi-step workflows. Use when creating subagent…
+- [skill-architect](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(creation)/skill-architect/SKILL.md) `packages/skills-catalog/skills/(creation)/skill-architect`: Expert guide for designing and building high-quality skills from scratch through structured conversation. Use when some…
+- [skill-validator](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(creation)/skill-validator/SKILL.md) `packages/skills-catalog/skills/(creation)/skill-validator`: Estimates a skill's TrustScore (0-100) from security and quality checks, then reports what blocks the merge and how to…
+- [subagent-creator](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(creation)/subagent-creator/SKILL.md) `packages/skills-catalog/skills/(creation)/subagent-creator`: Guide for creating AI subagents with isolated context for complex multi-step workflows. Use when users want to create a…
+- [the-fool](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(decision-making)/the-fool/SKILL.md) `packages/skills-catalog/skills/(decision-making)/the-fool`: Use when challenging ideas, plans, decisions, or proposals. Invoke to play devil's advocate, run a pre-mortem, red team…
+- [the-jury](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(decision-making)/the-jury/SKILL.md) `packages/skills-catalog/skills/(decision-making)/the-jury`: Use when a question, decision, plan, tradeoff, or claim needs a rigorous verdict and one perspective is not enough. Spa…
+- [figma-implement-design](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(design)/figma-implement-design/SKILL.md) `packages/skills-catalog/skills/(design)/figma-implement-design`: Translate Figma nodes into production-ready code with 1:1 visual fidelity using the Figma MCP workflow (design context,…
+- [figma](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(design)/figma/SKILL.md) `packages/skills-catalog/skills/(design)/figma`: Use the Figma MCP server to fetch design context, screenshots, variables, and assets from Figma, and to translate Figma…
+- [frontend-design](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(design)/frontend-design/SKILL.md) `packages/skills-catalog/skills/(design)/frontend-design`: Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to…
+- [web-design-guidelines](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(design)/web-design-guidelines/SKILL.md) `packages/skills-catalog/skills/(design)/web-design-guidelines`: Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit…
+- [codenavi](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/codenavi/SKILL.md) `packages/skills-catalog/skills/(development)/codenavi`: Your pathfinder for navigating unknown codebases. Investigates with precision, implements surgically, and never assumes…
+- [coding-guidelines](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/coding-guidelines/SKILL.md) `packages/skills-catalog/skills/(development)/coding-guidelines`: Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, modifying, or reviewing code — implementa…
+- [confluence-assistant](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/confluence-assistant/SKILL.md) `packages/skills-catalog/skills/(development)/confluence-assistant`: Expert in Confluence operations using Atlassian MCP. Use when the user says "search Confluence", "create a Confluence p…
+- [docs-writer](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/docs-writer/SKILL.md) `packages/skills-catalog/skills/(development)/docs-writer`: Write, review, and edit documentation files with consistent structure, tone, and technical accuracy. Use when creating…
+- [gh-address-comments](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/gh-address-comments/SKILL.md) `packages/skills-catalog/skills/(development)/gh-address-comments`: Address review and issue comments on the open GitHub PR for the current branch using gh CLI. Use when user says "addres…
+- [harness-eval](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/harness-eval/SKILL.md) `packages/skills-catalog/skills/(development)/harness-eval`: Evaluate a repo agent harness (AGENTS.md, rules, skills, skill refs) for broken paths/commands, redundant instructions,…
+- [jira-assistant](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/jira-assistant/SKILL.md) `packages/skills-catalog/skills/(development)/jira-assistant`: Manage Jira issues via Atlassian MCP — search, create, update, transition status, and handle sprint tasks. Auto-detects…
+- [nestjs-modular-monolith](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/nestjs-modular-monolith/SKILL.md) `packages/skills-catalog/skills/(development)/nestjs-modular-monolith`: Specialist in designing and implementing scalable modular monolith architectures using NestJS with DDD, Clean Architect…
+- [not-your-babysitter](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/not-your-babysitter/SKILL.md) `packages/skills-catalog/skills/(development)/not-your-babysitter`: Autonomous senior-operator mode for AI agents that resolve tasks end to end without babysitting and never create new pr…
+- [rails-dev](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/rails-dev/SKILL.md) `packages/skills-catalog/skills/(development)/rails-dev`: Opinionated Rails conventions: rich models, concerns, CRUD-everything, state-as-records, minimal dependencies, Minitest…
+- [react-native-expert](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/react-native-expert/SKILL.md) `packages/skills-catalog/skills/(development)/react-native-expert`: Senior React Native and Expo engineer for building production-ready cross-platform mobile apps. Use when building React…
+- [shopify-developer](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/shopify-developer/SKILL.md) `packages/skills-catalog/skills/(development)/shopify-developer`: Complete Shopify development reference covering Liquid templating, OS 2.0 themes, GraphQL APIs, Hydrogen, Functions, an…
+- [spec-driven-eval](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/spec-driven-eval/SKILL.md) `packages/skills-catalog/skills/(development)/spec-driven-eval`: Scores how completely an implementation fulfills a PRD/spec, case by case, and produces a single comparable final grade…
+- [tlc-discover](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/tlc-discover/SKILL.md) `packages/skills-catalog/skills/(development)/tlc-discover`: Thinks through new or large projects: turns a vague idea into a design doc with a clear product problem and the technic…
+- [tlc-implement](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/tlc-implement/SKILL.md) `packages/skills-catalog/skills/(development)/tlc-implement`: Implements work already planned - a plan.md from tlc-plan, or a small ticket - by freezing it into checks with proofs,…
+- [tlc-plan](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/tlc-plan/SKILL.md) `packages/skills-catalog/skills/(development)/tlc-plan`: Turns a request, ticket, PRD, design or thread into one plan a human approves and a builder can act on without the conv…
+- [tlc-prd](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/tlc-prd/SKILL.md) `packages/skills-catalog/skills/(development)/tlc-prd`: Interviews an idea into a PRD file covering situation, problem, success, boundary, and journey states, and stops before…
+- [tlc-spec-driven](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/tlc-spec-driven/SKILL.md) `packages/skills-catalog/skills/(development)/tlc-spec-driven`: Feature planning and implementation with 4 adaptive phases (Specify, Design, Tasks, Execute). Auto-sizes depth by compl…
+- [tlc-spec-lean](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/tlc-spec-lean/SKILL.md) `packages/skills-catalog/skills/(development)/tlc-spec-lean`: Spec-driven feature work that freezes what must be true and frees how it is built: one human-reviewed plan with EARS cr…
+- [tlc-tickets](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/tlc-tickets/SKILL.md) `packages/skills-catalog/skills/(development)/tlc-tickets`: Turns a design doc, spec, PRD or conversation into board tickets (Linear, Jira, GitHub Issues). Use when the user says…
+- [tlc-trace](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(development)/tlc-trace/SKILL.md) `packages/skills-catalog/skills/(development)/tlc-trace`: Keeps a ticket (Linear, Jira, GitHub Issues), its design doc (Notion, Confluence, a repo file) and its pull request des…
+- [ai-cold-outreach](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/ai-cold-outreach/SKILL.md) `packages/skills-catalog/skills/(gtm)/ai-cold-outreach`: When the user wants to build an AI-powered outreach system, write cold emails, improve deliverability, or scale persona…
+- [ai-pricing](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/ai-pricing/SKILL.md) `packages/skills-catalog/skills/(gtm)/ai-pricing`: When the user wants to price an AI product, choose a charge metric, design pricing tiers, or optimize margins. Also use…
+- [ai-sdr](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/ai-sdr/SKILL.md) `packages/skills-catalog/skills/(gtm)/ai-sdr`: When the user wants to deploy AI sales development reps, automate sales qualification, build signal-to-action routing,…
+- [ai-seo](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/ai-seo/SKILL.md) `packages/skills-catalog/skills/(gtm)/ai-seo`: When the user wants to build programmatic SEO with AI, create competitor alternative pages, optimize for AI Overviews,…
+- [ai-ugc-ads](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/ai-ugc-ads/SKILL.md) `packages/skills-catalog/skills/(gtm)/ai-ugc-ads`: When the user wants to create UGC ad campaigns, recruit UGC creators, generate AI UGC content, or scale with user-gener…
+- [content-to-pipeline](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/content-to-pipeline/SKILL.md) `packages/skills-catalog/skills/(gtm)/content-to-pipeline`: When the user wants to turn content into revenue, build a content-led GTM motion, reverse engineer distribution, or rep…
+- [expansion-retention](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/expansion-retention/SKILL.md) `packages/skills-catalog/skills/(gtm)/expansion-retention`: When the user wants to reduce churn, build expansion revenue, automate customer success, or optimize net revenue retent…
+- [gtm-engineering](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/gtm-engineering/SKILL.md) `packages/skills-catalog/skills/(gtm)/gtm-engineering`: When the user wants to build GTM automation with code, design workflow architectures, use AI agents for GTM tasks, or i…
+- [gtm-metrics](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/gtm-metrics/SKILL.md) `packages/skills-catalog/skills/(gtm)/gtm-metrics`: When the user wants to define GTM metrics, build a metrics dashboard, measure pipeline efficiency, or track AI product…
+- [lead-enrichment](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/lead-enrichment/SKILL.md) `packages/skills-catalog/skills/(gtm)/lead-enrichment`: When the user wants to build data enrichment workflows, score leads against ICP, set up Clay waterfalls, or improve con…
+- [multi-platform-launch](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/multi-platform-launch/SKILL.md) `packages/skills-catalog/skills/(gtm)/multi-platform-launch`: When the user wants to launch a product across multiple platforms, plan a Product Hunt launch, build a waitlist, or exe…
+- [paid-creative-ai](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/paid-creative-ai/SKILL.md) `packages/skills-catalog/skills/(gtm)/paid-creative-ai`: When the user wants to create AI-generated ad creative, test performance creative, manage creative fatigue, or optimize…
+- [partner-affiliate](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/partner-affiliate/SKILL.md) `packages/skills-catalog/skills/(gtm)/partner-affiliate`: When the user wants to build a partner program, launch an affiliate program, design integration partnerships, or create…
+- [positioning-icp](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/positioning-icp/SKILL.md) `packages/skills-catalog/skills/(gtm)/positioning-icp`: When the user wants to define their ideal customer profile, position an AI product, build messaging architecture, or va…
+- [sales-motion-design](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/sales-motion-design/SKILL.md) `packages/skills-catalog/skills/(gtm)/sales-motion-design`: When the user wants to choose between PLG and sales-led, design a sales motion, optimize time-to-first-value, or build…
+- [social-selling](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/social-selling/SKILL.md) `packages/skills-catalog/skills/(gtm)/social-selling`: When the user wants to sell through social media, optimize LinkedIn for sales, build DM sequences, or convert content e…
+- [solo-founder-gtm](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/solo-founder-gtm/SKILL.md) `packages/skills-catalog/skills/(gtm)/solo-founder-gtm`: When the user is a solo founder building their GTM motion, wants to scale without hiring, or needs to design an AI agen…
+- [video-outreach](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(gtm)/video-outreach/SKILL.md) `packages/skills-catalog/skills/(gtm)/video-outreach`: When the user wants to build video-first cold outreach, create personalized video at scale, implement async selling, or…
+- [learning-opportunities](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(learning)/learning-opportunities/SKILL.md) `packages/skills-catalog/skills/(learning)/learning-opportunities`: Facilitates deliberate skill development during AI-assisted coding. Offers interactive learning exercises after archite…
+- [sentry](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(monitoring)/sentry/SKILL.md) `packages/skills-catalog/skills/(monitoring)/sentry`: Inspect Sentry issues, summarize production errors, and pull health data via the Sentry API (read-only). Use when user…
+- [core-web-vitals](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(performance)/core-web-vitals/SKILL.md) `packages/skills-catalog/skills/(performance)/core-web-vitals`: Optimize Core Web Vitals (LCP, INP, CLS) for better page experience and search ranking. Use when asked to "improve Core…
+- [perf-astro](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(performance)/perf-astro/SKILL.md) `packages/skills-catalog/skills/(performance)/perf-astro`: Astro-specific performance optimizations for 95+ Lighthouse scores. Covers critical CSS inlining, compression, font loa…
+- [perf-lighthouse](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(performance)/perf-lighthouse/SKILL.md) `packages/skills-catalog/skills/(performance)/perf-lighthouse`: Run Lighthouse audits locally via CLI or Node API, parse and interpret reports, and set performance budgets. Use when m…
+- [perf-web-optimization](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(performance)/perf-web-optimization/SKILL.md) `packages/skills-catalog/skills/(performance)/perf-web-optimization`: Optimize web performance: bundle size, images, caching, lazy loading, and overall page speed. Use when site is slow, re…
+- [react-best-practices](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(quality)/react-best-practices/SKILL.md) `packages/skills-catalog/skills/(quality)/react-best-practices`: React and Next.js performance optimization guidelines from Vercel Engineering. Use when writing, reviewing, or refactor…
+- [seo](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(quality)/seo/SKILL.md) `packages/skills-catalog/skills/(quality)/seo`: Optimize for search engine visibility and ranking. Use when asked to "improve SEO", "optimize for search", "fix meta ta…
+- [the-judge](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(quality)/the-judge/SKILL.md) `packages/skills-catalog/skills/(quality)/the-judge`: Evidence-first pull request judge that reviews a PR and posts one consolidated GitHub review with inline comments via t…
+- [tlc-generative-engine-optimization](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(quality)/tlc-generative-engine-optimization/SKILL.md) `packages/skills-catalog/skills/(quality)/tlc-generative-engine-optimization`: Generative Engine Optimization (GEO) specialist — the technical, on-page publishing work that makes a given page or sit…
+- [accessibility](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(quality)/web-accessibility/SKILL.md) `packages/skills-catalog/skills/(quality)/web-accessibility`: Audit and improve web accessibility following WCAG 2.1 guidelines. Use when asked to "improve accessibility", "a11y aud…
+- [best-practices](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(quality)/web-best-practices/SKILL.md) `packages/skills-catalog/skills/(quality)/web-best-practices`: Apply modern web development best practices for security, compatibility, and code quality. Use when asked to "apply bes…
+- [web-quality-audit](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(quality)/web-quality-audit/SKILL.md) `packages/skills-catalog/skills/(quality)/web-quality-audit`: Comprehensive web quality audit covering performance, accessibility, SEO, and best practices in a single review. Use wh…
+- [security-best-practices](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(security)/security-best-practices/SKILL.md) `packages/skills-catalog/skills/(security)/security-best-practices`: Perform language and framework specific security best-practice reviews and suggest improvements. Use when the user expl…
+- [security-ownership-map](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(security)/security-ownership-map/SKILL.md) `packages/skills-catalog/skills/(security)/security-ownership-map`: Analyze git repositories to build a security ownership topology (people-to-file), compute bus factor and sensitive-code…
+- [security-threat-model](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(security)/security-threat-model/SKILL.md) `packages/skills-catalog/skills/(security)/security-threat-model`: Repository-grounded threat modeling that enumerates trust boundaries, assets, attacker capabilities, abuse paths, and m…
+- [chrome-devtools](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(tooling)/chrome-devtools/SKILL.md) `packages/skills-catalog/skills/(tooling)/chrome-devtools`: Browser debugging, performance profiling, and automation via Chrome DevTools MCP. Use when user says "debug this page",…
+- [excalidraw-studio](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(tooling)/excalidraw-studio/SKILL.md) `packages/skills-catalog/skills/(tooling)/excalidraw-studio`: Generate Excalidraw diagrams from natural language descriptions. Outputs .excalidraw JSON files openable in Excalidraw.…
+- [gh-fix-ci](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(tooling)/gh-fix-ci/SKILL.md) `packages/skills-catalog/skills/(tooling)/gh-fix-ci`: Use when a user asks to debug or fix failing GitHub PR checks that run in GitHub Actions. Uses `gh` to inspect checks a…
+- [mermaid-studio](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(tooling)/mermaid-studio/SKILL.md) `packages/skills-catalog/skills/(tooling)/mermaid-studio`: Expert Mermaid diagram creation, validation, and rendering with dual-engine output (SVG/PNG/ASCII). Supports all 20+ di…
+- [nx-ci-monitor](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(tooling)/nx-ci-monitor/SKILL.md) `packages/skills-catalog/skills/(tooling)/nx-ci-monitor`: Monitor Nx Cloud CI pipeline status and handle self-healing fixes automatically. Use when user says "watch CI", "monito…
+- [nx-generate](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(tooling)/nx-generate/SKILL.md) `packages/skills-catalog/skills/(tooling)/nx-generate`: Generate code using Nx generators — scaffold projects, libraries, features, or run workspace-specific generators with p…
+- [nx-run-tasks](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(tooling)/nx-run-tasks/SKILL.md) `packages/skills-catalog/skills/(tooling)/nx-run-tasks`: Execute build, test, lint, serve, and other tasks in an Nx workspace using single runs, run-many, and affected commands…
+- [nx-workspace](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(tooling)/nx-workspace/SKILL.md) `packages/skills-catalog/skills/(tooling)/nx-workspace`: Configure, explore, and optimize Nx monorepo workspaces. Use when setting up Nx, exploring workspace structure, configu…
+- [demo](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(web-automation)/demo/SKILL.md) `packages/skills-catalog/skills/(web-automation)/demo`: Record a demo video of a web app feature or flow on a real desktop (Docker, Xvfb, XFCE, real X cursor), producing an mp…
+- [playwright-skill](https://github.com/tech-leads-club/agent-skills/blob/main/packages/skills-catalog/skills/(web-automation)/playwright-skill/SKILL.md) `packages/skills-catalog/skills/(web-automation)/playwright-skill`: Complete browser automation with Playwright. Auto-detects dev servers, writes clean test scripts to /tmp. Test pages, f…
 
 ## [czlonkowski/n8n-skills](https://github.com/czlonkowski/n8n-skills)
 
@@ -1159,21 +1128,21 @@ _The secure, validated skill registry for professional AI coding agents. Extend 
 
 _n8n skillset for Claude Code to build flawless n8n workflows_
 
-- [n8n-agents](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-agents/SKILL.md) `skills/n8n-agents`
-- [n8n-binary-and-data](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-binary-and-data/SKILL.md) `skills/n8n-binary-and-data`
-- [n8n-code-javascript](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-code-javascript/SKILL.md) `skills/n8n-code-javascript`
-- [n8n-code-python](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-code-python/SKILL.md) `skills/n8n-code-python`
-- [n8n-code-tool](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-code-tool/SKILL.md) `skills/n8n-code-tool`
-- [n8n-error-handling](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-error-handling/SKILL.md) `skills/n8n-error-handling`
-- [n8n-expression-syntax](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-expression-syntax/SKILL.md) `skills/n8n-expression-syntax`
-- [n8n-mcp-tools-expert](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-mcp-tools-expert/SKILL.md) `skills/n8n-mcp-tools-expert`
-- [n8n-multi-instance](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-multi-instance/SKILL.md) `skills/n8n-multi-instance`
-- [n8n-node-configuration](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-node-configuration/SKILL.md) `skills/n8n-node-configuration`
-- [n8n-self-hosting](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-self-hosting/SKILL.md) `skills/n8n-self-hosting`
-- [n8n-subworkflows](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-subworkflows/SKILL.md) `skills/n8n-subworkflows`
-- [n8n-validation-expert](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-validation-expert/SKILL.md) `skills/n8n-validation-expert`
-- [n8n-workflow-patterns](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-workflow-patterns/SKILL.md) `skills/n8n-workflow-patterns`
-- [using-n8n-mcp-skills](https://github.com/czlonkowski/n8n-skills/blob/main/skills/using-n8n-mcp-skills/SKILL.md) `skills/using-n8n-mcp-skills`
+- [n8n-agents](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-agents/SKILL.md) `skills/n8n-agents`: Design n8n AI agents the right way. Use when building or editing any @n8n/n8n-nodes-langchain.* AI node — an AI Agent,…
+- [n8n-binary-and-data](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-binary-and-data/SKILL.md) `skills/n8n-binary-and-data`: Handle files and binary data in n8n correctly. Use when working with files, images, PDFs, attachments, uploads or downl…
+- [n8n-code-javascript](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-code-javascript/SKILL.md) `skills/n8n-code-javascript`: Write, review, or debug JavaScript in an n8n Code node. Use when a Code node is already in the workflow (editing it, fi…
+- [n8n-code-python](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-code-python/SKILL.md) `skills/n8n-code-python`: Write Python in n8n Code nodes (native Python, `language` pythonNative, n8n ≥ 2.0 incl. 3.x). Use when the user explici…
+- [n8n-code-tool](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-code-tool/SKILL.md) `skills/n8n-code-tool`: Write JavaScript or Python for the n8n Custom Code Tool (@n8n/n8n-nodes-langchain.toolCode) — the AI-agent-callable too…
+- [n8n-error-handling](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-error-handling/SKILL.md) `skills/n8n-error-handling`: Wire n8n error handling so failures are loud, structured, and recoverable. Use when building any webhook/API workflow,…
+- [n8n-expression-syntax](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-expression-syntax/SKILL.md) `skills/n8n-expression-syntax`: Validate n8n expression syntax and fix common errors. Use when writing n8n expressions, using {{}} syntax, accessing $j…
+- [n8n-mcp-tools-expert](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-mcp-tools-expert/SKILL.md) `skills/n8n-mcp-tools-expert`: Expert guide for using n8n-mcp MCP tools effectively. Use when searching for nodes, validating configurations, accessin…
+- [n8n-multi-instance](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-multi-instance/SKILL.md) `skills/n8n-multi-instance`: Use when an n8n-mcp account targets more than one n8n instance — i.e. the `n8n_instances` tool is available, the user m…
+- [n8n-node-configuration](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-node-configuration/SKILL.md) `skills/n8n-node-configuration`: Operation-aware node configuration guidance. Use when configuring nodes, understanding property dependencies, determini…
+- [n8n-self-hosting](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-self-hosting/SKILL.md) `skills/n8n-self-hosting`: Deploy a production self-hosted n8n 3.x end-to-end to a fresh Linux VM over SSH — Docker Compose behind Caddy with auto…
+- [n8n-subworkflows](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-subworkflows/SKILL.md) `skills/n8n-subworkflows`: Build reusable, composable n8n sub-workflows. Use when extracting shared logic, building anything multi-step or reused…
+- [n8n-validation-expert](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-validation-expert/SKILL.md) `skills/n8n-validation-expert`: Interpret validation errors and guide fixing them. Use when encountering validation errors, validation warnings, false…
+- [n8n-workflow-patterns](https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-workflow-patterns/SKILL.md) `skills/n8n-workflow-patterns`: Proven workflow architectural patterns from real n8n workflows. Use when building new workflows, designing workflow str…
+- [using-n8n-mcp-skills](https://github.com/czlonkowski/n8n-skills/blob/main/skills/using-n8n-mcp-skills/SKILL.md) `skills/using-n8n-mcp-skills`: Use when building, editing, validating, testing, or debugging an n8n workflow through the n8n-mcp MCP server — designin…
 
 ## [twostraws/SwiftUI-Agent-Skill](https://github.com/twostraws/SwiftUI-Agent-Skill)
 
@@ -1181,7 +1150,7 @@ _n8n skillset for Claude Code to build flawless n8n workflows_
 
 _SwiftUI agent skill for Claude Code, Codex, and other AI tools._
 
-- [swiftui-pro](https://github.com/twostraws/SwiftUI-Agent-Skill/blob/main/swiftui-pro/SKILL.md) `swiftui-pro`
+- [swiftui-pro](https://github.com/twostraws/SwiftUI-Agent-Skill/blob/main/swiftui-pro/SKILL.md) `swiftui-pro`: Comprehensively reviews SwiftUI code for best practices on modern APIs, maintainability, and performance. Use when read…
 
 ## [antfu/skills](https://github.com/antfu/skills)
 
@@ -1189,332 +1158,95 @@ _SwiftUI agent skill for Claude Code, Codex, and other AI tools._
 
 _Anthony Fu's curated collection of agent skills._
 
-- [antfu-create-pr](https://github.com/antfu/skills/blob/main/skills/antfu-create-pr/SKILL.md) `skills/antfu-create-pr`
-- [antfu-dispatcher](https://github.com/antfu/skills/blob/main/skills/antfu-dispatcher/SKILL.md) `skills/antfu-dispatcher`
-- [antfu-issue-triage](https://github.com/antfu/skills/blob/main/skills/antfu-issue-triage/SKILL.md) `skills/antfu-issue-triage`
-- [antfu-query](https://github.com/antfu/skills/blob/main/skills/antfu-query/SKILL.md) `skills/antfu-query`
-- [antfu-repo-security](https://github.com/antfu/skills/blob/main/skills/antfu-repo-security/SKILL.md) `skills/antfu-repo-security`
-- [antfu-review](https://github.com/antfu/skills/blob/main/skills/antfu-review/SKILL.md) `skills/antfu-review`
-- [antfu-simplify](https://github.com/antfu/skills/blob/main/skills/antfu-simplify/SKILL.md) `skills/antfu-simplify`
-- [antfu-upgrade-deps](https://github.com/antfu/skills/blob/main/skills/antfu-upgrade-deps/SKILL.md) `skills/antfu-upgrade-deps`
-- [antfu](https://github.com/antfu/skills/blob/main/skills/antfu/SKILL.md) `skills/antfu`
-- [nitro](https://github.com/antfu/skills/blob/main/skills/nitro/SKILL.md) `skills/nitro`
-- [nuxt](https://github.com/antfu/skills/blob/main/skills/nuxt/SKILL.md) `skills/nuxt`
-- [pinia](https://github.com/antfu/skills/blob/main/skills/pinia/SKILL.md) `skills/pinia`
-- [pnpm](https://github.com/antfu/skills/blob/main/skills/pnpm/SKILL.md) `skills/pnpm`
-- [unocss](https://github.com/antfu/skills/blob/main/skills/unocss/SKILL.md) `skills/unocss`
-- [vite](https://github.com/antfu/skills/blob/main/skills/vite/SKILL.md) `skills/vite`
-- [vitepress](https://github.com/antfu/skills/blob/main/skills/vitepress/SKILL.md) `skills/vitepress`
-- [vitest](https://github.com/antfu/skills/blob/main/skills/vitest/SKILL.md) `skills/vitest`
-- [vue](https://github.com/antfu/skills/blob/main/skills/vue/SKILL.md) `skills/vue`
+- [antfu-create-pr](https://github.com/antfu/skills/blob/main/skills/antfu-create-pr/SKILL.md) `skills/antfu-create-pr`: Create a reviewable GitHub pull request from the current branch with a Conventional Commits title, a concise evidence-b…
+- [antfu-dispatcher](https://github.com/antfu/skills/blob/main/skills/antfu-dispatcher/SKILL.md) `skills/antfu-dispatcher`: Turn this session into a master dispatcher that delegates tasks to isolated worker subagents, tracks branches and PRs o…
+- [antfu-issue-triage](https://github.com/antfu/skills/blob/main/skills/antfu-issue-triage/SKILL.md) `skills/antfu-issue-triage`: Triage open issues and PRs of the current GitHub repo - find already-fixed, duplicate, and spam items, suggest labels,…
+- [antfu-query](https://github.com/antfu/skills/blob/main/skills/antfu-query/SKILL.md) `skills/antfu-query`: Interview the user relentlessly about a plan, decision, or idea until reaching a shared understanding, using the agent'…
+- [antfu-repo-security](https://github.com/antfu/skills/blob/main/skills/antfu-repo-security/SKILL.md) `skills/antfu-repo-security`: Audit, harden, and triage GitHub repository and organization security - Actions workflows, secrets and environments, re…
+- [antfu-review](https://github.com/antfu/skills/blob/main/skills/antfu-review/SKILL.md) `skills/antfu-review`: Review single or batched GitHub PRs in isolated worktrees - close spam or malicious PRs, approve first-time contributor…
+- [antfu-simplify](https://github.com/antfu/skills/blob/main/skills/antfu-simplify/SKILL.md) `skills/antfu-simplify`: Simplify the changes of the current PR or working tree with an ablation study - remove each piece of the diff and keep…
+- [antfu-upgrade-deps](https://github.com/antfu/skills/blob/main/skills/antfu-upgrade-deps/SKILL.md) `skills/antfu-upgrade-deps`: Upgrade the dependencies of the current project with taze, migrate code for major versions by reading their changelogs,…
+- [antfu](https://github.com/antfu/skills/blob/main/skills/antfu/SKILL.md) `skills/antfu`: Anthony Fu's opinionated tooling and conventions for JavaScript/TypeScript projects. Use when setting up new projects,…
+- [nitro](https://github.com/antfu/skills/blob/main/skills/nitro/SKILL.md) `skills/nitro`: Nitro is the framework-agnostic server toolkit (powering Nuxt) for building and deploying web servers anywhere. Use whe…
+- [nuxt](https://github.com/antfu/skills/blob/main/skills/nuxt/SKILL.md) `skills/nuxt`: Nuxt full-stack Vue framework with SSR, auto-imports, and file-based routing. Use when working with Nuxt apps, server r…
+- [pinia](https://github.com/antfu/skills/blob/main/skills/pinia/SKILL.md) `skills/pinia`: Pinia official Vue state management library, type-safe and extensible. Use when defining stores, working with state/get…
+- [pnpm](https://github.com/antfu/skills/blob/main/skills/pnpm/SKILL.md) `skills/pnpm`: Node.js package manager with strict dependency resolution. Use when running pnpm specific commands, configuring workspa…
+- [unocss](https://github.com/antfu/skills/blob/main/skills/unocss/SKILL.md) `skills/unocss`: UnoCSS instant atomic CSS engine, superset of Tailwind CSS. Use when configuring UnoCSS, writing utility rules, shortcu…
+- [vite](https://github.com/antfu/skills/blob/main/skills/vite/SKILL.md) `skills/vite`: Vite build tool configuration, plugin API, SSR, and Vite 8 Rolldown migration. Use when working with Vite projects, vit…
+- [vitepress](https://github.com/antfu/skills/blob/main/skills/vitepress/SKILL.md) `skills/vitepress`: VitePress static site generator powered by Vite and Vue. Use when building documentation sites, configuring themes, or…
+- [vitest](https://github.com/antfu/skills/blob/main/skills/vitest/SKILL.md) `skills/vitest`: Vitest fast unit testing framework powered by Vite with Jest-compatible API. Use when writing tests, mocking, configuri…
+- [vue](https://github.com/antfu/skills/blob/main/skills/vue/SKILL.md) `skills/vue`: Vue 3 Composition API, script setup macros, reactivity system, and built-in components. Use when writing Vue SFCs, defi…
 
 ## [nyldn/claude-octopus](https://github.com/nyldn/claude-octopus)
 
-4.6k stars, 314 skills, MIT
+4.6k stars, 64 skills, MIT
 
 _Run multiple AI models against the same research, design, or coding task. Surface disagreements before you ship._
 
-- [extract-skill](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/extract-skill/SKILL.md) `.claude/skills/extract-skill`
-- [flow-define](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/flow-define/SKILL.md) `.claude/skills/flow-define`
-- [flow-deliver](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/flow-deliver/SKILL.md) `.claude/skills/flow-deliver`
-- [flow-develop](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/flow-develop/SKILL.md) `.claude/skills/flow-develop`
-- [flow-discover](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/flow-discover/SKILL.md) `.claude/skills/flow-discover`
-- [flow-parallel](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/flow-parallel/SKILL.md) `.claude/skills/flow-parallel`
-- [flow-spec](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/flow-spec/SKILL.md) `.claude/skills/flow-spec`
-- [skill-agent-topology](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-agent-topology/SKILL.md) `.claude/skills/skill-agent-topology`
-- [skill-architecture](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-architecture/SKILL.md) `.claude/skills/skill-architecture`
-- [skill-audit](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-audit/SKILL.md) `.claude/skills/skill-audit`
-- [skill-authoring](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-authoring/SKILL.md) `.claude/skills/skill-authoring`
-- [skill-code-review](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-code-review/SKILL.md) `.claude/skills/skill-code-review`
-- [skill-content-pipeline](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-content-pipeline/SKILL.md) `.claude/skills/skill-content-pipeline`
-- [skill-context-detection](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-context-detection/SKILL.md) `.claude/skills/skill-context-detection`
-- [skill-copilot-provider](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-copilot-provider/SKILL.md) `.claude/skills/skill-copilot-provider`
-- [skill-cost-projections](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-cost-projections/SKILL.md) `.claude/skills/skill-cost-projections`
-- [skill-coverage-audit](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-coverage-audit/SKILL.md) `.claude/skills/skill-coverage-audit`
-- [skill-debate](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-debate/SKILL.md) `.claude/skills/skill-debate`
-- [skill-debug](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-debug/SKILL.md) `.claude/skills/skill-debug`
-- [skill-decision-support](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-decision-support/SKILL.md) `.claude/skills/skill-decision-support`
-- [skill-deck](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-deck/SKILL.md) `.claude/skills/skill-deck`
-- [skill-deep-research](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-deep-research/SKILL.md) `.claude/skills/skill-deep-research`
-- [skill-design-lineage](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-design-lineage/SKILL.md) `.claude/skills/skill-design-lineage`
-- [skill-doc-delivery](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-doc-delivery/SKILL.md) `.claude/skills/skill-doc-delivery`
-- [skill-doc-sync](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-doc-sync/SKILL.md) `.claude/skills/skill-doc-sync`
-- [skill-doctor](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-doctor/SKILL.md) `.claude/skills/skill-doctor`
-- [skill-factory](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-factory/SKILL.md) `.claude/skills/skill-factory`
-- [skill-finish-branch](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-finish-branch/SKILL.md) `.claude/skills/skill-finish-branch`
-- [skill-intake](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-intake/SKILL.md) `.claude/skills/skill-intake`
-- [skill-intent-contract](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-intent-contract/SKILL.md) `.claude/skills/skill-intent-contract`
-- [skill-issues](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-issues/SKILL.md) `.claude/skills/skill-issues`
-- [skill-iterative-loop](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-iterative-loop/SKILL.md) `.claude/skills/skill-iterative-loop`
-- [skill-knowledge-work](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-knowledge-work/SKILL.md) `.claude/skills/skill-knowledge-work`
-- [skill-meta-prompt](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-meta-prompt/SKILL.md) `.claude/skills/skill-meta-prompt`
-- [skill-native-escalation-routing](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-native-escalation-routing/SKILL.md) `.claude/skills/skill-native-escalation-routing`
-- [skill-parallel-agents](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-parallel-agents/SKILL.md) `.claude/skills/skill-parallel-agents`
-- [skill-prd](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-prd/SKILL.md) `.claude/skills/skill-prd`
-- [skill-pressure-test](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-pressure-test/SKILL.md) `.claude/skills/skill-pressure-test`
-- [skill-prototype](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-prototype/SKILL.md) `.claude/skills/skill-prototype`
-- [skill-quick](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-quick/SKILL.md) `.claude/skills/skill-quick`
-- [skill-refine](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-refine/SKILL.md) `.claude/skills/skill-refine`
-- [skill-resume](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-resume/SKILL.md) `.claude/skills/skill-resume`
-- [skill-review-response](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-review-response/SKILL.md) `.claude/skills/skill-review-response`
-- [skill-rollback](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-rollback/SKILL.md) `.claude/skills/skill-rollback`
-- [skill-security-audit](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-security-audit/SKILL.md) `.claude/skills/skill-security-audit`
-- [skill-security-framing](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-security-framing/SKILL.md) `.claude/skills/skill-security-framing`
-- [skill-ship](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-ship/SKILL.md) `.claude/skills/skill-ship`
-- [skill-staged-review](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-staged-review/SKILL.md) `.claude/skills/skill-staged-review`
-- [skill-status](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-status/SKILL.md) `.claude/skills/skill-status`
-- [skill-task-management-v2](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-task-management-v2/SKILL.md) `.claude/skills/skill-task-management-v2`
-- [skill-tdd](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-tdd/SKILL.md) `.claude/skills/skill-tdd`
-- [skill-thought-partner](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-thought-partner/SKILL.md) `.claude/skills/skill-thought-partner`
-- [skill-ui-ux-design](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-ui-ux-design/SKILL.md) `.claude/skills/skill-ui-ux-design`
-- [skill-verification-gate](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-verification-gate/SKILL.md) `.claude/skills/skill-verification-gate`
-- [skill-visual-feedback](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-visual-feedback/SKILL.md) `.claude/skills/skill-visual-feedback`
-- [skill-work-slicing](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-work-slicing/SKILL.md) `.claude/skills/skill-work-slicing`
-- [skill-writing-plans](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/skill-writing-plans/SKILL.md) `.claude/skills/skill-writing-plans`
-- [sys-configure](https://github.com/nyldn/claude-octopus/blob/main/.claude/skills/sys-configure/SKILL.md) `.claude/skills/sys-configure`
-- [flow-define](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/flow-define/SKILL.md) `adapters/factory/skills/flow-define`
-- [flow-deliver](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/flow-deliver/SKILL.md) `adapters/factory/skills/flow-deliver`
-- [flow-develop](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/flow-develop/SKILL.md) `adapters/factory/skills/flow-develop`
-- [flow-discover](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/flow-discover/SKILL.md) `adapters/factory/skills/flow-discover`
-- [flow-parallel](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/flow-parallel/SKILL.md) `adapters/factory/skills/flow-parallel`
-- [flow-spec](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/flow-spec/SKILL.md) `adapters/factory/skills/flow-spec`
-- [octopus-architecture](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/octopus-architecture/SKILL.md) `adapters/factory/skills/octopus-architecture`
-- [octopus-quick](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/octopus-quick/SKILL.md) `adapters/factory/skills/octopus-quick`
-- [octopus-research](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/octopus-research/SKILL.md) `adapters/factory/skills/octopus-research`
-- [octopus-security-audit](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/octopus-security-audit/SKILL.md) `adapters/factory/skills/octopus-security-audit`
-- [council-verdicts](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/octopus-starter-pack/council-verdicts/SKILL.md) `adapters/factory/skills/octopus-starter-pack/council-verdicts`
-- [debate-kickoff](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/octopus-starter-pack/debate-kickoff/SKILL.md) `adapters/factory/skills/octopus-starter-pack/debate-kickoff`
-- [model-cost-compare](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/octopus-starter-pack/model-cost-compare/SKILL.md) `adapters/factory/skills/octopus-starter-pack/model-cost-compare`
-- [provider-health](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/octopus-starter-pack/provider-health/SKILL.md) `adapters/factory/skills/octopus-starter-pack/provider-health`
-- [octopus-ui-ux-design](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/octopus-ui-ux-design/SKILL.md) `adapters/factory/skills/octopus-ui-ux-design`
-- [skill-agent-topology](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-agent-topology/SKILL.md) `adapters/factory/skills/skill-agent-topology`
-- [skill-audit](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-audit/SKILL.md) `adapters/factory/skills/skill-audit`
-- [skill-authoring](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-authoring/SKILL.md) `adapters/factory/skills/skill-authoring`
-- [skill-code-review](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-code-review/SKILL.md) `adapters/factory/skills/skill-code-review`
-- [skill-content-pipeline](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-content-pipeline/SKILL.md) `adapters/factory/skills/skill-content-pipeline`
-- [skill-context-detection](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-context-detection/SKILL.md) `adapters/factory/skills/skill-context-detection`
-- [skill-copilot-provider](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-copilot-provider/SKILL.md) `adapters/factory/skills/skill-copilot-provider`
-- [skill-cost-projections](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-cost-projections/SKILL.md) `adapters/factory/skills/skill-cost-projections`
-- [skill-council](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-council/SKILL.md) `adapters/factory/skills/skill-council`
-- [skill-coverage-audit](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-coverage-audit/SKILL.md) `adapters/factory/skills/skill-coverage-audit`
-- [skill-debate](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-debate/SKILL.md) `adapters/factory/skills/skill-debate`
-- [skill-debug](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-debug/SKILL.md) `adapters/factory/skills/skill-debug`
-- [skill-decision-support](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-decision-support/SKILL.md) `adapters/factory/skills/skill-decision-support`
-- [skill-deck](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-deck/SKILL.md) `adapters/factory/skills/skill-deck`
-- [skill-design-lineage](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-design-lineage/SKILL.md) `adapters/factory/skills/skill-design-lineage`
-- [skill-doc-delivery](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-doc-delivery/SKILL.md) `adapters/factory/skills/skill-doc-delivery`
-- [skill-doc-sync](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-doc-sync/SKILL.md) `adapters/factory/skills/skill-doc-sync`
-- [skill-doctor](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-doctor/SKILL.md) `adapters/factory/skills/skill-doctor`
-- [skill-extract](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-extract/SKILL.md) `adapters/factory/skills/skill-extract`
-- [skill-factory](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-factory/SKILL.md) `adapters/factory/skills/skill-factory`
-- [skill-finish-branch](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-finish-branch/SKILL.md) `adapters/factory/skills/skill-finish-branch`
-- [skill-intake](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-intake/SKILL.md) `adapters/factory/skills/skill-intake`
-- [skill-intent-contract](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-intent-contract/SKILL.md) `adapters/factory/skills/skill-intent-contract`
-- [skill-issues](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-issues/SKILL.md) `adapters/factory/skills/skill-issues`
-- [skill-iterative-loop](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-iterative-loop/SKILL.md) `adapters/factory/skills/skill-iterative-loop`
-- [skill-knowledge-work](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-knowledge-work/SKILL.md) `adapters/factory/skills/skill-knowledge-work`
-- [skill-meta-prompt](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-meta-prompt/SKILL.md) `adapters/factory/skills/skill-meta-prompt`
-- [skill-native-escalation-routing](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-native-escalation-routing/SKILL.md) `adapters/factory/skills/skill-native-escalation-routing`
-- [skill-parallel-agents](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-parallel-agents/SKILL.md) `adapters/factory/skills/skill-parallel-agents`
-- [skill-prd](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-prd/SKILL.md) `adapters/factory/skills/skill-prd`
-- [skill-pressure-test](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-pressure-test/SKILL.md) `adapters/factory/skills/skill-pressure-test`
-- [skill-prototype](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-prototype/SKILL.md) `adapters/factory/skills/skill-prototype`
-- [skill-refine](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-refine/SKILL.md) `adapters/factory/skills/skill-refine`
-- [skill-resume](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-resume/SKILL.md) `adapters/factory/skills/skill-resume`
-- [skill-review-response](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-review-response/SKILL.md) `adapters/factory/skills/skill-review-response`
-- [skill-rollback](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-rollback/SKILL.md) `adapters/factory/skills/skill-rollback`
-- [skill-security-framing](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-security-framing/SKILL.md) `adapters/factory/skills/skill-security-framing`
-- [skill-ship](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-ship/SKILL.md) `adapters/factory/skills/skill-ship`
-- [skill-staged-review](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-staged-review/SKILL.md) `adapters/factory/skills/skill-staged-review`
-- [skill-status](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-status/SKILL.md) `adapters/factory/skills/skill-status`
-- [skill-task-management](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-task-management/SKILL.md) `adapters/factory/skills/skill-task-management`
-- [skill-tdd](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-tdd/SKILL.md) `adapters/factory/skills/skill-tdd`
-- [skill-thought-partner](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-thought-partner/SKILL.md) `adapters/factory/skills/skill-thought-partner`
-- [skill-verification-gate](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-verification-gate/SKILL.md) `adapters/factory/skills/skill-verification-gate`
-- [skill-verify](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-verify/SKILL.md) `adapters/factory/skills/skill-verify`
-- [skill-visual-feedback](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-visual-feedback/SKILL.md) `adapters/factory/skills/skill-visual-feedback`
-- [skill-work-slicing](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-work-slicing/SKILL.md) `adapters/factory/skills/skill-work-slicing`
-- [skill-writing-plans](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/skill-writing-plans/SKILL.md) `adapters/factory/skills/skill-writing-plans`
-- [sys-configure](https://github.com/nyldn/claude-octopus/blob/main/adapters/factory/skills/sys-configure/SKILL.md) `adapters/factory/skills/sys-configure`
-- [flow-define](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/flow-define/SKILL.md) `codex-skills/flow-define`
-- [flow-deliver](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/flow-deliver/SKILL.md) `codex-skills/flow-deliver`
-- [flow-develop](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/flow-develop/SKILL.md) `codex-skills/flow-develop`
-- [flow-discover](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/flow-discover/SKILL.md) `codex-skills/flow-discover`
-- [flow-parallel](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/flow-parallel/SKILL.md) `codex-skills/flow-parallel`
-- [flow-spec](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/flow-spec/SKILL.md) `codex-skills/flow-spec`
-- [octopus-architecture](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/octopus-architecture/SKILL.md) `codex-skills/octopus-architecture`
-- [octopus-quick](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/octopus-quick/SKILL.md) `codex-skills/octopus-quick`
-- [octopus-research](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/octopus-research/SKILL.md) `codex-skills/octopus-research`
-- [octopus-security-audit](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/octopus-security-audit/SKILL.md) `codex-skills/octopus-security-audit`
-- [council-verdicts](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/octopus-starter-pack/council-verdicts/SKILL.md) `codex-skills/octopus-starter-pack/council-verdicts`
-- [debate-kickoff](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/octopus-starter-pack/debate-kickoff/SKILL.md) `codex-skills/octopus-starter-pack/debate-kickoff`
-- [model-cost-compare](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/octopus-starter-pack/model-cost-compare/SKILL.md) `codex-skills/octopus-starter-pack/model-cost-compare`
-- [provider-health](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/octopus-starter-pack/provider-health/SKILL.md) `codex-skills/octopus-starter-pack/provider-health`
-- [octopus-ui-ux-design](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/octopus-ui-ux-design/SKILL.md) `codex-skills/octopus-ui-ux-design`
-- [skill-agent-topology](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-agent-topology/SKILL.md) `codex-skills/skill-agent-topology`
-- [skill-audit](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-audit/SKILL.md) `codex-skills/skill-audit`
-- [skill-authoring](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-authoring/SKILL.md) `codex-skills/skill-authoring`
-- [skill-code-review](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-code-review/SKILL.md) `codex-skills/skill-code-review`
-- [skill-content-pipeline](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-content-pipeline/SKILL.md) `codex-skills/skill-content-pipeline`
-- [skill-context-detection](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-context-detection/SKILL.md) `codex-skills/skill-context-detection`
-- [skill-copilot-provider](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-copilot-provider/SKILL.md) `codex-skills/skill-copilot-provider`
-- [skill-cost-projections](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-cost-projections/SKILL.md) `codex-skills/skill-cost-projections`
-- [skill-council](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-council/SKILL.md) `codex-skills/skill-council`
-- [skill-coverage-audit](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-coverage-audit/SKILL.md) `codex-skills/skill-coverage-audit`
-- [skill-debate](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-debate/SKILL.md) `codex-skills/skill-debate`
-- [skill-debug](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-debug/SKILL.md) `codex-skills/skill-debug`
-- [skill-decision-support](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-decision-support/SKILL.md) `codex-skills/skill-decision-support`
-- [skill-deck](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-deck/SKILL.md) `codex-skills/skill-deck`
-- [skill-design-lineage](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-design-lineage/SKILL.md) `codex-skills/skill-design-lineage`
-- [skill-doc-delivery](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-doc-delivery/SKILL.md) `codex-skills/skill-doc-delivery`
-- [skill-doc-sync](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-doc-sync/SKILL.md) `codex-skills/skill-doc-sync`
-- [skill-doctor](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-doctor/SKILL.md) `codex-skills/skill-doctor`
-- [skill-extract](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-extract/SKILL.md) `codex-skills/skill-extract`
-- [skill-factory](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-factory/SKILL.md) `codex-skills/skill-factory`
-- [skill-finish-branch](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-finish-branch/SKILL.md) `codex-skills/skill-finish-branch`
-- [skill-intake](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-intake/SKILL.md) `codex-skills/skill-intake`
-- [skill-intent-contract](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-intent-contract/SKILL.md) `codex-skills/skill-intent-contract`
-- [skill-issues](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-issues/SKILL.md) `codex-skills/skill-issues`
-- [skill-iterative-loop](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-iterative-loop/SKILL.md) `codex-skills/skill-iterative-loop`
-- [skill-knowledge-work](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-knowledge-work/SKILL.md) `codex-skills/skill-knowledge-work`
-- [skill-meta-prompt](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-meta-prompt/SKILL.md) `codex-skills/skill-meta-prompt`
-- [skill-native-escalation-routing](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-native-escalation-routing/SKILL.md) `codex-skills/skill-native-escalation-routing`
-- [skill-parallel-agents](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-parallel-agents/SKILL.md) `codex-skills/skill-parallel-agents`
-- [skill-prd](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-prd/SKILL.md) `codex-skills/skill-prd`
-- [skill-pressure-test](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-pressure-test/SKILL.md) `codex-skills/skill-pressure-test`
-- [skill-prototype](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-prototype/SKILL.md) `codex-skills/skill-prototype`
-- [skill-refine](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-refine/SKILL.md) `codex-skills/skill-refine`
-- [skill-resume](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-resume/SKILL.md) `codex-skills/skill-resume`
-- [skill-review-response](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-review-response/SKILL.md) `codex-skills/skill-review-response`
-- [skill-rollback](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-rollback/SKILL.md) `codex-skills/skill-rollback`
-- [skill-security-framing](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-security-framing/SKILL.md) `codex-skills/skill-security-framing`
-- [skill-ship](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-ship/SKILL.md) `codex-skills/skill-ship`
-- [skill-staged-review](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-staged-review/SKILL.md) `codex-skills/skill-staged-review`
-- [skill-status](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-status/SKILL.md) `codex-skills/skill-status`
-- [skill-task-management](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-task-management/SKILL.md) `codex-skills/skill-task-management`
-- [skill-tdd](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-tdd/SKILL.md) `codex-skills/skill-tdd`
-- [skill-thought-partner](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-thought-partner/SKILL.md) `codex-skills/skill-thought-partner`
-- [skill-verification-gate](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-verification-gate/SKILL.md) `codex-skills/skill-verification-gate`
-- [skill-verify](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-verify/SKILL.md) `codex-skills/skill-verify`
-- [skill-visual-feedback](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-visual-feedback/SKILL.md) `codex-skills/skill-visual-feedback`
-- [skill-work-slicing](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-work-slicing/SKILL.md) `codex-skills/skill-work-slicing`
-- [skill-writing-plans](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/skill-writing-plans/SKILL.md) `codex-skills/skill-writing-plans`
-- [sys-configure](https://github.com/nyldn/claude-octopus/blob/main/codex-skills/sys-configure/SKILL.md) `codex-skills/sys-configure`
-- [flow-define](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/flow-define/SKILL.md) `portable-skills/flow-define`
-- [flow-deliver](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/flow-deliver/SKILL.md) `portable-skills/flow-deliver`
-- [flow-develop](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/flow-develop/SKILL.md) `portable-skills/flow-develop`
-- [flow-discover](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/flow-discover/SKILL.md) `portable-skills/flow-discover`
-- [flow-parallel](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/flow-parallel/SKILL.md) `portable-skills/flow-parallel`
-- [flow-spec](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/flow-spec/SKILL.md) `portable-skills/flow-spec`
-- [octopus-architecture](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/octopus-architecture/SKILL.md) `portable-skills/octopus-architecture`
-- [octopus-quick](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/octopus-quick/SKILL.md) `portable-skills/octopus-quick`
-- [octopus-research](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/octopus-research/SKILL.md) `portable-skills/octopus-research`
-- [octopus-security-audit](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/octopus-security-audit/SKILL.md) `portable-skills/octopus-security-audit`
-- [council-verdicts](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/octopus-starter-pack/council-verdicts/SKILL.md) `portable-skills/octopus-starter-pack/council-verdicts`
-- [debate-kickoff](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/octopus-starter-pack/debate-kickoff/SKILL.md) `portable-skills/octopus-starter-pack/debate-kickoff`
-- [model-cost-compare](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/octopus-starter-pack/model-cost-compare/SKILL.md) `portable-skills/octopus-starter-pack/model-cost-compare`
-- [provider-health](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/octopus-starter-pack/provider-health/SKILL.md) `portable-skills/octopus-starter-pack/provider-health`
-- [octopus-ui-ux-design](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/octopus-ui-ux-design/SKILL.md) `portable-skills/octopus-ui-ux-design`
-- [skill-agent-topology](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-agent-topology/SKILL.md) `portable-skills/skill-agent-topology`
-- [skill-audit](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-audit/SKILL.md) `portable-skills/skill-audit`
-- [skill-authoring](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-authoring/SKILL.md) `portable-skills/skill-authoring`
-- [skill-code-review](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-code-review/SKILL.md) `portable-skills/skill-code-review`
-- [skill-content-pipeline](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-content-pipeline/SKILL.md) `portable-skills/skill-content-pipeline`
-- [skill-context-detection](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-context-detection/SKILL.md) `portable-skills/skill-context-detection`
-- [skill-copilot-provider](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-copilot-provider/SKILL.md) `portable-skills/skill-copilot-provider`
-- [skill-cost-projections](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-cost-projections/SKILL.md) `portable-skills/skill-cost-projections`
-- [skill-council](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-council/SKILL.md) `portable-skills/skill-council`
-- [skill-coverage-audit](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-coverage-audit/SKILL.md) `portable-skills/skill-coverage-audit`
-- [skill-debate](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-debate/SKILL.md) `portable-skills/skill-debate`
-- [skill-debug](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-debug/SKILL.md) `portable-skills/skill-debug`
-- [skill-decision-support](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-decision-support/SKILL.md) `portable-skills/skill-decision-support`
-- [skill-deck](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-deck/SKILL.md) `portable-skills/skill-deck`
-- [skill-design-lineage](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-design-lineage/SKILL.md) `portable-skills/skill-design-lineage`
-- [skill-doc-delivery](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-doc-delivery/SKILL.md) `portable-skills/skill-doc-delivery`
-- [skill-doc-sync](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-doc-sync/SKILL.md) `portable-skills/skill-doc-sync`
-- [skill-doctor](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-doctor/SKILL.md) `portable-skills/skill-doctor`
-- [skill-extract](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-extract/SKILL.md) `portable-skills/skill-extract`
-- [skill-factory](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-factory/SKILL.md) `portable-skills/skill-factory`
-- [skill-finish-branch](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-finish-branch/SKILL.md) `portable-skills/skill-finish-branch`
-- [skill-intake](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-intake/SKILL.md) `portable-skills/skill-intake`
-- [skill-intent-contract](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-intent-contract/SKILL.md) `portable-skills/skill-intent-contract`
-- [skill-issues](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-issues/SKILL.md) `portable-skills/skill-issues`
-- [skill-iterative-loop](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-iterative-loop/SKILL.md) `portable-skills/skill-iterative-loop`
-- [skill-knowledge-work](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-knowledge-work/SKILL.md) `portable-skills/skill-knowledge-work`
-- [skill-meta-prompt](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-meta-prompt/SKILL.md) `portable-skills/skill-meta-prompt`
-- [skill-native-escalation-routing](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-native-escalation-routing/SKILL.md) `portable-skills/skill-native-escalation-routing`
-- [skill-parallel-agents](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-parallel-agents/SKILL.md) `portable-skills/skill-parallel-agents`
-- [skill-prd](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-prd/SKILL.md) `portable-skills/skill-prd`
-- [skill-pressure-test](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-pressure-test/SKILL.md) `portable-skills/skill-pressure-test`
-- [skill-prototype](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-prototype/SKILL.md) `portable-skills/skill-prototype`
-- [skill-refine](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-refine/SKILL.md) `portable-skills/skill-refine`
-- [skill-resume](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-resume/SKILL.md) `portable-skills/skill-resume`
-- [skill-review-response](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-review-response/SKILL.md) `portable-skills/skill-review-response`
-- [skill-rollback](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-rollback/SKILL.md) `portable-skills/skill-rollback`
-- [skill-security-framing](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-security-framing/SKILL.md) `portable-skills/skill-security-framing`
-- [skill-ship](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-ship/SKILL.md) `portable-skills/skill-ship`
-- [skill-staged-review](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-staged-review/SKILL.md) `portable-skills/skill-staged-review`
-- [skill-status](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-status/SKILL.md) `portable-skills/skill-status`
-- [skill-task-management](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-task-management/SKILL.md) `portable-skills/skill-task-management`
-- [skill-tdd](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-tdd/SKILL.md) `portable-skills/skill-tdd`
-- [skill-thought-partner](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-thought-partner/SKILL.md) `portable-skills/skill-thought-partner`
-- [skill-verification-gate](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-verification-gate/SKILL.md) `portable-skills/skill-verification-gate`
-- [skill-verify](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-verify/SKILL.md) `portable-skills/skill-verify`
-- [skill-visual-feedback](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-visual-feedback/SKILL.md) `portable-skills/skill-visual-feedback`
-- [skill-work-slicing](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-work-slicing/SKILL.md) `portable-skills/skill-work-slicing`
-- [skill-writing-plans](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/skill-writing-plans/SKILL.md) `portable-skills/skill-writing-plans`
-- [sys-configure](https://github.com/nyldn/claude-octopus/blob/main/portable-skills/sys-configure/SKILL.md) `portable-skills/sys-configure`
-- [flow-define](https://github.com/nyldn/claude-octopus/blob/main/skills/flow-define/SKILL.md) `skills/flow-define`
-- [flow-deliver](https://github.com/nyldn/claude-octopus/blob/main/skills/flow-deliver/SKILL.md) `skills/flow-deliver`
-- [flow-develop](https://github.com/nyldn/claude-octopus/blob/main/skills/flow-develop/SKILL.md) `skills/flow-develop`
-- [flow-discover](https://github.com/nyldn/claude-octopus/blob/main/skills/flow-discover/SKILL.md) `skills/flow-discover`
-- [flow-parallel](https://github.com/nyldn/claude-octopus/blob/main/skills/flow-parallel/SKILL.md) `skills/flow-parallel`
-- [flow-spec](https://github.com/nyldn/claude-octopus/blob/main/skills/flow-spec/SKILL.md) `skills/flow-spec`
-- [octopus-architecture](https://github.com/nyldn/claude-octopus/blob/main/skills/octopus-architecture/SKILL.md) `skills/octopus-architecture`
-- [octopus-quick](https://github.com/nyldn/claude-octopus/blob/main/skills/octopus-quick/SKILL.md) `skills/octopus-quick`
-- [octopus-research](https://github.com/nyldn/claude-octopus/blob/main/skills/octopus-research/SKILL.md) `skills/octopus-research`
-- [octopus-security-audit](https://github.com/nyldn/claude-octopus/blob/main/skills/octopus-security-audit/SKILL.md) `skills/octopus-security-audit`
-- [council-verdicts](https://github.com/nyldn/claude-octopus/blob/main/skills/octopus-starter-pack/council-verdicts/SKILL.md) `skills/octopus-starter-pack/council-verdicts`
-- [debate-kickoff](https://github.com/nyldn/claude-octopus/blob/main/skills/octopus-starter-pack/debate-kickoff/SKILL.md) `skills/octopus-starter-pack/debate-kickoff`
-- [model-cost-compare](https://github.com/nyldn/claude-octopus/blob/main/skills/octopus-starter-pack/model-cost-compare/SKILL.md) `skills/octopus-starter-pack/model-cost-compare`
-- [provider-health](https://github.com/nyldn/claude-octopus/blob/main/skills/octopus-starter-pack/provider-health/SKILL.md) `skills/octopus-starter-pack/provider-health`
-- [octopus-ui-ux-design](https://github.com/nyldn/claude-octopus/blob/main/skills/octopus-ui-ux-design/SKILL.md) `skills/octopus-ui-ux-design`
-- [skill-agent-topology](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-agent-topology/SKILL.md) `skills/skill-agent-topology`
-- [skill-audit](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-audit/SKILL.md) `skills/skill-audit`
-- [skill-authoring](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-authoring/SKILL.md) `skills/skill-authoring`
-- [skill-code-review](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-code-review/SKILL.md) `skills/skill-code-review`
-- [skill-content-pipeline](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-content-pipeline/SKILL.md) `skills/skill-content-pipeline`
-- [skill-context-detection](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-context-detection/SKILL.md) `skills/skill-context-detection`
-- [skill-copilot-provider](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-copilot-provider/SKILL.md) `skills/skill-copilot-provider`
-- [skill-cost-projections](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-cost-projections/SKILL.md) `skills/skill-cost-projections`
-- [skill-council](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-council/SKILL.md) `skills/skill-council`
-- [skill-coverage-audit](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-coverage-audit/SKILL.md) `skills/skill-coverage-audit`
-- [skill-debate](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-debate/SKILL.md) `skills/skill-debate`
-- [skill-debug](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-debug/SKILL.md) `skills/skill-debug`
-- [skill-decision-support](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-decision-support/SKILL.md) `skills/skill-decision-support`
-- [skill-deck](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-deck/SKILL.md) `skills/skill-deck`
-- [skill-design-lineage](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-design-lineage/SKILL.md) `skills/skill-design-lineage`
-- [skill-doc-delivery](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-doc-delivery/SKILL.md) `skills/skill-doc-delivery`
-- [skill-doc-sync](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-doc-sync/SKILL.md) `skills/skill-doc-sync`
-- [skill-doctor](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-doctor/SKILL.md) `skills/skill-doctor`
-- [skill-extract](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-extract/SKILL.md) `skills/skill-extract`
-- [skill-factory](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-factory/SKILL.md) `skills/skill-factory`
-- [skill-finish-branch](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-finish-branch/SKILL.md) `skills/skill-finish-branch`
-- [skill-intake](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-intake/SKILL.md) `skills/skill-intake`
-- [skill-intent-contract](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-intent-contract/SKILL.md) `skills/skill-intent-contract`
-- [skill-issues](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-issues/SKILL.md) `skills/skill-issues`
-- [skill-iterative-loop](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-iterative-loop/SKILL.md) `skills/skill-iterative-loop`
-- [skill-knowledge-work](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-knowledge-work/SKILL.md) `skills/skill-knowledge-work`
-- [skill-meta-prompt](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-meta-prompt/SKILL.md) `skills/skill-meta-prompt`
-- [skill-native-escalation-routing](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-native-escalation-routing/SKILL.md) `skills/skill-native-escalation-routing`
-- [skill-parallel-agents](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-parallel-agents/SKILL.md) `skills/skill-parallel-agents`
-- [skill-prd](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-prd/SKILL.md) `skills/skill-prd`
-- [skill-pressure-test](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-pressure-test/SKILL.md) `skills/skill-pressure-test`
-- [skill-prototype](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-prototype/SKILL.md) `skills/skill-prototype`
-- [skill-refine](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-refine/SKILL.md) `skills/skill-refine`
-- [skill-resume](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-resume/SKILL.md) `skills/skill-resume`
-- [skill-review-response](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-review-response/SKILL.md) `skills/skill-review-response`
-- ...and 14 more: browse https://github.com/nyldn/claude-octopus or use `scripts/skills.py search`
+- [flow-define](https://github.com/nyldn/claude-octopus/blob/main/skills/flow-define/SKILL.md) `skills/flow-define` (5 copies): "Multi-AI requirements scoping using available external providers (Double Diamond Define phase). Priority triggers: oct…
+- [flow-deliver](https://github.com/nyldn/claude-octopus/blob/main/skills/flow-deliver/SKILL.md) `skills/flow-deliver` (5 copies): Multi-AI validation, scoring, and review using available external providers (Double Diamond Deliver phase) # Claude Cod…
+- [flow-develop](https://github.com/nyldn/claude-octopus/blob/main/skills/flow-develop/SKILL.md) `skills/flow-develop` (5 copies): "Multi-AI implementation using available external providers (Double Diamond Develop phase). DO NOT use for simple code…
+- [flow-discover](https://github.com/nyldn/claude-octopus/blob/main/skills/flow-discover/SKILL.md) `skills/flow-discover` (5 copies): Multi-AI research using available external providers (Double Diamond Discover phase)
+- [flow-parallel](https://github.com/nyldn/claude-octopus/blob/main/skills/flow-parallel/SKILL.md) `skills/flow-parallel` (5 copies): Decompose and execute large changes, migrations, or multi-issue fixes in parallel with quality gates
+- [flow-spec](https://github.com/nyldn/claude-octopus/blob/main/skills/flow-spec/SKILL.md) `skills/flow-spec` (5 copies): NLSpec authoring — use when you need a structured specification from multi-AI research and consensus
+- [octopus-architecture](https://github.com/nyldn/claude-octopus/blob/main/skills/octopus-architecture/SKILL.md) `skills/octopus-architecture` (5 copies): Review system architecture, simplify boundaries, or compare interface designs from repository evidence
+- [octopus-quick](https://github.com/nyldn/claude-octopus/blob/main/skills/octopus-quick/SKILL.md) `skills/octopus-quick` (5 copies): Quick execution for ad-hoc tasks without full workflow overhead — use for small, self-contained requests
+- [octopus-research](https://github.com/nyldn/claude-octopus/blob/main/skills/octopus-research/SKILL.md) `skills/octopus-research` (5 copies): Thorough research across multiple sources — use for complex topics needing broad synthesis
+- [octopus-security-audit](https://github.com/nyldn/claude-octopus/blob/main/skills/octopus-security-audit/SKILL.md) `skills/octopus-security-audit` (5 copies): OWASP compliance, vulnerability scanning, and adversarial red team testing — use for security reviews
+- [council-verdicts](https://github.com/nyldn/claude-octopus/blob/main/skills/octopus-starter-pack/council-verdicts/SKILL.md) `skills/octopus-starter-pack/council-verdicts` (4 copies): Starter: interpret a council run's verdict artifacts — quorum, dissent, cross-lab validity, and what to do next
+- [debate-kickoff](https://github.com/nyldn/claude-octopus/blob/main/skills/octopus-starter-pack/debate-kickoff/SKILL.md) `skills/octopus-starter-pack/debate-kickoff` (4 copies): Starter: frame a decision as a multi-model debate — picks sides, seats providers, and launches /octo:debate with a well…
+- [model-cost-compare](https://github.com/nyldn/claude-octopus/blob/main/skills/octopus-starter-pack/model-cost-compare/SKILL.md) `skills/octopus-starter-pack/model-cost-compare` (4 copies): Starter: compare model costs for a described task — maps task shape to the cheapest adequate seat and shows the price s…
+- [provider-health](https://github.com/nyldn/claude-octopus/blob/main/skills/octopus-starter-pack/provider-health/SKILL.md) `skills/octopus-starter-pack/provider-health` (4 copies): Starter: one-screen provider health summary — availability, auth method, version drift, and cost posture for every seat…
+- [octopus-ui-ux-design](https://github.com/nyldn/claude-octopus/blob/main/skills/octopus-ui-ux-design/SKILL.md) `skills/octopus-ui-ux-design` (5 copies): Design UI/UX systems with style guides, palettes, typography, and component specs for new interfaces
+- [skill-agent-topology](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-agent-topology/SKILL.md) `skills/skill-agent-topology` (5 copies): Audit whether a multi-agent setup earns its coordination cost — use before adding an agent, or when a workflow feels sl…
+- [skill-audit](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-audit/SKILL.md) `skills/skill-audit` (5 copies): Audit codebases for quality, consistency, and broken patterns — use for pre-release or tech debt review
+- [skill-authoring](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-authoring/SKILL.md) `skills/skill-authoring` (5 copies): Principles for writing skills that behave the same way every run — use when adding, editing, or reviewing a skill in th…
+- [skill-code-review](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-code-review/SKILL.md) `skills/skill-code-review` (5 copies): Expert multi-AI code review with inline PR comments — use for thorough quality and security analysis
+- [skill-content-pipeline](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-content-pipeline/SKILL.md) `skills/skill-content-pipeline` (5 copies): Extract patterns and anatomy from URLs — use to reverse-engineer content strategies from live pages
+- [skill-context-detection](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-context-detection/SKILL.md) `skills/skill-context-detection` (5 copies): Auto-detect work context (Dev vs Knowledge) — use to tailor workflows based on current task type
+- [skill-copilot-provider](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-copilot-provider/SKILL.md) `skills/skill-copilot-provider` (5 copies): GitHub Copilot CLI as optional zero-cost provider via copilot -p programmatic mode
+- [skill-cost-projections](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-cost-projections/SKILL.md) `skills/skill-cost-projections` (5 copies): Project remaining workflow cost from per-phase averages — warns on budget ceiling overruns
+- [skill-council](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-council/SKILL.md) `skills/skill-council` (4 copies): Run a configurable multi-LLM council with personas, budget caps, synthesis, veto gates, and optional implementation han…
+- [skill-coverage-audit](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-coverage-audit/SKILL.md) `skills/skill-coverage-audit` (5 copies): Trace codepaths in diffs, map against tests, auto-generate missing coverage — use before shipping PRs
+- [skill-debate](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-debate/SKILL.md) `skills/skill-debate` (5 copies): Structured multi-provider AI debates between Claude and available advisors — use for critical decisions
+- [skill-debug](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-debug/SKILL.md) `skills/skill-debug` (5 copies): Debug a reproducible symptom with a bounded feedback loop and original-scenario verification
+- [skill-decision-support](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-decision-support/SKILL.md) `skills/skill-decision-support` (5 copies): Present options with trade-offs for informed decision-making — use when choosing between approaches
+- [skill-deck](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-deck/SKILL.md) `skills/skill-deck` (5 copies): Generate slide deck presentations from briefs — use when you need slides, pitch decks, or visual summaries
+- [skill-design-lineage](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-design-lineage/SKILL.md) `skills/skill-design-lineage` (5 copies): Persist design documents with branch tracking, revision chains, and cross-session discovery
+- [skill-doc-delivery](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-doc-delivery/SKILL.md) `skills/skill-doc-delivery` (5 copies): Convert markdown to DOCX, PPTX, XLSX, PDF office documents — use when you need exportable deliverables
+- [skill-doc-sync](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-doc-sync/SKILL.md) `skills/skill-doc-sync` (5 copies): Post-ship doc sync across project markdown. Use when: sync docs, update docs, document changes, release notes.
+- [skill-doctor](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-doctor/SKILL.md) `skills/skill-doctor` (5 copies): Environment diagnostics — check providers, auth, config, hooks, scheduler, and more
+- [skill-extract](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-extract/SKILL.md) `skills/skill-extract` (5 copies): Reverse-engineer design systems, tokens, and components from live products or screenshots
+- [skill-factory](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-factory/SKILL.md) `skills/skill-factory` (5 copies): Run a full build-and-ship pipeline from a spec — use for hands-off project generation
+- [skill-finish-branch](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-finish-branch/SKILL.md) `skills/skill-finish-branch` (5 copies): Wrap up a branch — run tests, create PR, merge or discard — use when implementation is done
+- [skill-intake](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-intake/SKILL.md) `skills/skill-intake` (5 copies): Move incoming issues and pull requests through triage states until each is actionable or closed — use when the queue ha…
+- [skill-intent-contract](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-intent-contract/SKILL.md) `skills/skill-intent-contract` (5 copies): Use when starting a complex or ambiguous task that risks scope drift
+- [skill-issues](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-issues/SKILL.md) `skills/skill-issues` (5 copies): Track project blockers, bugs, and gaps across sessions — use when issues pile up or need triage
+- [skill-iterative-loop](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-iterative-loop/SKILL.md) `skills/skill-iterative-loop` (5 copies): Run tasks in a loop until goals are met — use for iterative refinement, polling, or convergence
+- [skill-knowledge-work](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-knowledge-work/SKILL.md) `skills/skill-knowledge-work` (5 copies): Switch to Knowledge Work mode for research and writing — use when task is non-code focused
+- [skill-meta-prompt](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-meta-prompt/SKILL.md) `skills/skill-meta-prompt` (5 copies): Craft better prompts using proven optimization techniques — use when your prompt needs refinement
+- [skill-native-escalation-routing](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-native-escalation-routing/SKILL.md) `skills/skill-native-escalation-routing` (5 copies): Use when choosing native or multi-LLM handling for init, review, or security requests
+- [skill-parallel-agents](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-parallel-agents/SKILL.md) `skills/skill-parallel-agents` (5 copies): Decompose large tasks across parallel agents — use for migrations, multi-file refactors, or batch work
+- [skill-prd](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-prd/SKILL.md) `skills/skill-prd` (5 copies): Write an AI-optimized PRD using multi-AI orchestration — use when scoping a new feature or product
+- [skill-pressure-test](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-pressure-test/SKILL.md) `skills/skill-pressure-test` (5 copies): Interrogate a plan, decision, or design one question at a time until it holds — use to stress-test your own thinking be…
+- [skill-prototype](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-prototype/SKILL.md) `skills/skill-prototype` (5 copies): Prototype one risky assumption within a fixed budget, then keep or discard the result
+- [skill-refine](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-refine/SKILL.md) `skills/skill-refine` (5 copies): Score and improve an artifact with a frozen rubric, independent models, implemented edits, and bounded rescoring
+- [skill-resume](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-resume/SKILL.md) `skills/skill-resume` (5 copies): Pick up where you left off from a previous session — use after context resets, compaction, or new conversations
+- [skill-review-response](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-review-response/SKILL.md) `skills/skill-review-response` (5 copies): Use when a reviewer, CI bot, or another AI leaves feedback to address
+- [skill-rollback](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-rollback/SKILL.md) `skills/skill-rollback` (5 copies): Roll back to a previous checkpoint via git — use when a change went wrong and you need to revert
+- [skill-security-framing](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-security-framing/SKILL.md) `skills/skill-security-framing` (5 copies): URL validation and content sanitization for untrusted sources — use when handling external input safely
+- [skill-ship](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-ship/SKILL.md) `skills/skill-ship` (5 copies): Package and finalize completed work for delivery — use when a feature is done and ready to ship
+- [skill-staged-review](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-staged-review/SKILL.md) `skills/skill-staged-review` (5 copies): Use when a PR or feature needs both specification and code-quality review
+- [skill-status](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-status/SKILL.md) `skills/skill-status` (5 copies): Show where you are in the workflow and what to do next — use for progress checks and orientation
+- [skill-task-management](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-task-management/SKILL.md) `skills/skill-task-management` (5 copies): Manage tasks with Claude Code native tools — use to track TODOs, delegate work, and monitor progress
+- [skill-tdd](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-tdd/SKILL.md) `skills/skill-tdd` (5 copies): Build a behavior change with observed red, minimal green, and measured test consolidation
+- [skill-thought-partner](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-thought-partner/SKILL.md) `skills/skill-thought-partner` (5 copies): Brainstorm creatively with pattern spotting and paradox hunting — use for ideation and exploration
+- [skill-verification-gate](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-verification-gate/SKILL.md) `skills/skill-verification-gate` (5 copies): Use when about to declare work complete, fixed, passing, or done
+- [skill-verify](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-verify/SKILL.md) `skills/skill-verify` (4 copies): Use when about to declare work complete, fixed, passing, or done
+- [skill-visual-feedback](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-visual-feedback/SKILL.md) `skills/skill-visual-feedback` (5 copies): Process screenshot-based UI/UX feedback to fix visual issues — use when users share screenshots of bugs
+- [skill-work-slicing](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-work-slicing/SKILL.md) `skills/skill-work-slicing` (5 copies): Break a plan or spec into vertical slices that each declare what blocks them — use when work is agreed but not yet cut…
+- [skill-writing-plans](https://github.com/nyldn/claude-octopus/blob/main/skills/skill-writing-plans/SKILL.md) `skills/skill-writing-plans` (5 copies): Create zero-context implementation plans with bite-sized tasks — use for multi-step feature planning
+- [sys-configure](https://github.com/nyldn/claude-octopus/blob/main/skills/sys-configure/SKILL.md) `skills/sys-configure` (5 copies): Configure Claude Octopus — redirects to /octo:setup interactive wizard
 
 ## [Dimillian/Skills](https://github.com/Dimillian/Skills)
 
@@ -1522,22 +1254,22 @@ _Run multiple AI models against the same research, design, or coding task. Surfa
 
 _My Codex Skills_
 
-- [app-store-changelog](https://github.com/Dimillian/Skills/blob/main/app-store-changelog/SKILL.md) `app-store-changelog`
-- [bug-hunt-swarm](https://github.com/Dimillian/Skills/blob/main/bug-hunt-swarm/SKILL.md) `bug-hunt-swarm`
-- [github](https://github.com/Dimillian/Skills/blob/main/github/SKILL.md) `github`
-- [ios-debugger-agent](https://github.com/Dimillian/Skills/blob/main/ios-debugger-agent/SKILL.md) `ios-debugger-agent`
-- [macos-menubar-tuist-app](https://github.com/Dimillian/Skills/blob/main/macos-menubar-tuist-app/SKILL.md) `macos-menubar-tuist-app`
-- [macos-spm-app-packaging](https://github.com/Dimillian/Skills/blob/main/macos-spm-app-packaging/SKILL.md) `macos-spm-app-packaging`
-- [orchestrate-batch-refactor](https://github.com/Dimillian/Skills/blob/main/orchestrate-batch-refactor/SKILL.md) `orchestrate-batch-refactor`
-- [project-skill-audit](https://github.com/Dimillian/Skills/blob/main/project-skill-audit/SKILL.md) `project-skill-audit`
-- [react-component-performance](https://github.com/Dimillian/Skills/blob/main/react-component-performance/SKILL.md) `react-component-performance`
-- [review-and-simplify-changes](https://github.com/Dimillian/Skills/blob/main/review-and-simplify-changes/SKILL.md) `review-and-simplify-changes`
-- [review-swarm](https://github.com/Dimillian/Skills/blob/main/review-swarm/SKILL.md) `review-swarm`
-- [swift-concurrency-expert](https://github.com/Dimillian/Skills/blob/main/swift-concurrency-expert/SKILL.md) `swift-concurrency-expert`
-- [swiftui-liquid-glass](https://github.com/Dimillian/Skills/blob/main/swiftui-liquid-glass/SKILL.md) `swiftui-liquid-glass`
-- [swiftui-performance-audit](https://github.com/Dimillian/Skills/blob/main/swiftui-performance-audit/SKILL.md) `swiftui-performance-audit`
-- [swiftui-ui-patterns](https://github.com/Dimillian/Skills/blob/main/swiftui-ui-patterns/SKILL.md) `swiftui-ui-patterns`
-- [swiftui-view-refactor](https://github.com/Dimillian/Skills/blob/main/swiftui-view-refactor/SKILL.md) `swiftui-view-refactor`
+- [app-store-changelog](https://github.com/Dimillian/Skills/blob/main/app-store-changelog/SKILL.md) `app-store-changelog`: Create user-facing App Store release notes by collecting and summarizing all user-impacting changes since the last git…
+- [bug-hunt-swarm](https://github.com/Dimillian/Skills/blob/main/bug-hunt-swarm/SKILL.md) `bug-hunt-swarm`: Parallel read-only multi-agent root-cause investigation for bugs, regressions, crashes, flaky behavior, or unexplained…
+- [github](https://github.com/Dimillian/Skills/blob/main/github/SKILL.md) `github`: Interact with GitHub using the `gh` CLI. Use `gh issue`, `gh pr`, `gh run`, and `gh api` for issues, PRs, CI runs, and…
+- [ios-debugger-agent](https://github.com/Dimillian/Skills/blob/main/ios-debugger-agent/SKILL.md) `ios-debugger-agent`: Use XcodeBuildMCP to build, run, launch, and debug the current iOS project on a booted simulator. Trigger when asked to…
+- [macos-menubar-tuist-app](https://github.com/Dimillian/Skills/blob/main/macos-menubar-tuist-app/SKILL.md) `macos-menubar-tuist-app`: Build, refactor, or review macOS menubar apps that use Tuist and SwiftUI. Use when creating or maintaining LSUIElement…
+- [macos-spm-app-packaging](https://github.com/Dimillian/Skills/blob/main/macos-spm-app-packaging/SKILL.md) `macos-spm-app-packaging`: Scaffold, build, and package SwiftPM-based macOS apps without an Xcode project. Use when you need a from-scratch macOS…
+- [orchestrate-batch-refactor](https://github.com/Dimillian/Skills/blob/main/orchestrate-batch-refactor/SKILL.md) `orchestrate-batch-refactor`: Plan and execute large refactor or rewrite efforts efficiently with parallel multi-agent analysis and implementation. U…
+- [project-skill-audit](https://github.com/Dimillian/Skills/blob/main/project-skill-audit/SKILL.md) `project-skill-audit`: Analyze a project's past Codex sessions, memory files, and existing local skills to recommend the highest-value skills…
+- [react-component-performance](https://github.com/Dimillian/Skills/blob/main/react-component-performance/SKILL.md) `react-component-performance`: Analyze and optimize React component performance issues (slow renders, re-render thrash, laggy lists, expensive computa…
+- [review-and-simplify-changes](https://github.com/Dimillian/Skills/blob/main/review-and-simplify-changes/SKILL.md) `review-and-simplify-changes`: Review a git diff or explicit file scope for reuse, code quality, efficiency, clarity, and standards issues, then optio…
+- [review-swarm](https://github.com/Dimillian/Skills/blob/main/review-swarm/SKILL.md) `review-swarm`: Parallel read-only multi-agent review of a current git diff or explicit file scope to find behavioral regressions, secu…
+- [swift-concurrency-expert](https://github.com/Dimillian/Skills/blob/main/swift-concurrency-expert/SKILL.md) `swift-concurrency-expert`: Swift Concurrency review and remediation for Swift 6.2+. Use when asked to review Swift Concurrency usage, improve conc…
+- [swiftui-liquid-glass](https://github.com/Dimillian/Skills/blob/main/swiftui-liquid-glass/SKILL.md) `swiftui-liquid-glass`: Implement, review, or improve SwiftUI features using the iOS 26+ Liquid Glass API. Use when asked to adopt Liquid Glass…
+- [swiftui-performance-audit](https://github.com/Dimillian/Skills/blob/main/swiftui-performance-audit/SKILL.md) `swiftui-performance-audit`: Audit and improve SwiftUI runtime performance from code review and architecture. Use for requests to diagnose slow rend…
+- [swiftui-ui-patterns](https://github.com/Dimillian/Skills/blob/main/swiftui-ui-patterns/SKILL.md) `swiftui-ui-patterns`: Best practices and example-driven guidance for building SwiftUI views and components, including navigation hierarchies,…
+- [swiftui-view-refactor](https://github.com/Dimillian/Skills/blob/main/swiftui-view-refactor/SKILL.md) `swiftui-view-refactor`: Refactor and review SwiftUI view files with strong defaults for small dedicated subviews, MV-over-MVVM data flow, stabl…
 
 ## [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor)
 
@@ -1545,207 +1277,71 @@ _My Codex Skills_
 
 _A plugin for AI coding agents (Antigravity, Claude Code) enabling Spec-Driven Development to specify, plan, and implement software features._
 
-- [conductor-implement](https://github.com/gemini-cli-extensions/conductor/blob/main/skills/conductor-implement/SKILL.md) `skills/conductor-implement`
-- [conductor-new-track](https://github.com/gemini-cli-extensions/conductor/blob/main/skills/conductor-new-track/SKILL.md) `skills/conductor-new-track`
-- [conductor-revert](https://github.com/gemini-cli-extensions/conductor/blob/main/skills/conductor-revert/SKILL.md) `skills/conductor-revert`
-- [conductor-review](https://github.com/gemini-cli-extensions/conductor/blob/main/skills/conductor-review/SKILL.md) `skills/conductor-review`
-- [conductor-setup](https://github.com/gemini-cli-extensions/conductor/blob/main/skills/conductor-setup/SKILL.md) `skills/conductor-setup`
-- [conductor-status](https://github.com/gemini-cli-extensions/conductor/blob/main/skills/conductor-status/SKILL.md) `skills/conductor-status`
+- [conductor-implement](https://github.com/gemini-cli-extensions/conductor/blob/main/skills/conductor-implement/SKILL.md) `skills/conductor-implement`: Executes the tasks defined in the specified track's plan. Use this to start or continue working on a feature, bug fix,…
+- [conductor-new-track](https://github.com/gemini-cli-extensions/conductor/blob/main/skills/conductor-new-track/SKILL.md) `skills/conductor-new-track`: Plans a new track (feature or bug fix), generates spec/plan documents, and updates the registry.
+- [conductor-revert](https://github.com/gemini-cli-extensions/conductor/blob/main/skills/conductor-revert/SKILL.md) `skills/conductor-revert`: Reverts previous work (tracks, phases, or tasks) by identifying associated commits and performing Git reverts.
+- [conductor-review](https://github.com/gemini-cli-extensions/conductor/blob/main/skills/conductor-review/SKILL.md) `skills/conductor-review`: Reviews the completed track work against guidelines and the plan. Acts as a Principal Software Engineer to ensure quali…
+- [conductor-setup](https://github.com/gemini-cli-extensions/conductor/blob/main/skills/conductor-setup/SKILL.md) `skills/conductor-setup`: Scaffolds the project and sets up the Conductor environment. Use this whenever a project needs to be initialized or if…
+- [conductor-status](https://github.com/gemini-cli-extensions/conductor/blob/main/skills/conductor-status/SKILL.md) `skills/conductor-status`: Displays the current progress of the project by parsing the Tracks Registry and individual track plans.
 
 ## [gotalab/cc-sdd](https://github.com/gotalab/cc-sdd)
 
-3.8k stars, 154 skills, MIT
+3.8k stars, 18 skills, MIT
 
 _Turn approved specs into long-running autonomous implementation. A minimal, adaptable SDD harness with Agent Skills for Claude Code, Codex, Cursor, Copilot, Windsurf, OpenCode, Gemini CLI, and Antigr…_
 
-- [cc-sdd-new-agent](https://github.com/gotalab/cc-sdd/blob/main/.agents/skills/cc-sdd-new-agent/SKILL.md) `.agents/skills/cc-sdd-new-agent`
-- [kiro-debug](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-debug/SKILL.md) `tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-debug`
-- [kiro-discovery](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-discovery/SKILL.md) `tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-discovery`
-- [kiro-impl](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-impl/SKILL.md) `tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-impl`
-- [kiro-review](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-review/SKILL.md) `tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-review`
-- [kiro-spec-batch](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-batch/SKILL.md) `tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-batch`
-- [kiro-spec-design](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-design/SKILL.md) `tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-design`
-- [kiro-spec-init](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-init/SKILL.md) `tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-init`
-- [kiro-spec-quick](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-quick/SKILL.md) `tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-quick`
-- [kiro-spec-requirements](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-requirements/SKILL.md) `tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-requirements`
-- [kiro-spec-status](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-status/SKILL.md) `tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-status`
-- [kiro-spec-tasks](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-tasks/SKILL.md) `tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-tasks`
-- [kiro-steering-custom](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-steering-custom/SKILL.md) `tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-steering-custom`
-- [kiro-steering](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-steering/SKILL.md) `tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-steering`
-- [kiro-validate-design](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-validate-design/SKILL.md) `tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-validate-design`
-- [kiro-validate-gap](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-validate-gap/SKILL.md) `tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-validate-gap`
-- [kiro-validate-impl](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-validate-impl/SKILL.md) `tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-validate-impl`
-- [kiro-verify-completion](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-verify-completion/SKILL.md) `tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-verify-completion`
-- [kiro-debug](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-debug/SKILL.md) `tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-debug`
-- [kiro-discovery](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-discovery/SKILL.md) `tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-discovery`
-- [kiro-impl](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-impl/SKILL.md) `tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-impl`
-- [kiro-review](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-review/SKILL.md) `tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-review`
-- [kiro-spec-batch](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-batch/SKILL.md) `tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-batch`
-- [kiro-spec-design](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-design/SKILL.md) `tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-design`
-- [kiro-spec-init](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-init/SKILL.md) `tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-init`
-- [kiro-spec-quick](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-quick/SKILL.md) `tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-quick`
-- [kiro-spec-requirements](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-requirements/SKILL.md) `tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-requirements`
-- [kiro-spec-status](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-status/SKILL.md) `tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-status`
-- [kiro-spec-tasks](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-tasks/SKILL.md) `tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-tasks`
-- [kiro-steering-custom](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-steering-custom/SKILL.md) `tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-steering-custom`
-- [kiro-steering](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-steering/SKILL.md) `tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-steering`
-- [kiro-validate-design](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-validate-design/SKILL.md) `tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-validate-design`
-- [kiro-validate-gap](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-validate-gap/SKILL.md) `tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-validate-gap`
-- [kiro-validate-impl](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-validate-impl/SKILL.md) `tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-validate-impl`
-- [kiro-verify-completion](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-verify-completion/SKILL.md) `tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-verify-completion`
-- [kiro-debug](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-debug/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-debug`
-- [kiro-discovery](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-discovery/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-discovery`
-- [kiro-impl](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-impl/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-impl`
-- [kiro-review](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-review/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-review`
-- [kiro-spec-batch](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-batch/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-batch`
-- [kiro-spec-design](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-design/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-design`
-- [kiro-spec-init](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-init/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-init`
-- [kiro-spec-quick](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-quick/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-quick`
-- [kiro-spec-requirements](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-requirements/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-requirements`
-- [kiro-spec-status](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-status/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-status`
-- [kiro-spec-tasks](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-tasks/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-tasks`
-- [kiro-steering-custom](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-steering-custom/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-steering-custom`
-- [kiro-steering](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-steering/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-steering`
-- [kiro-validate-design](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-design/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-design`
-- [kiro-validate-gap](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-gap/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-gap`
-- [kiro-validate-impl](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-impl/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-impl`
-- [kiro-verify-completion](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-verify-completion/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-verify-completion`
-- [kiro-debug](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-debug/SKILL.md) `tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-debug`
-- [kiro-discovery](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-discovery/SKILL.md) `tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-discovery`
-- [kiro-impl](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-impl/SKILL.md) `tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-impl`
-- [kiro-review](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-review/SKILL.md) `tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-review`
-- [kiro-spec-batch](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-batch/SKILL.md) `tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-batch`
-- [kiro-spec-design](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-design/SKILL.md) `tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-design`
-- [kiro-spec-init](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-init/SKILL.md) `tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-init`
-- [kiro-spec-quick](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-quick/SKILL.md) `tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-quick`
-- [kiro-spec-requirements](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-requirements/SKILL.md) `tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-requirements`
-- [kiro-spec-status](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-status/SKILL.md) `tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-status`
-- [kiro-spec-tasks](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-tasks/SKILL.md) `tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-tasks`
-- [kiro-steering-custom](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-steering-custom/SKILL.md) `tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-steering-custom`
-- [kiro-steering](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-steering/SKILL.md) `tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-steering`
-- [kiro-validate-design](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-validate-design/SKILL.md) `tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-validate-design`
-- [kiro-validate-gap](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-validate-gap/SKILL.md) `tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-validate-gap`
-- [kiro-validate-impl](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-validate-impl/SKILL.md) `tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-validate-impl`
-- [kiro-verify-completion](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-verify-completion/SKILL.md) `tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-verify-completion`
-- [kiro-debug](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/devin-skills/skills/kiro-debug/SKILL.md) `tools/cc-sdd/templates/agents/devin-skills/skills/kiro-debug`
-- [kiro-discovery](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/devin-skills/skills/kiro-discovery/SKILL.md) `tools/cc-sdd/templates/agents/devin-skills/skills/kiro-discovery`
-- [kiro-impl](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/devin-skills/skills/kiro-impl/SKILL.md) `tools/cc-sdd/templates/agents/devin-skills/skills/kiro-impl`
-- [kiro-review](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/devin-skills/skills/kiro-review/SKILL.md) `tools/cc-sdd/templates/agents/devin-skills/skills/kiro-review`
-- [kiro-spec-batch](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-batch/SKILL.md) `tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-batch`
-- [kiro-spec-design](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-design/SKILL.md) `tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-design`
-- [kiro-spec-init](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-init/SKILL.md) `tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-init`
-- [kiro-spec-quick](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-quick/SKILL.md) `tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-quick`
-- [kiro-spec-requirements](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-requirements/SKILL.md) `tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-requirements`
-- [kiro-spec-status](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-status/SKILL.md) `tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-status`
-- [kiro-spec-tasks](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-tasks/SKILL.md) `tools/cc-sdd/templates/agents/devin-skills/skills/kiro-spec-tasks`
-- [kiro-steering-custom](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/devin-skills/skills/kiro-steering-custom/SKILL.md) `tools/cc-sdd/templates/agents/devin-skills/skills/kiro-steering-custom`
-- [kiro-steering](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/devin-skills/skills/kiro-steering/SKILL.md) `tools/cc-sdd/templates/agents/devin-skills/skills/kiro-steering`
-- [kiro-validate-design](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/devin-skills/skills/kiro-validate-design/SKILL.md) `tools/cc-sdd/templates/agents/devin-skills/skills/kiro-validate-design`
-- [kiro-validate-gap](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/devin-skills/skills/kiro-validate-gap/SKILL.md) `tools/cc-sdd/templates/agents/devin-skills/skills/kiro-validate-gap`
-- [kiro-validate-impl](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/devin-skills/skills/kiro-validate-impl/SKILL.md) `tools/cc-sdd/templates/agents/devin-skills/skills/kiro-validate-impl`
-- [kiro-verify-completion](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/devin-skills/skills/kiro-verify-completion/SKILL.md) `tools/cc-sdd/templates/agents/devin-skills/skills/kiro-verify-completion`
-- [kiro-debug](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-debug/SKILL.md) `tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-debug`
-- [kiro-discovery](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-discovery/SKILL.md) `tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-discovery`
-- [kiro-impl](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-impl/SKILL.md) `tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-impl`
-- [kiro-review](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-review/SKILL.md) `tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-review`
-- [kiro-spec-batch](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-batch/SKILL.md) `tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-batch`
-- [kiro-spec-design](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-design/SKILL.md) `tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-design`
-- [kiro-spec-init](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-init/SKILL.md) `tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-init`
-- [kiro-spec-quick](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-quick/SKILL.md) `tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-quick`
-- [kiro-spec-requirements](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-requirements/SKILL.md) `tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-requirements`
-- [kiro-spec-status](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-status/SKILL.md) `tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-status`
-- [kiro-spec-tasks](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-tasks/SKILL.md) `tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-spec-tasks`
-- [kiro-steering-custom](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-steering-custom/SKILL.md) `tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-steering-custom`
-- [kiro-steering](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-steering/SKILL.md) `tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-steering`
-- [kiro-validate-design](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-validate-design/SKILL.md) `tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-validate-design`
-- [kiro-validate-gap](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-validate-gap/SKILL.md) `tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-validate-gap`
-- [kiro-validate-impl](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-validate-impl/SKILL.md) `tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-validate-impl`
-- [kiro-verify-completion](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-verify-completion/SKILL.md) `tools/cc-sdd/templates/agents/gemini-cli-skills/skills/kiro-verify-completion`
-- [kiro-debug](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-debug/SKILL.md) `tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-debug`
-- [kiro-discovery](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-discovery/SKILL.md) `tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-discovery`
-- [kiro-impl](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-impl/SKILL.md) `tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-impl`
-- [kiro-review](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-review/SKILL.md) `tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-review`
-- [kiro-spec-batch](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-batch/SKILL.md) `tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-batch`
-- [kiro-spec-design](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-design/SKILL.md) `tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-design`
-- [kiro-spec-init](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-init/SKILL.md) `tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-init`
-- [kiro-spec-quick](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-quick/SKILL.md) `tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-quick`
-- [kiro-spec-requirements](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-requirements/SKILL.md) `tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-requirements`
-- [kiro-spec-status](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-status/SKILL.md) `tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-status`
-- [kiro-spec-tasks](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-tasks/SKILL.md) `tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-spec-tasks`
-- [kiro-steering-custom](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-steering-custom/SKILL.md) `tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-steering-custom`
-- [kiro-steering](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-steering/SKILL.md) `tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-steering`
-- [kiro-validate-design](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-validate-design/SKILL.md) `tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-validate-design`
-- [kiro-validate-gap](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-validate-gap/SKILL.md) `tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-validate-gap`
-- [kiro-validate-impl](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-validate-impl/SKILL.md) `tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-validate-impl`
-- [kiro-verify-completion](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-verify-completion/SKILL.md) `tools/cc-sdd/templates/agents/github-copilot-skills/skills/kiro-verify-completion`
-- [kiro-debug](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-debug/SKILL.md) `tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-debug`
-- [kiro-discovery](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-discovery/SKILL.md) `tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-discovery`
-- [kiro-impl](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-impl/SKILL.md) `tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-impl`
-- [kiro-review](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-review/SKILL.md) `tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-review`
-- [kiro-spec-batch](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-batch/SKILL.md) `tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-batch`
-- [kiro-spec-design](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-design/SKILL.md) `tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-design`
-- [kiro-spec-init](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-init/SKILL.md) `tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-init`
-- [kiro-spec-quick](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-quick/SKILL.md) `tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-quick`
-- [kiro-spec-requirements](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-requirements/SKILL.md) `tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-requirements`
-- [kiro-spec-status](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-status/SKILL.md) `tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-status`
-- [kiro-spec-tasks](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-tasks/SKILL.md) `tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-spec-tasks`
-- [kiro-steering-custom](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-steering-custom/SKILL.md) `tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-steering-custom`
-- [kiro-steering](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-steering/SKILL.md) `tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-steering`
-- [kiro-validate-design](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-validate-design/SKILL.md) `tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-validate-design`
-- [kiro-validate-gap](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-validate-gap/SKILL.md) `tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-validate-gap`
-- [kiro-validate-impl](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-validate-impl/SKILL.md) `tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-validate-impl`
-- [kiro-verify-completion](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-verify-completion/SKILL.md) `tools/cc-sdd/templates/agents/opencode-skills/skills/kiro-verify-completion`
-- [kiro-debug](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-debug/SKILL.md) `tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-debug`
-- [kiro-discovery](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-discovery/SKILL.md) `tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-discovery`
-- [kiro-impl](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-impl/SKILL.md) `tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-impl`
-- [kiro-review](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-review/SKILL.md) `tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-review`
-- [kiro-spec-batch](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-batch/SKILL.md) `tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-batch`
-- [kiro-spec-design](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-design/SKILL.md) `tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-design`
-- [kiro-spec-init](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-init/SKILL.md) `tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-init`
-- [kiro-spec-quick](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-quick/SKILL.md) `tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-quick`
-- [kiro-spec-requirements](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-requirements/SKILL.md) `tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-requirements`
-- [kiro-spec-status](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-status/SKILL.md) `tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-status`
-- [kiro-spec-tasks](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-tasks/SKILL.md) `tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-spec-tasks`
-- [kiro-steering-custom](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-steering-custom/SKILL.md) `tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-steering-custom`
-- [kiro-steering](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-steering/SKILL.md) `tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-steering`
-- [kiro-validate-design](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-validate-design/SKILL.md) `tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-validate-design`
-- [kiro-validate-gap](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-validate-gap/SKILL.md) `tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-validate-gap`
-- [kiro-validate-impl](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-validate-impl/SKILL.md) `tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-validate-impl`
-- [kiro-verify-completion](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-verify-completion/SKILL.md) `tools/cc-sdd/templates/agents/windsurf-skills/skills/kiro-verify-completion`
+- [cc-sdd-new-agent](https://github.com/gotalab/cc-sdd/blob/main/.agents/skills/cc-sdd-new-agent/SKILL.md) `.agents/skills/cc-sdd-new-agent`: Add or extend coding-agent support in cc-sdd by executing the SOP in docs/cc-sdd/sop-new-agent.md end-to-end. Use when…
+- [kiro-debug](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-debug/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-debug` (9 copies): Investigate implementation failures using root-cause-first debugging. Use when an implementer is blocked, verification…
+- [kiro-discovery](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-discovery/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-discovery` (9 copies): Entry point for new work. Determines the best action path or work decomposition (update existing spec, create new spec,…
+- [kiro-impl](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-impl/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-impl` (9 copies): Implement approved tasks using TDD with subagent dispatch. Runs all pending tasks autonomously or selected tasks manual…
+- [kiro-review](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-review/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-review` (9 copies): Review a task implementation against approved specs, task boundaries, and verification evidence. Use after an implement…
+- [kiro-spec-batch](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-batch/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-batch` (9 copies): Create complete specs (requirements, design, tasks) for all features in roadmap.md using parallel sub-agent dispatch by…
+- [kiro-spec-design](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-design/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-design` (9 copies): Create comprehensive technical design for a specification
+- [kiro-spec-init](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-init/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-init` (9 copies): Initialize a new specification with detailed project description
+- [kiro-spec-quick](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-quick/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-quick` (9 copies): Quick spec generation with interactive or automatic mode
+- [kiro-spec-requirements](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-requirements/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-requirements` (9 copies): Generate comprehensive requirements for a specification
+- [kiro-spec-status](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-status/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-status` (9 copies): Show specification status and progress
+- [kiro-spec-tasks](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-tasks/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-tasks` (9 copies): Generate implementation tasks for a specification
+- [kiro-steering-custom](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-steering-custom/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-steering-custom` (9 copies): Create custom steering documents for specialized project contexts
+- [kiro-steering](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-steering/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-steering` (9 copies): Manage {{KIRO_DIR}}/steering/ as persistent project knowledge
+- [kiro-validate-design](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-design/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-design` (9 copies): Interactive technical design quality review and validation
+- [kiro-validate-gap](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-gap/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-gap` (9 copies): Analyze implementation gap between requirements and existing codebase
+- [kiro-validate-impl](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-impl/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-impl` (9 copies): Validate feature-level integration after all tasks are implemented. Checks cross-task consistency, full test suite, and…
+- [kiro-verify-completion](https://github.com/gotalab/cc-sdd/blob/main/tools/cc-sdd/templates/agents/codex-skills/skills/kiro-verify-completion/SKILL.md) `tools/cc-sdd/templates/agents/codex-skills/skills/kiro-verify-completion` (9 copies): Verify completion and success claims with fresh evidence. Use before claiming a task is complete, a fix works, tests pa…
 
 ## [ciembor/agent-rules-books](https://github.com/ciembor/agent-rules-books)
 
-3.5k stars, 14 skills, MIT
+3.6k stars, 14 skills, MIT
 
 _AGENTS.md rules / skills for AI coding agents: Codex, Cursor & Claude Code. Inspired by Clean Code, Refactoring, DDD, Clean Architecture and DDIA programming books._
 
-- [a-philosophy-of-software-design](https://github.com/ciembor/agent-rules-books/blob/main/a-philosophy-of-software-design/SKILL.md) `a-philosophy-of-software-design`
-- [clean-architecture](https://github.com/ciembor/agent-rules-books/blob/main/clean-architecture/SKILL.md) `clean-architecture`
-- [clean-code](https://github.com/ciembor/agent-rules-books/blob/main/clean-code/SKILL.md) `clean-code`
-- [code-complete](https://github.com/ciembor/agent-rules-books/blob/main/code-complete/SKILL.md) `code-complete`
-- [designing-data-intensive-applications](https://github.com/ciembor/agent-rules-books/blob/main/designing-data-intensive-applications/SKILL.md) `designing-data-intensive-applications`
-- [domain-driven-design-distilled](https://github.com/ciembor/agent-rules-books/blob/main/domain-driven-design-distilled/SKILL.md) `domain-driven-design-distilled`
-- [domain-driven-design](https://github.com/ciembor/agent-rules-books/blob/main/domain-driven-design/SKILL.md) `domain-driven-design`
-- [implementing-domain-driven-design](https://github.com/ciembor/agent-rules-books/blob/main/implementing-domain-driven-design/SKILL.md) `implementing-domain-driven-design`
-- [patterns-of-enterprise-application-architecture](https://github.com/ciembor/agent-rules-books/blob/main/patterns-of-enterprise-application-architecture/SKILL.md) `patterns-of-enterprise-application-architecture`
-- [refactoring-guru](https://github.com/ciembor/agent-rules-books/blob/main/refactoring-guru/SKILL.md) `refactoring-guru`
-- [refactoring](https://github.com/ciembor/agent-rules-books/blob/main/refactoring/SKILL.md) `refactoring`
-- [release-it](https://github.com/ciembor/agent-rules-books/blob/main/release-it/SKILL.md) `release-it`
-- [the-pragmatic-programmer](https://github.com/ciembor/agent-rules-books/blob/main/the-pragmatic-programmer/SKILL.md) `the-pragmatic-programmer`
-- [working-effectively-with-legacy-code](https://github.com/ciembor/agent-rules-books/blob/main/working-effectively-with-legacy-code/SKILL.md) `working-effectively-with-legacy-code`
+- [a-philosophy-of-software-design](https://github.com/ciembor/agent-rules-books/blob/main/a-philosophy-of-software-design/SKILL.md) `a-philosophy-of-software-design`: Apply John Ousterhout-inspired software design rules when reducing complexity, designing module boundaries, or reviewin…
+- [clean-architecture](https://github.com/ciembor/agent-rules-books/blob/main/clean-architecture/SKILL.md) `clean-architecture`: Apply Robert C. Martin-inspired architecture rules when separating business policy from frameworks, databases, UI, or i…
+- [clean-code](https://github.com/ciembor/agent-rules-books/blob/main/clean-code/SKILL.md) `clean-code`: Apply Robert C. Martin-inspired clean code rules when improving readability, naming, function design, responsibilities,…
+- [code-complete](https://github.com/ciembor/agent-rules-books/blob/main/code-complete/SKILL.md) `code-complete`: Apply Steve McConnell-inspired construction rules when implementing routines, variables, classes, control flow, defensi…
+- [designing-data-intensive-applications](https://github.com/ciembor/agent-rules-books/blob/main/designing-data-intensive-applications/SKILL.md) `designing-data-intensive-applications`: Apply Martin Kleppmann-inspired data-system rules when designing reliability, scalability, consistency, replication, tr…
+- [domain-driven-design-distilled](https://github.com/ciembor/agent-rules-books/blob/main/domain-driven-design-distilled/SKILL.md) `domain-driven-design-distilled`: Apply Vaughn Vernon-inspired lightweight DDD rules when using bounded contexts, subdomains, context maps, and tactical…
+- [domain-driven-design](https://github.com/ciembor/agent-rules-books/blob/main/domain-driven-design/SKILL.md) `domain-driven-design`: Apply Eric Evans-inspired DDD rules when modeling a complex domain, defining bounded contexts, protecting ubiquitous la…
+- [implementing-domain-driven-design](https://github.com/ciembor/agent-rules-books/blob/main/implementing-domain-driven-design/SKILL.md) `implementing-domain-driven-design`: Apply Vaughn Vernon-inspired implementation DDD rules when building aggregates, domain events, repositories, applicatio…
+- [patterns-of-enterprise-application-architecture](https://github.com/ciembor/agent-rules-books/blob/main/patterns-of-enterprise-application-architecture/SKILL.md) `patterns-of-enterprise-application-architecture`: Apply Martin Fowler-inspired enterprise architecture rules when choosing layers, service layers, transaction scripts, d…
+- [refactoring-guru](https://github.com/ciembor/agent-rules-books/blob/main/refactoring-guru/SKILL.md) `refactoring-guru`: Apply Refactoring.Guru-inspired rules when diagnosing code smells, choosing refactoring techniques, and stopping cleanu…
+- [refactoring](https://github.com/ciembor/agent-rules-books/blob/main/refactoring/SKILL.md) `refactoring`: Apply Martin Fowler-inspired refactoring rules when improving existing code structure while preserving observable behav…
+- [release-it](https://github.com/ciembor/agent-rules-books/blob/main/release-it/SKILL.md) `release-it`: Apply Michael T. Nygard-inspired production reliability rules when designing failure handling, timeouts, retries, circu…
+- [the-pragmatic-programmer](https://github.com/ciembor/agent-rules-books/blob/main/the-pragmatic-programmer/SKILL.md) `the-pragmatic-programmer`: Apply Hunt and Thomas-inspired pragmatic programming rules when improving engineering judgment, feedback loops, DRY kno…
+- [working-effectively-with-legacy-code](https://github.com/ciembor/agent-rules-books/blob/main/working-effectively-with-legacy-code/SKILL.md) `working-effectively-with-legacy-code`: Apply Michael Feathers-inspired legacy-code rules when changing hard-to-test code safely with characterization tests, s…
 
 ## [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills)
 
-3.3k stars, 6 skills, MIT
+3.4k stars, 6 skills, MIT
 
 _Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals._
 
-- [accessibility](https://github.com/addyosmani/web-quality-skills/blob/main/skills/accessibility/SKILL.md) `skills/accessibility`
-- [best-practices](https://github.com/addyosmani/web-quality-skills/blob/main/skills/best-practices/SKILL.md) `skills/best-practices`
-- [core-web-vitals](https://github.com/addyosmani/web-quality-skills/blob/main/skills/core-web-vitals/SKILL.md) `skills/core-web-vitals`
-- [performance](https://github.com/addyosmani/web-quality-skills/blob/main/skills/performance/SKILL.md) `skills/performance`
-- [seo](https://github.com/addyosmani/web-quality-skills/blob/main/skills/seo/SKILL.md) `skills/seo`
-- [web-quality-audit](https://github.com/addyosmani/web-quality-skills/blob/main/skills/web-quality-audit/SKILL.md) `skills/web-quality-audit`
+- [accessibility](https://github.com/addyosmani/web-quality-skills/blob/main/skills/accessibility/SKILL.md) `skills/accessibility`: Audit and improve web accessibility following WCAG 2.2 guidelines. Use when asked to "improve accessibility", "a11y aud…
+- [best-practices](https://github.com/addyosmani/web-quality-skills/blob/main/skills/best-practices/SKILL.md) `skills/best-practices`: Apply modern web development best practices for security, compatibility, and code quality. Use when asked to "apply bes…
+- [core-web-vitals](https://github.com/addyosmani/web-quality-skills/blob/main/skills/core-web-vitals/SKILL.md) `skills/core-web-vitals`: Optimize Core Web Vitals (LCP, INP, CLS) for better page experience using field and lab evidence. Use when asked to "im…
+- [performance](https://github.com/addyosmani/web-quality-skills/blob/main/skills/performance/SKILL.md) `skills/performance`: Optimize web performance for faster loading and better user experience. Use when asked to "speed up my site", "optimize…
+- [seo](https://github.com/addyosmani/web-quality-skills/blob/main/skills/seo/SKILL.md) `skills/seo`: Optimize for search engine visibility and ranking. Use when asked to "improve SEO", "optimize for search", "fix meta ta…
+- [web-quality-audit](https://github.com/addyosmani/web-quality-skills/blob/main/skills/web-quality-audit/SKILL.md) `skills/web-quality-audit`: Run an evidence-led web quality audit covering performance, accessibility, SEO, best practices, and agentic browsing. U…
 
 ## [mitsuhiko/agent-stuff](https://github.com/mitsuhiko/agent-stuff)
 
@@ -1753,117 +1349,74 @@ _Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals
 
 _These are commands I use with agents, mostly Claude_
 
-- [anachb](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/anachb/SKILL.md) `skills/anachb`
-- [apple-mail](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/apple-mail/SKILL.md) `skills/apple-mail`
-- [audio-transcription](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/audio-transcription/SKILL.md) `skills/audio-transcription`
-- [commit](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/commit/SKILL.md) `skills/commit`
-- [ghidra](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/ghidra/SKILL.md) `skills/ghidra`
-- [github](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/github/SKILL.md) `skills/github`
-- [google-workspace](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/google-workspace/SKILL.md) `skills/google-workspace`
-- [librarian](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/librarian/SKILL.md) `skills/librarian`
-- [native-web-search](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/native-web-search/SKILL.md) `skills/native-web-search`
-- [oebb-scotty](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/oebb-scotty/SKILL.md) `skills/oebb-scotty`
-- [openscad](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/openscad/SKILL.md) `skills/openscad`
-- [pi-share](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/pi-share/SKILL.md) `skills/pi-share`
-- [sentry](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/sentry/SKILL.md) `skills/sentry`
-- [summarize](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/summarize/SKILL.md) `skills/summarize`
-- [tmux](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/tmux/SKILL.md) `skills/tmux`
-- [update-changelog](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/update-changelog/SKILL.md) `skills/update-changelog`
-- [uv](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/uv/SKILL.md) `skills/uv`
-- [web-browser](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/web-browser/SKILL.md) `skills/web-browser`
+- [anachb](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/anachb/SKILL.md) `skills/anachb`: Austrian public transport (VOR AnachB) for all of Austria. Query real-time departures, search stations/stops, plan rout…
+- [apple-mail](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/apple-mail/SKILL.md) `skills/apple-mail`: Search, read, and extract attachments from Apple Mail's local storage. Query emails by sender, recipient, subject, body…
+- [audio-transcription](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/audio-transcription/SKILL.md) `skills/audio-transcription`: Transcribe local audio/video and Apple Voice Memos quickly with cached MLX Whisper models, including bad/low-quality au…
+- [commit](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/commit/SKILL.md) `skills/commit`: Read this skill before making git commits
+- [ghidra](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/ghidra/SKILL.md) `skills/ghidra`: Reverse engineer binaries using Ghidra's headless analyzer. Decompile executables, extract functions, strings, symbols,…
+- [github](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/github/SKILL.md) `skills/github`: Interact with GitHub using the `gh` CLI. Use `gh issue`, `gh pr`, `gh run`, and `gh api` for issues, PRs, CI runs, and…
+- [google-workspace](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/google-workspace/SKILL.md) `skills/google-workspace`: Access Google Workspace APIs (Drive, Docs, Calendar, Gmail, Sheets, Slides, Chat, People) via local helper scripts with…
+- [librarian](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/librarian/SKILL.md) `skills/librarian`: Cache and refresh remote git repositories under ~/.cache/checkouts/<host>/<org>/<repo> so future references can reuse a…
+- [native-web-search](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/native-web-search/SKILL.md) `skills/native-web-search`: Trigger native web search. Use when you need quick internet research with concise summaries and full source URLs.
+- [oebb-scotty](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/oebb-scotty/SKILL.md) `skills/oebb-scotty`: Austrian rail travel planner (ÖBB Scotty). Use when planning train journeys in Austria, checking departures/arrivals at…
+- [openscad](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/openscad/SKILL.md) `skills/openscad`: Create and render OpenSCAD 3D models. Generate preview images from multiple angles, extract customizable parameters, va…
+- [pi-share](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/pi-share/SKILL.md) `skills/pi-share`: Load and parse session transcripts from shittycodingagent.ai/buildwithpi.ai/buildwithpi.com/pi.dev (pi-share) URLs. Fet…
+- [sentry](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/sentry/SKILL.md) `skills/sentry`: Fetch and analyze Sentry issues, events, transactions, and logs. Helps agents debug errors, find root causes, and under…
+- [summarize](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/summarize/SKILL.md) `skills/summarize`: Fetch a URL or convert a local file (PDF/DOCX/HTML/etc.) into Markdown using `uvx markitdown`, optionally it can summar…
+- [tmux](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/tmux/SKILL.md) `skills/tmux`: Remote control tmux sessions for interactive CLIs (python, gdb, etc.) by sending keystrokes and scraping pane output.
+- [update-changelog](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/update-changelog/SKILL.md) `skills/update-changelog`: Read this skill before updating changelogs
+- [uv](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/uv/SKILL.md) `skills/uv`: Use `uv` instead of pip/python/venv. Run scripts with `uv run script.py`, add deps with `uv add`, use inline script met…
+- [web-browser](https://github.com/mitsuhiko/agent-stuff/blob/main/skills/web-browser/SKILL.md) `skills/web-browser`: Automate and interact with web pages through Chrome or Chromium using the Chrome DevTools Protocol (CDP): navigate, cli…
 
 ## [softaworks/agent-toolkit](https://github.com/softaworks/agent-toolkit)
 
-2.8k stars, 86 skills, MIT
+2.8k stars, 43 skills, MIT
 
 _A curated collection of skills for AI coding agents. Skills are packaged instructions and scripts that extend agent capabilities across development, documentation, planning, and professional workflow…_
 
-- [agent-md-refactor](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/agent-md-refactor/skills/agent-md-refactor/SKILL.md) `dist/plugins/agent-md-refactor/skills/agent-md-refactor`
-- [backend-to-frontend-handoff-docs](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/backend-to-frontend-handoff-docs/skills/backend-to-frontend-handoff-docs/SKILL.md) `dist/plugins/backend-to-frontend-handoff-docs/skills/backend-to-frontend-handoff-docs`
-- [c4-architecture](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/c4-architecture/skills/c4-architecture/SKILL.md) `dist/plugins/c4-architecture/skills/c4-architecture`
-- [codex](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/codex/skills/codex/SKILL.md) `dist/plugins/codex/skills/codex`
-- [command-creator](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/command-creator/skills/command-creator/SKILL.md) `dist/plugins/command-creator/skills/command-creator`
-- [commit-work](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/commit-work/skills/commit-work/SKILL.md) `dist/plugins/commit-work/skills/commit-work`
-- [crafting-effective-readmes](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/crafting-effective-readmes/skills/crafting-effective-readmes/SKILL.md) `dist/plugins/crafting-effective-readmes/skills/crafting-effective-readmes`
-- [daily-meeting-update](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/daily-meeting-update/skills/daily-meeting-update/SKILL.md) `dist/plugins/daily-meeting-update/skills/daily-meeting-update`
-- [database-schema-designer](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/database-schema-designer/skills/database-schema-designer/SKILL.md) `dist/plugins/database-schema-designer/skills/database-schema-designer`
-- [datadog-cli](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/datadog-cli/skills/datadog-cli/SKILL.md) `dist/plugins/datadog-cli/skills/datadog-cli`
-- [dependency-updater](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/dependency-updater/skills/dependency-updater/SKILL.md) `dist/plugins/dependency-updater/skills/dependency-updater`
-- [design-system-starter](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/design-system-starter/skills/design-system-starter/SKILL.md) `dist/plugins/design-system-starter/skills/design-system-starter`
-- [difficult-workplace-conversations](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/difficult-workplace-conversations/skills/difficult-workplace-conversations/SKILL.md) `dist/plugins/difficult-workplace-conversations/skills/difficult-workplace-conversations`
-- [domain-name-brainstormer](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/domain-name-brainstormer/skills/domain-name-brainstormer/SKILL.md) `dist/plugins/domain-name-brainstormer/skills/domain-name-brainstormer`
-- [draw-io](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/draw-io/skills/draw-io/SKILL.md) `dist/plugins/draw-io/skills/draw-io`
-- [excalidraw](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/excalidraw/skills/excalidraw/SKILL.md) `dist/plugins/excalidraw/skills/excalidraw`
-- [feedback-mastery](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/feedback-mastery/skills/feedback-mastery/SKILL.md) `dist/plugins/feedback-mastery/skills/feedback-mastery`
-- [frontend-to-backend-requirements](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/frontend-to-backend-requirements/skills/frontend-to-backend-requirements/SKILL.md) `dist/plugins/frontend-to-backend-requirements/skills/frontend-to-backend-requirements`
-- [game-changing-features](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/game-changing-features/skills/game-changing-features/SKILL.md) `dist/plugins/game-changing-features/skills/game-changing-features`
-- [gemini](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/gemini/skills/gemini/SKILL.md) `dist/plugins/gemini/skills/gemini`
-- [gepetto](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/gepetto/skills/gepetto/SKILL.md) `dist/plugins/gepetto/skills/gepetto`
-- [humanizer](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/humanizer/skills/humanizer/SKILL.md) `dist/plugins/humanizer/skills/humanizer`
-- [jira](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/jira/skills/jira/SKILL.md) `dist/plugins/jira/skills/jira`
-- [lesson-learned](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/lesson-learned/skills/lesson-learned/SKILL.md) `dist/plugins/lesson-learned/skills/lesson-learned`
-- [marp-slide](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/marp-slide/skills/marp-slide/SKILL.md) `dist/plugins/marp-slide/skills/marp-slide`
-- [meme-factory](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/meme-factory/skills/meme-factory/SKILL.md) `dist/plugins/meme-factory/skills/meme-factory`
-- [mermaid-diagrams](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/mermaid-diagrams/skills/mermaid-diagrams/SKILL.md) `dist/plugins/mermaid-diagrams/skills/mermaid-diagrams`
-- [mui](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/mui/skills/mui/SKILL.md) `dist/plugins/mui/skills/mui`
-- [naming-analyzer](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/naming-analyzer/skills/naming-analyzer/SKILL.md) `dist/plugins/naming-analyzer/skills/naming-analyzer`
-- [openapi-to-typescript](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/openapi-to-typescript/skills/openapi-to-typescript/SKILL.md) `dist/plugins/openapi-to-typescript/skills/openapi-to-typescript`
-- [perplexity](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/perplexity/skills/perplexity/SKILL.md) `dist/plugins/perplexity/skills/perplexity`
-- [plugin-forge](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/plugin-forge/skills/plugin-forge/SKILL.md) `dist/plugins/plugin-forge/skills/plugin-forge`
-- [professional-communication](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/professional-communication/skills/professional-communication/SKILL.md) `dist/plugins/professional-communication/skills/professional-communication`
-- [qa-test-planner](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/qa-test-planner/skills/qa-test-planner/SKILL.md) `dist/plugins/qa-test-planner/skills/qa-test-planner`
-- [react-dev](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/react-dev/skills/react-dev/SKILL.md) `dist/plugins/react-dev/skills/react-dev`
-- [react-useeffect](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/react-useeffect/skills/react-useeffect/SKILL.md) `dist/plugins/react-useeffect/skills/react-useeffect`
-- [reducing-entropy](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/reducing-entropy/skills/reducing-entropy/SKILL.md) `dist/plugins/reducing-entropy/skills/reducing-entropy`
-- [requirements-clarity](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/requirements-clarity/skills/requirements-clarity/SKILL.md) `dist/plugins/requirements-clarity/skills/requirements-clarity`
-- [session-handoff](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/session-handoff/skills/session-handoff/SKILL.md) `dist/plugins/session-handoff/skills/session-handoff`
-- [ship-learn-next](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/ship-learn-next/skills/ship-learn-next/SKILL.md) `dist/plugins/ship-learn-next/skills/ship-learn-next`
-- [skill-judge](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/skill-judge/skills/skill-judge/SKILL.md) `dist/plugins/skill-judge/skills/skill-judge`
-- [web-to-markdown](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/web-to-markdown/skills/web-to-markdown/SKILL.md) `dist/plugins/web-to-markdown/skills/web-to-markdown`
-- [writing-clearly-and-concisely](https://github.com/softaworks/agent-toolkit/blob/main/dist/plugins/writing-clearly-and-concisely/skills/writing-clearly-and-concisely/SKILL.md) `dist/plugins/writing-clearly-and-concisely/skills/writing-clearly-and-concisely`
-- [agent-md-refactor](https://github.com/softaworks/agent-toolkit/blob/main/skills/agent-md-refactor/SKILL.md) `skills/agent-md-refactor`
-- [backend-to-frontend-handoff-docs](https://github.com/softaworks/agent-toolkit/blob/main/skills/backend-to-frontend-handoff-docs/SKILL.md) `skills/backend-to-frontend-handoff-docs`
-- [c4-architecture](https://github.com/softaworks/agent-toolkit/blob/main/skills/c4-architecture/SKILL.md) `skills/c4-architecture`
-- [codex](https://github.com/softaworks/agent-toolkit/blob/main/skills/codex/SKILL.md) `skills/codex`
-- [command-creator](https://github.com/softaworks/agent-toolkit/blob/main/skills/command-creator/SKILL.md) `skills/command-creator`
-- [commit-work](https://github.com/softaworks/agent-toolkit/blob/main/skills/commit-work/SKILL.md) `skills/commit-work`
-- [crafting-effective-readmes](https://github.com/softaworks/agent-toolkit/blob/main/skills/crafting-effective-readmes/SKILL.md) `skills/crafting-effective-readmes`
-- [daily-meeting-update](https://github.com/softaworks/agent-toolkit/blob/main/skills/daily-meeting-update/SKILL.md) `skills/daily-meeting-update`
-- [database-schema-designer](https://github.com/softaworks/agent-toolkit/blob/main/skills/database-schema-designer/SKILL.md) `skills/database-schema-designer`
-- [datadog-cli](https://github.com/softaworks/agent-toolkit/blob/main/skills/datadog-cli/SKILL.md) `skills/datadog-cli`
-- [dependency-updater](https://github.com/softaworks/agent-toolkit/blob/main/skills/dependency-updater/SKILL.md) `skills/dependency-updater`
-- [design-system-starter](https://github.com/softaworks/agent-toolkit/blob/main/skills/design-system-starter/SKILL.md) `skills/design-system-starter`
-- [difficult-workplace-conversations](https://github.com/softaworks/agent-toolkit/blob/main/skills/difficult-workplace-conversations/SKILL.md) `skills/difficult-workplace-conversations`
-- [domain-name-brainstormer](https://github.com/softaworks/agent-toolkit/blob/main/skills/domain-name-brainstormer/SKILL.md) `skills/domain-name-brainstormer`
-- [draw-io](https://github.com/softaworks/agent-toolkit/blob/main/skills/draw-io/SKILL.md) `skills/draw-io`
-- [excalidraw](https://github.com/softaworks/agent-toolkit/blob/main/skills/excalidraw/SKILL.md) `skills/excalidraw`
-- [feedback-mastery](https://github.com/softaworks/agent-toolkit/blob/main/skills/feedback-mastery/SKILL.md) `skills/feedback-mastery`
-- [frontend-to-backend-requirements](https://github.com/softaworks/agent-toolkit/blob/main/skills/frontend-to-backend-requirements/SKILL.md) `skills/frontend-to-backend-requirements`
-- [game-changing-features](https://github.com/softaworks/agent-toolkit/blob/main/skills/game-changing-features/SKILL.md) `skills/game-changing-features`
-- [gemini](https://github.com/softaworks/agent-toolkit/blob/main/skills/gemini/SKILL.md) `skills/gemini`
-- [gepetto](https://github.com/softaworks/agent-toolkit/blob/main/skills/gepetto/SKILL.md) `skills/gepetto`
-- [humanizer](https://github.com/softaworks/agent-toolkit/blob/main/skills/humanizer/SKILL.md) `skills/humanizer`
-- [jira](https://github.com/softaworks/agent-toolkit/blob/main/skills/jira/SKILL.md) `skills/jira`
-- [lesson-learned](https://github.com/softaworks/agent-toolkit/blob/main/skills/lesson-learned/SKILL.md) `skills/lesson-learned`
-- [marp-slide](https://github.com/softaworks/agent-toolkit/blob/main/skills/marp-slide/SKILL.md) `skills/marp-slide`
-- [meme-factory](https://github.com/softaworks/agent-toolkit/blob/main/skills/meme-factory/SKILL.md) `skills/meme-factory`
-- [mermaid-diagrams](https://github.com/softaworks/agent-toolkit/blob/main/skills/mermaid-diagrams/SKILL.md) `skills/mermaid-diagrams`
-- [mui](https://github.com/softaworks/agent-toolkit/blob/main/skills/mui/SKILL.md) `skills/mui`
-- [naming-analyzer](https://github.com/softaworks/agent-toolkit/blob/main/skills/naming-analyzer/SKILL.md) `skills/naming-analyzer`
-- [openapi-to-typescript](https://github.com/softaworks/agent-toolkit/blob/main/skills/openapi-to-typescript/SKILL.md) `skills/openapi-to-typescript`
-- [perplexity](https://github.com/softaworks/agent-toolkit/blob/main/skills/perplexity/SKILL.md) `skills/perplexity`
-- [plugin-forge](https://github.com/softaworks/agent-toolkit/blob/main/skills/plugin-forge/SKILL.md) `skills/plugin-forge`
-- [professional-communication](https://github.com/softaworks/agent-toolkit/blob/main/skills/professional-communication/SKILL.md) `skills/professional-communication`
-- [qa-test-planner](https://github.com/softaworks/agent-toolkit/blob/main/skills/qa-test-planner/SKILL.md) `skills/qa-test-planner`
-- [react-dev](https://github.com/softaworks/agent-toolkit/blob/main/skills/react-dev/SKILL.md) `skills/react-dev`
-- [react-useeffect](https://github.com/softaworks/agent-toolkit/blob/main/skills/react-useeffect/SKILL.md) `skills/react-useeffect`
-- [reducing-entropy](https://github.com/softaworks/agent-toolkit/blob/main/skills/reducing-entropy/SKILL.md) `skills/reducing-entropy`
-- [requirements-clarity](https://github.com/softaworks/agent-toolkit/blob/main/skills/requirements-clarity/SKILL.md) `skills/requirements-clarity`
-- [session-handoff](https://github.com/softaworks/agent-toolkit/blob/main/skills/session-handoff/SKILL.md) `skills/session-handoff`
-- [ship-learn-next](https://github.com/softaworks/agent-toolkit/blob/main/skills/ship-learn-next/SKILL.md) `skills/ship-learn-next`
-- [skill-judge](https://github.com/softaworks/agent-toolkit/blob/main/skills/skill-judge/SKILL.md) `skills/skill-judge`
-- [web-to-markdown](https://github.com/softaworks/agent-toolkit/blob/main/skills/web-to-markdown/SKILL.md) `skills/web-to-markdown`
-- [writing-clearly-and-concisely](https://github.com/softaworks/agent-toolkit/blob/main/skills/writing-clearly-and-concisely/SKILL.md) `skills/writing-clearly-and-concisely`
+- [agent-md-refactor](https://github.com/softaworks/agent-toolkit/blob/main/skills/agent-md-refactor/SKILL.md) `skills/agent-md-refactor` (2 copies): Refactor bloated AGENTS.md, CLAUDE.md, or similar agent instruction files to follow progressive disclosure principles.…
+- [backend-to-frontend-handoff-docs](https://github.com/softaworks/agent-toolkit/blob/main/skills/backend-to-frontend-handoff-docs/SKILL.md) `skills/backend-to-frontend-handoff-docs` (2 copies): Create API handoff documentation for frontend developers. Use when backend work is complete and needs to be documented…
+- [c4-architecture](https://github.com/softaworks/agent-toolkit/blob/main/skills/c4-architecture/SKILL.md) `skills/c4-architecture` (2 copies): Generate architecture documentation using C4 model Mermaid diagrams. Use when asked to create architecture diagrams, do…
+- [codex](https://github.com/softaworks/agent-toolkit/blob/main/skills/codex/SKILL.md) `skills/codex` (2 copies): Use when the user asks to run Codex CLI (codex exec, codex resume) or references OpenAI Codex for code analysis, refact…
+- [command-creator](https://github.com/softaworks/agent-toolkit/blob/main/skills/command-creator/SKILL.md) `skills/command-creator` (2 copies): This skill should be used when creating a Claude Code slash command. Use when users ask to "create a command", "make a…
+- [commit-work](https://github.com/softaworks/agent-toolkit/blob/main/skills/commit-work/SKILL.md) `skills/commit-work` (2 copies): Create high-quality git commits: review/stage intended changes, split into logical commits, and write clear commit mess…
+- [crafting-effective-readmes](https://github.com/softaworks/agent-toolkit/blob/main/skills/crafting-effective-readmes/SKILL.md) `skills/crafting-effective-readmes` (2 copies): Use when writing or improving README files. Not all READMEs are the same — provides templates and guidance matched to y…
+- [daily-meeting-update](https://github.com/softaworks/agent-toolkit/blob/main/skills/daily-meeting-update/SKILL.md) `skills/daily-meeting-update` (2 copies): Interactive daily standup/meeting update generator. Use when user says 'daily', 'standup', 'scrum update', 'status upda…
+- [database-schema-designer](https://github.com/softaworks/agent-toolkit/blob/main/skills/database-schema-designer/SKILL.md) `skills/database-schema-designer` (2 copies): Design robust, scalable database schemas for SQL and NoSQL databases. Provides normalization guidelines, indexing strat…
+- [datadog-cli](https://github.com/softaworks/agent-toolkit/blob/main/skills/datadog-cli/SKILL.md) `skills/datadog-cli` (2 copies): Datadog CLI for searching logs, querying metrics, tracing requests, and managing dashboards. Use this when debugging pr…
+- [dependency-updater](https://github.com/softaworks/agent-toolkit/blob/main/skills/dependency-updater/SKILL.md) `skills/dependency-updater` (2 copies): Smart dependency management for any language. Auto-detects project type, applies safe updates automatically, prompts fo…
+- [design-system-starter](https://github.com/softaworks/agent-toolkit/blob/main/skills/design-system-starter/SKILL.md) `skills/design-system-starter` (2 copies): Create and evolve design systems with design tokens, component architecture, accessibility guidelines, and documentatio…
+- [difficult-workplace-conversations](https://github.com/softaworks/agent-toolkit/blob/main/skills/difficult-workplace-conversations/SKILL.md) `skills/difficult-workplace-conversations` (2 copies): Structured approach to workplace conflicts, performance discussions, and challenging feedback using preparation-deliver…
+- [domain-name-brainstormer](https://github.com/softaworks/agent-toolkit/blob/main/skills/domain-name-brainstormer/SKILL.md) `skills/domain-name-brainstormer` (2 copies): Generates creative domain name ideas for your project and checks availability across multiple TLDs (.com, .io, .dev, .a…
+- [draw-io](https://github.com/softaworks/agent-toolkit/blob/main/skills/draw-io/SKILL.md) `skills/draw-io` (2 copies): draw.io diagram creation, editing, and review. Use for .drawio XML editing, PNG conversion, layout adjustment, and AWS…
+- [excalidraw](https://github.com/softaworks/agent-toolkit/blob/main/skills/excalidraw/SKILL.md) `skills/excalidraw` (2 copies): Use when working with *.excalidraw or *.excalidraw.json files, user mentions diagrams/flowcharts, or requests architect…
+- [feedback-mastery](https://github.com/softaworks/agent-toolkit/blob/main/skills/feedback-mastery/SKILL.md) `skills/feedback-mastery` (2 copies): Navigate difficult conversations and deliver constructive feedback using structured frameworks. Covers the Preparation-…
+- [frontend-to-backend-requirements](https://github.com/softaworks/agent-toolkit/blob/main/skills/frontend-to-backend-requirements/SKILL.md) `skills/frontend-to-backend-requirements` (2 copies): Document frontend data needs for backend developers. Use when frontend needs to communicate API requirements to backend…
+- [game-changing-features](https://github.com/softaworks/agent-toolkit/blob/main/skills/game-changing-features/SKILL.md) `skills/game-changing-features` (2 copies): Find 10x product opportunities and high-leverage improvements. Use when user wants strategic product thinking, mentions…
+- [gemini](https://github.com/softaworks/agent-toolkit/blob/main/skills/gemini/SKILL.md) `skills/gemini` (2 copies): Use when the user asks to run Gemini CLI for code review, plan review, or big context (>200k) processing. Ideal for com…
+- [gepetto](https://github.com/softaworks/agent-toolkit/blob/main/skills/gepetto/SKILL.md) `skills/gepetto` (2 copies): Creates detailed, sectionized implementation plans through research, stakeholder interviews, and multi-LLM review. Use…
+- [humanizer](https://github.com/softaworks/agent-toolkit/blob/main/skills/humanizer/SKILL.md) `skills/humanizer` (2 copies): Remove signs of AI-generated writing from text. Use when editing or reviewing text to make it sound more natural and hu…
+- [jira](https://github.com/softaworks/agent-toolkit/blob/main/skills/jira/SKILL.md) `skills/jira` (2 copies): Use when the user mentions Jira issues (e.g., "PROJ-123"), asks about tickets, wants to create/view/update issues, chec…
+- [lesson-learned](https://github.com/softaworks/agent-toolkit/blob/main/skills/lesson-learned/SKILL.md) `skills/lesson-learned` (2 copies): Analyze recent code changes via git history and extract software engineering lessons. Use when the user asks 'what is t…
+- [marp-slide](https://github.com/softaworks/agent-toolkit/blob/main/skills/marp-slide/SKILL.md) `skills/marp-slide` (2 copies): Create professional Marp presentation slides with 7 beautiful themes (default, minimal, colorful, dark, gradient, tech,…
+- [meme-factory](https://github.com/softaworks/agent-toolkit/blob/main/skills/meme-factory/SKILL.md) `skills/meme-factory` (2 copies): Generate memes using the memegen.link API. Use when users request memes, want to add humor to content, or need visual a…
+- [mermaid-diagrams](https://github.com/softaworks/agent-toolkit/blob/main/skills/mermaid-diagrams/SKILL.md) `skills/mermaid-diagrams` (2 copies): Comprehensive guide for creating software diagrams using Mermaid syntax. Use when users need to create, visualize, or d…
+- [mui](https://github.com/softaworks/agent-toolkit/blob/main/skills/mui/SKILL.md) `skills/mui` (2 copies): Material-UI v7 component library patterns including sx prop styling, theme integration, responsive design, and MUI-spec…
+- [naming-analyzer](https://github.com/softaworks/agent-toolkit/blob/main/skills/naming-analyzer/SKILL.md) `skills/naming-analyzer` (2 copies): Suggest better variable, function, and class names based on context and conventions.
+- [openapi-to-typescript](https://github.com/softaworks/agent-toolkit/blob/main/skills/openapi-to-typescript/SKILL.md) `skills/openapi-to-typescript` (2 copies): Converts OpenAPI 3.0 JSON/YAML to TypeScript interfaces and type guards. This skill should be used when the user asks t…
+- [perplexity](https://github.com/softaworks/agent-toolkit/blob/main/skills/perplexity/SKILL.md) `skills/perplexity` (2 copies): Web search and research using Perplexity AI. Use when user says "search", "find", "look up", "ask", "research", or "wha…
+- [plugin-forge](https://github.com/softaworks/agent-toolkit/blob/main/skills/plugin-forge/SKILL.md) `skills/plugin-forge` (2 copies): Create and manage Claude Code plugins with proper structure, manifests, and marketplace integration. Use when creating…
+- [professional-communication](https://github.com/softaworks/agent-toolkit/blob/main/skills/professional-communication/SKILL.md) `skills/professional-communication` (2 copies): Guide technical communication for software developers. Covers email structure, team messaging etiquette, meeting agenda…
+- [qa-test-planner](https://github.com/softaworks/agent-toolkit/blob/main/skills/qa-test-planner/SKILL.md) `skills/qa-test-planner` (2 copies): Generate comprehensive test plans, manual test cases, regression test suites, and bug reports for QA engineers. Include…
+- [react-dev](https://github.com/softaworks/agent-toolkit/blob/main/skills/react-dev/SKILL.md) `skills/react-dev` (2 copies): This skill should be used when building React components with TypeScript, typing hooks, handling events, or when React…
+- [react-useeffect](https://github.com/softaworks/agent-toolkit/blob/main/skills/react-useeffect/SKILL.md) `skills/react-useeffect` (2 copies): React useEffect best practices from official docs. Use when writing/reviewing useEffect, useState for derived values, d…
+- [reducing-entropy](https://github.com/softaworks/agent-toolkit/blob/main/skills/reducing-entropy/SKILL.md) `skills/reducing-entropy` (2 copies): Manual-only skill for minimizing total codebase size. Only activate when explicitly requested by user. Measures success…
+- [requirements-clarity](https://github.com/softaworks/agent-toolkit/blob/main/skills/requirements-clarity/SKILL.md) `skills/requirements-clarity` (2 copies): Clarify ambiguous requirements through focused dialogue before implementation. Use when requirements are unclear, featu…
+- [session-handoff](https://github.com/softaworks/agent-toolkit/blob/main/skills/session-handoff/SKILL.md) `skills/session-handoff` (2 copies): Creates comprehensive handoff documents for seamless AI agent session transfers. Triggered when: (1) user requests hand…
+- [ship-learn-next](https://github.com/softaworks/agent-toolkit/blob/main/skills/ship-learn-next/SKILL.md) `skills/ship-learn-next` (2 copies): Transform learning content (like YouTube transcripts, articles, tutorials) into actionable implementation plans using t…
+- [skill-judge](https://github.com/softaworks/agent-toolkit/blob/main/skills/skill-judge/SKILL.md) `skills/skill-judge` (2 copies): Evaluate Agent Skill design quality against official specifications and best practices. Use when reviewing, auditing, o…
+- [web-to-markdown](https://github.com/softaworks/agent-toolkit/blob/main/skills/web-to-markdown/SKILL.md) `skills/web-to-markdown` (2 copies): Use ONLY when the user explicitly says: 'use the skill web-to-markdown ...' (or 'use a skill web-to-markdown ...'). Con…
+- [writing-clearly-and-concisely](https://github.com/softaworks/agent-toolkit/blob/main/skills/writing-clearly-and-concisely/SKILL.md) `skills/writing-clearly-and-concisely` (2 copies): Use when writing prose humans will read—documentation, commit messages, error messages, explanations, reports, or UI te…
 
 ## [nizos/tdd-guard](https://github.com/nizos/tdd-guard)
 
@@ -1871,7 +1424,7 @@ _A curated collection of skills for AI coding agents. Skills are packaged instru
 
 _Automated TDD enforcement for Claude Code_
 
-- [setup](https://github.com/nizos/tdd-guard/blob/main/plugin/skills/setup/SKILL.md) `plugin/skills/setup`
+- [setup](https://github.com/nizos/tdd-guard/blob/main/plugin/skills/setup/SKILL.md) `plugin/skills/setup`: Set up or update TDD Guard for the current project. Detects the test framework, installs or updates the matching report…
 
 ## [mrgoonie/claudekit-skills](https://github.com/mrgoonie/claudekit-skills)
 
@@ -1879,51 +1432,51 @@ _Automated TDD enforcement for Claude Code_
 
 _All powerful skills of ClaudeKit.cc!_
 
-- [aesthetic](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/aesthetic/SKILL.md) `.claude/skills/aesthetic`
-- [ai-multimodal](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/ai-multimodal/SKILL.md) `.claude/skills/ai-multimodal`
-- [backend-development](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/backend-development/SKILL.md) `.claude/skills/backend-development`
-- [better-auth](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/better-auth/SKILL.md) `.claude/skills/better-auth`
-- [bunny](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/bunny/SKILL.md) `.claude/skills/bunny`
-- [chrome-devtools](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/chrome-devtools/SKILL.md) `.claude/skills/chrome-devtools`
+- [aesthetic](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/aesthetic/SKILL.md) `.claude/skills/aesthetic`: Create aesthetically beautiful interfaces following proven design principles. Use when building UI/UX, analyzing design…
+- [ai-multimodal](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/ai-multimodal/SKILL.md) `.claude/skills/ai-multimodal`: Process and generate multimedia content using Google Gemini API. Capabilities include analyze audio files (transcriptio…
+- [backend-development](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/backend-development/SKILL.md) `.claude/skills/backend-development`: Build robust backend systems with modern technologies (Node.js, Python, Go, Rust), frameworks (NestJS, FastAPI, Django)…
+- [better-auth](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/better-auth/SKILL.md) `.claude/skills/better-auth`: Implement authentication and authorization with Better Auth - a framework-agnostic TypeScript authentication framework.…
+- [bunny](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/bunny/SKILL.md) `.claude/skills/bunny`: Integrate Bunny.net services (CDN, Storage, Stream, DNS, Edge Scripting, Shield, Magic Containers, Optimizer, Database)…
+- [chrome-devtools](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/chrome-devtools/SKILL.md) `.claude/skills/chrome-devtools`: Browser automation, debugging, and performance analysis using Puppeteer CLI scripts. Use for automating browsers, takin…
 - [claude-code](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/claude-code/SKILL.md) `.claude/skills/claude-code`
-- [code-review](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/code-review/SKILL.md) `.claude/skills/code-review`
-- [context-engineering](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/context-engineering/SKILL.md) `.claude/skills/context-engineering`
-- [databases](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/databases/SKILL.md) `.claude/skills/databases`
-- [defense-in-depth](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/debugging/defense-in-depth/SKILL.md) `.claude/skills/debugging/defense-in-depth`
-- [root-cause-tracing](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/debugging/root-cause-tracing/SKILL.md) `.claude/skills/debugging/root-cause-tracing`
-- [debugging](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/debugging/SKILL.md) `.claude/skills/debugging`
-- [systematic-debugging](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/debugging/systematic-debugging/SKILL.md) `.claude/skills/debugging/systematic-debugging`
-- [verification-before-completion](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/debugging/verification-before-completion/SKILL.md) `.claude/skills/debugging/verification-before-completion`
-- [devops](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/devops/SKILL.md) `.claude/skills/devops`
-- [docs-seeker](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/docs-seeker/SKILL.md) `.claude/skills/docs-seeker`
-- [docx](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/document-skills/docx/SKILL.md) `.claude/skills/document-skills/docx`
-- [pdf](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/document-skills/pdf/SKILL.md) `.claude/skills/document-skills/pdf`
-- [pptx](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/document-skills/pptx/SKILL.md) `.claude/skills/document-skills/pptx`
-- [xlsx](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/document-skills/xlsx/SKILL.md) `.claude/skills/document-skills/xlsx`
-- [frontend-design](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/frontend-design/SKILL.md) `.claude/skills/frontend-design`
-- [frontend-development](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/frontend-development/SKILL.md) `.claude/skills/frontend-development`
+- [code-review](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/code-review/SKILL.md) `.claude/skills/code-review`: Use when receiving code review feedback (especially if unclear or technically questionable), when completing tasks or m…
+- [context-engineering](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/context-engineering/SKILL.md) `.claude/skills/context-engineering`: Master context engineering for AI agent systems. Use when designing agent architectures, debugging context failures, op…
+- [databases](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/databases/SKILL.md) `.claude/skills/databases`: Work with MongoDB (document database, BSON documents, aggregation pipelines, Atlas cloud) and PostgreSQL (relational da…
+- [defense-in-depth](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/debugging/defense-in-depth/SKILL.md) `.claude/skills/debugging/defense-in-depth`: Validate at every layer data passes through to make bugs impossible
+- [root-cause-tracing](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/debugging/root-cause-tracing/SKILL.md) `.claude/skills/debugging/root-cause-tracing`: Systematically trace bugs backward through call stack to find original trigger
+- [debugging](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/debugging/SKILL.md) `.claude/skills/debugging`: Systematic debugging frameworks for finding and fixing bugs - includes root cause analysis, defense-in-depth validation…
+- [systematic-debugging](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/debugging/systematic-debugging/SKILL.md) `.claude/skills/debugging/systematic-debugging`: Four-phase debugging framework that ensures root cause investigation before attempting fixes. Never jump to solutions.
+- [verification-before-completion](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/debugging/verification-before-completion/SKILL.md) `.claude/skills/debugging/verification-before-completion`: Run verification commands and confirm output before claiming success
+- [devops](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/devops/SKILL.md) `.claude/skills/devops`: Deploy to Cloudflare (Workers, R2, D1), Docker, GCP (Cloud Run, GKE), Kubernetes (kubectl, Helm). Use for serverless, c…
+- [docs-seeker](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/docs-seeker/SKILL.md) `.claude/skills/docs-seeker`: Searching internet for technical documentation using llms.txt standard, GitHub repositories via Repomix, and parallel e…
+- [docx](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/document-skills/docx/SKILL.md) `.claude/skills/document-skills/docx`: Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservat…
+- [pdf](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/document-skills/pdf/SKILL.md) `.claude/skills/document-skills/pdf`: Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs, merging/splitting documents,…
+- [pptx](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/document-skills/pptx/SKILL.md) `.claude/skills/document-skills/pptx`: Presentation creation, editing, and analysis. When Claude needs to work with presentations (.pptx files) for: (1) Creat…
+- [xlsx](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/document-skills/xlsx/SKILL.md) `.claude/skills/document-skills/xlsx`: Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting, data analysis, and vis…
+- [frontend-design](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/frontend-design/SKILL.md) `.claude/skills/frontend-design`: Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to…
+- [frontend-dev-guidelines](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/frontend-development/SKILL.md) `.claude/skills/frontend-development`: Frontend development guidelines for React/TypeScript applications. Modern patterns including Suspense, lazy loading, us…
 - [google-adk-python](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/google-adk-python/SKILL.md) `.claude/skills/google-adk-python`
-- [mcp-builder](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/mcp-builder/SKILL.md) `.claude/skills/mcp-builder`
-- [mcp-management](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/mcp-management/SKILL.md) `.claude/skills/mcp-management`
-- [media-processing](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/media-processing/SKILL.md) `.claude/skills/media-processing`
-- [mermaidjs-v11](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/mermaidjs-v11/SKILL.md) `.claude/skills/mermaidjs-v11`
-- [payment-integration](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/payment-integration/SKILL.md) `.claude/skills/payment-integration`
-- [collision-zone-thinking](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/problem-solving/collision-zone-thinking/SKILL.md) `.claude/skills/problem-solving/collision-zone-thinking`
-- [inversion-exercise](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/problem-solving/inversion-exercise/SKILL.md) `.claude/skills/problem-solving/inversion-exercise`
-- [meta-pattern-recognition](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/problem-solving/meta-pattern-recognition/SKILL.md) `.claude/skills/problem-solving/meta-pattern-recognition`
-- [scale-game](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/problem-solving/scale-game/SKILL.md) `.claude/skills/problem-solving/scale-game`
-- [simplification-cascades](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/problem-solving/simplification-cascades/SKILL.md) `.claude/skills/problem-solving/simplification-cascades`
-- [problem-solving](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/problem-solving/SKILL.md) `.claude/skills/problem-solving`
-- [when-stuck](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/problem-solving/when-stuck/SKILL.md) `.claude/skills/problem-solving/when-stuck`
-- [repomix](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/repomix/SKILL.md) `.claude/skills/repomix`
-- [sequential-thinking](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/sequential-thinking/SKILL.md) `.claude/skills/sequential-thinking`
-- [shopify](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/shopify/SKILL.md) `.claude/skills/shopify`
-- [skill-creator](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/skill-creator/SKILL.md) `.claude/skills/skill-creator`
-- [template-skill](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/template-skill/SKILL.md) `.claude/skills/template-skill`
-- [threejs](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/threejs/SKILL.md) `.claude/skills/threejs`
-- [ui-styling](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/ui-styling/SKILL.md) `.claude/skills/ui-styling`
-- [web-frameworks](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/web-frameworks/SKILL.md) `.claude/skills/web-frameworks`
-- [web-testing](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/web-testing/SKILL.md) `.claude/skills/web-testing`
+- [mcp-builder](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/mcp-builder/SKILL.md) `.claude/skills/mcp-builder`: Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external service…
+- [mcp-management](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/mcp-management/SKILL.md) `.claude/skills/mcp-management`: Manage Model Context Protocol (MCP) servers - discover, analyze, and execute tools/prompts/resources from configured MC…
+- [media-processing](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/media-processing/SKILL.md) `.claude/skills/media-processing`: Process multimedia files with FFmpeg (video/audio encoding, conversion, streaming, filtering, hardware acceleration) an…
+- [mermaidjs-v11](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/mermaidjs-v11/SKILL.md) `.claude/skills/mermaidjs-v11`: Create diagrams and visualizations using Mermaid.js v11 syntax. Use when generating flowcharts, sequence diagrams, clas…
+- [payment-integration](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/payment-integration/SKILL.md) `.claude/skills/payment-integration`: Integrate payments with SePay (VietQR), Polar, Stripe, Paddle (MoR subscriptions), Creem.io (licensing). Checkout, webh…
+- [collision-zone-thinking](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/problem-solving/collision-zone-thinking/SKILL.md) `.claude/skills/problem-solving/collision-zone-thinking`: Force unrelated concepts together to discover emergent properties - "What if we treated X like Y?"
+- [inversion-exercise](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/problem-solving/inversion-exercise/SKILL.md) `.claude/skills/problem-solving/inversion-exercise`: Flip core assumptions to reveal hidden constraints and alternative approaches - "what if the opposite were true?"
+- [meta-pattern-recognition](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/problem-solving/meta-pattern-recognition/SKILL.md) `.claude/skills/problem-solving/meta-pattern-recognition`: Spot patterns appearing in 3+ domains to find universal principles
+- [scale-game](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/problem-solving/scale-game/SKILL.md) `.claude/skills/problem-solving/scale-game`: Test at extremes (1000x bigger/smaller, instant/year-long) to expose fundamental truths hidden at normal scales
+- [simplification-cascades](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/problem-solving/simplification-cascades/SKILL.md) `.claude/skills/problem-solving/simplification-cascades`: Find one insight that eliminates multiple components - "if this is true, we don't need X, Y, or Z"
+- [problem-solving](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/problem-solving/SKILL.md) `.claude/skills/problem-solving`: Creative problem-solving techniques for breaking through stuck points - includes collision-zone thinking, inversion, pa…
+- [when-stuck](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/problem-solving/when-stuck/SKILL.md) `.claude/skills/problem-solving/when-stuck`: Dispatch to the right problem-solving technique based on how you're stuck
+- [repomix](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/repomix/SKILL.md) `.claude/skills/repomix`: Package entire code repositories into single AI-friendly files using Repomix. Capabilities include pack codebases with…
+- [sequential-thinking](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/sequential-thinking/SKILL.md) `.claude/skills/sequential-thinking`: Use when complex problems require systematic step-by-step reasoning with ability to revise thoughts, branch into altern…
+- [shopify](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/shopify/SKILL.md) `.claude/skills/shopify`: Build Shopify applications, extensions, and themes using GraphQL/REST APIs, Shopify CLI, Polaris UI components, and Liq…
+- [skill-creator](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/skill-creator/SKILL.md) `.claude/skills/skill-creator`: Create or update Claude skills. Use for new skills, skill references, skill scripts, optimizing existing skills, extend…
+- [template-skill](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/template-skill/SKILL.md) `.claude/skills/template-skill`: Replace with description of the skill and when Claude should use it.
+- [threejs](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/threejs/SKILL.md) `.claude/skills/threejs`: Build 3D web apps with Three.js (WebGL/WebGPU). Use for 3D scenes, animations, custom shaders, PBR materials, VR/XR exp…
+- [ui-styling](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/ui-styling/SKILL.md) `.claude/skills/ui-styling`: Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS uti…
+- [web-frameworks](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/web-frameworks/SKILL.md) `.claude/skills/web-frameworks`: Build modern full-stack web applications with Next.js (App Router, Server Components, RSC, PPR, SSR, SSG, ISR), Turbore…
+- [web-testing](https://github.com/mrgoonie/claudekit-skills/blob/main/.claude/skills/web-testing/SKILL.md) `.claude/skills/web-testing`: Web testing with Playwright, Vitest, k6. E2E/unit/integration/load/security/visual/a11y testing. Use for test automatio…
 
 ## [oil-oil/beautify-github-readme](https://github.com/oil-oil/beautify-github-readme)
 
@@ -1931,7 +1484,7 @@ _All powerful skills of ClaudeKit.cc!_
 
 _README design skill for Claude Code & Codex. 帮你把 GitHub README 做得好看又好懂。_
 
-- [beautify-github-readme](https://github.com/oil-oil/beautify-github-readme/blob/main/skills/beautify-github-readme/SKILL.md) `skills/beautify-github-readme`
+- [beautify-github-readme](https://github.com/oil-oil/beautify-github-readme/blob/main/skills/beautify-github-readme/SKILL.md) `skills/beautify-github-readme`: Redesign GitHub README homepages or create project-native pure SVG, hybrid SVG-composed PNG/WebP, and opt-in animated G…
 
 ## [Trystan-SA/product-engineer-skills](https://github.com/Trystan-SA/product-engineer-skills)
 
@@ -1939,21 +1492,21 @@ _README design skill for Claude Code & Codex. 帮你把 GitHub README 做得好�
 
 _Agent skills for product engineers: count the clicks on your happy path, test flows against a UX budget, plan adoption, instrument analytics, and design and read A/B tests. For Claude Code, Codex and…_
 
-- [ab-test-design](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/ab-test-design/SKILL.md) `skills/ab-test-design`
-- [accessibility-audit](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/accessibility-audit/SKILL.md) `skills/accessibility-audit`
-- [adoption-plan](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/adoption-plan/SKILL.md) `skills/adoption-plan`
-- [design-system-adoption](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/design-system-adoption/SKILL.md) `skills/design-system-adoption`
-- [design-system-extract](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/design-system-extract/SKILL.md) `skills/design-system-extract`
-- [experiment-readout](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/experiment-readout/SKILL.md) `skills/experiment-readout`
-- [feature-brief](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/feature-brief/SKILL.md) `skills/feature-brief`
-- [flow-test](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/flow-test/SKILL.md) `skills/flow-test`
-- [happy-path-audit](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/happy-path-audit/SKILL.md) `skills/happy-path-audit`
-- [instrument-feature](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/instrument-feature/SKILL.md) `skills/instrument-feature`
-- [launch-review](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/launch-review/SKILL.md) `skills/launch-review`
-- [unhappy-paths](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/unhappy-paths/SKILL.md) `skills/unhappy-paths`
-- [usability-test-plan](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/usability-test-plan/SKILL.md) `skills/usability-test-plan`
-- [user-interviews](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/user-interviews/SKILL.md) `skills/user-interviews`
-- [ux-review](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/ux-review/SKILL.md) `skills/ux-review`
+- [ab-test-design](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/ab-test-design/SKILL.md) `skills/ab-test-design`: Design an A/B test that can answer its question — hypothesis, one primary metric, guardrails, randomization unit, minim…
+- [accessibility-audit](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/accessibility-audit/SKILL.md) `skills/accessibility-audit`: Audit and fix accessibility in the product's real UI code against WCAG 2.2 AA — contrast, semantics, keyboard and focus…
+- [adoption-plan](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/adoption-plan/SKILL.md) `skills/adoption-plan`: Plan how users will discover, try, activate and keep using a feature — map entry points against the moments users need…
+- [design-system-adoption](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/design-system-adoption/SKILL.md) `skills/design-system-adoption`: Measure how much of a codebase actually uses its design system — token coverage versus hardcoded colors, spacing and fo…
+- [design-system-extract](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/design-system-extract/SKILL.md) `skills/design-system-extract`: Extract design tokens — color, typography, spacing, radii, shadows, motion, breakpoints — from a codebase, brand guide…
+- [experiment-readout](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/experiment-readout/SKILL.md) `skills/experiment-readout`: Analyze a finished A/B test and recommend a decision — validity checks first (sample ratio mismatch, duration, exposure…
+- [feature-brief](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/feature-brief/SKILL.md) `skills/feature-brief`: Frame a feature before it is built — the user problem, a job story, one success metric with baseline and target, the ad…
+- [flow-test](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/flow-test/SKILL.md) `skills/flow-test`: Turn a user flow into an end-to-end test with a UX budget — the test fails when the happy path needs more clicks, field…
+- [happy-path-audit](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/happy-path-audit/SKILL.md) `skills/happy-path-audit`: Count what it costs a user to finish a task — clicks, fields, characters typed, screens, decisions, waits — by tracing…
+- [instrument-feature](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/instrument-feature/SKILL.md) `skills/instrument-feature`: Design and implement product analytics for a feature — a tracking plan with event names, properties and funnel definiti…
+- [launch-review](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/launch-review/SKILL.md) `skills/launch-review`: Check a shipped feature against what its brief promised — verify the data can be trusted, pull the real numbers for the…
+- [unhappy-paths](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/unhappy-paths/SKILL.md) `skills/unhappy-paths`: Map and fix everything that can go wrong along a user flow — validation errors, server failures, empty, loading and slo…
+- [usability-test-plan](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/usability-test-plan/SKILL.md) `skills/usability-test-plan`: Plan and synthesize a small usability test — research questions tied to a decision, participant criteria, realistic tas…
+- [user-interviews](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/user-interviews/SKILL.md) `skills/user-interviews`: Prepare and synthesize discovery interviews — a research plan tied to a decision, a screener that checks real behavior,…
+- [ux-review](https://github.com/Trystan-SA/product-engineer-skills/blob/main/skills/ux-review/SKILL.md) `skills/ux-review`: Review a pull request or branch for UX regressions before merge — flow cost before and after (clicks, fields, screens),…
 
 ## [mcollina/skills](https://github.com/mcollina/skills)
 
@@ -1961,228 +1514,92 @@ _Agent skills for product engineers: count the clicks on your happy path, test f
 
 _My own collection of skills for modern Node.js development_
 
-- [documentation](https://github.com/mcollina/skills/blob/main/skills/documentation/SKILL.md) `skills/documentation`
-- [fastify](https://github.com/mcollina/skills/blob/main/skills/fastify/SKILL.md) `skills/fastify`
-- [init](https://github.com/mcollina/skills/blob/main/skills/init/SKILL.md) `skills/init`
-- [linting-neostandard-eslint9](https://github.com/mcollina/skills/blob/main/skills/linting-neostandard-eslint9/SKILL.md) `skills/linting-neostandard-eslint9`
-- [node](https://github.com/mcollina/skills/blob/main/skills/node/SKILL.md) `skills/node`
-- [nodejs-core](https://github.com/mcollina/skills/blob/main/skills/nodejs-core/SKILL.md) `skills/nodejs-core`
-- [oauth](https://github.com/mcollina/skills/blob/main/skills/oauth/SKILL.md) `skills/oauth`
-- [octocat](https://github.com/mcollina/skills/blob/main/skills/octocat/SKILL.md) `skills/octocat`
-- [skill-optimizer](https://github.com/mcollina/skills/blob/main/skills/skill-optimizer/SKILL.md) `skills/skill-optimizer`
-- [snipgrapher](https://github.com/mcollina/skills/blob/main/skills/snipgrapher/SKILL.md) `skills/snipgrapher`
-- [typescript-magician](https://github.com/mcollina/skills/blob/main/skills/typescript-magician/SKILL.md) `skills/typescript-magician`
+- [documentation](https://github.com/mcollina/skills/blob/main/skills/documentation/SKILL.md) `skills/documentation`: Creates, structures, and reviews technical documentation following the Diátaxis framework (tutorials, how-to guides, re…
+- [fastify-best-practices](https://github.com/mcollina/skills/blob/main/skills/fastify/SKILL.md) `skills/fastify`: Guides development of Fastify Node.js backend servers and REST APIs using TypeScript or JavaScript. Use when building,…
+- [init](https://github.com/mcollina/skills/blob/main/skills/init/SKILL.md) `skills/init`: Creates, updates, or optimizes an AGENTS.md file for a repository with minimal, high-signal instructions covering non-d…
+- [linting-neostandard-eslint9](https://github.com/mcollina/skills/blob/main/skills/linting-neostandard-eslint9/SKILL.md) `skills/linting-neostandard-eslint9`: Configures ESLint v9 flat config and neostandard for JavaScript and TypeScript projects, including migrating from legac…
+- [node](https://github.com/mcollina/skills/blob/main/skills/node/SKILL.md) `skills/node`: Provides domain-specific best practices for Node.js development with TypeScript, covering type stripping, async pattern…
+- [nodejs-core](https://github.com/mcollina/skills/blob/main/skills/nodejs-core/SKILL.md) `skills/nodejs-core`: Contributes to and debugs Node.js core, including nodejs/node commit and PR tone, contribution workflows, native crashe…
+- [oauth](https://github.com/mcollina/skills/blob/main/skills/oauth/SKILL.md) `skills/oauth`: Implements OAuth 2.0/2.1 authorization flows in Fastify applications — configures authorization code with PKCE, client…
+- [octocat](https://github.com/mcollina/skills/blob/main/skills/octocat/SKILL.md) `skills/octocat`: Use this skill whenever the prompt contains any `github.com` URL, even if the user only pastes a link and gives no GitH…
+- [skill-optimizer](https://github.com/mcollina/skills/blob/main/skills/skill-optimizer/SKILL.md) `skills/skill-optimizer`: Optimizes AI skills for activation, clarity, and cross-model reliability. Use when creating or editing skill packs, dia…
+- [snipgrapher](https://github.com/mcollina/skills/blob/main/skills/snipgrapher/SKILL.md) `skills/snipgrapher`: Configures and uses snipgrapher to generate polished code snippet images, including syntax-highlighted PNGs, SVGs, and…
+- [typescript-magician](https://github.com/mcollina/skills/blob/main/skills/typescript-magician/SKILL.md) `skills/typescript-magician`: Designs complex generic types, refactors `any` types to strict alternatives, creates type guards and utility types, and…
 
 ## [NeoLabHQ/context-engineering-kit](https://github.com/NeoLabHQ/context-engineering-kit)
 
-1.9k stars, 204 skills, GPL-3.0
+1.9k stars, 68 skills, GPL-3.0
 
 _Hand-crafted Claude Code Skills focused on improving agent results quality. Compatible with OpenCode, Cursor, Antigravity, Gemini CLI, and others. Includes CodeRabbit open-source alternative._
 
-- [actualize](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/actualize/SKILL.md) `antigravity/skills/actualize`
-- [add-task](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/add-task/SKILL.md) `antigravity/skills/add-task`
-- [agent-evaluation](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/agent-evaluation/SKILL.md) `antigravity/skills/agent-evaluation`
-- [analyse-problem](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/analyse-problem/SKILL.md) `antigravity/skills/analyse-problem`
-- [analyse](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/analyse/SKILL.md) `antigravity/skills/analyse`
-- [analyze-issue](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/analyze-issue/SKILL.md) `antigravity/skills/analyze-issue`
-- [apply-anthropic-skill-best-practices](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/apply-anthropic-skill-best-practices/SKILL.md) `antigravity/skills/apply-anthropic-skill-best-practices`
-- [attach-review-to-pr](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/attach-review-to-pr/SKILL.md) `antigravity/skills/attach-review-to-pr`
-- [brainstorm](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/brainstorm/SKILL.md) `antigravity/skills/brainstorm`
-- [build-mcp](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/build-mcp/SKILL.md) `antigravity/skills/build-mcp`
-- [cause-and-effect](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/cause-and-effect/SKILL.md) `antigravity/skills/cause-and-effect`
-- [commit](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/commit/SKILL.md) `antigravity/skills/commit`
-- [context-engineering](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/context-engineering/SKILL.md) `antigravity/skills/context-engineering`
-- [create-agent](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/create-agent/SKILL.md) `antigravity/skills/create-agent`
-- [create-command](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/create-command/SKILL.md) `antigravity/skills/create-command`
-- [create-hook](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/create-hook/SKILL.md) `antigravity/skills/create-hook`
-- [create-ideas](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/create-ideas/SKILL.md) `antigravity/skills/create-ideas`
-- [create-pr](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/create-pr/SKILL.md) `antigravity/skills/create-pr`
-- [create-rule](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/create-rule/SKILL.md) `antigravity/skills/create-rule`
-- [create-skill](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/create-skill/SKILL.md) `antigravity/skills/create-skill`
-- [create-workflow-command](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/create-workflow-command/SKILL.md) `antigravity/skills/create-workflow-command`
-- [critique](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/critique/SKILL.md) `antigravity/skills/critique`
-- [decay](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/decay/SKILL.md) `antigravity/skills/decay`
-- [design-testing-strategy](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/design-testing-strategy/SKILL.md) `antigravity/skills/design-testing-strategy`
-- [do-and-judge](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/do-and-judge/SKILL.md) `antigravity/skills/do-and-judge`
-- [do-competitively](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/do-competitively/SKILL.md) `antigravity/skills/do-competitively`
-- [do-in-parallel](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/do-in-parallel/SKILL.md) `antigravity/skills/do-in-parallel`
-- [do-in-steps](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/do-in-steps/SKILL.md) `antigravity/skills/do-in-steps`
-- [fix-tests](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/fix-tests/SKILL.md) `antigravity/skills/fix-tests`
-- [git-notes](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/git-notes/SKILL.md) `antigravity/skills/git-notes`
-- [git-worktrees](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/git-worktrees/SKILL.md) `antigravity/skills/git-worktrees`
-- [implement-task](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/implement-task/SKILL.md) `antigravity/skills/implement-task`
-- [judge-with-debate](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/judge-with-debate/SKILL.md) `antigravity/skills/judge-with-debate`
-- [judge](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/judge/SKILL.md) `antigravity/skills/judge`
-- [kaizen](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/kaizen/SKILL.md) `antigravity/skills/kaizen`
-- [launch-sub-agent](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/launch-sub-agent/SKILL.md) `antigravity/skills/launch-sub-agent`
-- [load-issues](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/load-issues/SKILL.md) `antigravity/skills/load-issues`
-- [load-pr-comments](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/load-pr-comments/SKILL.md) `antigravity/skills/load-pr-comments`
-- [memorize](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/memorize/SKILL.md) `antigravity/skills/memorize`
-- [multi-agent-patterns](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/multi-agent-patterns/SKILL.md) `antigravity/skills/multi-agent-patterns`
-- [plan-do-check-act](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/plan-do-check-act/SKILL.md) `antigravity/skills/plan-do-check-act`
-- [plan-task](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/plan-task/SKILL.md) `antigravity/skills/plan-task`
-- [prompt-engineering](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/prompt-engineering/SKILL.md) `antigravity/skills/prompt-engineering`
-- [propose-hypotheses](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/propose-hypotheses/SKILL.md) `antigravity/skills/propose-hypotheses`
-- [query](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/query/SKILL.md) `antigravity/skills/query`
-- [reflect](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/reflect/SKILL.md) `antigravity/skills/reflect`
-- [reset](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/reset/SKILL.md) `antigravity/skills/reset`
-- [resolve-fixed-pr-comments](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/resolve-fixed-pr-comments/SKILL.md) `antigravity/skills/resolve-fixed-pr-comments`
-- [review-local-changes](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/review-local-changes/SKILL.md) `antigravity/skills/review-local-changes`
-- [review-pr](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/review-pr/SKILL.md) `antigravity/skills/review-pr`
-- [root-cause-tracing](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/root-cause-tracing/SKILL.md) `antigravity/skills/root-cause-tracing`
-- [setup-arxiv-mcp](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/setup-arxiv-mcp/SKILL.md) `antigravity/skills/setup-arxiv-mcp`
-- [setup-codemap-cli](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/setup-codemap-cli/SKILL.md) `antigravity/skills/setup-codemap-cli`
-- [setup-context7-mcp](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/setup-context7-mcp/SKILL.md) `antigravity/skills/setup-context7-mcp`
-- [setup-serena-mcp](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/setup-serena-mcp/SKILL.md) `antigravity/skills/setup-serena-mcp`
-- [status](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/status/SKILL.md) `antigravity/skills/status`
-- [subagent-driven-development](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/subagent-driven-development/SKILL.md) `antigravity/skills/subagent-driven-development`
-- [test-coverage](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/test-coverage/SKILL.md) `antigravity/skills/test-coverage`
-- [test-driven-development](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/test-driven-development/SKILL.md) `antigravity/skills/test-driven-development`
-- [test-prompt](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/test-prompt/SKILL.md) `antigravity/skills/test-prompt`
-- [test-skill](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/test-skill/SKILL.md) `antigravity/skills/test-skill`
-- [thought-based-reasoning](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/thought-based-reasoning/SKILL.md) `antigravity/skills/thought-based-reasoning`
-- [traiage-review](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/traiage-review/SKILL.md) `antigravity/skills/traiage-review`
-- [tree-of-thoughts](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/tree-of-thoughts/SKILL.md) `antigravity/skills/tree-of-thoughts`
-- [update-docs](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/update-docs/SKILL.md) `antigravity/skills/update-docs`
-- [why](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/why/SKILL.md) `antigravity/skills/why`
-- [write-concisely](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/write-concisely/SKILL.md) `antigravity/skills/write-concisely`
-- [write-tests](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/antigravity/skills/write-tests/SKILL.md) `antigravity/skills/write-tests`
-- [agent-evaluation](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/customaize-agent/skills/agent-evaluation/SKILL.md) `plugins/customaize-agent/skills/agent-evaluation`
-- [apply-anthropic-skill-best-practices](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/customaize-agent/skills/apply-anthropic-skill-best-practices/SKILL.md) `plugins/customaize-agent/skills/apply-anthropic-skill-best-practices`
-- [context-engineering](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/customaize-agent/skills/context-engineering/SKILL.md) `plugins/customaize-agent/skills/context-engineering`
-- [create-agent](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/customaize-agent/skills/create-agent/SKILL.md) `plugins/customaize-agent/skills/create-agent`
-- [create-command](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/customaize-agent/skills/create-command/SKILL.md) `plugins/customaize-agent/skills/create-command`
-- [create-hook](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/customaize-agent/skills/create-hook/SKILL.md) `plugins/customaize-agent/skills/create-hook`
-- [create-rule](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/customaize-agent/skills/create-rule/SKILL.md) `plugins/customaize-agent/skills/create-rule`
-- [create-skill](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/customaize-agent/skills/create-skill/SKILL.md) `plugins/customaize-agent/skills/create-skill`
-- [create-workflow-command](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/customaize-agent/skills/create-workflow-command/SKILL.md) `plugins/customaize-agent/skills/create-workflow-command`
-- [prompt-engineering](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/customaize-agent/skills/prompt-engineering/SKILL.md) `plugins/customaize-agent/skills/prompt-engineering`
-- [test-prompt](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/customaize-agent/skills/test-prompt/SKILL.md) `plugins/customaize-agent/skills/test-prompt`
-- [test-skill](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/customaize-agent/skills/test-skill/SKILL.md) `plugins/customaize-agent/skills/test-skill`
-- [thought-based-reasoning](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/customaize-agent/skills/thought-based-reasoning/SKILL.md) `plugins/customaize-agent/skills/thought-based-reasoning`
-- [update-docs](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/docs/skills/update-docs/SKILL.md) `plugins/docs/skills/update-docs`
-- [write-concisely](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/docs/skills/write-concisely/SKILL.md) `plugins/docs/skills/write-concisely`
-- [actualize](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/fpf/skills/actualize/SKILL.md) `plugins/fpf/skills/actualize`
-- [decay](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/fpf/skills/decay/SKILL.md) `plugins/fpf/skills/decay`
-- [propose-hypotheses](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/fpf/skills/propose-hypotheses/SKILL.md) `plugins/fpf/skills/propose-hypotheses`
-- [query](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/fpf/skills/query/SKILL.md) `plugins/fpf/skills/query`
-- [reset](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/fpf/skills/reset/SKILL.md) `plugins/fpf/skills/reset`
-- [status](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/fpf/skills/status/SKILL.md) `plugins/fpf/skills/status`
-- [analyze-issue](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/git/skills/analyze-issue/SKILL.md) `plugins/git/skills/analyze-issue`
-- [attach-review-to-pr](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/git/skills/attach-review-to-pr/SKILL.md) `plugins/git/skills/attach-review-to-pr`
-- [commit](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/git/skills/commit/SKILL.md) `plugins/git/skills/commit`
-- [create-pr](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/git/skills/create-pr/SKILL.md) `plugins/git/skills/create-pr`
-- [git-notes](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/git/skills/git-notes/SKILL.md) `plugins/git/skills/git-notes`
-- [git-worktrees](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/git/skills/git-worktrees/SKILL.md) `plugins/git/skills/git-worktrees`
-- [load-issues](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/git/skills/load-issues/SKILL.md) `plugins/git/skills/load-issues`
-- [load-pr-comments](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/git/skills/load-pr-comments/SKILL.md) `plugins/git/skills/load-pr-comments`
-- [resolve-fixed-pr-comments](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/git/skills/resolve-fixed-pr-comments/SKILL.md) `plugins/git/skills/resolve-fixed-pr-comments`
-- [analyse-problem](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/kaizen/skills/analyse-problem/SKILL.md) `plugins/kaizen/skills/analyse-problem`
-- [analyse](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/kaizen/skills/analyse/SKILL.md) `plugins/kaizen/skills/analyse`
-- [cause-and-effect](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/kaizen/skills/cause-and-effect/SKILL.md) `plugins/kaizen/skills/cause-and-effect`
-- [kaizen](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/kaizen/skills/kaizen/SKILL.md) `plugins/kaizen/skills/kaizen`
-- [plan-do-check-act](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/kaizen/skills/plan-do-check-act/SKILL.md) `plugins/kaizen/skills/plan-do-check-act`
-- [root-cause-tracing](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/kaizen/skills/root-cause-tracing/SKILL.md) `plugins/kaizen/skills/root-cause-tracing`
-- [why](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/kaizen/skills/why/SKILL.md) `plugins/kaizen/skills/why`
-- [build-mcp](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/mcp/skills/build-mcp/SKILL.md) `plugins/mcp/skills/build-mcp`
-- [setup-arxiv-mcp](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/mcp/skills/setup-arxiv-mcp/SKILL.md) `plugins/mcp/skills/setup-arxiv-mcp`
-- [setup-codemap-cli](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/mcp/skills/setup-codemap-cli/SKILL.md) `plugins/mcp/skills/setup-codemap-cli`
-- [setup-context7-mcp](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/mcp/skills/setup-context7-mcp/SKILL.md) `plugins/mcp/skills/setup-context7-mcp`
-- [setup-serena-mcp](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/mcp/skills/setup-serena-mcp/SKILL.md) `plugins/mcp/skills/setup-serena-mcp`
-- [critique](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/reflexion/skills/critique/SKILL.md) `plugins/reflexion/skills/critique`
-- [memorize](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/reflexion/skills/memorize/SKILL.md) `plugins/reflexion/skills/memorize`
-- [reflect](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/reflexion/skills/reflect/SKILL.md) `plugins/reflexion/skills/reflect`
-- [review-local-changes](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/review/skills/review-local-changes/SKILL.md) `plugins/review/skills/review-local-changes`
-- [review-pr](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/review/skills/review-pr/SKILL.md) `plugins/review/skills/review-pr`
-- [traiage-review](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/review/skills/traiage-review/SKILL.md) `plugins/review/skills/traiage-review`
-- [do-and-judge](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/sadd/skills/do-and-judge/SKILL.md) `plugins/sadd/skills/do-and-judge`
-- [do-competitively](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/sadd/skills/do-competitively/SKILL.md) `plugins/sadd/skills/do-competitively`
-- [do-in-parallel](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/sadd/skills/do-in-parallel/SKILL.md) `plugins/sadd/skills/do-in-parallel`
-- [do-in-steps](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/sadd/skills/do-in-steps/SKILL.md) `plugins/sadd/skills/do-in-steps`
-- [judge-with-debate](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/sadd/skills/judge-with-debate/SKILL.md) `plugins/sadd/skills/judge-with-debate`
-- [judge](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/sadd/skills/judge/SKILL.md) `plugins/sadd/skills/judge`
-- [launch-sub-agent](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/sadd/skills/launch-sub-agent/SKILL.md) `plugins/sadd/skills/launch-sub-agent`
-- [multi-agent-patterns](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/sadd/skills/multi-agent-patterns/SKILL.md) `plugins/sadd/skills/multi-agent-patterns`
-- [subagent-driven-development](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/sadd/skills/subagent-driven-development/SKILL.md) `plugins/sadd/skills/subagent-driven-development`
-- [tree-of-thoughts](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/sadd/skills/tree-of-thoughts/SKILL.md) `plugins/sadd/skills/tree-of-thoughts`
-- [add-task](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/sdd/skills/add-task/SKILL.md) `plugins/sdd/skills/add-task`
-- [brainstorm](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/sdd/skills/brainstorm/SKILL.md) `plugins/sdd/skills/brainstorm`
-- [create-ideas](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/sdd/skills/create-ideas/SKILL.md) `plugins/sdd/skills/create-ideas`
-- [implement-task](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/sdd/skills/implement-task/SKILL.md) `plugins/sdd/skills/implement-task`
-- [plan-task](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/sdd/skills/plan-task/SKILL.md) `plugins/sdd/skills/plan-task`
-- [design-testing-strategy](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/tdd/skills/design-testing-strategy/SKILL.md) `plugins/tdd/skills/design-testing-strategy`
-- [fix-tests](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/tdd/skills/fix-tests/SKILL.md) `plugins/tdd/skills/fix-tests`
-- [test-coverage](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/tdd/skills/test-coverage/SKILL.md) `plugins/tdd/skills/test-coverage`
-- [test-driven-development](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/tdd/skills/test-driven-development/SKILL.md) `plugins/tdd/skills/test-driven-development`
-- [write-tests](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/plugins/tdd/skills/write-tests/SKILL.md) `plugins/tdd/skills/write-tests`
-- [actualize](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/actualize/SKILL.md) `skills/actualize`
-- [add-task](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/add-task/SKILL.md) `skills/add-task`
-- [agent-evaluation](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/agent-evaluation/SKILL.md) `skills/agent-evaluation`
-- [analyse-problem](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/analyse-problem/SKILL.md) `skills/analyse-problem`
-- [analyse](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/analyse/SKILL.md) `skills/analyse`
-- [analyze-issue](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/analyze-issue/SKILL.md) `skills/analyze-issue`
-- [apply-anthropic-skill-best-practices](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/apply-anthropic-skill-best-practices/SKILL.md) `skills/apply-anthropic-skill-best-practices`
-- [attach-review-to-pr](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/attach-review-to-pr/SKILL.md) `skills/attach-review-to-pr`
-- [brainstorm](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/brainstorm/SKILL.md) `skills/brainstorm`
-- [build-mcp](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/build-mcp/SKILL.md) `skills/build-mcp`
-- [cause-and-effect](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/cause-and-effect/SKILL.md) `skills/cause-and-effect`
-- [commit](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/commit/SKILL.md) `skills/commit`
-- [context-engineering](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/context-engineering/SKILL.md) `skills/context-engineering`
-- [create-agent](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/create-agent/SKILL.md) `skills/create-agent`
-- [create-command](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/create-command/SKILL.md) `skills/create-command`
-- [create-hook](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/create-hook/SKILL.md) `skills/create-hook`
-- [create-ideas](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/create-ideas/SKILL.md) `skills/create-ideas`
-- [create-pr](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/create-pr/SKILL.md) `skills/create-pr`
-- [create-rule](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/create-rule/SKILL.md) `skills/create-rule`
-- [create-skill](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/create-skill/SKILL.md) `skills/create-skill`
-- [create-workflow-command](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/create-workflow-command/SKILL.md) `skills/create-workflow-command`
-- [critique](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/critique/SKILL.md) `skills/critique`
-- [decay](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/decay/SKILL.md) `skills/decay`
-- [design-testing-strategy](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/design-testing-strategy/SKILL.md) `skills/design-testing-strategy`
-- [do-and-judge](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/do-and-judge/SKILL.md) `skills/do-and-judge`
-- [do-competitively](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/do-competitively/SKILL.md) `skills/do-competitively`
-- [do-in-parallel](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/do-in-parallel/SKILL.md) `skills/do-in-parallel`
-- [do-in-steps](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/do-in-steps/SKILL.md) `skills/do-in-steps`
-- [fix-tests](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/fix-tests/SKILL.md) `skills/fix-tests`
-- [git-notes](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/git-notes/SKILL.md) `skills/git-notes`
-- [git-worktrees](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/git-worktrees/SKILL.md) `skills/git-worktrees`
-- [implement-task](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/implement-task/SKILL.md) `skills/implement-task`
-- [judge-with-debate](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/judge-with-debate/SKILL.md) `skills/judge-with-debate`
-- [judge](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/judge/SKILL.md) `skills/judge`
-- [kaizen](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/kaizen/SKILL.md) `skills/kaizen`
-- [launch-sub-agent](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/launch-sub-agent/SKILL.md) `skills/launch-sub-agent`
-- [load-issues](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/load-issues/SKILL.md) `skills/load-issues`
-- [load-pr-comments](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/load-pr-comments/SKILL.md) `skills/load-pr-comments`
-- [memorize](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/memorize/SKILL.md) `skills/memorize`
-- [multi-agent-patterns](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/multi-agent-patterns/SKILL.md) `skills/multi-agent-patterns`
-- [plan-do-check-act](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/plan-do-check-act/SKILL.md) `skills/plan-do-check-act`
-- [plan-task](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/plan-task/SKILL.md) `skills/plan-task`
-- [prompt-engineering](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/prompt-engineering/SKILL.md) `skills/prompt-engineering`
-- [propose-hypotheses](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/propose-hypotheses/SKILL.md) `skills/propose-hypotheses`
-- [query](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/query/SKILL.md) `skills/query`
-- [reflect](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/reflect/SKILL.md) `skills/reflect`
-- [reset](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/reset/SKILL.md) `skills/reset`
-- [resolve-fixed-pr-comments](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/resolve-fixed-pr-comments/SKILL.md) `skills/resolve-fixed-pr-comments`
-- [review-local-changes](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/review-local-changes/SKILL.md) `skills/review-local-changes`
-- [review-pr](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/review-pr/SKILL.md) `skills/review-pr`
-- [root-cause-tracing](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/root-cause-tracing/SKILL.md) `skills/root-cause-tracing`
-- [setup-arxiv-mcp](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/setup-arxiv-mcp/SKILL.md) `skills/setup-arxiv-mcp`
-- [setup-codemap-cli](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/setup-codemap-cli/SKILL.md) `skills/setup-codemap-cli`
-- [setup-context7-mcp](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/setup-context7-mcp/SKILL.md) `skills/setup-context7-mcp`
-- [setup-serena-mcp](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/setup-serena-mcp/SKILL.md) `skills/setup-serena-mcp`
-- [status](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/status/SKILL.md) `skills/status`
-- [subagent-driven-development](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/subagent-driven-development/SKILL.md) `skills/subagent-driven-development`
-- [test-coverage](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/test-coverage/SKILL.md) `skills/test-coverage`
-- [test-driven-development](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/test-driven-development/SKILL.md) `skills/test-driven-development`
-- [test-prompt](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/test-prompt/SKILL.md) `skills/test-prompt`
-- [test-skill](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/test-skill/SKILL.md) `skills/test-skill`
-- [thought-based-reasoning](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/thought-based-reasoning/SKILL.md) `skills/thought-based-reasoning`
-- [traiage-review](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/traiage-review/SKILL.md) `skills/traiage-review`
-- [tree-of-thoughts](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/tree-of-thoughts/SKILL.md) `skills/tree-of-thoughts`
-- [update-docs](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/update-docs/SKILL.md) `skills/update-docs`
-- [why](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/why/SKILL.md) `skills/why`
-- [write-concisely](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/write-concisely/SKILL.md) `skills/write-concisely`
-- [write-tests](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/write-tests/SKILL.md) `skills/write-tests`
+- [actualize](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/actualize/SKILL.md) `skills/actualize` (3 copies): Reconcile the project's FPF state with recent repository changes
+- [add-task](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/add-task/SKILL.md) `skills/add-task` (3 copies): creates draft task file in .specs/tasks/draft/ with original user intent
+- [agent-evaluation](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/agent-evaluation/SKILL.md) `skills/agent-evaluation` (3 copies): Evaluate and improve Claude Code commands, skills, and agents. Use when testing prompt effectiveness, validating contex…
+- [analyse-problem](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/analyse-problem/SKILL.md) `skills/analyse-problem` (3 copies): Comprehensive A3 one-page problem analysis with root cause and action plan
+- [analyse](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/analyse/SKILL.md) `skills/analyse` (3 copies): Auto-selects best Kaizen method (Gemba Walk, Value Stream, or Muda) for target
+- [analyze-issue](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/analyze-issue/SKILL.md) `skills/analyze-issue` (3 copies): Analyze a GitHub issue and create a detailed technical specification
+- [apply-anthropic-skill-best-practices](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/apply-anthropic-skill-best-practices/SKILL.md) `skills/apply-anthropic-skill-best-practices` (3 copies): Comprehensive guide for skill development based on Anthropic's official best practices - use for complex skills requiri…
+- [attach-review-to-pr](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/attach-review-to-pr/SKILL.md) `skills/attach-review-to-pr` (3 copies): Add line-specific review comments to pull requests using GitHub CLI API
+- [brainstorm](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/brainstorm/SKILL.md) `skills/brainstorm` (3 copies): Use when creating or developing, before writing code or implementation plans - refines rough ideas into fully-formed de…
+- [build-mcp](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/build-mcp/SKILL.md) `skills/build-mcp` (3 copies): Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external service…
+- [cause-and-effect](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/cause-and-effect/SKILL.md) `skills/cause-and-effect` (3 copies): Systematic Fishbone analysis exploring problem causes across six categories
+- [commit](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/commit/SKILL.md) `skills/commit` (3 copies): Create well-formatted commits with conventional commit messages and emoji
+- [context-engineering](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/context-engineering/SKILL.md) `skills/context-engineering` (3 copies): Understand the components, mechanics, and constraints of context in agent systems. Use when writing, editing, or optimi…
+- [create-agent](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/create-agent/SKILL.md) `skills/create-agent` (3 copies): Comprehensive guide for creating Claude Code agents with proper structure, triggering conditions, system prompts, and v…
+- [create-command](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/create-command/SKILL.md) `skills/create-command` (3 copies): Interactive assistant for creating new Claude commands with proper structure, patterns, and MCP tool integration
+- [create-hook](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/create-hook/SKILL.md) `skills/create-hook` (3 copies): Create and configure git hooks with intelligent project analysis, suggestions, and automated testing
+- [create-ideas](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/create-ideas/SKILL.md) `skills/create-ideas` (3 copies): Generate ideas in one shot using creative sampling
+- [create-pr](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/create-pr/SKILL.md) `skills/create-pr` (3 copies): Create pull requests using GitHub CLI with proper templates and formatting
+- [create-rule](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/create-rule/SKILL.md) `skills/create-rule` (3 copies): Use when found gap or repetative issue, that produced by you or implemenataion agent. Esentially use it each time when…
+- [create-skill](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/create-skill/SKILL.md) `skills/create-skill` (3 copies): Guide for creating effective skills. This command should be used when users want to create a new skill (or update an ex…
+- [create-workflow-command](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/create-workflow-command/SKILL.md) `skills/create-workflow-command` (3 copies): Create a workflow command that orchestrates multi-step execution through sub-agents with file-based task prompts
+- [critique](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/critique/SKILL.md) `skills/critique` (3 copies): Comprehensive multi-perspective review using specialized judges with debate and consensus building
+- [decay](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/decay/SKILL.md) `skills/decay` (3 copies): Manage evidence freshness by identifying stale decisions and providing governance actions
+- [design-testing-strategy](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/design-testing-strategy/SKILL.md) `skills/design-testing-strategy` (3 copies): Use before writing any type of tests. Distills 14 industry sources into deterministic decision gates, schemas, and work…
+- [do-and-judge](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/do-and-judge/SKILL.md) `skills/do-and-judge` (3 copies): Execute a task with sub-agent implementation and LLM-as-a-judge verification with automatic retry loop
+- [do-competitively](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/do-competitively/SKILL.md) `skills/do-competitively` (3 copies): Execute tasks through competitive multi-agent generation, meta-judge evaluation specification, multi-judge evaluation,…
+- [do-in-parallel](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/do-in-parallel/SKILL.md) `skills/do-in-parallel` (3 copies): Run independent tasks concurrently across multiple files or targets using parallel sub-agents, with per-task model sele…
+- [do-in-steps](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/do-in-steps/SKILL.md) `skills/do-in-steps` (3 copies): Execute one complex task as ordered, dependent steps run sequentially, passing context from each step to the next, with…
+- [fix-tests](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/fix-tests/SKILL.md) `skills/fix-tests` (3 copies): Systematically fix all failing tests after business logic changes or refactoring
+- [git-notes](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/git-notes/SKILL.md) `skills/git-notes` (3 copies): Use when adding metadata to commits without changing history, tracking review status, test results, code quality annota…
+- [git-worktrees](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/git-worktrees/SKILL.md) `skills/git-worktrees` (3 copies): Use when working on multiple branches simultaneously, context switching without stashing, reviewing PRs while developin…
+- [implement-task](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/implement-task/SKILL.md) `skills/implement-task` (3 copies): Implement a task step by step with automated LLM-as-Judge verification at the end of each phase
+- [judge-with-debate](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/judge-with-debate/SKILL.md) `skills/judge-with-debate` (3 copies): Evaluate solutions through multi-round debate between independent judges until consensus
+- [judge](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/judge/SKILL.md) `skills/judge` (3 copies): Launch a meta-judge then a judge sub-agent to evaluate results produced in the current conversation
+- [kaizen](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/kaizen/SKILL.md) `skills/kaizen` (3 copies): Use when Code implementation and refactoring, architecturing or designing systems, process and workflow improvements, e…
+- [launch-sub-agent](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/launch-sub-agent/SKILL.md) `skills/launch-sub-agent` (3 copies): Launch an intelligent sub-agent with automatic model selection based on task complexity, specialized agent matching, Ze…
+- [load-issues](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/load-issues/SKILL.md) `skills/load-issues` (3 copies): Load all open issues from GitHub and save them as markdown files
+- [load-pr-comments](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/load-pr-comments/SKILL.md) `skills/load-pr-comments` (3 copies): Use to load open/unresolved PR review comments then aggregate them as tasks in .specs/comments/*.md for parallel agents…
+- [memorize](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/memorize/SKILL.md) `skills/memorize` (3 copies): Curates insights from reflections and critiques into CLAUDE.md using Agentic Context Engineering
+- [multi-agent-patterns](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/multi-agent-patterns/SKILL.md) `skills/multi-agent-patterns` (3 copies): Design multi-agent architectures for complex tasks. Use when single-agent context limits are exceeded, when tasks decom…
+- [plan-do-check-act](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/plan-do-check-act/SKILL.md) `skills/plan-do-check-act` (3 copies): Iterative PDCA cycle for systematic experimentation and continuous improvement
+- [plan-task](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/plan-task/SKILL.md) `skills/plan-task` (3 copies): Refine a draft task specification into a fully planned, implementation-ready task with acceptance criteria, architectur…
+- [prompt-engineering](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/prompt-engineering/SKILL.md) `skills/prompt-engineering` (3 copies): Use this skill when you writing commands, hooks, skills for Agent, or prompts for sub agents or any other LLM interacti…
+- [propose-hypotheses](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/propose-hypotheses/SKILL.md) `skills/propose-hypotheses` (3 copies): Execute complete FPF cycle from hypothesis generation to decision
+- [query](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/query/SKILL.md) `skills/query` (3 copies): Search the FPF knowledge base and display hypothesis details with assurance information
+- [reflect](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/reflect/SKILL.md) `skills/reflect` (3 copies): Reflect on previus response and output, based on Self-refinement framework for iterative improvement with complexity tr…
+- [reset](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/reset/SKILL.md) `skills/reset` (3 copies): Reset the FPF reasoning cycle to start fresh
+- [resolve-fixed-pr-comments](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/resolve-fixed-pr-comments/SKILL.md) `skills/resolve-fixed-pr-comments` (3 copies): Verify what PR review comments have been addressed (committed/pushed OR uncommitted local changes) and resolve the thre…
+- [review-local-changes](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/review-local-changes/SKILL.md) `skills/review-local-changes` (3 copies): Review your local uncommitted working-tree changes (git diff plus untracked files) and return actionable improvement su…
+- [review-pr](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/review-pr/SKILL.md) `skills/review-pr` (3 copies): Review an existing GitHub pull request and post inline review comments on its diff. Use when the changes are on an open…
+- [root-cause-tracing](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/root-cause-tracing/SKILL.md) `skills/root-cause-tracing` (3 copies): Use when errors occur deep in execution and you need to trace back to find the original trigger - systematically traces…
+- [setup-arxiv-mcp](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/setup-arxiv-mcp/SKILL.md) `skills/setup-arxiv-mcp` (3 copies): Guide for setup arXiv paper search MCP server using Docker MCP
+- [setup-codemap-cli](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/setup-codemap-cli/SKILL.md) `skills/setup-codemap-cli` (3 copies): Guide for setup Codemap CLI for intelligent codebase visualization and navigation
+- [setup-context7-mcp](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/setup-context7-mcp/SKILL.md) `skills/setup-context7-mcp` (3 copies): Guide for setup Context7 MCP server to load documentation for specific technologies.
+- [setup-serena-mcp](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/setup-serena-mcp/SKILL.md) `skills/setup-serena-mcp` (3 copies): Guide for setup Serena MCP server for semantic code retrieval and editing capabilities
+- [status](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/status/SKILL.md) `skills/status` (3 copies): Display the current state of the FPF knowledge base
+- [subagent-driven-development](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/subagent-driven-development/SKILL.md) `skills/subagent-driven-development` (3 copies): Use when executing implementation plans with independent tasks in the current session or facing 3+ independent issues t…
+- [test-coverage](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/test-coverage/SKILL.md) `skills/test-coverage` (3 copies): Use after writing tests to assess coverage quality across structural, mutation, requirements, and API/integration dimen…
+- [test-driven-development](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/test-driven-development/SKILL.md) `skills/test-driven-development` (3 copies): Use when implementing any feature or bugfix, before writing implementation code - write the test first, watch it fail,…
+- [test-prompt](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/test-prompt/SKILL.md) `skills/test-prompt` (3 copies): Use when creating or editing any prompt (commands, hooks, skills, subagent instructions) to verify it produces desired…
+- [test-skill](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/test-skill/SKILL.md) `skills/test-skill` (3 copies): Use when creating or editing skills, before deployment, to verify they work under pressure and resist rationalization -…
+- [thought-based-reasoning](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/thought-based-reasoning/SKILL.md) `skills/thought-based-reasoning` (3 copies): Use when tackling complex reasoning tasks requiring step-by-step logic, multi-step arithmetic, commonsense reasoning, s…
+- [traiage-review](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/traiage-review/SKILL.md) `skills/traiage-review` (3 copies): This skill should be used when need prioritize what changed code in repository human must review.
+- [tree-of-thoughts](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/tree-of-thoughts/SKILL.md) `skills/tree-of-thoughts` (3 copies): Execute tasks through systematic exploration, pruning, and expansion using Tree of Thoughts methodology with meta-judge…
+- [update-docs](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/update-docs/SKILL.md) `skills/update-docs` (3 copies): Update and maintain project documentation for local code changes using multi-agent workflow with tech-writer agents. Co…
+- [why](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/why/SKILL.md) `skills/why` (3 copies): Iterative Five Whys root cause analysis drilling from symptoms to fundamentals
+- [write-concisely](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/write-concisely/SKILL.md) `skills/write-concisely` (3 copies): Apply writing rules to any documentation that humans will read. Makes your writing clearer, stronger, and more professi…
+- [write-tests](https://github.com/NeoLabHQ/context-engineering-kit/blob/master/skills/write-tests/SKILL.md) `skills/write-tests` (3 copies): Add missing test coverage for your local code changes by generating new test files (covers uncommitted and untracked ch…
 
 ## [codeaholicguy/ai-devkit](https://github.com/codeaholicguy/ai-devkit)
 
@@ -2190,37 +1607,37 @@ _Hand-crafted Claude Code Skills focused on improving agent results quality. Com
 
 _The control plane for AI coding agents._
 
-- [agent-communication](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/agent-communication/SKILL.md) `skills/agent-communication`
-- [agent-management](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/agent-management/SKILL.md) `skills/agent-management`
-- [agent-orchestration](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/agent-orchestration/SKILL.md) `skills/agent-orchestration`
-- [ai-devkit-setup](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/ai-devkit-setup/SKILL.md) `skills/ai-devkit-setup`
-- [brainstorm](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/brainstorm/SKILL.md) `skills/brainstorm`
-- [changelog](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/changelog/SKILL.md) `skills/changelog`
-- [dev-commit](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-commit/SKILL.md) `skills/dev-commit`
-- [dev-debug](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-debug/SKILL.md) `skills/dev-debug`
-- [dev-design](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-design/SKILL.md) `skills/dev-design`
-- [dev-implementation](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-implementation/SKILL.md) `skills/dev-implementation`
-- [dev-lifecycle](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-lifecycle/SKILL.md) `skills/dev-lifecycle`
-- [dev-planning](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-planning/SKILL.md) `skills/dev-planning`
-- [dev-pr](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-pr/SKILL.md) `skills/dev-pr`
-- [dev-refactor](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-refactor/SKILL.md) `skills/dev-refactor`
-- [dev-requirements](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-requirements/SKILL.md) `skills/dev-requirements`
-- [dev-retro](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-retro/SKILL.md) `skills/dev-retro`
-- [dev-review](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-review/SKILL.md) `skills/dev-review`
-- [dev-simplify](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-simplify/SKILL.md) `skills/dev-simplify`
-- [dev-smoke](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-smoke/SKILL.md) `skills/dev-smoke`
-- [dev-testing](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-testing/SKILL.md) `skills/dev-testing`
-- [dev-worktree](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-worktree/SKILL.md) `skills/dev-worktree`
-- [document-code](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/document-code/SKILL.md) `skills/document-code`
-- [memory](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/memory/SKILL.md) `skills/memory`
-- [remote-from-slack](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/remote-from-slack/SKILL.md) `skills/remote-from-slack`
-- [remote-from-telegram](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/remote-from-telegram/SKILL.md) `skills/remote-from-telegram`
-- [security-review](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/security-review/SKILL.md) `skills/security-review`
-- [session-compact](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/session-compact/SKILL.md) `skills/session-compact`
-- [task](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/task/SKILL.md) `skills/task`
-- [tdd](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/tdd/SKILL.md) `skills/tdd`
-- [technical-writer](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/technical-writer/SKILL.md) `skills/technical-writer`
-- [verify](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/verify/SKILL.md) `skills/verify`
+- [agent-communication](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/agent-communication/SKILL.md) `skills/agent-communication`: AI DevKit · Exchange information with active Codex, Claude Code, and other AI agents using ai-devkit agent list, detail…
+- [agent-management](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/agent-management/SKILL.md) `skills/agent-management`: AI DevKit · Manage running AI agents with ai-devkit agent commands. Use when an agent needs to identify itself, list ag…
+- [agent-orchestration](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/agent-orchestration/SKILL.md) `skills/agent-orchestration`: AI DevKit · Supervise multi-agent workflows over repeated passes: poll progress, unblock waiting agents, coordinate dep…
+- [ai-devkit-setup](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/ai-devkit-setup/SKILL.md) `skills/ai-devkit-setup`: AI DevKit · Check local AI DevKit readiness and run setup only when status shows onboarding or harness integration gaps.
+- [brainstorm](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/brainstorm/SKILL.md) `skills/brainstorm`: AI DevKit · Use when the user asks to brainstorm, ideate, generate ideas, expand options, challenge ideas, pressure-tes…
+- [changelog](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/changelog/SKILL.md) `skills/changelog`: AI DevKit · Update CHANGELOG.md Unreleased items from git commits since the latest release. Use when users ask to updat…
+- [dev-commit](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-commit/SKILL.md) `skills/dev-commit`: AI DevKit · Safe git commit workflow for AI coding agents. Use when the user asks to commit, prepare a commit, stage ch…
+- [dev-debug](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-debug/SKILL.md) `skills/dev-debug`: AI DevKit · Guide structured debugging before code changes by clarifying expected behavior, reproducing issues, identif…
+- [dev-design](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-design/SKILL.md) `skills/dev-design`: AI DevKit · Design phase guidance for reviewing feature design against requirements. Use when the user wants to validat…
+- [dev-implementation](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-implementation/SKILL.md) `skills/dev-implementation`: AI DevKit · Implementation phase guidance for executing feature plans and checking implementation against design. Use w…
+- [dev-lifecycle](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-lifecycle/SKILL.md) `skills/dev-lifecycle`: AI DevKit · Orchestrator for structured SDLC phase skills. Use when the user wants to run the full lifecycle or choose…
+- [dev-planning](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-planning/SKILL.md) `skills/dev-planning`: AI DevKit · Planning phase guidance for creating and reconciling feature task plans. Use when the user wants to create…
+- [dev-pr](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-pr/SKILL.md) `skills/dev-pr`: AI DevKit · Publish a ready feature branch for review. Use when the user wants to sync, push, and open or update a code…
+- [dev-refactor](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-refactor/SKILL.md) `skills/dev-refactor`: AI DevKit · Systematic structural or multi-file refactors across any stack while preserving behavior and public contrac…
+- [dev-requirements](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-requirements/SKILL.md) `skills/dev-requirements`: AI DevKit · Requirements phase guidance for starting features and reviewing requirements. Use when the user wants to ca…
+- [dev-retro](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-retro/SKILL.md) `skills/dev-retro`: AI DevKit · Run an evidence-based retrospective on finished work (feature, session, incident) and turn friction into du…
+- [dev-review](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-review/SKILL.md) `skills/dev-review`: AI DevKit · Final code review phase guidance for holistic pre-push review. Use when the user wants code review, final l…
+- [dev-simplify](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-simplify/SKILL.md) `skills/dev-simplify`: AI DevKit · Analyze and simplify existing implementations to reduce complexity, improve maintainability, and enhance sc…
+- [dev-smoke](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-smoke/SKILL.md) `skills/dev-smoke`: AI DevKit · Smoke-test the user flows a change affects (CLI, API, UI) end to end with a disposable sandboxed script aga…
+- [dev-testing](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-testing/SKILL.md) `skills/dev-testing`: AI DevKit · Testing phase guidance for adding and validating feature test coverage. Use when the user wants to write te…
+- [dev-worktree](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/dev-worktree/SKILL.md) `skills/dev-worktree`: AI DevKit · Worktree setup and resume guidance for isolated feature work. Use when starting, resuming, switching, or ve…
+- [document-code](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/document-code/SKILL.md) `skills/document-code`: AI DevKit · Document a code entry point with structured analysis, dependency mapping, and saved knowledge docs. Use whe…
+- [memory](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/memory/SKILL.md) `skills/memory`: AI DevKit · Use the memory CLI as a durable knowledge layer. Search before non-trivial work, store verified reusable kn…
+- [remote-from-slack](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/remote-from-slack/SKILL.md) `skills/remote-from-slack`: AI DevKit · Connect the current agent session to an available Slack channel bridge.
+- [remote-from-telegram](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/remote-from-telegram/SKILL.md) `skills/remote-from-telegram`: AI DevKit · Connect the current agent session to an available Telegram channel bridge.
+- [security-review](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/security-review/SKILL.md) `skills/security-review`: AI DevKit · Review code, skills, and prompts for security vulnerabilities — OWASP Top 10, prompt injection, business lo…
+- [session-compact](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/session-compact/SKILL.md) `skills/session-compact`: AI DevKit · Compact a historical AI coding session with Jev when context is long, work is handed off or resumed, or dur…
+- [task](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/task/SKILL.md) `skills/task`: AI DevKit · Track dev-lifecycle / dev-debug progress on a durable task with the ai-devkit task CLI. Use to record phase…
+- [tdd](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/tdd/SKILL.md) `skills/tdd`: AI DevKit · Test-driven development — write a failing test before writing production code. Use when implementing new fu…
+- [technical-writer](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/technical-writer/SKILL.md) `skills/technical-writer`: AI DevKit · Review and improve documentation for novice users. Use when users ask to review docs, improve documentation…
+- [verify](https://github.com/codeaholicguy/ai-devkit/blob/main/skills/verify/SKILL.md) `skills/verify`: AI DevKit · Enforce evidence-based completion claims — require fresh command output before reporting success. Use when…
 
 ## [michaelshimeles/rstack](https://github.com/michaelshimeles/rstack)
 
@@ -2228,421 +1645,10 @@ _The control plane for AI coding agents._
 
 _Agent skills and an AGENTS.md workflow template — isolate in worktrees, build to a service layer, prove with evidence, ship with before/after proof and Greptile review loops. For Claude Code, Cursor,…_
 
-- [before-and-after](https://github.com/michaelshimeles/rstack/blob/main/before-and-after/SKILL.md) `before-and-after`
-- [code-structure](https://github.com/michaelshimeles/rstack/blob/main/code-structure/SKILL.md) `code-structure`
-- [evidence-driven-testing](https://github.com/michaelshimeles/rstack/blob/main/evidence-driven-testing/SKILL.md) `evidence-driven-testing`
-- [greploop-apps](https://github.com/michaelshimeles/rstack/blob/main/greploop-apps/SKILL.md) `greploop-apps`
-- [greploop](https://github.com/michaelshimeles/rstack/blob/main/greploop/SKILL.md) `greploop`
-- [new-feature](https://github.com/michaelshimeles/rstack/blob/main/new-feature/SKILL.md) `new-feature`
-- [unslop](https://github.com/michaelshimeles/rstack/blob/main/unslop/SKILL.md) `unslop`
-
-## [daymade/claude-code-skills](https://github.com/daymade/claude-code-skills)
-
-1.6k stars, 131 skills, MIT
-
-_Professional Claude Code skills marketplace featuring production-ready skills for enhanced development workflows._
-
-- [agent-message](https://github.com/daymade/claude-code-skills/blob/main/agent-message/SKILL.md) `agent-message`
-- [ai-quota-calibrator](https://github.com/daymade/claude-code-skills/blob/main/ai-quota-calibrator/SKILL.md) `ai-quota-calibrator`
-- [app-evolver](https://github.com/daymade/claude-code-skills/blob/main/app-evolver/SKILL.md) `app-evolver`
-- [auto-repo-setup](https://github.com/daymade/claude-code-skills/blob/main/auto-repo-setup/SKILL.md) `auto-repo-setup`
-- [bilibili-source](https://github.com/daymade/claude-code-skills/blob/main/bilibili-source/SKILL.md) `bilibili-source`
-- [cli-demo-generator](https://github.com/daymade/claude-code-skills/blob/main/cli-demo-generator/SKILL.md) `cli-demo-generator`
-- [cloudflare-troubleshooting](https://github.com/daymade/claude-code-skills/blob/main/cloudflare-troubleshooting/SKILL.md) `cloudflare-troubleshooting`
-- [competitors-analysis](https://github.com/daymade/claude-code-skills/blob/main/competitors-analysis/SKILL.md) `competitors-analysis`
-- [cookie-copy](https://github.com/daymade/claude-code-skills/blob/main/cookie-copy/SKILL.md) `cookie-copy`
-- [data-analysis-discipline](https://github.com/daymade/claude-code-skills/blob/main/data-analysis-discipline/SKILL.md) `data-analysis-discipline`
-- [data-visualization-discipline](https://github.com/daymade/claude-code-skills/blob/main/data-visualization-discipline/SKILL.md) `data-visualization-discipline`
-- [asr-transcribe-to-text](https://github.com/daymade/claude-code-skills/blob/main/daymade-audio/asr-transcribe-to-text/SKILL.md) `daymade-audio/asr-transcribe-to-text`
-- [audio-router](https://github.com/daymade/claude-code-skills/blob/main/daymade-audio/audio-router/SKILL.md) `daymade-audio/audio-router`
-- [meeting-minutes-taker](https://github.com/daymade/claude-code-skills/blob/main/daymade-audio/meeting-minutes-taker/SKILL.md) `daymade-audio/meeting-minutes-taker`
-- [stepfun-asr](https://github.com/daymade/claude-code-skills/blob/main/daymade-audio/stepfun-asr/SKILL.md) `daymade-audio/stepfun-asr`
-- [stepfun-tts](https://github.com/daymade/claude-code-skills/blob/main/daymade-audio/stepfun-tts/SKILL.md) `daymade-audio/stepfun-tts`
-- [transcript-fixer](https://github.com/daymade/claude-code-skills/blob/main/daymade-audio/transcript-fixer/SKILL.md) `daymade-audio/transcript-fixer`
-- [agent-web-search-setup](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/agent-web-search-setup/SKILL.md) `daymade-claude-code/agent-web-search-setup`
-- [claude-code-hooks](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/claude-code-hooks/SKILL.md) `daymade-claude-code/claude-code-hooks`
-- [claude-code-ops-router](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/claude-code-ops-router/SKILL.md) `daymade-claude-code/claude-code-ops-router`
-- [claude-code-permission-triage](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/claude-code-permission-triage/SKILL.md) `daymade-claude-code/claude-code-permission-triage`
-- [claude-code-ping-start-5h-quota](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/claude-code-ping-start-5h-quota/SKILL.md) `daymade-claude-code/claude-code-ping-start-5h-quota`
-- [claude-export-txt-better](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/claude-export-txt-better/SKILL.md) `daymade-claude-code/claude-export-txt-better`
-- [claude-md-progressive-disclosurer](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/claude-md-progressive-disclosurer/SKILL.md) `daymade-claude-code/claude-md-progressive-disclosurer`
-- [claude-migrate-memory-to-doc](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/claude-migrate-memory-to-doc/SKILL.md) `daymade-claude-code/claude-migrate-memory-to-doc`
-- [claude-skills-troubleshooting](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/claude-skills-troubleshooting/SKILL.md) `daymade-claude-code/claude-skills-troubleshooting`
-- [claude-switch-models-setup](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/claude-switch-models-setup/SKILL.md) `daymade-claude-code/claude-switch-models-setup`
-- [claude-usage-analyst](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/claude-usage-analyst/SKILL.md) `daymade-claude-code/claude-usage-analyst`
-- [continue-claude-code-work](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/continue-claude-code-work/SKILL.md) `daymade-claude-code/continue-claude-code-work`
-- [continue-codex-work](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/continue-codex-work/SKILL.md) `daymade-claude-code/continue-codex-work`
-- [local-conversation-history](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/local-conversation-history/SKILL.md) `daymade-claude-code/local-conversation-history`
-- [marketplace-dev](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/marketplace-dev/SKILL.md) `daymade-claude-code/marketplace-dev`
-- [prior-work-retrieval](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/prior-work-retrieval/SKILL.md) `daymade-claude-code/prior-work-retrieval`
-- [read-claude-code-history](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/read-claude-code-history/SKILL.md) `daymade-claude-code/read-claude-code-history`
-- [read-claude-web-conversation](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/read-claude-web-conversation/SKILL.md) `daymade-claude-code/read-claude-web-conversation`
-- [read-codex-history](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/read-codex-history/SKILL.md) `daymade-claude-code/read-codex-history`
-- [statusline-generator](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/statusline-generator/SKILL.md) `daymade-claude-code/statusline-generator`
-- [tech-selection](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/tech-selection/SKILL.md) `daymade-claude-code/tech-selection`
-- [terminal-screenshot](https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/terminal-screenshot/SKILL.md) `daymade-claude-code/terminal-screenshot`
-- [codex-1m-context-window-setup](https://github.com/daymade/claude-code-skills/blob/main/daymade-codex/codex-1m-context-window-setup/SKILL.md) `daymade-codex/codex-1m-context-window-setup`
-- [codex-image-gallery](https://github.com/daymade/claude-code-skills/blob/main/daymade-codex/codex-image-gallery/SKILL.md) `daymade-codex/codex-image-gallery`
-- [design-style-picker](https://github.com/daymade/claude-code-skills/blob/main/daymade-codex/design-style-picker/SKILL.md) `daymade-codex/design-style-picker`
-- [interaction-design-board](https://github.com/daymade/claude-code-skills/blob/main/daymade-codex/interaction-design-board/SKILL.md) `daymade-codex/interaction-design-board`
-- [local-codex](https://github.com/daymade/claude-code-skills/blob/main/daymade-codex/local-codex/SKILL.md) `daymade-codex/local-codex`
-- [doc-to-markdown](https://github.com/daymade/claude-code-skills/blob/main/daymade-docs/doc-to-markdown/SKILL.md) `daymade-docs/doc-to-markdown`
-- [docs-cleaner](https://github.com/daymade/claude-code-skills/blob/main/daymade-docs/docs-cleaner/SKILL.md) `daymade-docs/docs-cleaner`
-- [docs-router](https://github.com/daymade/claude-code-skills/blob/main/daymade-docs/docs-router/SKILL.md) `daymade-docs/docs-router`
-- [docx-creator](https://github.com/daymade/claude-code-skills/blob/main/daymade-docs/docx-creator/SKILL.md) `daymade-docs/docx-creator`
-- [excel-automation](https://github.com/daymade/claude-code-skills/blob/main/daymade-docs/excel-automation/SKILL.md) `daymade-docs/excel-automation`
-- [mermaid-tools](https://github.com/daymade/claude-code-skills/blob/main/daymade-docs/mermaid-tools/SKILL.md) `daymade-docs/mermaid-tools`
-- [pdf-creator](https://github.com/daymade/claude-code-skills/blob/main/daymade-docs/pdf-creator/SKILL.md) `daymade-docs/pdf-creator`
-- [pdf-to-html](https://github.com/daymade/claude-code-skills/blob/main/daymade-docs/pdf-to-html/SKILL.md) `daymade-docs/pdf-to-html`
-- [photo-to-scanned-pdf](https://github.com/daymade/claude-code-skills/blob/main/daymade-docs/photo-to-scanned-pdf/SKILL.md) `daymade-docs/photo-to-scanned-pdf`
-- [ppt-creator](https://github.com/daymade/claude-code-skills/blob/main/daymade-docs/ppt-creator/SKILL.md) `daymade-docs/ppt-creator`
-- [read-docx-review](https://github.com/daymade/claude-code-skills/blob/main/daymade-docs/read-docx-review/SKILL.md) `daymade-docs/read-docx-review`
-- [ashare-news-fetcher](https://github.com/daymade/claude-code-skills/blob/main/daymade-financial/ashare-news-fetcher/SKILL.md) `daymade-financial/ashare-news-fetcher`
-- [benchmark-due-diligence](https://github.com/daymade/claude-code-skills/blob/main/daymade-financial/benchmark-due-diligence/SKILL.md) `daymade-financial/benchmark-due-diligence`
-- [bigdata-skill](https://github.com/daymade/claude-code-skills/blob/main/daymade-financial/bigdata-skill/SKILL.md) `daymade-financial/bigdata-skill`
-- [daymade-sector-research](https://github.com/daymade/claude-code-skills/blob/main/daymade-financial/daymade-sector-research/SKILL.md) `daymade-financial/daymade-sector-research`
-- [devils-advocate](https://github.com/daymade/claude-code-skills/blob/main/daymade-financial/devils-advocate/SKILL.md) `daymade-financial/devils-advocate`
-- [financial-data-collector](https://github.com/daymade/claude-code-skills/blob/main/daymade-financial/financial-data-collector/SKILL.md) `daymade-financial/financial-data-collector`
-- [financial-router](https://github.com/daymade/claude-code-skills/blob/main/daymade-financial/financial-router/SKILL.md) `daymade-financial/financial-router`
-- [gangtise-copilot](https://github.com/daymade/claude-code-skills/blob/main/daymade-financial/gangtise-copilot/SKILL.md) `daymade-financial/gangtise-copilot`
-- [pharma-daily-report](https://github.com/daymade/claude-code-skills/blob/main/daymade-financial/pharma-daily-report/SKILL.md) `daymade-financial/pharma-daily-report`
-- [capture-screen](https://github.com/daymade/claude-code-skills/blob/main/daymade-macos/capture-screen/SKILL.md) `daymade-macos/capture-screen`
-- [developing-ios-apps](https://github.com/daymade/claude-code-skills/blob/main/daymade-macos/developing-ios-apps/SKILL.md) `daymade-macos/developing-ios-apps`
-- [macos-cleaner](https://github.com/daymade/claude-code-skills/blob/main/daymade-macos/macos-cleaner/SKILL.md) `daymade-macos/macos-cleaner`
-- [macos-load-doctor](https://github.com/daymade/claude-code-skills/blob/main/daymade-macos/macos-load-doctor/SKILL.md) `daymade-macos/macos-load-doctor`
-- [macos-permissions](https://github.com/daymade/claude-code-skills/blob/main/daymade-macos/macos-permissions/SKILL.md) `daymade-macos/macos-permissions`
-- [macos-remote-ime-guard](https://github.com/daymade/claude-code-skills/blob/main/daymade-macos/macos-remote-ime-guard/SKILL.md) `daymade-macos/macos-remote-ime-guard`
-- [macos-troubleshooting](https://github.com/daymade/claude-code-skills/blob/main/daymade-macos/macos-troubleshooting/SKILL.md) `daymade-macos/macos-troubleshooting`
-- [macos-watchdog](https://github.com/daymade/claude-code-skills/blob/main/daymade-macos/macos-watchdog/SKILL.md) `daymade-macos/macos-watchdog`
-- [skill-creator](https://github.com/daymade/claude-code-skills/blob/main/daymade-skill/skill-creator/SKILL.md) `daymade-skill/skill-creator`
-- [skill-governance](https://github.com/daymade/claude-code-skills/blob/main/daymade-skill/skill-governance/SKILL.md) `daymade-skill/skill-governance`
-- [skill-reviewer](https://github.com/daymade/claude-code-skills/blob/main/daymade-skill/skill-reviewer/SKILL.md) `daymade-skill/skill-reviewer`
-- [skills-search](https://github.com/daymade/claude-code-skills/blob/main/daymade-skill/skills-search/SKILL.md) `daymade-skill/skills-search`
-- [debugging-network-issues](https://github.com/daymade/claude-code-skills/blob/main/debugging-network-issues/SKILL.md) `debugging-network-issues`
-- [deep-research](https://github.com/daymade/claude-code-skills/blob/main/deep-research/SKILL.md) `deep-research`
-- [douban-skill](https://github.com/daymade/claude-code-skills/blob/main/douban-skill/SKILL.md) `douban-skill`
-- [download-gemini-images](https://github.com/daymade/claude-code-skills/blob/main/download-gemini-images/SKILL.md) `download-gemini-images`
-- [excalidraw-use](https://github.com/daymade/claude-code-skills/blob/main/excalidraw-use/SKILL.md) `excalidraw-use`
-- [fact-checker](https://github.com/daymade/claude-code-skills/blob/main/fact-checker/SKILL.md) `fact-checker`
-- [feishu-doc-scraper](https://github.com/daymade/claude-code-skills/blob/main/feishu-doc-scraper/SKILL.md) `feishu-doc-scraper`
-- [floorplan-finder](https://github.com/daymade/claude-code-skills/blob/main/floorplan-finder/SKILL.md) `floorplan-finder`
-- [frontend-visual-qa](https://github.com/daymade/claude-code-skills/blob/main/frontend-visual-qa/SKILL.md) `frontend-visual-qa`
-- [gemini-history-analyzer](https://github.com/daymade/claude-code-skills/blob/main/gemini-history-analyzer/SKILL.md) `gemini-history-analyzer`
-- [ghostty-use](https://github.com/daymade/claude-code-skills/blob/main/ghostty-use/SKILL.md) `ghostty-use`
-- [git-safety-net](https://github.com/daymade/claude-code-skills/blob/main/git-safety-net/SKILL.md) `git-safety-net`
-- [github-contributor](https://github.com/daymade/claude-code-skills/blob/main/github-contributor/SKILL.md) `github-contributor`
-- [github-ops](https://github.com/daymade/claude-code-skills/blob/main/github-ops/SKILL.md) `github-ops`
-- [github-repo-rescue](https://github.com/daymade/claude-code-skills/blob/main/github-repo-rescue/SKILL.md) `github-repo-rescue`
-- [github-review-pr](https://github.com/daymade/claude-code-skills/blob/main/github-review-pr/SKILL.md) `github-review-pr`
-- [github-sensitive-data-cleanup](https://github.com/daymade/claude-code-skills/blob/main/github-sensitive-data-cleanup/SKILL.md) `github-sensitive-data-cleanup`
-- [i18n-expert](https://github.com/daymade/claude-code-skills/blob/main/i18n-expert/SKILL.md) `i18n-expert`
-- [ima-copilot](https://github.com/daymade/claude-code-skills/blob/main/ima-copilot/SKILL.md) `ima-copilot`
-- [image-editor](https://github.com/daymade/claude-code-skills/blob/main/image-editor/SKILL.md) `image-editor`
-- [kimi-use](https://github.com/daymade/claude-code-skills/blob/main/kimi-use/SKILL.md) `kimi-use`
-- [lark-cli-router](https://github.com/daymade/claude-code-skills/blob/main/lark-cli-router/SKILL.md) `lark-cli-router`
-- [llm-eval-harness](https://github.com/daymade/claude-code-skills/blob/main/llm-eval-harness/SKILL.md) `llm-eval-harness`
-- [llm-icon-finder](https://github.com/daymade/claude-code-skills/blob/main/llm-icon-finder/SKILL.md) `llm-icon-finder`
-- [llm-wiki-setup](https://github.com/daymade/claude-code-skills/blob/main/llm-wiki-setup/SKILL.md) `llm-wiki-setup`
-- [marketplace-health-check](https://github.com/daymade/claude-code-skills/blob/main/marketplace-health-check/SKILL.md) `marketplace-health-check`
-- [meme-creator](https://github.com/daymade/claude-code-skills/blob/main/meme-creator/SKILL.md) `meme-creator`
-- [notify-wecom](https://github.com/daymade/claude-code-skills/blob/main/notify-wecom/SKILL.md) `notify-wecom`
-- [openclaw-model-switch](https://github.com/daymade/claude-code-skills/blob/main/openclaw-model-switch/SKILL.md) `openclaw-model-switch`
-- [openclaw](https://github.com/daymade/claude-code-skills/blob/main/openclaw/SKILL.md) `openclaw`
-- [peer-message](https://github.com/daymade/claude-code-skills/blob/main/peer-message/SKILL.md) `peer-message`
-- [product-analysis](https://github.com/daymade/claude-code-skills/blob/main/product-analysis/SKILL.md) `product-analysis`
-- [product-growth](https://github.com/daymade/claude-code-skills/blob/main/product-growth/SKILL.md) `product-growth`
-- [prompt-optimizer](https://github.com/daymade/claude-code-skills/blob/main/prompt-optimizer/SKILL.md) `prompt-optimizer`
-- [promptfoo-evaluation](https://github.com/daymade/claude-code-skills/blob/main/promptfoo-evaluation/SKILL.md) `promptfoo-evaluation`
-- [qa-expert](https://github.com/daymade/claude-code-skills/blob/main/qa-expert/SKILL.md) `qa-expert`
-- [repomix-safe-mixer](https://github.com/daymade/claude-code-skills/blob/main/repomix-safe-mixer/SKILL.md) `repomix-safe-mixer`
-- [repomix-unmixer](https://github.com/daymade/claude-code-skills/blob/main/repomix-unmixer/SKILL.md) `repomix-unmixer`
-- [report-with-html](https://github.com/daymade/claude-code-skills/blob/main/report-with-html/SKILL.md) `report-with-html`
-- [scrapling-skill](https://github.com/daymade/claude-code-skills/blob/main/scrapling-skill/SKILL.md) `scrapling-skill`
-- [setup-notifications-via-wecom](https://github.com/daymade/claude-code-skills/blob/main/setup-notifications-via-wecom/SKILL.md) `setup-notifications-via-wecom`
-- [skill-evolver](https://github.com/daymade/claude-code-skills/blob/main/skill-evolver/SKILL.md) `skill-evolver`
-- [slides-creator](https://github.com/daymade/claude-code-skills/blob/main/slides-creator/SKILL.md) `slides-creator`
-- [sol-orchestrator](https://github.com/daymade/claude-code-skills/blob/main/sol-orchestrator/SKILL.md) `sol-orchestrator`
-- [teams-channel-post-writer](https://github.com/daymade/claude-code-skills/blob/main/teams-channel-post-writer/SKILL.md) `teams-channel-post-writer`
-- [terraform-skill](https://github.com/daymade/claude-code-skills/blob/main/terraform-skill/SKILL.md) `terraform-skill`
-- [tibo-reset-codex](https://github.com/daymade/claude-code-skills/blob/main/tibo-reset-codex/SKILL.md) `tibo-reset-codex`
-- [tunnel-doctor](https://github.com/daymade/claude-code-skills/blob/main/tunnel-doctor/SKILL.md) `tunnel-doctor`
-- [twitter-reader](https://github.com/daymade/claude-code-skills/blob/main/twitter-reader/SKILL.md) `twitter-reader`
-- [ui-designer](https://github.com/daymade/claude-code-skills/blob/main/ui-designer/SKILL.md) `ui-designer`
-- [varun-reset-antigravity](https://github.com/daymade/claude-code-skills/blob/main/varun-reset-antigravity/SKILL.md) `varun-reset-antigravity`
-- [video-comparer](https://github.com/daymade/claude-code-skills/blob/main/video-comparer/SKILL.md) `video-comparer`
-- [windows-remote-desktop-connection-doctor](https://github.com/daymade/claude-code-skills/blob/main/windows-remote-desktop-connection-doctor/SKILL.md) `windows-remote-desktop-connection-doctor`
-- [wps-doc-scraper](https://github.com/daymade/claude-code-skills/blob/main/wps-doc-scraper/SKILL.md) `wps-doc-scraper`
-- [youtube-downloader](https://github.com/daymade/claude-code-skills/blob/main/youtube-downloader/SKILL.md) `youtube-downloader`
-
-## [skills-directory/skill-codex](https://github.com/skills-directory/skill-codex)
-
-1.5k stars, 1 skills, MIT
-
-_A claude code skill to delegate prompts to codex_
-
-- [codex](https://github.com/skills-directory/skill-codex/blob/main/plugins/skill-codex/skills/codex/SKILL.md) `plugins/skill-codex/skills/codex`
-
-## [conorluddy/ios-simulator-skill](https://github.com/conorluddy/ios-simulator-skill)
-
-1.4k stars, 1 skills, MIT
-
-_XCode CLI & Simulator Skill. Progressive disclosure of output. Minimises context & token use. Lets AI agents build, run sim & drive iOS apps without drowning in Xcode output. Now with Duo support._
-
-- [ios-simulator-skill](https://github.com/conorluddy/ios-simulator-skill/blob/main/ios-simulator-skill/skills/ios-simulator-skill/SKILL.md) `ios-simulator-skill/skills/ios-simulator-skill`
-
-## [dgreenheck/webgpu-claude-skill](https://github.com/dgreenheck/webgpu-claude-skill)
-
-1.3k stars, 1 skills, NOASSERTION
-
-_A Claude skill for developing WebGPU applications with Three.js_
-
-- [webgpu-threejs-tsl](https://github.com/dgreenheck/webgpu-claude-skill/blob/main/skills/webgpu-threejs-tsl/SKILL.md) `skills/webgpu-threejs-tsl`
-
-## [Aaronontheweb/dotnet-skills](https://github.com/Aaronontheweb/dotnet-skills)
-
-1.3k stars, 40 skills, MIT
-
-_Claude Code skills and sub-agents for .NET Developers_
-
-- [akka-aspire-configuration](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/akka-aspire-configuration/SKILL.md) `skills/akka-aspire-configuration`
-- [akka-best-practices](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/akka-best-practices/SKILL.md) `skills/akka-best-practices`
-- [akka-hosting-actor-patterns](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/akka-hosting-actor-patterns/SKILL.md) `skills/akka-hosting-actor-patterns`
-- [akka-management](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/akka-management/SKILL.md) `skills/akka-management`
-- [akka-testing-patterns](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/akka-testing-patterns/SKILL.md) `skills/akka-testing-patterns`
-- [aot-trimming](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/aot-trimming/SKILL.md) `skills/aot-trimming`
-- [aspire-configuration](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/aspire-configuration/SKILL.md) `skills/aspire-configuration`
-- [aspire-integration-testing](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/aspire-integration-testing/SKILL.md) `skills/aspire-integration-testing`
-- [aspire-mailpit-integration](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/aspire-mailpit-integration/SKILL.md) `skills/aspire-mailpit-integration`
-- [aspire-service-defaults](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/aspire-service-defaults/SKILL.md) `skills/aspire-service-defaults`
-- [crap-analysis](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/crap-analysis/SKILL.md) `skills/crap-analysis`
-- [cscheck](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/cscheck/SKILL.md) `skills/cscheck`
-- [csharp-api-design](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/csharp-api-design/SKILL.md) `skills/csharp-api-design`
-- [csharp-coding-standards](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/csharp-coding-standards/SKILL.md) `skills/csharp-coding-standards`
-- [csharp-concurrency-patterns](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/csharp-concurrency-patterns/SKILL.md) `skills/csharp-concurrency-patterns`
-- [csharp-nullable-reference-types](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/csharp-nullable-reference-types/SKILL.md) `skills/csharp-nullable-reference-types`
-- [csharp-type-design-performance](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/csharp-type-design-performance/SKILL.md) `skills/csharp-type-design-performance`
-- [csharp-unsafe-code](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/csharp-unsafe-code/SKILL.md) `skills/csharp-unsafe-code`
-- [database-performance](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/database-performance/SKILL.md) `skills/database-performance`
-- [dotnet-devcert-trust](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/dotnet-devcert-trust/SKILL.md) `skills/dotnet-devcert-trust`
-- [efcore-patterns](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/efcore-patterns/SKILL.md) `skills/efcore-patterns`
-- [ilspy-decompile](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/ilspy-decompile/SKILL.md) `skills/ilspy-decompile`
-- [local-tools](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/local-tools/SKILL.md) `skills/local-tools`
-- [marketplace-publishing](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/marketplace-publishing/SKILL.md) `skills/marketplace-publishing`
-- [microsoft-extensions-configuration](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/microsoft-extensions-configuration/SKILL.md) `skills/microsoft-extensions-configuration`
-- [microsoft-extensions-dependency-injection](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/microsoft-extensions-dependency-injection/SKILL.md) `skills/microsoft-extensions-dependency-injection`
-- [mjml-email-templates](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/mjml-email-templates/SKILL.md) `skills/mjml-email-templates`
-- [opentelementry-dotnet-instrumentation](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/opentelementry-dotnet-instrumentation/SKILL.md) `skills/opentelementry-dotnet-instrumentation`
-- [package-management](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/package-management/SKILL.md) `skills/package-management`
-- [playwright-blazor](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/playwright-blazor/SKILL.md) `skills/playwright-blazor`
-- [playwright-ci-caching](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/playwright-ci-caching/SKILL.md) `skills/playwright-ci-caching`
-- [project-structure](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/project-structure/SKILL.md) `skills/project-structure`
-- [r3-reactive-extensions](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/r3-reactive-extensions/SKILL.md) `skills/r3-reactive-extensions`
-- [sdk-container-publishing](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/sdk-container-publishing/SKILL.md) `skills/sdk-container-publishing`
-- [serialization](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/serialization/SKILL.md) `skills/serialization`
-- [skills-index-snippets](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/skills-index-snippets/SKILL.md) `skills/skills-index-snippets`
-- [slopwatch](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/slopwatch/SKILL.md) `skills/slopwatch`
-- [snapshot-testing](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/snapshot-testing/SKILL.md) `skills/snapshot-testing`
-- [testcontainers](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/testcontainers/SKILL.md) `skills/testcontainers`
-- [verify-email-snapshots](https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/verify-email-snapshots/SKILL.md) `skills/verify-email-snapshots`
-
-## [CharlesWiltgen/Axiom](https://github.com/CharlesWiltgen/Axiom)
-
-1.3k stars, 125 skills, MIT
-
-_Battle-tested Claude Code skills for modern xOS (iOS, iPadOS, watchOS, tvOS) development_
-
-- [axiom-accessibility](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-accessibility/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-accessibility`
-- [axiom-ai](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-ai/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-ai`
-- [axiom-apple-docs](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-apple-docs/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-apple-docs`
-- [axiom-build](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-build/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-build`
-- [axiom-concurrency](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-concurrency/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-concurrency`
-- [axiom-data](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-data/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-data`
-- [axiom-design](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-design/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-design`
-- [axiom-games](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-games/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-games`
-- [axiom-graphics](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-graphics/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-graphics`
-- [axiom-health](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-health/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-health`
-- [axiom-integration](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-integration/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-integration`
-- [axiom-location](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-location/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-location`
-- [axiom-macos](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-macos/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-macos`
-- [axiom-media](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-media/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-media`
-- [axiom-networking](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-networking/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-networking`
-- [axiom-payments](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-payments/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-payments`
-- [axiom-performance](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-performance/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-performance`
-- [axiom-security](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-security/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-security`
-- [axiom-shipping](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-shipping/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-shipping`
-- [axiom-swift](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-swift/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-swift`
-- [axiom-swiftui](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-swiftui/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-swiftui`
-- [axiom-testing](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-testing/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-testing`
-- [axiom-tools](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-tools/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-tools`
-- [axiom-uikit](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-uikit/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-uikit`
-- [axiom-vision](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-vision/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-vision`
-- [axiom-watchos](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-watchos/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-watchos`
-- [axiom-xcode-mcp](https://github.com/CharlesWiltgen/Axiom/blob/main/.claude-plugin/plugins/axiom/skills/axiom-xcode-mcp/SKILL.md) `.claude-plugin/plugins/axiom/skills/axiom-xcode-mcp`
-- [axiom-accessibility](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-accessibility/SKILL.md) `axiom-codex/skills/axiom-accessibility`
-- [axiom-ai](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-ai/SKILL.md) `axiom-codex/skills/axiom-ai`
-- [axiom-analyze-crash](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-analyze-crash/SKILL.md) `axiom-codex/skills/axiom-analyze-crash`
-- [axiom-analyze-swift-performance](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-analyze-swift-performance/SKILL.md) `axiom-codex/skills/axiom-analyze-swift-performance`
-- [axiom-analyze-swiftui-performance](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-analyze-swiftui-performance/SKILL.md) `axiom-codex/skills/axiom-analyze-swiftui-performance`
-- [axiom-analyze-test-failures](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-analyze-test-failures/SKILL.md) `axiom-codex/skills/axiom-analyze-test-failures`
-- [axiom-analyze-triage](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-analyze-triage/SKILL.md) `axiom-codex/skills/axiom-analyze-triage`
-- [axiom-apple-docs](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-apple-docs/SKILL.md) `axiom-codex/skills/axiom-apple-docs`
-- [axiom-audit-accessibility](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-accessibility/SKILL.md) `axiom-codex/skills/axiom-audit-accessibility`
-- [axiom-audit-camera](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-camera/SKILL.md) `axiom-codex/skills/axiom-audit-camera`
-- [axiom-audit-codable](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-codable/SKILL.md) `axiom-codex/skills/axiom-audit-codable`
-- [axiom-audit-concurrency](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-concurrency/SKILL.md) `axiom-codex/skills/axiom-audit-concurrency`
-- [axiom-audit-core-data](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-core-data/SKILL.md) `axiom-codex/skills/axiom-audit-core-data`
-- [axiom-audit-database-schema](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-database-schema/SKILL.md) `axiom-codex/skills/axiom-audit-database-schema`
-- [axiom-audit-energy](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-energy/SKILL.md) `axiom-codex/skills/axiom-audit-energy`
-- [axiom-audit-foundation-models](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-foundation-models/SKILL.md) `axiom-codex/skills/axiom-audit-foundation-models`
-- [axiom-audit-grdb-performance](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-grdb-performance/SKILL.md) `axiom-codex/skills/axiom-audit-grdb-performance`
-- [axiom-audit-iap](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-iap/SKILL.md) `axiom-codex/skills/axiom-audit-iap`
-- [axiom-audit-icloud](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-icloud/SKILL.md) `axiom-codex/skills/axiom-audit-icloud`
-- [axiom-audit-liquid-glass](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-liquid-glass/SKILL.md) `axiom-codex/skills/axiom-audit-liquid-glass`
-- [axiom-audit-memory](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-memory/SKILL.md) `axiom-codex/skills/axiom-audit-memory`
-- [axiom-audit-networking](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-networking/SKILL.md) `axiom-codex/skills/axiom-audit-networking`
-- [axiom-audit-resize](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-resize/SKILL.md) `axiom-codex/skills/axiom-audit-resize`
-- [axiom-audit-siri-ai](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-siri-ai/SKILL.md) `axiom-codex/skills/axiom-audit-siri-ai`
-- [axiom-audit-spritekit](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-spritekit/SKILL.md) `axiom-codex/skills/axiom-audit-spritekit`
-- [axiom-audit-storage](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-storage/SKILL.md) `axiom-codex/skills/axiom-audit-storage`
-- [axiom-audit-swiftdata](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-swiftdata/SKILL.md) `axiom-codex/skills/axiom-audit-swiftdata`
-- [axiom-audit-swiftui-architecture](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-swiftui-architecture/SKILL.md) `axiom-codex/skills/axiom-audit-swiftui-architecture`
-- [axiom-audit-swiftui-layout](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-swiftui-layout/SKILL.md) `axiom-codex/skills/axiom-audit-swiftui-layout`
-- [axiom-audit-swiftui-nav](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-swiftui-nav/SKILL.md) `axiom-codex/skills/axiom-audit-swiftui-nav`
-- [axiom-audit-testing](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-testing/SKILL.md) `axiom-codex/skills/axiom-audit-testing`
-- [axiom-audit-textkit](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-textkit/SKILL.md) `axiom-codex/skills/axiom-audit-textkit`
-- [axiom-audit-touch](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-touch/SKILL.md) `axiom-codex/skills/axiom-audit-touch`
-- [axiom-audit-ux-flow](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-audit-ux-flow/SKILL.md) `axiom-codex/skills/axiom-audit-ux-flow`
-- [axiom-build](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-build/SKILL.md) `axiom-codex/skills/axiom-build`
-- [axiom-concurrency](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-concurrency/SKILL.md) `axiom-codex/skills/axiom-concurrency`
-- [axiom-data](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-data/SKILL.md) `axiom-codex/skills/axiom-data`
-- [axiom-debug-tests](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-debug-tests/SKILL.md) `axiom-codex/skills/axiom-debug-tests`
-- [axiom-design](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-design/SKILL.md) `axiom-codex/skills/axiom-design`
-- [axiom-fix-build](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-fix-build/SKILL.md) `axiom-codex/skills/axiom-fix-build`
-- [axiom-games](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-games/SKILL.md) `axiom-codex/skills/axiom-games`
-- [axiom-graphics](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-graphics/SKILL.md) `axiom-codex/skills/axiom-graphics`
-- [axiom-health-check](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-health-check/SKILL.md) `axiom-codex/skills/axiom-health-check`
-- [axiom-health](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-health/SKILL.md) `axiom-codex/skills/axiom-health`
-- [axiom-implement-iap](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-implement-iap/SKILL.md) `axiom-codex/skills/axiom-implement-iap`
-- [axiom-integration](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-integration/SKILL.md) `axiom-codex/skills/axiom-integration`
-- [axiom-location](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-location/SKILL.md) `axiom-codex/skills/axiom-location`
-- [axiom-macos](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-macos/SKILL.md) `axiom-codex/skills/axiom-macos`
-- [axiom-media](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-media/SKILL.md) `axiom-codex/skills/axiom-media`
-- [axiom-modernize](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-modernize/SKILL.md) `axiom-codex/skills/axiom-modernize`
-- [axiom-networking](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-networking/SKILL.md) `axiom-codex/skills/axiom-networking`
-- [axiom-optimize-build](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-optimize-build/SKILL.md) `axiom-codex/skills/axiom-optimize-build`
-- [axiom-payments](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-payments/SKILL.md) `axiom-codex/skills/axiom-payments`
-- [axiom-performance](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-performance/SKILL.md) `axiom-codex/skills/axiom-performance`
-- [axiom-profile-performance](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-profile-performance/SKILL.md) `axiom-codex/skills/axiom-profile-performance`
-- [axiom-resolve-spm](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-resolve-spm/SKILL.md) `axiom-codex/skills/axiom-resolve-spm`
-- [axiom-run-tests](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-run-tests/SKILL.md) `axiom-codex/skills/axiom-run-tests`
-- [axiom-scan-security-privacy](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-scan-security-privacy/SKILL.md) `axiom-codex/skills/axiom-scan-security-privacy`
-- [axiom-security](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-security/SKILL.md) `axiom-codex/skills/axiom-security`
-- [axiom-shipping](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-shipping/SKILL.md) `axiom-codex/skills/axiom-shipping`
-- [axiom-swift-simplifier](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-swift-simplifier/SKILL.md) `axiom-codex/skills/axiom-swift-simplifier`
-- [axiom-swift](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-swift/SKILL.md) `axiom-codex/skills/axiom-swift`
-- [axiom-swiftui](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-swiftui/SKILL.md) `axiom-codex/skills/axiom-swiftui`
-- [axiom-test-simulator](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-test-simulator/SKILL.md) `axiom-codex/skills/axiom-test-simulator`
-- [axiom-testing](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-testing/SKILL.md) `axiom-codex/skills/axiom-testing`
-- [axiom-tools](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-tools/SKILL.md) `axiom-codex/skills/axiom-tools`
-- [axiom-uikit](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-uikit/SKILL.md) `axiom-codex/skills/axiom-uikit`
-- [axiom-validate-screenshots](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-validate-screenshots/SKILL.md) `axiom-codex/skills/axiom-validate-screenshots`
-- [axiom-vision](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-vision/SKILL.md) `axiom-codex/skills/axiom-vision`
-- [axiom-watchos](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-watchos/SKILL.md) `axiom-codex/skills/axiom-watchos`
-- [axiom-xcode-mcp](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-codex/skills/axiom-xcode-mcp/SKILL.md) `axiom-codex/skills/axiom-xcode-mcp`
-- [axiom-accessibility](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-accessibility/SKILL.md) `axiom-cursor/skills/axiom-accessibility`
-- [axiom-ai](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-ai/SKILL.md) `axiom-cursor/skills/axiom-ai`
-- [axiom-apple-docs](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-apple-docs/SKILL.md) `axiom-cursor/skills/axiom-apple-docs`
-- [axiom-build](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-build/SKILL.md) `axiom-cursor/skills/axiom-build`
-- [axiom-concurrency](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-concurrency/SKILL.md) `axiom-cursor/skills/axiom-concurrency`
-- [axiom-data](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-data/SKILL.md) `axiom-cursor/skills/axiom-data`
-- [axiom-design](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-design/SKILL.md) `axiom-cursor/skills/axiom-design`
-- [axiom-games](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-games/SKILL.md) `axiom-cursor/skills/axiom-games`
-- [axiom-graphics](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-graphics/SKILL.md) `axiom-cursor/skills/axiom-graphics`
-- [axiom-health](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-health/SKILL.md) `axiom-cursor/skills/axiom-health`
-- [axiom-integration](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-integration/SKILL.md) `axiom-cursor/skills/axiom-integration`
-- [axiom-location](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-location/SKILL.md) `axiom-cursor/skills/axiom-location`
-- [axiom-macos](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-macos/SKILL.md) `axiom-cursor/skills/axiom-macos`
-- [axiom-media](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-media/SKILL.md) `axiom-cursor/skills/axiom-media`
-- [axiom-networking](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-networking/SKILL.md) `axiom-cursor/skills/axiom-networking`
-- [axiom-payments](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-payments/SKILL.md) `axiom-cursor/skills/axiom-payments`
-- [axiom-performance](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-performance/SKILL.md) `axiom-cursor/skills/axiom-performance`
-- [axiom-security](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-security/SKILL.md) `axiom-cursor/skills/axiom-security`
-- [axiom-shipping](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-shipping/SKILL.md) `axiom-cursor/skills/axiom-shipping`
-- [axiom-swift](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-swift/SKILL.md) `axiom-cursor/skills/axiom-swift`
-- [axiom-swiftui](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-swiftui/SKILL.md) `axiom-cursor/skills/axiom-swiftui`
-- [axiom-testing](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-testing/SKILL.md) `axiom-cursor/skills/axiom-testing`
-- [axiom-tools](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-tools/SKILL.md) `axiom-cursor/skills/axiom-tools`
-- [axiom-uikit](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-uikit/SKILL.md) `axiom-cursor/skills/axiom-uikit`
-- [axiom-vision](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-vision/SKILL.md) `axiom-cursor/skills/axiom-vision`
-- [axiom-watchos](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-watchos/SKILL.md) `axiom-cursor/skills/axiom-watchos`
-- [axiom-xcode-mcp](https://github.com/CharlesWiltgen/Axiom/blob/main/axiom-cursor/skills/axiom-xcode-mcp/SKILL.md) `axiom-cursor/skills/axiom-xcode-mcp`
-
-## [jezweb/claude-skills](https://github.com/jezweb/claude-skills)
-
-1.2k stars, 63 skills, MIT
-
-_Skills for Claude Code CLI such as full stack dev Cloudflare, React, Tailwind v4, and AI integrations._
-
-- [cloudflare-api](https://github.com/jezweb/claude-skills/blob/main/archive/plugins/cloudflare/skills/cloudflare-api/SKILL.md) `archive/plugins/cloudflare/skills/cloudflare-api`
-- [cloudflare-worker-builder](https://github.com/jezweb/claude-skills/blob/main/archive/plugins/cloudflare/skills/cloudflare-worker-builder/SKILL.md) `archive/plugins/cloudflare/skills/cloudflare-worker-builder`
-- [d1-drizzle-schema](https://github.com/jezweb/claude-skills/blob/main/archive/plugins/cloudflare/skills/d1-drizzle-schema/SKILL.md) `archive/plugins/cloudflare/skills/d1-drizzle-schema`
-- [d1-migration](https://github.com/jezweb/claude-skills/blob/main/archive/plugins/cloudflare/skills/d1-migration/SKILL.md) `archive/plugins/cloudflare/skills/d1-migration`
-- [db-seed](https://github.com/jezweb/claude-skills/blob/main/archive/plugins/cloudflare/skills/db-seed/SKILL.md) `archive/plugins/cloudflare/skills/db-seed`
-- [hono-api-scaffolder](https://github.com/jezweb/claude-skills/blob/main/archive/plugins/cloudflare/skills/hono-api-scaffolder/SKILL.md) `archive/plugins/cloudflare/skills/hono-api-scaffolder`
-- [tanstack-start](https://github.com/jezweb/claude-skills/blob/main/archive/plugins/cloudflare/skills/tanstack-start/SKILL.md) `archive/plugins/cloudflare/skills/tanstack-start`
-- [vite-flare-starter](https://github.com/jezweb/claude-skills/blob/main/plugins/cloudflare/skills/vite-flare-starter/SKILL.md) `plugins/cloudflare/skills/vite-flare-starter`
-- [ai-image-generator](https://github.com/jezweb/claude-skills/blob/main/plugins/design-assets/skills/ai-image-generator/SKILL.md) `plugins/design-assets/skills/ai-image-generator`
-- [color-palette](https://github.com/jezweb/claude-skills/blob/main/plugins/design-assets/skills/color-palette/SKILL.md) `plugins/design-assets/skills/color-palette`
-- [favicon-gen](https://github.com/jezweb/claude-skills/blob/main/plugins/design-assets/skills/favicon-gen/SKILL.md) `plugins/design-assets/skills/favicon-gen`
-- [icon-set-generator](https://github.com/jezweb/claude-skills/blob/main/plugins/design-assets/skills/icon-set-generator/SKILL.md) `plugins/design-assets/skills/icon-set-generator`
-- [image-processing](https://github.com/jezweb/claude-skills/blob/main/plugins/design-assets/skills/image-processing/SKILL.md) `plugins/design-assets/skills/image-processing`
-- [app-docs](https://github.com/jezweb/claude-skills/blob/main/plugins/dev-tools/skills/app-docs/SKILL.md) `plugins/dev-tools/skills/app-docs`
-- [codex-review](https://github.com/jezweb/claude-skills/blob/main/plugins/dev-tools/skills/codex-review/SKILL.md) `plugins/dev-tools/skills/codex-review`
-- [deep-research](https://github.com/jezweb/claude-skills/blob/main/plugins/dev-tools/skills/deep-research/SKILL.md) `plugins/dev-tools/skills/deep-research`
-- [fork-discipline](https://github.com/jezweb/claude-skills/blob/main/plugins/dev-tools/skills/fork-discipline/SKILL.md) `plugins/dev-tools/skills/fork-discipline`
-- [git-workflow](https://github.com/jezweb/claude-skills/blob/main/plugins/dev-tools/skills/git-workflow/SKILL.md) `plugins/dev-tools/skills/git-workflow`
-- [github-release](https://github.com/jezweb/claude-skills/blob/main/plugins/dev-tools/skills/github-release/SKILL.md) `plugins/dev-tools/skills/github-release`
-- [onboarding-ux](https://github.com/jezweb/claude-skills/blob/main/plugins/dev-tools/skills/onboarding-ux/SKILL.md) `plugins/dev-tools/skills/onboarding-ux`
-- [project-docs](https://github.com/jezweb/claude-skills/blob/main/plugins/dev-tools/skills/project-docs/SKILL.md) `plugins/dev-tools/skills/project-docs`
-- [project-health](https://github.com/jezweb/claude-skills/blob/main/plugins/dev-tools/skills/project-health/SKILL.md) `plugins/dev-tools/skills/project-health`
-- [responsiveness-check](https://github.com/jezweb/claude-skills/blob/main/plugins/dev-tools/skills/responsiveness-check/SKILL.md) `plugins/dev-tools/skills/responsiveness-check`
-- [roadmap](https://github.com/jezweb/claude-skills/blob/main/plugins/dev-tools/skills/roadmap/SKILL.md) `plugins/dev-tools/skills/roadmap`
-- [team-update](https://github.com/jezweb/claude-skills/blob/main/plugins/dev-tools/skills/team-update/SKILL.md) `plugins/dev-tools/skills/team-update`
-- [ux-audit](https://github.com/jezweb/claude-skills/blob/main/plugins/dev-tools/skills/ux-audit/SKILL.md) `plugins/dev-tools/skills/ux-audit`
-- [ux-compare](https://github.com/jezweb/claude-skills/blob/main/plugins/dev-tools/skills/ux-compare/SKILL.md) `plugins/dev-tools/skills/ux-compare`
-- [ux-extract](https://github.com/jezweb/claude-skills/blob/main/plugins/dev-tools/skills/ux-extract/SKILL.md) `plugins/dev-tools/skills/ux-extract`
-- [vitest](https://github.com/jezweb/claude-skills/blob/main/plugins/dev-tools/skills/vitest/SKILL.md) `plugins/dev-tools/skills/vitest`
-- [design-loop](https://github.com/jezweb/claude-skills/blob/main/plugins/frontend/skills/design-loop/SKILL.md) `plugins/frontend/skills/design-loop`
-- [design-review](https://github.com/jezweb/claude-skills/blob/main/plugins/frontend/skills/design-review/SKILL.md) `plugins/frontend/skills/design-review`
-- [design-system](https://github.com/jezweb/claude-skills/blob/main/plugins/frontend/skills/design-system/SKILL.md) `plugins/frontend/skills/design-system`
-- [landing-page](https://github.com/jezweb/claude-skills/blob/main/plugins/frontend/skills/landing-page/SKILL.md) `plugins/frontend/skills/landing-page`
-- [product-showcase](https://github.com/jezweb/claude-skills/blob/main/plugins/frontend/skills/product-showcase/SKILL.md) `plugins/frontend/skills/product-showcase`
-- [react-native](https://github.com/jezweb/claude-skills/blob/main/plugins/frontend/skills/react-native/SKILL.md) `plugins/frontend/skills/react-native`
-- [react-patterns](https://github.com/jezweb/claude-skills/blob/main/plugins/frontend/skills/react-patterns/SKILL.md) `plugins/frontend/skills/react-patterns`
-- [shadcn-ui](https://github.com/jezweb/claude-skills/blob/main/plugins/frontend/skills/shadcn-ui/SKILL.md) `plugins/frontend/skills/shadcn-ui`
-- [tailwind-theme-builder](https://github.com/jezweb/claude-skills/blob/main/plugins/frontend/skills/tailwind-theme-builder/SKILL.md) `plugins/frontend/skills/tailwind-theme-builder`
-- [elevenlabs-agents](https://github.com/jezweb/claude-skills/blob/main/plugins/integrations/skills/elevenlabs-agents/SKILL.md) `plugins/integrations/skills/elevenlabs-agents`
-- [google-apps-script](https://github.com/jezweb/claude-skills/blob/main/plugins/integrations/skills/google-apps-script/SKILL.md) `plugins/integrations/skills/google-apps-script`
-- [google-chat-messages](https://github.com/jezweb/claude-skills/blob/main/plugins/integrations/skills/google-chat-messages/SKILL.md) `plugins/integrations/skills/google-chat-messages`
-- [gws-install](https://github.com/jezweb/claude-skills/blob/main/plugins/integrations/skills/gws-install/SKILL.md) `plugins/integrations/skills/gws-install`
-- [gws-setup](https://github.com/jezweb/claude-skills/blob/main/plugins/integrations/skills/gws-setup/SKILL.md) `plugins/integrations/skills/gws-setup`
-- [mcp-builder](https://github.com/jezweb/claude-skills/blob/main/plugins/integrations/skills/mcp-builder/SKILL.md) `plugins/integrations/skills/mcp-builder`
-- [nemoclaw-setup](https://github.com/jezweb/claude-skills/blob/main/plugins/integrations/skills/nemoclaw-setup/SKILL.md) `plugins/integrations/skills/nemoclaw-setup`
-- [parcel-tracking](https://github.com/jezweb/claude-skills/blob/main/plugins/integrations/skills/parcel-tracking/SKILL.md) `plugins/integrations/skills/parcel-tracking`
-- [stripe-payments](https://github.com/jezweb/claude-skills/blob/main/plugins/integrations/skills/stripe-payments/SKILL.md) `plugins/integrations/skills/stripe-payments`
-- [shopify-content](https://github.com/jezweb/claude-skills/blob/main/plugins/shopify/skills/shopify-content/SKILL.md) `plugins/shopify/skills/shopify-content`
-- [shopify-products](https://github.com/jezweb/claude-skills/blob/main/plugins/shopify/skills/shopify-products/SKILL.md) `plugins/shopify/skills/shopify-products`
-- [shopify-setup](https://github.com/jezweb/claude-skills/blob/main/plugins/shopify/skills/shopify-setup/SKILL.md) `plugins/shopify/skills/shopify-setup`
-- [social-media-posts](https://github.com/jezweb/claude-skills/blob/main/plugins/social-media/skills/social-media-posts/SKILL.md) `plugins/social-media/skills/social-media-posts`
-- [seo-local-business](https://github.com/jezweb/claude-skills/blob/main/plugins/web-design/skills/seo-local-business/SKILL.md) `plugins/web-design/skills/seo-local-business`
-- [wordpress-content](https://github.com/jezweb/claude-skills/blob/main/plugins/wordpress/skills/wordpress-content/SKILL.md) `plugins/wordpress/skills/wordpress-content`
-- [wordpress-elementor](https://github.com/jezweb/claude-skills/blob/main/plugins/wordpress/skills/wordpress-elementor/SKILL.md) `plugins/wordpress/skills/wordpress-elementor`
-- [wordpress-setup](https://github.com/jezweb/claude-skills/blob/main/plugins/wordpress/skills/wordpress-setup/SKILL.md) `plugins/wordpress/skills/wordpress-setup`
-- [aussie-business-english](https://github.com/jezweb/claude-skills/blob/main/plugins/writing/skills/aussie-business-english/SKILL.md) `plugins/writing/skills/aussie-business-english`
-- [award-application](https://github.com/jezweb/claude-skills/blob/main/plugins/writing/skills/award-application/SKILL.md) `plugins/writing/skills/award-application`
-- [nz-business-english](https://github.com/jezweb/claude-skills/blob/main/plugins/writing/skills/nz-business-english/SKILL.md) `plugins/writing/skills/nz-business-english`
-- [proposal-writer](https://github.com/jezweb/claude-skills/blob/main/plugins/writing/skills/proposal-writer/SKILL.md) `plugins/writing/skills/proposal-writer`
-- [resume-cover-letter](https://github.com/jezweb/claude-skills/blob/main/plugins/writing/skills/resume-cover-letter/SKILL.md) `plugins/writing/skills/resume-cover-letter`
-- [strategy-document](https://github.com/jezweb/claude-skills/blob/main/plugins/writing/skills/strategy-document/SKILL.md) `plugins/writing/skills/strategy-document`
-- [uk-business-english](https://github.com/jezweb/claude-skills/blob/main/plugins/writing/skills/uk-business-english/SKILL.md) `plugins/writing/skills/uk-business-english`
-- [us-business-english](https://github.com/jezweb/claude-skills/blob/main/plugins/writing/skills/us-business-english/SKILL.md) `plugins/writing/skills/us-business-english`
+- [before-and-after](https://github.com/michaelshimeles/rstack/blob/main/before-and-after/SKILL.md) `before-and-after`: Captures before/after screenshots of web pages or elements for visual comparison. Use when user says "take before and a…
+- [code-structure](https://github.com/michaelshimeles/rstack/blob/main/code-structure/SKILL.md) `code-structure`: Use when multiple workflows duplicate the same operational logic, when deciding what belongs in actions vs shared servi…
+- [evidence-driven-testing](https://github.com/michaelshimeles/rstack/blob/main/evidence-driven-testing/SKILL.md) `evidence-driven-testing`: Records visual proof while testing UI behavior — the agent tests the app hands-on via computer use while a screen recor…
+- [greploop-apps](https://github.com/michaelshimeles/rstack/blob/main/greploop-apps/SKILL.md) `greploop-apps`: Run the greploop workflow with the @greptile-apps trigger when the normal trigger refuses a large PR. Requires the grep…
+- [greploop](https://github.com/michaelshimeles/rstack/blob/main/greploop/SKILL.md) `greploop`: Address Greptile feedback on a PR, MR, or shelved changelist through bounded review and fix cycles. Use when the task i…
+- [new-feature](https://github.com/michaelshimeles/rstack/blob/main/new-feature/SKILL.md) `new-feature`: Isolate repository edits in a Git worktree before starting a feature, fix, or documentation change. Preserve a worktree…
+- [unslop](https://github.com/michaelshimeles/rstack/blob/main/unslop/SKILL.md) `unslop`: Cut AI tells from text you write or edit for a human reader (commit messages, PR titles and bodies, docs, code comments…

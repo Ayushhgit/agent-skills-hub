@@ -843,9 +843,9 @@
 	url = https://github.com/mromidev/claude-animated-shorts.git
 	branch = main
 	shallow = true
-[submodule "16-animation-motion/fahniazz__claude-shorts-skills"]
-	path = 16-animation-motion/fahniazz__claude-shorts-skills
-	url = https://github.com/fahniazz/claude-shorts-skills.git
+[submodule "16-animation-motion/fahniazz__shorts-studio-skills"]
+	path = 16-animation-motion/fahniazz__shorts-studio-skills
+	url = https://github.com/fahniazz/shorts-studio-skills.git
 	branch = main
 	shallow = true
 [submodule "16-animation-motion/AgriciDaniel__claude-shorts"]
