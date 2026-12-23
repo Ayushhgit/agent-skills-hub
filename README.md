@@ -41,6 +41,11 @@ python scripts/skills.py packs
 python scripts/skills.py install --pack design
 python scripts/skills.py install --category design --top 10 --dry-run
 # a second skill with a name already in the batch goes in <owner>__<name>
+
+# See what the hub installed, update it after a `git pull` of the hub, or remove it
+python scripts/skills.py installed
+python scripts/skills.py update
+python scripts/skills.py remove unslop
 ```
 
 Fetch whole sub-repos when you want to browse them:

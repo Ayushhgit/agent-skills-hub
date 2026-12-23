@@ -48,3 +48,7 @@ jobs:
           t=$(mktemp -d)
           python scripts/skills.py install heydamir/unslop --target "$t"
           test -f "$t/unslop/SKILL.md"
+          python scripts/skills.py installed --target "$t" | grep -q 'unslop.*up to date'
+          python scripts/skills.py update --force --target "$t"
+          python scripts/skills.py remove unslop --target "$t"
+          test ! -e "$t/unslop"

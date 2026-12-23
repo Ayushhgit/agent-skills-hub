@@ -7,12 +7,16 @@
     python scripts/skills.py install --pack design      # a hand-picked list from packs/design.txt
     python scripts/skills.py install --category design --top 10 [--dry-run]
     python scripts/skills.py packs                      # the packs you can install
+    python scripts/skills.py installed                  # what this hub installed, and what has updates
+    python scripts/skills.py update [name ...]          # re-install from the hub's newer pins (git pull first)
+    python scripts/skills.py remove <name> ...          # uninstall
 
 <skill> can be:  skill-name | repo-name:skill-name | owner/repo:skill-name
 <category> can be:  04-design | 04 | design | a unique prefix such as anim
 Default install target is ~/.claude/skills/<skill-name>.
 """
 import argparse
+import datetime
 import json
 import os
 import pathlib
@@ -25,6 +29,7 @@ DATA = json.loads((ROOT / "data" / "repos.json").read_text(encoding="utf-8"))
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 PACKS = ROOT / "packs"
+RECORD = ".skills-hub.json"  # what this hub installed into a skills folder
 IGNORE = shutil.ignore_patterns(".git", ".github", "node_modules", "__pycache__", ".DS_Store")
 
 
@@ -76,8 +81,10 @@ def initialized(r):
     return p.is_dir() and any(p.iterdir())
 
 
-def fetch(repos):
-    paths = [sub_path(r) for r in repos if not initialized(r)]
+def fetch(repos, refresh=False):
+    """Shallow-init these submodules. refresh=True also moves ones already
+    downloaded to the commit the hub now pins."""
+    paths = [sub_path(r) for r in repos if refresh or not initialized(r)]
     if not paths:
         return
     print(f"fetching {len(paths)} sub-repo(s), shallow...")
@@ -237,13 +244,31 @@ def copy_skill(r, s, dest, link):
     return None
 
 
-def cmd_install(a):
+def target_base(a):
     if a.target:
-        base = pathlib.Path(os.path.expanduser(a.target))
-    elif a.project:
-        base = pathlib.Path.cwd() / ".claude" / "skills"
-    else:
-        base = pathlib.Path.home() / ".claude" / "skills"
+        return pathlib.Path(os.path.expanduser(a.target))
+    if a.project:
+        return pathlib.Path.cwd() / ".claude" / "skills"
+    return pathlib.Path.home() / ".claude" / "skills"
+
+
+def load_record(base):
+    f = base / RECORD
+    return json.loads(f.read_text(encoding="utf-8")) if f.is_file() else {}
+
+
+def save_record(base, record):
+    base.mkdir(parents=True, exist_ok=True)
+    (base / RECORD).write_text(json.dumps(record, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+
+
+def remember(record, r, s, dest, link):
+    record[dest.name] = {"repo": r["repo"], "skill": s["name"], "path": s["path"], "sha": r["sha"],
+                         "link": bool(link), "installed": datetime.date.today().isoformat()}
+
+
+def cmd_install(a):
+    base = target_base(a)
 
     if a.top is not None and not a.category:
         sys.exit("--top goes with --category")
@@ -290,6 +315,7 @@ def cmd_install(a):
 
     todo = [p for p in plan if p[3] != "exists"]
     fetch(list({r["repo"]: r for r, *_ in todo}.values()))
+    record = load_record(base)
     for r, s, dest, state in plan:
         if state == "exists":
             print(f"skipped {skill_id(r, s)}: {dest} exists (use --force to replace)")
@@ -300,11 +326,101 @@ def cmd_install(a):
                 sys.exit(err)
             failed.append(f"{skill_id(r, s)}: {err}")
         else:
+            remember(record, r, s, dest, a.link)
+            save_record(base, record)
             print(f"installed {skill_id(r, s)} -> {dest}  (license: {r['license']})")
     for f in failed:
         print(f"failed: {f}")
     if failed:
         sys.exit(1)
+
+
+def catalog_entry(rec):
+    """The catalog's current (repo, skill) for an install record, or None."""
+    repos = [r for r in DATA if r["repo"].lower() == rec["repo"].lower()]
+    if not repos:
+        return None
+    r = repos[0]
+    same_path = [s for s in r["skills"] if s["path"] == rec["path"]]
+    same_name = [s for s in r["skills"] if s["name"].lower() == rec["skill"].lower()]
+    if same_path:
+        return r, same_path[0]
+    if same_name:  # the skill moved inside its repo
+        return distinct((r, s) for s in same_name)[0]
+    return None
+
+
+def install_state(base, name, rec):
+    if not ((base / name).exists() or (base / name).is_symlink()):
+        return "missing"
+    hit = catalog_entry(rec)
+    if not hit:
+        return "gone from catalog"
+    return "up to date" if hit[0]["sha"] == rec["sha"] else "update available"
+
+
+def cmd_installed(a):
+    base = target_base(a)
+    record = load_record(base)
+    if not record:
+        print(f"nothing installed by this hub in {base}")
+    for name, rec in sorted(record.items()):
+        state = install_state(base, name, rec)
+        how = "link" if rec.get("link") else "copy"
+        print(f"{name:<40} {rec['repo'] + ':' + rec['skill']:<55} {rec['installed']}  {how:<4}  {state}")
+    others = sorted(d.name for d in base.iterdir() if not d.name.startswith(".") and d.name not in record) if base.is_dir() else []
+    if others:
+        print(f"\n{len(others)} other skill folder(s) here were not installed by this hub")
+    if any(install_state(base, n, r) == "update available" for n, r in record.items()):
+        print("\nupdates come from this hub's pins: `git pull` in the hub, then `skills.py update`")
+
+
+def cmd_update(a):
+    base = target_base(a)
+    record = load_record(base)
+    names = a.names or sorted(record)
+    unknown = [n for n in names if n not in record]
+    if unknown:
+        sys.exit(f"not installed by this hub: {', '.join(unknown)}. See: python scripts/skills.py installed")
+    todo = []
+    for n in names:
+        state = install_state(base, n, record[n])
+        if state == "gone from catalog":
+            print(f"skipped {n}: {record[n]['repo']} is no longer in the catalog")
+        elif state == "up to date" and not a.force:
+            continue
+        else:
+            todo.append((n, *catalog_entry(record[n])))
+    if not todo:
+        print("everything is up to date with this hub's pins (`git pull` in the hub for newer ones)")
+        return
+    fetch(list({r["repo"]: r for _, r, _ in todo}.values()), refresh=True)
+    for n, r, s in todo:
+        err = copy_skill(r, s, base / n, record[n].get("link"))
+        if err:
+            print(f"failed {n}: {err}")
+            continue
+        old = record[n]["sha"][:7]
+        remember(record, r, s, base / n, record[n].get("link"))
+        save_record(base, record)
+        print(f"updated {n}: {r['repo']} {old} -> {r['sha'][:7]}")
+
+
+def cmd_remove(a):
+    base = target_base(a)
+    record = load_record(base)
+    for n in a.names:
+        dest = base / n
+        if n not in record and not a.force:
+            print(f"skipped {n}: not installed by this hub (use --force to delete it anyway)")
+            continue
+        if dest.is_symlink() or dest.is_file():
+            dest.unlink()
+        elif dest.exists():
+            shutil.rmtree(dest)
+        record.pop(n, None)
+        save_record(base, record)
+        print(f"removed {dest}")
 
 
 def cmd_packs(_):
@@ -341,6 +457,20 @@ def main():
     i.add_argument("--link", action="store_true", help="symlink instead of copy (tracks updates)")
     i.set_defaults(fn=cmd_install)
     sp.add_parser("packs").set_defaults(fn=cmd_packs)
+
+    where = argparse.ArgumentParser(add_help=False)
+    wg = where.add_mutually_exclusive_group()
+    wg.add_argument("--project", action="store_true", help="the ./.claude/skills folder")
+    wg.add_argument("--target", help="this skills folder")
+    sp.add_parser("installed", parents=[where]).set_defaults(fn=cmd_installed)
+    u = sp.add_parser("update", parents=[where])
+    u.add_argument("names", nargs="*", help="installed folder names (default: all)")
+    u.add_argument("--force", action="store_true", help="re-install even if already at the hub's pin")
+    u.set_defaults(fn=cmd_update)
+    rm = sp.add_parser("remove", parents=[where])
+    rm.add_argument("names", nargs="+", help="installed folder names")
+    rm.add_argument("--force", action="store_true", help="also delete folders this hub did not install")
+    rm.set_defaults(fn=cmd_remove)
     a = p.parse_args()
     a.fn(a)
 
