@@ -37,6 +37,8 @@ Fetch whole sub-repos when you want to browse them:
 
 ```bash
 python scripts/skills.py fetch 03-underrated          # one category
+python scripts/skills.py get design                   # same, by short name (04-design, 04, design)
+python scripts/skills.py list design                  # what a category holds, before you fetch it
 python scripts/skills.py fetch obra/superpowers       # one repo
 git submodule update --init --depth 1                 # everything (large: several GB)
 ```

@@ -1,11 +1,12 @@
 """Find, fetch and install skills from this monorepo.
 
-    python scripts/skills.py list                       # categories and repos
+    python scripts/skills.py list [category]            # categories and repos
     python scripts/skills.py search <words>             # search skill names/paths (no download)
-    python scripts/skills.py fetch <category|repo> ...  # shallow-init those submodules
+    python scripts/skills.py fetch <category|repo> ...  # shallow-init those submodules (alias: get)
     python scripts/skills.py install <skill> [--project | --target DIR] [--force] [--link]
 
 <skill> can be:  skill-name | repo-name:skill-name | owner/repo:skill-name
+<category> can be:  04-design | 04 | design | a unique prefix such as anim
 Default install target is ~/.claude/skills/<skill-name>.
 """
 import argparse
@@ -43,6 +44,29 @@ def match_repo(token):
     return [r for r in DATA if t in (r["repo"].lower(), r["name"].lower(), sub_path(r).lower())]
 
 
+CATEGORIES = sorted({r["category"] for r in DATA})
+
+
+def slug(cat):
+    return cat.split("-", 1)[1]
+
+
+def repos_for(token):
+    """Repos a fetch/list target names: '04-design', '04' or 'design' first, then a repo, then a unique prefix like 'anim'."""
+    t = token.lower()
+    cats = [c for c in CATEGORIES if t in (c, c.split("-", 1)[0], slug(c))]
+    if not cats:
+        found = match_repo(token)
+        if found:
+            return found
+        cats = [c for c in CATEGORIES if slug(c).startswith(t)]
+    if len(cats) > 1:
+        sys.exit(f"'{token}' matches several categories: {', '.join(cats)}")
+    if not cats:
+        sys.exit(f"unknown category or repo: {token}. Categories: {', '.join(slug(c) for c in CATEGORIES)}")
+    return [r for r in DATA if r["category"] == cats[0]]
+
+
 def initialized(r):
     p = ROOT / sub_path(r)
     return p.is_dir() and any(p.iterdir())
@@ -58,10 +82,13 @@ def fetch(repos):
     )
 
 
-def cmd_list(_):
+def cmd_list(a):
     cats = {}
     for r in DATA:
         cats.setdefault(r["category"], []).append(r)
+    if a.category:
+        keep = {r["category"] for t in a.category for r in repos_for(t)}
+        cats = {c: rows for c, rows in cats.items() if c in keep}
     for cat, rows in cats.items():
         print(f"\n{cat}")
         for r in sorted(rows, key=lambda r: -r["stars"]):
@@ -89,10 +116,7 @@ def cmd_search(a):
 def cmd_fetch(a):
     repos = []
     for t in a.targets:
-        found = [r for r in DATA if r["category"] == t] or match_repo(t)
-        if not found:
-            sys.exit(f"unknown category or repo: {t}")
-        repos += found
+        repos += [r for r in repos_for(t) if r not in repos]
     fetch(repos)
 
 
@@ -156,12 +180,14 @@ def cmd_install(a):
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = p.add_subparsers(dest="cmd", required=True)
-    sp.add_parser("list").set_defaults(fn=cmd_list)
+    l = sp.add_parser("list")
+    l.add_argument("category", nargs="*", help="only these categories, e.g. design")
+    l.set_defaults(fn=cmd_list)
     s = sp.add_parser("search")
     s.add_argument("words", nargs="+")
     s.add_argument("--limit", type=int, default=40)
     s.set_defaults(fn=cmd_search)
-    f = sp.add_parser("fetch")
+    f = sp.add_parser("fetch", aliases=["get"])
     f.add_argument("targets", nargs="+")
     f.set_defaults(fn=cmd_fetch)
     i = sp.add_parser("install")
