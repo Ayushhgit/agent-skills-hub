@@ -1,0 +1,50 @@
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Scripts compile
+        run: python -m py_compile scripts/*.py
+
+      - name: README, INDEX and submodule pointers match data/repos.json
+        run: |
+          python scripts/build.py
+          git diff --exit-code -- README.md INDEX.md index .gitmodules
+          git diff --cached --exit-code
+
+      - name: CLI smoke test
+        run: |
+          set -x
+          t=$(mktemp -d)
+          python scripts/skills.py list design > /dev/null
+          python scripts/skills.py search tdd --limit 3
+          python scripts/skills.py packs
+          for p in packs/*.txt; do
+            python scripts/skills.py install --pack "$(basename "$p" .txt)" --target "$t" --dry-run | tee out.txt
+            ! grep -q '^not found:' out.txt
+          done
+          python scripts/skills.py install --category design --top 5 --target "$t" --dry-run
+          ! python scripts/skills.py install no-such-skill-here --target "$t"
+
+      - name: Real install of one small skill
+        run: |
+          t=$(mktemp -d)
+          python scripts/skills.py install heydamir/unslop --target "$t"
+          test -f "$t/unslop/SKILL.md"

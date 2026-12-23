@@ -103,11 +103,11 @@ def cmd_list(a):
 
 def cmd_search(a):
     words = [w.lower() for w in a.words]
-    hits = [
+    hits = distinct(
         (r, s)
         for r, s in all_skills()
         if all(w in f"{r['repo']} {s['path']}".lower() for w in words)
-    ]
+    )
     hits.sort(key=lambda x: (-x[0]["stars"], x[1]["name"]))
     for r, s in hits[: a.limit]:
         print(f"{skill_id(r, s):<60} {r['stars']:>7}★  {s['path']}")

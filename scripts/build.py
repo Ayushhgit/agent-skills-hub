@@ -60,6 +60,17 @@ NOTES = {
 }
 
 
+def write(path, text):
+    # open() rather than Path.write_text(newline=...), which needs Python 3.10
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(text)
+
+
+def distinct_count(rows):
+    """Skills once per repo and name: many repos ship one copy per agent or per translation."""
+    return len({(r["repo"], s["name"].lower()) for r in rows for s in r["skills"]})
+
+
 def sh(*args):
     subprocess.run(args, cwd=ROOT, check=True)
 
@@ -94,7 +105,7 @@ def write_gitmodules():
             f"\tbranch = {r['branch']}",
             "\tshallow = true",
         ]
-    (ROOT / ".gitmodules").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
+    write(ROOT / ".gitmodules", "\n".join(lines) + "\n")
 
 
 def register_gitlinks():
@@ -121,10 +132,16 @@ def register_gitlinks():
 
 def write_readme():
     total = sum(len(r["skills"]) for r in DATA)
+    mega = [r for r in DATA if r["category"] == "11-mega-collections"]
+    empty = sum(1 for r in DATA if not r["skills"])
     out = [
         "# Agent Skills Monorepo",
         "",
-        f"One repository, **{len(DATA)} skill repositories** as git submodules, **{total:,}+ `SKILL.md` files**.",
+        f"One repository, **{len(DATA)} skill repositories** as git submodules, **{total:,} `SKILL.md` files**.",
+        f"That is **{distinct_count(DATA):,} distinct skills** once per-agent and translated copies are counted once;",
+        f"{distinct_count(mega):,} of them come from the {len(mega)} mega collections, and {empty} of the repos are",
+        "link lists or frameworks with no `SKILL.md` of their own.",
+        "",
         "Researched and curated from GitHub by stars, usefulness and freshness: official packs, the big",
         "frameworks, and a lot of small underrated skills that are easy to miss.",
         "",
@@ -209,7 +226,7 @@ def write_readme():
         "unless the repo says otherwise. The scripts and docs in this hub are MIT.",
         "",
     ]
-    (ROOT / "README.md").write_text("\n".join(out), encoding="utf-8", newline="\n")
+    write(ROOT / "README.md", "\n".join(out))
 
 
 PER_REPO_CAP = 300
@@ -272,11 +289,11 @@ def write_index():
         for i, (name, page) in enumerate(zip(names, pages)):
             head = [f"# {cat}: {title}" + (f" (part {i + 1} of {len(pages)})" if len(pages) > 1 else ""), "", blurb, "",
                     "[Back to index](../INDEX.md)" + (f" · Parts: {links}" if links else ""), ""]
-            (idx / name).write_text("\n".join(head) + "\n" + "\n".join(page), encoding="utf-8", newline="\n")
+            write(idx / name, "\n".join(head) + "\n" + "\n".join(page))
         parts = "" if len(pages) == 1 else " (" + ", ".join(f"[part {i + 1}](index/{n})" for i, n in enumerate(names)) + ")"
         toc[-1] = toc[-1].replace(f"(index/{cat}.md) |", f"(index/{cat}.md){parts} |")
     toc.append("")
-    (ROOT / "INDEX.md").write_text("\n".join(toc), encoding="utf-8", newline="\n")
+    write(ROOT / "INDEX.md", "\n".join(toc))
 
 
 if __name__ == "__main__":

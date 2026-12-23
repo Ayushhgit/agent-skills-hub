@@ -1,6 +1,10 @@
 # Agent Skills Monorepo
 
-One repository, **697 skill repositories** as git submodules, **54,356+ `SKILL.md` files**.
+One repository, **697 skill repositories** as git submodules, **54,356 `SKILL.md` files**.
+That is **38,858 distinct skills** once per-agent and translated copies are counted once;
+13,995 of them come from the 14 mega collections, and 10 of the repos are
+link lists or frameworks with no `SKILL.md` of their own.
+
 Researched and curated from GitHub by stars, usefulness and freshness: official packs, the big
 frameworks, and a lot of small underrated skills that are easy to miss.
 
