@@ -16,6 +16,7 @@ Nothing is copied or relicensed here.
 
 Works with Claude Code, Codex, Cursor, Gemini CLI, Copilot and any agent that reads `SKILL.md`.
 
+- [Search page](https://ayushhgit.github.io/agent-skills-hub/): search every skill by name or description and copy its install command
 - [INDEX.md](INDEX.md): every individual skill with a direct link, one page per category
 - [data/repos.json](data/repos.json): machine-readable catalog (stars, license, pinned commit, skill paths)
 

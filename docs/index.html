@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Skills Hub: search</title>
+<meta name="description" content="Search the agent skills in Agent Skills Hub and copy the command that installs one.">
+<style>
+  :root {
+    --ink: #1b1b18; --muted: #6b6a63; --line: #e3e1d9; --paper: #fbfaf6; --mark: #fff1a8; --link: #1a4fb5;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #ecebe4; --muted: #9c9b93; --line: #34332f; --paper: #161614; --mark: #5a4d00; --link: #8fb3ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+         font: 15px/1.5 ui-sans-serif, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 20px 80px; }
+  h1 { font-size: 22px; margin: 0 0 4px; font-weight: 650; }
+  .lede { color: var(--muted); margin: 0 0 20px; }
+  .lede a, .row a { color: var(--link); }
+  form { display: flex; gap: 8px; flex-wrap: wrap; position: sticky; top: 0; padding: 10px 0;
+         background: var(--paper); border-bottom: 1px solid var(--line); z-index: 1; }
+  input, select { font: inherit; color: inherit; background: transparent; border: 1px solid var(--line);
+                  border-radius: 6px; padding: 8px 10px; }
+  input { flex: 1 1 280px; }
+  select { flex: 0 1 220px; }
+  #status { color: var(--muted); font-size: 13px; margin: 10px 0 4px; min-height: 20px; }
+  ol { list-style: none; margin: 0; padding: 0; }
+  .row { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .top { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+  .name { font-weight: 650; }
+  .meta { color: var(--muted); font-size: 13px; }
+  .desc { margin: 3px 0 6px; }
+  .cmd { display: flex; gap: 8px; align-items: center; }
+  code { font: 12.5px/1.4 ui-monospace, "SF Mono", Menlo, monospace; background: color-mix(in srgb, var(--line) 45%, transparent);
+         padding: 3px 6px; border-radius: 4px; overflow-x: auto; white-space: nowrap; }
+  button { font: inherit; font-size: 12.5px; color: inherit; background: transparent; border: 1px solid var(--line);
+           border-radius: 5px; padding: 2px 8px; cursor: pointer; flex: none; }
+  button:hover { border-color: var(--muted); }
+  mark { background: var(--mark); color: inherit; }
+  .warn { color: var(--muted); font-size: 13px; }
+  #more { margin: 18px 0; }
+  footer { color: var(--muted); font-size: 13px; margin-top: 28px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Agent Skills Hub</h1>
+  <p class="lede">Search every skill in the <a href="https://github.com/Ayushhgit/agent-skills-hub">hub</a> by name or
+    description, then copy the line that installs it. Install commands run from a clone of the hub.
+    The 11-mega-collections aggregations are left out, as in INDEX.md.</p>
+
+  <form id="f" role="search" onsubmit="return false">
+    <input id="q" type="search" placeholder="Search skills, e.g. tdd, gsap, accessibility" autocomplete="off" autofocus
+           aria-label="Search skills">
+    <select id="cat" aria-label="Category"><option value="">All categories</option></select>
+  </form>
+
+  <p id="status" aria-live="polite">Loading the catalog…</p>
+  <ol id="out"></ol>
+  <button id="more" hidden>Show more</button>
+
+  <footer>Skills are instructions and scripts your agent will follow. Read a skill before you install it.
+    Data from <code>data/repos.json</code>, rebuilt weekly.</footer>
+</main>
+
+<script>
+const PAGE = 50;
+let repos = [], skills = [], hits = [], shown = 0;
+const $ = id => document.getElementById(id);
+const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const stars = n => n >= 1000 ? (n / 1000).toFixed(1) + "k" : String(n);
+
+function highlight(text, words) {
+  let html = esc(text);
+  for (const w of words) {
+    if (w.length < 2) continue;
+    const re = new RegExp("(" + esc(w).replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "gi");
+    html = html.replace(re, "<mark>$1</mark>");
+  }
+  return html;
+}
+
+function search() {
+  const words = $("q").value.toLowerCase().split(/\s+/).filter(Boolean);
+  const cat = $("cat").value;
+  hits = [];
+  for (const s of skills) {
+    if (cat && repos[s[0]][3] !== cat) continue;
+    if (words.every(w => s.hay.includes(w))) hits.push(s);
+  }
+  const q = words.join(" ");
+  hits.sort((a, b) => (b[1].toLowerCase() === q) - (a[1].toLowerCase() === q) || repos[b[0]][1] - repos[a[0]][1]);
+  shown = 0;
+  $("out").innerHTML = "";
+  more();
+  const where = cat ? " in " + cat : "";
+  $("status").textContent = words.length || cat
+    ? `${hits.length.toLocaleString()} skill${hits.length === 1 ? "" : "s"}${where}`
+    : `${skills.length.toLocaleString()} skills from ${repos.length} repos. Type to search.`;
+  const u = new URL(location);
+  words.length ? u.searchParams.set("q", $("q").value) : u.searchParams.delete("q");
+  cat ? u.searchParams.set("cat", cat) : u.searchParams.delete("cat");
+  history.replaceState(null, "", u);
+}
+
+function more() {
+  const words = $("q").value.toLowerCase().split(/\s+/).filter(Boolean);
+  const frag = document.createDocumentFragment();
+  for (const s of hits.slice(shown, shown + PAGE)) {
+    const [ri, name, path, desc, nScripts] = s;
+    const [repo, st, license, cat, branch] = repos[ri];
+    const cmd = `python scripts/skills.py install ${repo}:${name}`;
+    const li = document.createElement("li");
+    li.className = "row";
+    li.innerHTML =
+      `<div class="top"><a class="name" href="https://github.com/${repo}/blob/${branch}/${esc(path)}">${highlight(name, words)}</a>` +
+      `<span class="meta">${esc(repo)} · ${stars(st)}★ · ${esc(license)} · ${esc(cat)}</span></div>` +
+      (desc ? `<div class="desc">${highlight(desc, words)}</div>` : "") +
+      (nScripts ? `<div class="warn">Bundles ${nScripts} script${nScripts === 1 ? "" : "s"}: read them first.</div>` : "") +
+      `<div class="cmd"><code>${esc(cmd)}</code><button type="button">Copy</button></div>`;
+    li.querySelector("button").onclick = e => {
+      navigator.clipboard.writeText(cmd).then(() => {
+        e.target.textContent = "Copied";
+        setTimeout(() => (e.target.textContent = "Copy"), 1200);
+      });
+    };
+    frag.appendChild(li);
+  }
+  shown += PAGE;
+  $("out").appendChild(frag);
+  $("more").hidden = shown >= hits.length;
+}
+
+fetch("skills.json").then(r => r.json()).then(data => {
+  repos = data.repos;
+  skills = data.skills;
+  for (const s of skills) s.hay = `${s[1]} ${repos[s[0]][0]} ${s[2]} ${s[3]}`.toLowerCase();
+  for (const c of [...new Set(repos.map(r => r[3]))].sort()) $("cat").add(new Option(c, c));
+  const u = new URL(location);
+  $("q").value = u.searchParams.get("q") || "";
+  $("cat").value = u.searchParams.get("cat") || "";
+  let t;
+  $("q").oninput = () => { clearTimeout(t); t = setTimeout(search, 120); };
+  $("cat").onchange = search;
+  $("more").onclick = more;
+  search();
+}).catch(() => { $("status").textContent = "Could not load skills.json."; });
+</script>
+</body>
+</html>

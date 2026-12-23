@@ -23,10 +23,10 @@ jobs:
       - name: Scripts compile
         run: python -m py_compile scripts/*.py
 
-      - name: README, INDEX and submodule pointers match data/repos.json
+      - name: README, INDEX, search data and submodule pointers match data/repos.json
         run: |
           python scripts/build.py
-          git diff --exit-code -- README.md INDEX.md index .gitmodules
+          git diff --exit-code -- README.md INDEX.md index .gitmodules docs/skills.json
           git diff --cached --exit-code
 
       - name: CLI smoke test

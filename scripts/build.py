@@ -4,6 +4,7 @@
 - Registers each submodule at its pinned commit with `git update-index`
   (no cloning needed; the pointer is all git stores)
 - Writes README.md (catalog) and INDEX.md (every individual SKILL.md)
+- Writes docs/skills.json for the search page in docs/index.html
 
 Run after scripts/fetch_metadata.py.
 """
@@ -162,6 +163,7 @@ def write_readme():
         "",
         "Works with Claude Code, Codex, Cursor, Gemini CLI, Copilot and any agent that reads `SKILL.md`.",
         "",
+        "- [Search page](https://ayushhgit.github.io/agent-skills-hub/): search every skill by name or description and copy its install command",
         "- [INDEX.md](INDEX.md): every individual skill with a direct link, one page per category",
         "- [data/repos.json](data/repos.json): machine-readable catalog (stars, license, pinned commit, skill paths)",
         "",
@@ -317,9 +319,26 @@ def write_index():
     write(ROOT / "INDEX.md", "\n".join(toc))
 
 
+def write_site():
+    """docs/skills.json for the search page in docs/index.html (GitHub Pages, main branch, /docs).
+    Like INDEX.md, it leaves out the mega collections' skills and lists each skill once per repo."""
+    repos, skills = [], []
+    for r in sorted(DATA, key=lambda r: -r["stars"]):
+        if r["category"] == "11-mega-collections" or not r["skills"]:
+            continue
+        i = len(repos)
+        repos.append([r["repo"], r["stars"], r["license"], r["category"], r["branch"]])
+        for s, _ in distinct_skills(r):
+            skills.append([i, s["name"], s["path"], " ".join((s.get("description") or "").split())[:160], s.get("n_scripts", 0)])
+    (ROOT / "docs").mkdir(exist_ok=True)
+    write(ROOT / "docs" / "skills.json",
+          json.dumps({"repos": repos, "skills": skills}, ensure_ascii=False, separators=(",", ":")) + "\n")
+
+
 if __name__ == "__main__":
     write_gitmodules()
     register_gitlinks()
     write_readme()
     write_index()
+    write_site()
     print(f"built {len(DATA)} submodules")
