@@ -245,7 +245,7 @@ _Claude Code skills that take a founder from idea to a live Claude Managed Agent
 
 ## [callstackincubator/agent-skills](https://github.com/callstackincubator/agent-skills)
 
-1.7k stars, 13 skills, MIT
+1.8k stars, 13 skills, MIT
 
 _A collection of agent-optimized React Native skills for AI coding assistants._
 
@@ -299,7 +299,7 @@ _A collection of agent-optimized React Native skills for AI coding assistants._
 
 ## [getsentry/skills](https://github.com/getsentry/skills)
 
-1.3k stars, 32 skills, Apache-2.0
+1.3k stars, 33 skills, Apache-2.0
 
 _Agent Skills used by the Sentry team for development._
 
@@ -329,6 +329,7 @@ _Agent Skills used by the Sentry team for development._
 - [secret-serialization](https://github.com/getsentry/skills/blob/main/skills/secret-serialization/SKILL.md) `skills/secret-serialization`: Finds secrets, tokens, passwords, and API keys that can leak through generated serialization: Python dataclass repr and…
 - [security-model](https://github.com/getsentry/skills/blob/main/skills/security-model/SKILL.md) `skills/security-model`: Define, review, or update SECURITY_MODEL.md files that tell security review tools a repository's threat model, trust bo…
 - [security-review](https://github.com/getsentry/skills/blob/main/skills/security-review/SKILL.md) `skills/security-review`: Security code review for vulnerabilities. Use when asked to "security review", "find vulnerabilities", "check for secur…
+- [seer-pointer](https://github.com/getsentry/skills/blob/main/skills/seer-pointer/SKILL.md) `skills/seer-pointer`: Put the Seer mascot on a screenshot so that its hands point at one or more spots. Use when asked to annotate a screensh…
 - [skill-scanner](https://github.com/getsentry/skills/blob/main/skills/skill-scanner/SKILL.md) `skills/skill-scanner`: Scan agent skills for security issues. Use when asked to "scan a skill", "audit a skill", "review skill security", "che…
 - [skill-writer](https://github.com/getsentry/skills/blob/main/skills/skill-writer/SKILL.md) `skills/skill-writer`: Create, synthesize, and iteratively improve agent skills following the Agent Skills specification. Use when asked to "c…
 - [sred-project-organizer](https://github.com/getsentry/skills/blob/main/skills/sred-project-organizer/SKILL.md) `skills/sred-project-organizer`: Take a list of projects and their related documentation, and organize them into the SRED format for submission.
@@ -338,7 +339,7 @@ _Agent Skills used by the Sentry team for development._
 
 ## [hashicorp/agent-skills](https://github.com/hashicorp/agent-skills)
 
-960 stars, 20 skills, MPL-2.0
+963 stars, 20 skills, MPL-2.0
 
 _A collection of Agent skills and Claude Code plugins for HashiCorp products._
 
@@ -365,7 +366,7 @@ _A collection of Agent skills and Claude Code plugins for HashiCorp products._
 
 ## [posit-dev/skills](https://github.com/posit-dev/skills)
 
-603 stars, 31 skills, MIT
+607 stars, 31 skills, MIT
 
 _A collection of Claude Skills from Posit_
 

@@ -6,7 +6,7 @@ Language, framework, mobile, desktop, embedded and game-engine skills.
 
 ## [shadcn-ui/ui](https://github.com/shadcn-ui/ui)
 
-131.4k stars, 2 skills, MIT
+131.8k stars, 2 skills, MIT
 
 _Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own._
 
@@ -15,7 +15,7 @@ _Composable, accessible components with thoughtful defaults. Build your own comp
 
 ## [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp)
 
-16.9k stars, 3 skills, MIT
+17.1k stars, 3 skills, MIT
 
 _Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity._
 
@@ -25,7 +25,7 @@ _Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give yo
 
 ## [TanStack/router](https://github.com/TanStack/router)
 
-15.5k stars, 32 skills, MIT
+15.5k stars, 33 skills, MIT
 
 _🤖 A client-first, server-capable, fully type-safe router and full-stack framework for the web (React and more)._
 
@@ -61,10 +61,11 @@ _🤖 A client-first, server-capable, fully type-safe router and full-stack fram
 - [vue-start](https://github.com/TanStack/router/blob/main/packages/vue-start/skills/vue-start/SKILL.md) `packages/vue-start/skills/vue-start`: Vue bindings for TanStack Start: useServerFn hook, tanstackStart Vite plugin, StartClient, StartServer, Vue-specific se…
 - [browser-nav-benchmark](https://github.com/TanStack/router/blob/main/skills/browser-nav-benchmark/SKILL.md) `skills/browser-nav-benchmark`: Use to run, calibrate, interpret or report TanStack Router browser-nav benchmarks, or when a change can affect click-to…
 - [bundle-size-optimization](https://github.com/TanStack/router/blob/main/skills/bundle-size-optimization/SKILL.md) `skills/bundle-size-optimization`: Use when working in this repository on emitted JS size, bundle regressions, Brotli or gzip transfer sizes, benchmark sc…
+- [unit-tests](https://github.com/TanStack/router/blob/main/skills/unit-tests/SKILL.md) `skills/unit-tests`: Use when adding, changing, running or debugging Vitest unit tests in this repository, when a test cannot redefine or de…
 
 ## [android/skills](https://github.com/android/skills)
 
-11.1k stars, 44 skills, Apache-2.0
+11.2k stars, 46 skills, Apache-2.0
 
 - [agp-9-upgrade](https://github.com/android/skills/blob/main/build-system/agp/agp-9-upgrade/SKILL.md) `build-system/agp/agp-9-upgrade`: Upgrades, or migrates, an Android project to use Android Gradle Plugin (AGP) version 9. Do not use this skill for migra…
 - [camerax](https://github.com/android/skills/blob/main/camera/camerax/SKILL.md) `camera/camerax`: Provide technical guidance for Android camera development with CameraX. Use when implementing camera features, handling…
@@ -87,12 +88,14 @@ _🤖 A client-first, server-capable, fully type-safe router and full-stack fram
 - [ink-app-builder](https://github.com/android/skills/blob/main/jetpack-compose/ink/ink-app-builder/SKILL.md) `jetpack-compose/ink/ink-app-builder`: Adds inking and freehand drawing capabilities to an Android app using Jetpack Ink (androidx.ink) and Compose. Use this…
 - [ink-custom-brush-builder](https://github.com/android/skills/blob/main/jetpack-compose/ink/ink-custom-brush-builder/SKILL.md) `jetpack-compose/ink/ink-custom-brush-builder`: Creates custom BrushFamily definitions for an Android app using Jetpack Ink (androidx.ink 1.1.0-alpha03 and higher). Us…
 - [jetpack-compose-performance](https://github.com/android/skills/blob/main/jetpack-compose/jetpack-compose-performance/SKILL.md) `jetpack-compose/jetpack-compose-performance`: Diagnose and optimize Android Jetpack Compose UI code. Use this skill when analyzing performance bottlenecks of existin…
+- [compose-m2-to-m3-migration](https://github.com/android/skills/blob/main/jetpack-compose/migration/compose-m2-to-m3-migration/SKILL.md) `jetpack-compose/migration/compose-m2-to-m3-migration`: Migrates Android Jetpack Compose code, themes, tokens, and UI components from Material 2 (androidx.compose.material) to…
 - [migrate-xml-views-to-jetpack-compose](https://github.com/android/skills/blob/main/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose/SKILL.md) `jetpack-compose/migration/migrate-xml-views-to-jetpack-compose`: Provides a structured workflow for migrating an Android XML View to Jetpack Compose. This skill details the step-by-ste…
 - [media3-cast-integration](https://github.com/android/skills/blob/main/media/media3-cast-integration/SKILL.md) `media/media3-cast-integration`: Implements Google Cast support in Android apps using Jetpack Media3. Handles adding build dependencies, updating manife…
 - [ios-to-android](https://github.com/android/skills/blob/main/migration/ios-to-android/SKILL.md) `migration/ios-to-android`: Use for ANY task that ports or implements Android functionality from\ \ an iOS/Swift codebase \u2014 including single-f…
 - [navigation-3](https://github.com/android/skills/blob/main/navigation/navigation-3/SKILL.md) `navigation/navigation-3`: Learn how to install and migrate to Jetpack Navigation 3, and how to implement features and patterns such as deep links…
 - [navigation-event](https://github.com/android/skills/blob/main/navigation/navigation-event/SKILL.md) `navigation/navigation-event`: Intercept back gestures and run Predictive Back animations using the NavigationEvent (androidx.navigationevent) library…
 - [anr-audit-and-fix](https://github.com/android/skills/blob/main/performance/anr-audit-and-fix/SKILL.md) `performance/anr-audit-and-fix`: Audits Android codebases for ANR risks and diagnoses ANR stack dumps. Use this skill when scanning Android code for ANR…
+- [bitmap-memory-analyzer](https://github.com/android/skills/blob/main/performance/bitmap-memory-analyzer/SKILL.md) `performance/bitmap-memory-analyzer`: Measures and diagnoses Android bitmap memory (Bitmap Memory Analyzer), producing a four-section audit report and before…
 - [r8-analyzer](https://github.com/android/skills/blob/main/performance/r8-analyzer/SKILL.md) `performance/r8-analyzer`: Analyzes Android build files and R8 keep rules to identify redundancies, broad package-wide rules, and rules that subsu…
 - [engage-sdk-integration](https://github.com/android/skills/blob/main/play/engage-sdk-integration/SKILL.md) `play/engage-sdk-integration`: Helps developers integrate, debug, and resolve Play Engage SDK implementation issues. Use when adding Engage SDK suppor…
 - [play-billing-library-version-upgrade](https://github.com/android/skills/blob/main/play/play-billing-library-version-upgrade/SKILL.md) `play/play-billing-library-version-upgrade`: Use this skill when upgrading or migrating an Android project from any legacy Google Play Billing Library (PBL) version…
@@ -107,13 +110,13 @@ _🤖 A client-first, server-capable, fully type-safe router and full-stack fram
 - [testing-setup](https://github.com/android/skills/blob/main/testing/testing-setup/SKILL.md) `testing/testing-setup`: Analyze and create a testing strategy for Android apps - install testing libraries, set up test infrastructure, create…
 - [leanback-to-compose-tv-migration](https://github.com/android/skills/blob/main/tv/leanback-to-compose-tv-migration/SKILL.md) `tv/leanback-to-compose-tv-migration`: Migrate Android TV apps from legacy Leanback UI Toolkit, Android Views, or Support Fragments to Jetpack Compose for TV…
 - [wear-compose-m3](https://github.com/android/skills/blob/main/wear/wear-compose-m3/SKILL.md) `wear/wear-compose-m3`: Guidance for Wear OS Compose Material3 (Wear Compose Material 3 / Wear Compose Material3) Android watch and wearable ap…
-- [wear-widgets](https://github.com/android/skills/blob/main/wear/wear-widgets/SKILL.md) `wear/wear-widgets`: Create, migrate, update, and verify Wear OS widgets using Glance Wear and Remote Compose in an Android project. Use thi…
+- [wear-widgets](https://github.com/android/skills/blob/main/wear/wear-widgets/SKILL.md) `wear/wear-widgets`: Creates, migrates, updates, and verifies Wear OS widgets using Glance Wear and Remote Compose in an Android project. Us…
 - [display-glasses-with-jetpack-compose-glimmer](https://github.com/android/skills/blob/main/xr/display-glasses-with-jetpack-compose-glimmer/SKILL.md) `xr/display-glasses-with-jetpack-compose-glimmer`: Provides guidelines for developing projected Android XR apps for display glasses using the Jetpack Compose Glimmer UI t…
 - [projected-hardware](https://github.com/android/skills/blob/main/xr/projected-hardware/SKILL.md) `xr/projected-hardware`: Provides instructions and workflows for accessing and managing hardware on Android XR projected devices, such as audio…
 
 ## [midudev/autoskills](https://github.com/midudev/autoskills)
 
-7.0k stars, 208 skills, NOASSERTION
+7.1k stars, 208 skills, NOASSERTION
 
 _One command. Your entire AI skill stack. Installed._
 
@@ -445,7 +448,7 @@ _Expert-level WordPress knowledge for AI coding assistants - blocks, themes, plu
 
 ## [EpicGames/unreal-engine-skills-for-claude-code-plugin](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin)
 
-2.2k stars, 3 skills, MIT
+2.3k stars, 3 skills, MIT
 
 - [create-toolset](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin/blob/main/skills/create-toolset/SKILL.md) `skills/create-toolset`: Use this skill when authoring or extending an Unreal Engine toolset, a class of static, AI-callable functions registere…
 - [unreal-mcp](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin/blob/main/skills/unreal-mcp/SKILL.md) `skills/unreal-mcp`: Use this skill to perform actions inside an Unreal Engine project via a live-editor MCP connection. Trigger when the us…
@@ -701,7 +704,7 @@ _Skills to automate app store deployed and everything related to it using the as
 - [asc-analytics-reports](https://github.com/rorkai/app-store-connect-cli-skills/blob/main/skills/asc-analytics-reports/SKILL.md) `skills/asc-analytics-reports`: Collect, download, and verify App Store Connect Analytics reports with asc. Use when users need to discover analytics r…
 - [asc-app-create-ui](https://github.com/rorkai/app-store-connect-cli-skills/blob/main/skills/asc-app-create-ui/SKILL.md) `skills/asc-app-create-ui`: Create a new App Store Connect app record via browser automation. Use when there is no public API for app creation and…
 - [asc-apple-ads](https://github.com/rorkai/app-store-connect-cli-skills/blob/main/skills/asc-apple-ads/SKILL.md) `skills/asc-apple-ads`: Use when managing Apple Ads with asc, including OAuth profiles, ad-account discovery, Platform API v1 campaigns and tar…
-- [asc-aso-audit](https://github.com/rorkai/app-store-connect-cli-skills/blob/main/skills/asc-aso-audit/SKILL.md) `skills/asc-aso-audit`: Run an offline ASO audit on canonical App Store metadata under `./metadata` and surface keyword gaps using Astro MCP. U…
+- [asc-aso-audit](https://github.com/rorkai/app-store-connect-cli-skills/blob/main/skills/asc-aso-audit/SKILL.md) `skills/asc-aso-audit`: Run an offline ASO audit on canonical App Store metadata under `./metadata` and surface keyword gaps with any connected…
 - [asc-build-lifecycle](https://github.com/rorkai/app-store-connect-cli-skills/blob/main/skills/asc-build-lifecycle/SKILL.md) `skills/asc-build-lifecycle`: Track build processing, find latest builds, and clean up old builds with asc. Use when managing build retention or wait…
 - [asc-cli-usage](https://github.com/rorkai/app-store-connect-cli-skills/blob/main/skills/asc-cli-usage/SKILL.md) `skills/asc-cli-usage`: Guidance for using asc cli in this repo (flags, output formats, pagination, auth, and discovery). Use when asked to run…
 - [asc-crash-triage](https://github.com/rorkai/app-store-connect-cli-skills/blob/main/skills/asc-crash-triage/SKILL.md) `skills/asc-crash-triage`: Triage TestFlight crashes, beta feedback, and performance diagnostics using asc. Use when the user asks about TF crashe…
@@ -744,7 +747,7 @@ _A collection of AI agent skills useful for projects using Kotlin language_
 
 ## [jame581/GodotPrompter](https://github.com/jame581/GodotPrompter)
 
-1.1k stars, 70 skills, MIT
+1.1k stars, 71 skills, MIT
 
 _Agentic skills framework for Godot 4.x. Domain-specific skills for AI coding agents (Claude Code, Copilot, Antigravity, Cursor)_
 
@@ -813,6 +816,7 @@ _Agentic skills framework for Godot 4.x. Domain-specific skills for AI coding ag
 - [scene-organization](https://github.com/jame581/GodotPrompter/blob/master/skills/scene-organization/SKILL.md) `skills/scene-organization`: Use when designing scene tree structure — composition vs inheritance, when to split scenes, node hierarchy patterns
 - [shader-basics](https://github.com/jame581/GodotPrompter/blob/master/skills/shader-basics/SKILL.md) `skills/shader-basics`: Use when implementing shaders — Godot shader language, visual shaders, common visual recipes, and post-processing effec…
 - [state-machine](https://github.com/jame581/GodotPrompter/blob/master/skills/state-machine/SKILL.md) `skills/state-machine`: Use when building a state machine or refactoring logic into one — enum, node, and resource-based FSM patterns with trad…
+- [terrain3d](https://github.com/jame581/GodotPrompter/blob/master/skills/terrain3d/SKILL.md) `skills/terrain3d`: Use when using the Terrain3D addon — sculpted clipmap terrain, height and texture queries, dynamic collision, code-gene…
 - [tween-animation](https://github.com/jame581/GodotPrompter/blob/master/skills/tween-animation/SKILL.md) `skills/tween-animation`: Use when implementing tweens — property animation, method tweening, chaining, parallel sequences, easing, and common UI…
 - [using-godot-prompter](https://github.com/jame581/GodotPrompter/blob/master/skills/using-godot-prompter/SKILL.md) `skills/using-godot-prompter`: Bootstrap skill — establishes how to find and use GodotPrompter skills, with platform-specific tool mapping
 - [web-export](https://github.com/jame581/GodotPrompter/blob/master/skills/web-export/SKILL.md) `skills/web-export`: Use when shipping a Godot game to the browser — Web export preset options, threads vs no-threads and COOP/COEP headers,…
@@ -845,7 +849,7 @@ _A collection of standardized Agent Skills to teach GitHub Copilot, Claude, Gemi
 
 ## [leonardomso/rust-skills](https://github.com/leonardomso/rust-skills)
 
-882 stars, 1 skills, MIT
+904 stars, 1 skills, MIT
 
 _A collection of 265 rules across 26 categories that AI coding agents can use to write idiomatic, fast, and safe Rust._
 
@@ -853,14 +857,14 @@ _A collection of 265 rules across 26 categories that AI coding agents can use to
 
 ## [angular/skills](https://github.com/angular/skills)
 
-756 stars, 2 skills, NOASSERTION
+758 stars, 2 skills, NOASSERTION
 
 - [angular-developer](https://github.com/angular/skills/blob/main/angular-developer/SKILL.md) `angular-developer`: Generates Angular code and provides architectural guidance. Trigger when creating projects, components, services, or HT…
 - [angular-new-app](https://github.com/angular/skills/blob/main/angular-new-app/SKILL.md) `angular-new-app`: Creates a new Angular app using the Angular CLI. This skill should be used whenever a user wants to create a new Angula…
 
 ## [onmax/nuxt-skills](https://github.com/onmax/nuxt-skills)
 
-729 stars, 30 skills, NOASSERTION
+730 stars, 30 skills, NOASSERTION
 
 _Vue, Nuxt, and NuxtHub skills for AI coding assistants._
 
@@ -1011,7 +1015,7 @@ _Claude Code plugin for Elixir/Phoenix/LiveView — 26 specialist agents, Iron L
 
 ## [dart-lang/skills](https://github.com/dart-lang/skills)
 
-575 stars, 15 skills, BSD-3-Clause
+579 stars, 15 skills, BSD-3-Clause
 
 - [dart-add-unit-test](https://github.com/dart-lang/skills/blob/main/skills/dart-add-unit-test/SKILL.md) `skills/dart-add-unit-test`: Write and organize unit tests for functions, methods, and classes using `package:test`. Use when creating new logic or…
 - [dart-build-cli-app](https://github.com/dart-lang/skills/blob/main/skills/dart-build-cli-app/SKILL.md) `skills/dart-build-cli-app`: Architectural patterns, entrypoint structure, exit codes, stream routing, and subprocess spawning for Dart command-line…
@@ -1031,7 +1035,7 @@ _Claude Code plugin for Elixir/Phoenix/LiveView — 26 specialist agents, Iron L
 
 ## [quodsoler/unreal-engine-skills](https://github.com/quodsoler/unreal-engine-skills)
 
-527 stars, 31 skills, MIT
+544 stars, 31 skills, MIT
 
 _Unreal Engine C++ skills for AI coding agents. 27 skills covering gameplay, rendering, networking, animation, and more. Works with Claude Code, Cursor, Windsurf, and any agent supporting the Agent Sk…_
 
@@ -1069,7 +1073,7 @@ _Unreal Engine C++ skills for AI coding agents. 27 skills covering gameplay, ren
 
 ## [twostraws/Swift-Testing-Agent-Skill](https://github.com/twostraws/Swift-Testing-Agent-Skill)
 
-491 stars, 1 skills, MIT
+492 stars, 1 skills, MIT
 
 _Swift Testing agent skill for Claude Code, Codex, and other AI tools._
 
@@ -1077,7 +1081,7 @@ _Swift Testing agent skill for Claude Code, Codex, and other AI tools._
 
 ## [twostraws/SwiftData-Agent-Skill](https://github.com/twostraws/SwiftData-Agent-Skill)
 
-480 stars, 1 skills, MIT
+481 stars, 1 skills, MIT
 
 _SwiftData agent skill for Claude Code, Codex, and other AI tools._
 
@@ -1085,7 +1089,7 @@ _SwiftData agent skill for Claude Code, Codex, and other AI tools._
 
 ## [FloWritesCode/fwc-swiftui-skills](https://github.com/FloWritesCode/fwc-swiftui-skills)
 
-477 stars, 2 skills, MIT
+476 stars, 2 skills, MIT
 
 _Coding Agent Skills for modern SwiftUI development_
 
@@ -1094,7 +1098,7 @@ _Coding Agent Skills for modern SwiftUI development_
 
 ## [JetBrains/skills](https://github.com/JetBrains/skills)
 
-412 stars, 129 skills, NOASSERTION
+413 stars, 129 skills, NOASSERTION
 
 _Curated agent skills collection verified by JetBrains_
 
@@ -1228,9 +1232,18 @@ _Curated agent skills collection verified by JetBrains_
 - [webgpu-threejs-tsl](https://github.com/JetBrains/skills/blob/main/webgpu-threejs-tsl/SKILL.md) `webgpu-threejs-tsl`: Comprehensive guide for developing WebGPU-enabled Three.js applications using TSL (Three.js Shading Language). Covers W…
 - [yeet](https://github.com/JetBrains/skills/blob/main/yeet/SKILL.md) `yeet`: Use only when the user explicitly asks to stage, commit, push, and open a GitHub pull request in one flow using the Git…
 
+## [linhay/harmony-next.skills](https://github.com/linhay/harmony-next.skills)
+
+384 stars, 2 skills, NOASSERTION
+
+_Offline HarmonyOS NEXT developer skill library for AI coding assistants. Covers API 12–26 declarations, ArkTS/ArkUI, NDK, DevEco Studio, emulator automation, debugging, publishing, and reproducible l…_
+
+- [misc](https://github.com/linhay/harmony-next.skills/blob/master/harmony-next/references/JsEtsAPIReference/topics/misc/Skill.md) `harmony-next/references/JsEtsAPIReference/topics/misc`
+- [harmony-next](https://github.com/linhay/harmony-next.skills/blob/master/harmony-next/SKILL.md) `harmony-next`: Use for HarmonyOS NEXT development help and local DevEco automation. Covers ArkTS/ArkUI/NDK API lookup, offline guide n…
+
 ## [giuseppe-trisciuoglio/developer-kit](https://github.com/giuseppe-trisciuoglio/developer-kit)
 
-384 stars, 116 skills, MIT
+383 stars, 116 skills, MIT
 
 _Modular plugin marketplace for Claude Code and agentic CLIs, with validated, spec-driven skills, agents, commands, and workflows for Java, TypeScript, Python, PHP, AWS, and AI._
 
@@ -1351,18 +1364,9 @@ _Modular plugin marketplace for Claude Code and agentic CLIs, with validated, sp
 - [typescript-security-review](https://github.com/giuseppe-trisciuoglio/developer-kit/blob/main/plugins/developer-kit-typescript/skills/typescript-security-review/SKILL.md) `plugins/developer-kit-typescript/skills/typescript-security-review`: Provides security review capability for TypeScript/Node.js applications, validates code against XSS, injection, CSRF, J…
 - [zod-validation-utilities](https://github.com/giuseppe-trisciuoglio/developer-kit/blob/main/plugins/developer-kit-typescript/skills/zod-validation-utilities/SKILL.md) `plugins/developer-kit-typescript/skills/zod-validation-utilities`: Creates reusable Zod v4 schemas, validates API payloads, forms, and configuration input, transforms and coerces data sa…
 
-## [linhay/harmony-next.skills](https://github.com/linhay/harmony-next.skills)
-
-382 stars, 2 skills, NOASSERTION
-
-_Offline HarmonyOS NEXT developer skill library for AI coding assistants. Covers API 12–26 declarations, ArkTS/ArkUI, NDK, DevEco Studio, emulator automation, debugging, publishing, and reproducible l…_
-
-- [misc](https://github.com/linhay/harmony-next.skills/blob/master/harmony-next/references/JsEtsAPIReference/topics/misc/Skill.md) `harmony-next/references/JsEtsAPIReference/topics/misc`
-- [harmony-next](https://github.com/linhay/harmony-next.skills/blob/master/harmony-next/SKILL.md) `harmony-next`: Use for HarmonyOS NEXT development help and local DevEco automation. Covers ArkTS/ArkUI/NDK API lookup, offline guide n…
-
 ## [sveltejs/ai-tools](https://github.com/sveltejs/ai-tools)
 
-354 stars, 5 skills, MIT
+360 stars, 5 skills, MIT
 
 _The official svelte MCP for all your agentic needs._
 
@@ -1374,7 +1378,7 @@ _The official svelte MCP for all your agentic needs._
 
 ## [Mindrally/skills](https://github.com/Mindrally/skills)
 
-338 stars, 265 skills, Apache-2.0
+340 stars, 265 skills, Apache-2.0
 
 _265+ Claude Code skills for every major framework and language. Install with: npx skills add Mindrally/skills_
 
@@ -1646,7 +1650,7 @@ _265+ Claude Code skills for every major framework and language. Install with: n
 
 ## [software-mansion-labs/skills](https://github.com/software-mansion-labs/skills)
 
-314 stars, 27 skills, NOASSERTION
+318 stars, 27 skills, NOASSERTION
 
 _Software Mansion's set of skills for AI-assisted React Native development._
 
@@ -1680,7 +1684,7 @@ _Software Mansion's set of skills for AI-assisted React Native development._
 
 ## [haxqer/godot-skill](https://github.com/haxqer/godot-skill)
 
-245 stars, 1 skills, MIT
+249 stars, 1 skills, MIT
 
 _This repository contains a Godot skill for Codex-compatible & ClaudeCode-compatible agents, providing workflows and bundled scripts for inspecting, editing, running, and debugging Godot projects._
 
@@ -1705,7 +1709,7 @@ _The best react-native Agent Skills. Forget 10x, this is 100x._
 
 ## [ateymoori/oh-my-android](https://github.com/ateymoori/oh-my-android)
 
-172 stars, 1 skills, MIT
+175 stars, 1 skills, MIT
 
 _Free ADB GUI and Android Emulator control panel for macOS. One click for dark mode, font scale, RTL and pseudo-locales, TalkBack, layout bounds, network speed and GPS: no adb commands. Layout Inspect…_
 
@@ -1713,8 +1717,9 @@ _Free ADB GUI and Android Emulator control panel for macOS. One click for dark m
 
 ## [google/rust-skills](https://github.com/google/rust-skills)
 
-149 stars, 3 skills, Apache-2.0
+160 stars, 4 skills, Apache-2.0
 
+- [avoiding-unsafe-rust](https://github.com/google/rust-skills/blob/main/avoiding_unsafe_rust/SKILL.md) `avoiding_unsafe_rust`: Guides Rust authors in eliminating or minimizing `unsafe` code during design, implementation, and pre-review refactorin…
 - [unsafe-rust-review](https://github.com/google/rust-skills/blob/main/unsafe_rust_review/SKILL.md) `unsafe_rust_review`: Write and review unsafe Rust `# Safety` documentation and safety comments (e.g., `// safety:` or `/// safety:` in any c…
 - [unsafe-rust](https://github.com/google/rust-skills/blob/main/unsafe_rust_review_experimental/evals/unsafe-rust/frozen-packages/072a5c9d1b0000d04986f92a62ecc0ee2c7ff60c931c3fcd500128739c06c106/SKILL.md) `unsafe_rust_review_experimental/evals/unsafe-rust/frozen-packages/072a5c9d1b0000d04986f92a62ecc0ee2c7ff60c931c3fcd500128739c06c106` (6 copies): Author, document, review, audit, or redesign unsafe Rust with proof-grade rigor. Use for unsafe blocks and functions, u…
 - [unsafe-rust-review-experimental](https://github.com/google/rust-skills/blob/main/unsafe_rust_review_experimental/SKILL.md) `unsafe_rust_review_experimental`: Author, document, review, audit, or redesign unsafe Rust with proof-grade rigor. Use for unsafe blocks and functions, u…

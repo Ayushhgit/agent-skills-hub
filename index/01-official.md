@@ -6,7 +6,7 @@ Skills published by the companies behind the tools (Anthropic, OpenAI, Google, M
 
 ## [anthropics/skills](https://github.com/anthropics/skills)
 
-211.1k stars, 20 skills, NOASSERTION
+213.0k stars, 20 skills, NOASSERTION
 
 _Public repository for Agent Skills_
 
@@ -33,7 +33,7 @@ _Public repository for Agent Skills_
 
 ## [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
 
-59.7k stars, 7 skills, MIT
+60.1k stars, 7 skills, MIT
 
 _Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas._
 
@@ -47,7 +47,7 @@ _Teach your agent to use Obsidian and open formats including Markdown, Bases, JS
 
 ## [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)
 
-50.5k stars, 58 skills, Apache-2.0
+50.8k stars, 58 skills, Apache-2.0
 
 _Official, Anthropic-managed directory of high quality Claude Code Plugins._
 
@@ -112,7 +112,7 @@ _Official, Anthropic-managed directory of high quality Claude Code Plugins._
 
 ## [github/awesome-copilot](https://github.com/github/awesome-copilot)
 
-42.4k stars, 497 skills, MIT
+42.5k stars, 506 skills, MIT
 
 _Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot._
 
@@ -357,6 +357,11 @@ _Community-contributed instructions, agents, skills, and configurations to help 
 - [ingress-nginx-security-backport](https://github.com/github/awesome-copilot/blob/main/skills/ingress-nginx-security-backport/SKILL.md) `skills/ingress-nginx-security-backport`: Backport specific CVE fixes to a selected older Kubernetes ingress-nginx controller release, preparing a maintained for…
 - [integrate-context-matic](https://github.com/github/awesome-copilot/blob/main/skills/integrate-context-matic/SKILL.md) `skills/integrate-context-matic`: Discovers and integrates third-party APIs using the context-matic MCP server. Uses `fetch_api` to find available API SD…
 - [intent-drift](https://github.com/github/awesome-copilot/blob/main/skills/intent-drift/SKILL.md) `skills/intent-drift`: Use when the user asks whether current work still matches the original request, or when an agent has made several edits…
+- [ios-accessibility-localization](https://github.com/github/awesome-copilot/blob/main/skills/ios-accessibility-localization/SKILL.md) `skills/ios-accessibility-localization`: Accessibility and localization for SwiftUI and UIKit apps: VoiceOver labels, traits and actions, Dynamic Type at access…
+- [ios-app-architecture](https://github.com/github/awesome-copilot/blob/main/skills/ios-app-architecture/SKILL.md) `skills/ios-app-architecture`: App architecture for iOS and iPadOS: SPM modules, dependency injection, stores and view state, error strategy, logging…
+- [ios-platform-features](https://github.com/github/awesome-copilot/blob/main/skills/ios-platform-features/SKILL.md) `skills/ios-platform-features`: Apple platform integration in Swift: UIKit and AppKit interop, app lifecycle and scenes, background tasks, notification…
+- [ios-testing-debugging](https://github.com/github/awesome-copilot/blob/main/skills/ios-testing-debugging/SKILL.md) `skills/ios-testing-debugging`: Testing, debugging and code review for Swift apps: Swift Testing (@Test, #expect, #require, @Suite, parameterized tests…
+- [ios-version-upgrades](https://github.com/github/awesome-copilot/blob/main/skills/ios-version-upgrades/SKILL.md) `skills/ios-version-upgrades`: Moving an Apple platform app to newer Swift and iOS releases: Swift 6.0 to 6.4 changes and the Swift 6.5 preview, Swift…
 - [issue-fields-migration](https://github.com/github/awesome-copilot/blob/main/skills/issue-fields-migration/SKILL.md) `skills/issue-fields-migration`: Bulk-migrate metadata to GitHub issue fields from two sources: repo labels (e.g. priority labels to a Priority field) a…
 - [java-add-graalvm-native-image-support](https://github.com/github/awesome-copilot/blob/main/skills/java-add-graalvm-native-image-support/SKILL.md) `skills/java-add-graalvm-native-image-support`: GraalVM Native Image skill for Spring Boot, Micronaut and plain Java: detects the build tool and framework, adds native…
 - [java-debugging](https://github.com/github/awesome-copilot/blob/main/skills/java-debugging/SKILL.md) `skills/java-debugging`: Debug Java applications systematically: JDWP remote debugging, jdb, VS Code and IntelliJ attach, debugging Maven/Gradle…
@@ -411,16 +416,11 @@ _Community-contributed instructions, agents, skills, and configurations to help 
 - [migrating-oracle-to-postgres-stored-procedures](https://github.com/github/awesome-copilot/blob/main/skills/migrating-oracle-to-postgres-stored-procedures/SKILL.md) `skills/migrating-oracle-to-postgres-stored-procedures`: Migrates Oracle PL/SQL stored procedures to PostgreSQL PL/pgSQL. Translates Oracle-specific syntax, preserves method si…
 - [minecraft-plugin-development](https://github.com/github/awesome-copilot/blob/main/skills/minecraft-plugin-development/SKILL.md) `skills/minecraft-plugin-development`: Use this skill when building or modifying Minecraft server plugins for Paper, Spigot, or Bukkit, including plugin.yml s…
 - [mini-context-graph](https://github.com/github/awesome-copilot/blob/main/skills/mini-context-graph/SKILL.md) `skills/mini-context-graph`: A persistent, compounding knowledge base combining Karpathy's LLM Wiki pattern with a structured knowledge graph. Inges…
-- [mkdocs-translations](https://github.com/github/awesome-copilot/blob/main/skills/mkdocs-translations/SKILL.md) `skills/mkdocs-translations`: Generate a language translation for a mkdocs documentation stack.
-- [msgraph-sdk](https://github.com/github/awesome-copilot/blob/main/skills/msgraph-sdk/SKILL.md) `skills/msgraph-sdk`: Integrate Microsoft Graph SDK into any project — .NET, TypeScript/JavaScript, or Python. Covers auth patterns (client c…
-- [msstore-cli](https://github.com/github/awesome-copilot/blob/main/skills/msstore-cli/SKILL.md) `skills/msstore-cli`: Microsoft Store Developer CLI (msstore) for publishing Windows applications to the Microsoft Store. Use when asked to c…
-- [multi-stage-dockerfile](https://github.com/github/awesome-copilot/blob/main/skills/multi-stage-dockerfile/SKILL.md) `skills/multi-stage-dockerfile`: Create optimized multi-stage Dockerfiles for any language or framework
-- [mvvm-toolkit-di](https://github.com/github/awesome-copilot/blob/main/skills/mvvm-toolkit-di/SKILL.md) `skills/mvvm-toolkit-di`: Wire CommunityToolkit.Mvvm ViewModels into Microsoft.Extensions.DependencyInjection. Covers the .NET Generic Host compo…
-- ...and 197 more: browse https://github.com/github/awesome-copilot or use `scripts/skills.py search`
+- ...and 206 more: browse https://github.com/github/awesome-copilot or use `scripts/skills.py search`
 
 ## [anthropics/financial-services](https://github.com/anthropics/financial-services)
 
-42.2k stars, 64 skills, Apache-2.0
+42.3k stars, 64 skills, Apache-2.0
 
 _Anthropic skills and plugins for finance: research, modeling, analysis._
 
@@ -491,7 +491,7 @@ _Anthropic skills and plugins for finance: research, modeling, analysis._
 
 ## [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins)
 
-38.6k stars, 244 skills, Apache-2.0
+38.7k stars, 244 skills, Apache-2.0
 
 _Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork_
 
@@ -742,7 +742,7 @@ _Open source repository of plugins primarily intended for knowledge workers to u
 
 ## [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills)
 
-36.3k stars, 9 skills, NOASSERTION
+36.5k stars, 9 skills, NOASSERTION
 
 _Vercel's official collection of agent skills_
 
@@ -758,7 +758,7 @@ _Vercel's official collection of agent skills_
 
 ## [openai/skills](https://github.com/openai/skills)
 
-30.7k stars, 43 skills, NOASSERTION
+30.9k stars, 43 skills, NOASSERTION
 
 _Skills Catalog for Codex_
 
@@ -808,7 +808,7 @@ _Skills Catalog for Codex_
 
 ## [google/skills](https://github.com/google/skills)
 
-26.9k stars, 243 skills, Apache-2.0
+27.9k stars, 244 skills, Apache-2.0
 
 _Agent Skills for Google products and technologies_
 
@@ -1030,10 +1030,11 @@ _Agent Skills for Google products and technologies_
 - [managed-airflow-dag-troubleshooting](https://github.com/google/skills/blob/main/skills/cloud/managed-airflow-dag-troubleshooting/SKILL.md) `skills/cloud/managed-airflow-dag-troubleshooting`: Provides guidance for troubleshooting Apache Airflow DAGs (failed DAG runs and task instances) in Managed Service for A…
 - [managed-airflow-migrations](https://github.com/google/skills/blob/main/skills/cloud/managed-airflow-migrations/SKILL.md) `skills/cloud/managed-airflow-migrations`: Provides guidance for migrating Apache Airflow DAGs in Managed Service for Apache Airflow (MSAA; formerly Cloud Compose…
 - [managed-airflow-recommendations](https://github.com/google/skills/blob/main/skills/cloud/managed-airflow-recommendations/SKILL.md) `skills/cloud/managed-airflow-recommendations`: Provides recommendations and best practices for creating, configuring, tuning and optimizing Managed Service for Apache…
-- [mldiagnostics-byo-profile](https://github.com/google/skills/blob/main/skills/cloud/mldiagnostics-byo-profile/SKILL.md) `skills/cloud/mldiagnostics-byo-profile`: Imports existing standalone XProf .xplane.pb traces from Cloud Storage or local disk into managed Cloud XProf as read-o…
-- [mldiagnostics-infra-setup](https://github.com/google/skills/blob/main/skills/cloud/mldiagnostics-infra-setup/SKILL.md) `skills/cloud/mldiagnostics-infra-setup`: Audits and sets up Google Cloud ML Diagnostics project and cluster infrastructure: Cluster Director API enablement, lea…
-- [mldiagnostics-mlrun-discovery](https://github.com/google/skills/blob/main/skills/cloud/mldiagnostics-mlrun-discovery/SKILL.md) `skills/cloud/mldiagnostics-mlrun-discovery`: Discovers, lists, filters, and inspects Google Cloud ML Diagnostics MachineLearningRuns, workload mappings, profiler ta…
-- [mldiagnostics-profile-capture](https://github.com/google/skills/blob/main/skills/cloud/mldiagnostics-profile-capture/SKILL.md) `skills/cloud/mldiagnostics-profile-capture`: Captures live on-demand XProf profiles, starts or stops Preview continuous profiling sweeps, takes continuous profiling…
+- [mldiagnostics-byo-profile](https://github.com/google/skills/blob/main/skills/cloud/mldiagnostics-byo-profile/SKILL.md) `skills/cloud/mldiagnostics-byo-profile`: Opens and imports existing standalone XProf .xplane.pb trace files from Cloud Storage (GCS) or local disk into managed…
+- [mldiagnostics-infra-setup](https://github.com/google/skills/blob/main/skills/cloud/mldiagnostics-infra-setup/SKILL.md) `skills/cloud/mldiagnostics-infra-setup`: Sets up and audits Google Cloud ML Diagnostics infrastructure for TPU and GPU training workloads on GKE Standard, Slurm…
+- [mldiagnostics-mlrun-discovery](https://github.com/google/skills/blob/main/skills/cloud/mldiagnostics-mlrun-discovery/SKILL.md) `skills/cloud/mldiagnostics-mlrun-discovery`: Finds, lists, filters, and inspects TPU and GPU training runs, workload mappings, profiler targets, and XProf sessions…
+- [mldiagnostics-profile-capture](https://github.com/google/skills/blob/main/skills/cloud/mldiagnostics-profile-capture/SKILL.md) `skills/cloud/mldiagnostics-profile-capture`: Profiles active TPU and GPU training workloads on GKE, Slurm (Cluster Director), and Compute Engine VMs using managed C…
+- [mldiagnostics-run-analysis](https://github.com/google/skills/blob/main/skills/cloud/mldiagnostics-run-analysis/SKILL.md) `skills/cloud/mldiagnostics-run-analysis`: Summarizes failures, hangs, performance regressions, and automated XProf analysis reports for Google Cloud ML Diagnosti…
 - [pathways-workload](https://github.com/google/skills/blob/main/skills/cloud/pathways-workload/SKILL.md) `skills/cloud/pathways-workload`: Debugs failed, crashing, slow, or hung Pathways on Cloud workloads (JAX training or inference on Cloud TPU in GKE, run…
 - [secops-cases](https://github.com/google/skills/blob/main/skills/cloud/secops-cases/SKILL.md) `skills/cloud/secops-cases`: Manage Google Security Operations (SecOps) SOAR cases throughout their lifecycle. Use when listing, creating, inspectin…
 - [secops-detection-engineering](https://github.com/google/skills/blob/main/skills/cloud/secops-detection-engineering/SKILL.md) `skills/cloud/secops-detection-engineering`: Author, validate, test, and deploy YARA-L 2.0 detection rules and evaluate end-to-end detection coverage gaps in Google…
@@ -1058,7 +1059,7 @@ _Agent Skills for Google products and technologies_
 
 ## [janestreet/agent_skills](https://github.com/janestreet/agent_skills)
 
-21.4k stars, 1 skills, MIT
+22.0k stars, 1 skills, MIT
 
 _Agent skills_
 
@@ -1066,7 +1067,7 @@ _Agent skills_
 
 ## [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)
 
-18.8k stars, 16 skills, Apache-2.0
+19.1k stars, 16 skills, Apache-2.0
 
 _A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude…_
 
@@ -1119,7 +1120,7 @@ _Give your agents the power of the Hugging Face ecosystem_
 
 ## [remotion-dev/skills](https://github.com/remotion-dev/skills)
 
-10.1k stars, 14 skills, NOASSERTION
+10.5k stars, 14 skills, NOASSERTION
 
 _Agent Skills_
 
@@ -1140,7 +1141,7 @@ _Agent Skills_
 
 ## [dotnet/skills](https://github.com/dotnet/skills)
 
-6.6k stars, 98 skills, MIT
+6.7k stars, 98 skills, MIT
 
 _Repository for skills to assist AI coding agents with .NET and C#_
 
@@ -1245,7 +1246,7 @@ _Repository for skills to assist AI coding agents with .NET and C#_
 
 ## [expo/skills](https://github.com/expo/skills)
 
-4.4k stars, 25 skills, MIT
+4.5k stars, 25 skills, MIT
 
 _A collection of AI agent skills for working with Expo projects and Expo Application Services_
 

@@ -6,7 +6,7 @@ Audits, vulnerability research, skill scanning and reverse engineering. For auth
 
 ## [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
 
-89.7k stars, 1 skills, MIT
+90.8k stars, 1 skills, MIT
 
 _A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings_
 
@@ -14,7 +14,7 @@ _A coding-agent skill for multi-phase security audits with independently verifie
 
 ## [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill)
 
-46.7k stars, 89 skills, MIT
+47.0k stars, 89 skills, MIT
 
 _Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base Supports Claude Code,…_
 
@@ -110,7 +110,7 @@ _Reverse Engineering / Authorized Penetration Testing / Security Research Skill 
 
 ## [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
 
-40.5k stars, 88 skills, MIT
+41.2k stars, 88 skills, MIT
 
 _A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise ident…_
 
@@ -205,7 +205,7 @@ _A Claude Code skill bundle for bug hunting and external red-team work - 88 skil
 
 ## [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills)
 
-38.0k stars, 818 skills, Apache-2.0
+38.3k stars, 818 skills, Apache-2.0
 
 _817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works wit…_
 
@@ -513,7 +513,7 @@ _817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MI
 
 ## [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)
 
-30.4k stars, 0 skills, Apache-2.0
+30.9k stars, 0 skills, Apache-2.0
 
 _Security scanner for agent skills. Its SKILL.md files are test fixtures, so they are hidden from the installer._
 
@@ -521,12 +521,13 @@ _No installable SKILL.md files: see the repo README._
 
 ## [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
-22.9k stars, 332 skills, Apache-2.0
+27.2k stars, 333 skills, Apache-2.0
 
 _Autonomous Hacking Agent for Red Team_
 
 - [verify-ci-aggregate](https://github.com/BitterSecurity/Decepticon/blob/main/.agents/skills/verify-ci-aggregate/SKILL.md) `.agents/skills/verify-ci-aggregate`: Verify the OSS required CI aggregate against real Bash and GitHub dependency outcomes without hosted jobs or applicatio…
 - [verify-proxy-key-transport](https://github.com/BitterSecurity/Decepticon/blob/main/.agents/skills/verify-proxy-key-transport/SKILL.md) `.agents/skills/verify-proxy-key-transport`: Verify per-run proxy credentials through actual loopback HTTP and SSE without external providers or customer data.
+- [verify](https://github.com/BitterSecurity/Decepticon/blob/main/.agents/skills/verify/SKILL.md) `.agents/skills/verify`: Prove a Decepticon change on the real desktop, Quantum, or pull-request path. Use after a product or review change, bef…
 - [benchmark](https://github.com/BitterSecurity/Decepticon/blob/main/packages/decepticon/decepticon/skills/benchmark/SKILL.md) `packages/decepticon/decepticon/skills/benchmark`: Benchmark mode marker — engagement objective is flag capture. Generic engagement rules apply unchanged.
 - [detector-overview](https://github.com/BitterSecurity/Decepticon/blob/main/packages/decepticon/decepticon/skills/plugins/detector/SKILL.md) `packages/decepticon/decepticon/skills/plugins/detector`: Stage 2 vulnerability detector playbook. Reads source around CANDIDATE nodes and promotes real bugs to VULNERABILITY +…
 - [exploiter-overview](https://github.com/BitterSecurity/Decepticon/blob/main/packages/decepticon/decepticon/skills/plugins/exploiter/SKILL.md) `packages/decepticon/decepticon/skills/plugins/exploiter`: Stage 5 exploit construction playbook. Weaponizes validated primitives into multi-step chains that reach crown jewels.…
@@ -824,12 +825,11 @@ _Autonomous Hacking Agent for Red Team_
 - [rop-chain](https://github.com/BitterSecurity/Decepticon/blob/main/packages/decepticon/decepticon/skills/standard/reverser/rop-chain/SKILL.md) `packages/decepticon/decepticon/skills/standard/reverser/rop-chain`: ROP/JOP gadget hunting and exploit-chain construction — for NX/DEP bypass on x86/x64/ARM binaries.
 - [reverser-overview](https://github.com/BitterSecurity/Decepticon/blob/main/packages/decepticon/decepticon/skills/standard/reverser/SKILL.md) `packages/decepticon/decepticon/skills/standard/reverser`: Root pointer for the binary reversing lane. Covers triage, Radare2 fallback, string extraction, packer unpacking, virtu…
 - [reverser-specialist-methods](https://github.com/BitterSecurity/Decepticon/blob/main/packages/decepticon/decepticon/skills/standard/reverser/specialist-methods/SKILL.md) `packages/decepticon/decepticon/skills/standard/reverser/specialist-methods`: Evidence-led reverser technical methods and evidence interpretation for the relevant environment.
-- [reverser-triage](https://github.com/BitterSecurity/Decepticon/blob/main/packages/decepticon/decepticon/skills/standard/reverser/triage/SKILL.md) `packages/decepticon/decepticon/skills/standard/reverser/triage`: Fast-path binary triage — identify format/arch/mitigations, grab high-signal strings and imports in under a minute.
-- ...and 32 more: browse https://github.com/BitterSecurity/Decepticon or use `scripts/skills.py search`
+- ...and 33 more: browse https://github.com/BitterSecurity/Decepticon or use `scripts/skills.py search`
 
 ## [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp)
 
-13.8k stars, 1 skills, MIT
+13.9k stars, 1 skills, MIT
 
 _AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP._
 
@@ -837,7 +837,7 @@ _AI-powered reverse engineering assistant that bridges IDA Pro with language mod
 
 ## [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red)
 
-13.3k stars, 79 skills, MIT
+13.7k stars, 79 skills, MIT
 
 _claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a spe…_
 
@@ -923,7 +923,7 @@ _claude-red is a curated library of offensive security skills designed for the C
 
 ## [trailofbits/skills](https://github.com/trailofbits/skills)
 
-9.1k stars, 100 skills, CC-BY-SA-4.0
+9.2k stars, 100 skills, CC-BY-SA-4.0
 
 _Trail of Bits skills for security research, vulnerability detection, and audit workflows_
 
@@ -1158,7 +1158,7 @@ _Claude Code Guide - Setup, Commands, workflows, agents, skills & tips-n-tricks 
 
 ## [gadievron/raptor](https://github.com/gadievron/raptor)
 
-4.1k stars, 13 skills, NOASSERTION
+4.2k stars, 13 skills, NOASSERTION
 
 _Raptor turns Claude Code into a general-purpose AI offensive/defensive security agent. By using Claude.md and creating rules, sub-agents, and skills, and orchestrating security tool usage, we configu…_
 
@@ -1219,6 +1219,14 @@ _8 Claude skills · 100+ recon capabilities · 80 secret-regex patterns · 80+ d
 - [org-attack-surface](https://github.com/elementalsouls/Claude-OSINT/blob/main/skills/org-attack-surface/SKILL.md) `skills/org-attack-surface`: Org-grade attack-surface mapping: given a company's legal identity, discover its ENTIRE owned internet footprint — corp…
 - [osint-autopilot](https://github.com/elementalsouls/Claude-OSINT/blob/main/skills/osint-autopilot/SKILL.md) `skills/osint-autopilot`: End-to-end external OSINT engagement autopilot. Run the FULL osint-methodology pipeline to completion in ONE go for an…
 - [osint-methodology](https://github.com/elementalsouls/Claude-OSINT/blob/main/skills/osint-methodology/SKILL.md) `skills/osint-methodology`: Comprehensive OSINT methodology for external red-team operations and authorized attack-surface assessments. Covers the…
+
+## [cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner)
+
+2.9k stars, 0 skills, NOASSERTION
+
+_Skill scanner for prompt injection and malicious patterns. SKILL.md files are test fixtures (hidden)._
+
+_No installable SKILL.md files: see the repo README._
 
 ## [yaklang/hack-skills](https://github.com/yaklang/hack-skills)
 
@@ -1329,14 +1337,6 @@ _Helping AI Agent become an awesome practical hacker!_
 - [xslt-injection](https://github.com/yaklang/hack-skills/blob/main/skills/xslt-injection/SKILL.md) `skills/xslt-injection`: XSLT injection testing: processor fingerprinting, XXE and document() SSRF, EXSLT write primitives, PHP/Java/.NET extens…
 - [xss-cross-site-scripting](https://github.com/yaklang/hack-skills/blob/main/skills/xss-cross-site-scripting/SKILL.md) `skills/xss-cross-site-scripting`: XSS playbook. Use when user-controlled content reaches HTML, attributes, JavaScript, DOM sinks, uploads, or multi-conte…
 - [xxe-xml-external-entity](https://github.com/yaklang/hack-skills/blob/main/skills/xxe-xml-external-entity/SKILL.md) `skills/xxe-xml-external-entity`: XXE playbook. Use when XML, SVG, OOXML, SOAP, or parser-driven imports may resolve external entities, files, or interna…
-
-## [cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner)
-
-2.9k stars, 0 skills, NOASSERTION
-
-_Skill scanner for prompt injection and malicious patterns. SKILL.md files are test fixtures (hidden)._
-
-_No installable SKILL.md files: see the repo README._
 
 ## [P4nda0s/reverse-skills](https://github.com/P4nda0s/reverse-skills)
 

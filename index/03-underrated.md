@@ -6,7 +6,7 @@ Small, sharp, newer skills that do one thing well. Several have under 3k stars a
 
 ## [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)
 
-128.4k stars, 22 skills, Apache-2.0
+129.2k stars, 22 skills, Apache-2.0
 
 _why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable._
 
@@ -35,7 +35,7 @@ _why use many token when few token do trick. Skill + local proxy for coding agen
 
 ## [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill)
 
-40.8k stars, 2 skills, MIT
+41.2k stars, 2 skills, MIT
 
 _Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents._
 
@@ -44,7 +44,7 @@ _Turn books and documents into structured, on-demand Agent Skills — ready to s
 
 ## [nidhinjs/prompt-master](https://github.com/nidhinjs/prompt-master)
 
-17.4k stars, 1 skills, MIT
+17.5k stars, 1 skills, MIT
 
 _A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention_
 
@@ -52,7 +52,7 @@ _A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or
 
 ## [RinDig/icm-architect](https://github.com/RinDig/icm-architect)
 
-14.8k stars, 1 skills, MIT
+16.0k stars, 1 skills, MIT
 
 _Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one_
 
@@ -60,7 +60,7 @@ _Agent skill: design any process, idea, or problem into an ICM workspace (folder
 
 ## [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill)
 
-7.6k stars, 1 skills, MIT
+7.7k stars, 1 skills, MIT
 
 _ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing English._
 
@@ -68,7 +68,7 @@ _ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skil
 
 ## [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html)
 
-7.1k stars, 1 skills, MIT
+7.2k stars, 1 skills, MIT
 
 _Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。_
 
@@ -110,7 +110,7 @@ _Interview-gated spec ("Seed") generation and self-improving agent loop._
 
 ## [aiwithremy/claude-skills-llm-council](https://github.com/aiwithremy/claude-skills-llm-council)
 
-3.7k stars, 1 skills, NOASSERTION
+3.8k stars, 1 skills, NOASSERTION
 
 _LLM Council — a Claude Code skill that runs your decisions through 5 AI advisors with peer review_
 
@@ -126,11 +126,19 @@ _Codex skill for removing defensive writing and strengthening prose._
 
 ## [EricJujianZou/rederive](https://github.com/EricJujianZou/rederive)
 
-2.7k stars, 1 skills, MIT
+2.8k stars, 1 skills, MIT
 
 _Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re-derive its design decisions yourself.…_
 
 - [rederive](https://github.com/EricJujianZou/rederive/blob/master/skills/rederive/SKILL.md) `skills/rederive`: Teaches a codebase by making the user re-derive its design decisions from first principles through Socratic questions,…
+
+## [RobMitt/grill-me-skill](https://github.com/RobMitt/grill-me-skill)
+
+2.7k stars, 1 skills, NOASSERTION
+
+_Claude Code / Cowork skill: interview the user relentlessly until reaching shared understanding_
+
+- [grill-me](https://github.com/RobMitt/grill-me-skill/blob/main/SKILL.md) `.`: Interview the user relentlessly about a plan or design until reaching shared understanding, resolving each branch of th…
 
 ## [DrCatHicks/learning-opportunities](https://github.com/DrCatHicks/learning-opportunities)
 
@@ -141,13 +149,13 @@ _A Claude or Codex skill for deliberate skill development during AI-assisted cod
 - [learning-opportunities](https://github.com/DrCatHicks/learning-opportunities/blob/main/learning-opportunities/skills/learning-opportunities/SKILL.md) `learning-opportunities/skills/learning-opportunities`: Facilitates deliberate skill development during AI-assisted coding. Offers interactive learning exercises after archite…
 - [orient](https://github.com/DrCatHicks/learning-opportunities/blob/main/orient/skills/orient/SKILL.md) `orient/skills/orient`: Generates a repo-specific orientation.md resource for the learning-opportunities skill. Invoke directly when the user a…
 
-## [RobMitt/grill-me-skill](https://github.com/RobMitt/grill-me-skill)
+## [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm)
 
-2.6k stars, 1 skills, NOASSERTION
+2.6k stars, 1 skills, MIT
 
-_Claude Code / Cowork skill: interview the user relentlessly until reaching shared understanding_
+_Anti-algorithm skill: steers the model off its first, most average pick._
 
-- [grill-me](https://github.com/RobMitt/grill-me-skill/blob/main/SKILL.md) `.`: Interview the user relentlessly about a plan or design until reaching shared understanding, resolving each branch of th…
+- [antialgorithm](https://github.com/mankidev/antialgorithm/blob/main/SKILL.md) `.`: Stops the safe, average, comfortable pick that AI reaches for first. Use when a creative choice is left open to the age…
 
 ## [DreambigOu/ELI5](https://github.com/DreambigOu/ELI5)
 
@@ -156,14 +164,6 @@ _Claude Code / Cowork skill: interview the user relentlessly until reaching shar
 _ELI5 — A Claude Code skill that explains anything to anyone: kids, managers, engineers, parents. Adapts tone, vocabulary, and analogies to match the audience._
 
 - [eli5](https://github.com/DreambigOu/ELI5/blob/main/skills/eli5/SKILL.md) `skills/eli5`: Explain any topic, code, concept, or error tailored to a specific audience's level of understanding. Use this skill whe…
-
-## [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm)
-
-2.2k stars, 1 skills, MIT
-
-_Anti-algorithm skill: steers the model off its first, most average pick._
-
-- [antialgorithm](https://github.com/mankidev/antialgorithm/blob/main/SKILL.md) `.`: Stops the safe, average, comfortable pick that AI reaches for first. Use when a creative choice is left open to the age…
 
 ## [Jakeschincariol/arena-skill](https://github.com/Jakeschincariol/arena-skill)
 
@@ -191,7 +191,7 @@ _Learn what AI writes, not just accept it. A Claude Code skill that turns AI-gen
 
 ## [Kulaxyz/self-learning-skills](https://github.com/Kulaxyz/self-learning-skills)
 
-925 stars, 1 skills, MIT
+929 stars, 1 skills, MIT
 
 _A self-improving skill for AI coding agents (Claude Code, Cursor, AGENTS.md): recognize a hard-won golden path in a session and harvest it into a reusable skill/rule for next time._
 
@@ -199,7 +199,7 @@ _A self-improving skill for AI coding agents (Claude Code, Cursor, AGENTS.md): r
 
 ## [karthikrshet/seed-skill](https://github.com/karthikrshet/seed-skill)
 
-9 stars, 13 skills, MIT
+13 stars, 13 skills, MIT
 
 _Seed skill: idea to funded startup (research, sizing, model, deck, SAFE math, YC review)._
 

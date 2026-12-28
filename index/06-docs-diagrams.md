@@ -6,7 +6,7 @@ Architecture diagrams, draw.io, Excalidraw, HTML explainers and slide decks.
 
 ## [tt-a1i/archify](https://github.com/tt-a1i/archify)
 
-113.5k stars, 6 skills, Apache-2.0
+114.9k stars, 6 skills, Apache-2.0
 
 _Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curs…_
 
@@ -19,7 +19,7 @@ _Turn any idea, plan, or codebase into an interactive diagram or one-page answer
 
 ## [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)
 
-32.8k stars, 1 skills, MIT
+33.3k stars, 1 skills, MIT
 
 _An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects._
 
@@ -27,7 +27,7 @@ _An agent skill for creating detailed, interactive isometric illustrations of re
 
 ## [op7418/guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill)
 
-31.7k stars, 1 skills, AGPL-3.0
+31.8k stars, 1 skills, AGPL-3.0
 
 _AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime._
 
@@ -35,7 +35,7 @@ _AI-agent Skill for generating polished HTML slide decks: editorial magazine and
 
 ## [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer)
 
-11.9k stars, 1 skills, MIT
+12.0k stars, 1 skills, MIT
 
 _Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps_
 

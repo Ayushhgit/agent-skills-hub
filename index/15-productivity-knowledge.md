@@ -6,7 +6,7 @@ Notes, second brain, documents, email, learning and everyday domains.
 
 ## [googleworkspace/cli](https://github.com/googleworkspace/cli)
 
-32.9k stars, 95 skills, Apache-2.0
+33.0k stars, 95 skills, Apache-2.0
 
 _Community CLI for Google Workspace APIs._
 
@@ -149,7 +149,7 @@ _The official Lark/飞书 CLI tool, maintained by the larksuite team — built f
 
 ## [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian)
 
-17.3k stars, 16 skills, MIT
+17.4k stars, 16 skills, MIT
 
 _Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, persona…_
 
@@ -172,7 +172,7 @@ _Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and
 
 ## [lijigang/ljg-skills](https://github.com/lijigang/ljg-skills)
 
-7.9k stars, 26 skills, MIT
+8.0k stars, 26 skills, MIT
 
 - [ljg-analogy](https://github.com/lijigang/ljg-skills/blob/master/skills/ljg-analogy/SKILL.md) `skills/ljg-analogy`: 基于结构映射理论，为场景或两个对象的差异寻找精妙类比与关系隐喻，保留关键关系、解释增量与迁移边界。USE WHEN 用户说「找个类比」「打个比方」「有什么精妙的隐喻」「用类比讲清两者区别」「换个场景理解」或调用 ljg-analogy。N…
 - [ljg-blind](https://github.com/lijigang/ljg-skills/blob/master/skills/ljg-blind/SKILL.md) `skills/ljg-blind`: 盲区扫描——读昨天你与 AI 的全部对话，照出暴露的思维盲区（不是不懂的知识，是让某类真相一直看不见的思维习惯），再从微信读书挑一本书的一章精准补上，落成一篇完整分析笔记。Use when user says '扫盲区', '盲区', '…
@@ -226,7 +226,7 @@ _A self-organizing Obsidian vault that gives AI coding agents persistent memory.
 
 ## [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research)
 
-3.3k stars, 1 skills, MIT
+3.7k stars, 1 skills, MIT
 
 _Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language._
 
@@ -324,7 +324,7 @@ _Home Assistant skills for agents_
 
 ## [komal-SkyNET/claude-skill-homeassistant](https://github.com/komal-SkyNET/claude-skill-homeassistant)
 
-988 stars, 1 skills, MIT
+987 stars, 1 skills, MIT
 
 _Claude Code skill to supercharge and manage all Home Assistant workflows_
 
@@ -332,7 +332,7 @@ _Claude Code skill to supercharge and manage all Home Assistant workflows_
 
 ## [huifer/WellAlly-health](https://github.com/huifer/WellAlly-health)
 
-983 stars, 19 skills, MIT
+984 stars, 19 skills, MIT
 
 _Ally-Health is an intelligent healthcare assistant that harnesses advanced AI technology and medical expertise to transform personal health management. Through natural language interaction, it helps…_
 
@@ -358,7 +358,7 @@ _Ally-Health is an intelligent healthcare assistant that harnesses advanced AI t
 
 ## [tfriedel/claude-office-skills](https://github.com/tfriedel/claude-office-skills)
 
-857 stars, 4 skills, NOASSERTION
+859 stars, 4 skills, NOASSERTION
 
 _Office document creation and editing skills for Claude Code - PPTX, DOCX, XLSX, and PDF workflows with automation support_
 
@@ -369,7 +369,7 @@ _Office document creation and editing skills for Claude Code - PPTX, DOCX, XLSX,
 
 ## [daman-ovo-0404/tarot-skill](https://github.com/daman-ovo-0404/tarot-skill)
 
-583 stars, 1 skills, NOASSERTION
+592 stars, 1 skills, NOASSERTION
 
 _AI 塔罗占卜 Agent Skill — 78 牌完整牌义、6 种牌阵、牌间关系理论体系、真随机抽牌脚本_
 
@@ -377,7 +377,7 @@ _AI 塔罗占卜 Agent Skill — 78 牌完整牌义、6 种牌阵、牌间关系
 
 ## [ArtemXTech/personal-os-skills](https://github.com/ArtemXTech/personal-os-skills)
 
-555 stars, 8 skills, MIT
+554 stars, 8 skills, MIT
 
 _Claude Code skills for Obsidian_
 
@@ -392,7 +392,7 @@ _Claude Code skills for Obsidian_
 
 ## [m98/fluent](https://github.com/m98/fluent)
 
-531 stars, 12 skills, MIT
+536 stars, 12 skills, MIT
 
 _The AI Language Learning Kit for Claude Code and others_
 
@@ -411,7 +411,7 @@ _The AI Language Learning Kit for Claude Code and others_
 
 ## [makenotion/claude-code-notion-plugin](https://github.com/makenotion/claude-code-notion-plugin)
 
-530 stars, 13 skills, MIT
+534 stars, 13 skills, MIT
 
 _Connect Claude Code to Notion via this Plugin_
 
@@ -431,7 +431,7 @@ _Connect Claude Code to Notion via this Plugin_
 
 ## [cablate/mcp-google-map](https://github.com/cablate/mcp-google-map)
 
-517 stars, 4 skills, MIT
+522 stars, 4 skills, MIT
 
 _18 Google Maps tools and 3 Agent Skills for place search, routes, travel planning, and local SEO—via MCP or standalone CLI._
 
@@ -450,7 +450,7 @@ _Obsidian Skill for Claude Code and other agents_
 
 ## [glebis/claude-skills](https://github.com/glebis/claude-skills)
 
-425 stars, 144 skills, MIT
+428 stars, 144 skills, MIT
 
 _Collection of Agent skills for enhanced AI workflows_
 
@@ -458,7 +458,7 @@ _Collection of Agent skills for enhanced AI workflows_
 - [agency-meetup-publish](https://github.com/glebis/claude-skills/blob/main/agency-meetup-publish/SKILL.md) `agency-meetup-publish`: End-to-end pipeline for publishing AGENCY Community meetup recordings to YouTube. Downloads Zoom recording, adds intro/…
 - [agency-socials](https://github.com/glebis/claude-skills/blob/main/agency-socials/SKILL.md) `agency-socials`: Generate social media covers and assets for AGENCY Community events, meetups, and YouTube recordings. Use when creating…
 - [agent-cli](https://github.com/glebis/claude-skills/blob/main/agent-cli/SKILL.md) `agent-cli`: Add agent-friendly --json NDJSON output to Python CLI scripts, or scaffold a complete cli_utils package for a project.…
-- [agent-roundtable](https://github.com/glebis/claude-skills/blob/main/agent-roundtable/SKILL.md) `agent-roundtable`: Run a multi-agent audit of a feature, PR/diff, or task spec in which Codex, Command Code (cmd), Gemini, OpenCode and Cl…
+- [agent-roundtable](https://github.com/glebis/claude-skills/blob/main/agent-roundtable/SKILL.md) `agent-roundtable`: Have independent coding agents debate a feature, pull request, diff, or spec and produce a prioritized recommendation w…
 - [app-map](https://github.com/glebis/claude-skills/blob/main/app-map/SKILL.md) `app-map`: This skill should be used when mapping an application's screens, workflows and tests into one interactive page. It inve…
 - [app-release](https://github.com/glebis/claude-skills/blob/main/app-release/SKILL.md) `app-release`: End-to-end pipeline for releasing an iOS / watchOS app to TestFlight and the App Store. Use when the user wants to publ…
 - [audiogram](https://github.com/glebis/claude-skills/blob/main/audiogram/SKILL.md) `audiogram`: This skill should be used to turn podcast or voice audio into a social-media video (MP4) with a waveform per voice and…
@@ -583,7 +583,7 @@ _Collection of Agent skills for enhanced AI workflows_
 - [timebuzzer-led](https://github.com/glebis/claude-skills/blob/main/timebuzzer-led/SKILL.md) `timebuzzer-led`: Control timeBuzzer hardware LED via MIDI — set color, effects (pulse, strobe, rainbow, fade), and semantic status signa…
 - [trail-checkin](https://github.com/glebis/claude-skills/blob/main/trail-checkin/SKILL.md) `trail-checkin`: Interactive trail review and update process for Obsidian vault at ~/Brains/brain. Lists available Trails, lets you sele…
 - [transcript-analyzer](https://github.com/glebis/claude-skills/blob/main/transcript-analyzer/SKILL.md) `transcript-analyzer`: This skill analyzes meeting transcripts to extract decisions, action items, opinions, questions, and terminology using…
-- [tufte-report](https://github.com/glebis/claude-skills/blob/main/tufte-report/SKILL.md) `tufte-report`: Create Tufte-inspired data reports and infographic dashboards as standalone HTML files. Uses EB Garamond for text, Mona…
+- [tufte-report](https://github.com/glebis/claude-skills/blob/main/tufte-report/SKILL.md) `tufte-report`: Render data and narrative as a standalone Tufte-style HTML report with sparklines, charts, tables, KPI strips and side…
 - [typography](https://github.com/glebis/claude-skills/blob/main/typography/SKILL.md) `typography`: This skill should be used when applying proper typography to prose text or files in Russian, English, German, or French…
 - [ui-motion](https://github.com/glebis/claude-skills/blob/main/ui-motion/SKILL.md) `ui-motion`: Build interface animations from a product's real screens and real UX as raea components — panels, segmented toggles, bu…
 - [ui-tokens](https://github.com/glebis/claude-skills/blob/main/ui-tokens/SKILL.md) `ui-tokens`: Extract a product's design tokens — colours (light and dark), type families and scale, spacing, radii, shadows and the…
@@ -601,7 +601,7 @@ _Collection of Agent skills for enhanced AI workflows_
 
 ## [bevibing/socrates-skill](https://github.com/bevibing/socrates-skill)
 
-415 stars, 1 skills, MIT
+422 stars, 1 skills, MIT
 
 _Socratic method teaching skill for Claude Code — guides users to discover answers through questioning_
 
@@ -609,7 +609,7 @@ _Socratic method teaching skill for Claude Code — guides users to discover ans
 
 ## [readwiseio/readwise-skills](https://github.com/readwiseio/readwise-skills)
 
-336 stars, 12 skills, NOASSERTION
+337 stars, 12 skills, NOASSERTION
 
 _Agent skills for your Readwise and Reader data, powered by the Readwise MCP server/CLI. Triage your inbox, quiz yourself on what you've read, build a personalized now-reading page, and more._
 
@@ -628,7 +628,7 @@ _Agent skills for your Readwise and Reader data, powered by the Readwise MCP ser
 
 ## [curiositech/some_claude_skills](https://github.com/curiositech/some_claude_skills)
 
-302 stars, 192 skills, MIT
+304 stars, 192 skills, MIT
 
 _Claude skills that make my life easier._
 
@@ -827,11 +827,12 @@ _Claude skills that make my life easier._
 
 ## [lyndonkl/claude](https://github.com/lyndonkl/claude)
 
-221 stars, 276 skills, MIT
+221 stars, 277 skills, MIT
 
 _Agents, skills and anything else to use with claude_
 
-- [abstraction-concrete-examples](https://github.com/lyndonkl/claude/blob/main/skills/abstraction-concrete-examples/SKILL.md) `skills/abstraction-concrete-examples`: Builds structured abstraction ladders that translate high-level principles into concrete, actionable examples across 3-…
+- [abstraction-concrete-examples](https://github.com/lyndonkl/claude/blob/main/skills/abstraction-concrete-examples/SKILL.md) `skills/abstraction-concrete-examples`: Explains a known principle through three to five levels of concrete examples. Use for different audiences, implementati…
+- [abstraction-learning](https://github.com/lyndonkl/claude/blob/main/skills/abstraction-learning/SKILL.md) `skills/abstraction-learning`: Teaches learners to find patterns independently and test them in unfamiliar settings. Use for discovery exercises, prog…
 - [academic-letter-architect](https://github.com/lyndonkl/claude/blob/main/skills/academic-letter-architect/SKILL.md) `skills/academic-letter-architect`: Guides the creation of evidence-based academic recommendation letters, reference letters, and award nominations that co…
 - [adr-architecture](https://github.com/lyndonkl/claude/blob/main/skills/adr-architecture/SKILL.md) `skills/adr-architecture`: Documents significant architectural and technical decisions with full context, alternatives considered, trade-offs anal…
 - [adverse-selection-prior](https://github.com/lyndonkl/claude/blob/main/skills/adverse-selection-prior/SKILL.md) `skills/adverse-selection-prior`: Produces a Bayesian prior probability that an offered transaction is +EV for the recipient, given that the counterparty…
@@ -942,7 +943,7 @@ _Agents, skills and anything else to use with claude_
 - [inspectional-reading](https://github.com/lyndonkl/claude/blob/main/skills/inspectional-reading/SKILL.md) `skills/inspectional-reading`: Domain-neutral methodology for the first level of Adler-style reading - systematic skimming to determine what kind of d…
 - [kill-criteria-exit-ramps](https://github.com/lyndonkl/claude/blob/main/skills/kill-criteria-exit-ramps/SKILL.md) `skills/kill-criteria-exit-ramps`: Establishes pre-defined, objective conditions for stopping projects and specific decision points for continue/pivot/kil…
 - [knowledge-graph-construction](https://github.com/lyndonkl/claude/blob/main/skills/knowledge-graph-construction/SKILL.md) `skills/knowledge-graph-construction`: Designs and builds knowledge graphs from unstructured or semi-structured data sources. Guides through data model select…
-- [ladder-of-abstraction](https://github.com/lyndonkl/claude/blob/main/skills/ladder-of-abstraction/SKILL.md) `skills/ladder-of-abstraction`: Audits a draft or outline for movement between specific events, explanations, patterns and meaning. Use when a passage…
+- [ladder-of-abstraction](https://github.com/lyndonkl/claude/blob/main/skills/ladder-of-abstraction/SKILL.md) `skills/ladder-of-abstraction`: Identifies patterns in observations, tests analogies and checks what a generalization leaves out. Use to analyze trade-…
 - [layered-reasoning](https://github.com/lyndonkl/claude/blob/main/skills/layered-reasoning/SKILL.md) `skills/layered-reasoning`: Structures thinking across multiple abstraction levels (30,000 ft strategic, 3,000 ft tactical, 300 ft operational) whi…
 - [learning-in-public-voice](https://github.com/lyndonkl/claude/blob/main/skills/learning-in-public-voice/SKILL.md) `skills/learning-in-public-voice`: Guides first-person essays about learning a technical subject. Use when drafting from evergreen notes or reviewing a po…
 - [linkedin-post-rewrite](https://github.com/lyndonkl/claude/blob/main/skills/linkedin-post-rewrite/SKILL.md) `skills/linkedin-post-rewrite`: Rewrites a published substacker essay as a LinkedIn post with a hook fitting the 210-char fold, practitioner framing (l…
@@ -1025,7 +1026,7 @@ _Agents, skills and anything else to use with claude_
 - [reviews-retros-reflection](https://github.com/lyndonkl/claude/blob/main/skills/reviews-retros-reflection/SKILL.md) `skills/reviews-retros-reflection`: Facilitates structured team reflection through retrospectives, post-mortems, after-action reviews, and weekly/quarterly…
 - [roadmap-backcast](https://github.com/lyndonkl/claude/blob/main/skills/roadmap-backcast/SKILL.md) `skills/roadmap-backcast`: Plans backward from a fixed goal or deadline to the present, identifying required milestones, dependencies, critical pa…
 - [role-switch](https://github.com/lyndonkl/claude/blob/main/skills/role-switch/SKILL.md) `skills/role-switch`: Analyzes decisions from multiple stakeholder perspectives (engineering, product, legal, finance, users) to uncover blin…
-- [scene-construction-scam](https://github.com/lyndonkl/claude/blob/main/skills/scene-construction-scam/SKILL.md) `skills/scene-construction-scam`: Checks whether nonfiction sources support a scene using Setting, Character, Action and Meaning (SCAM). Use to assess a…
+- [scene-construction-scam](https://github.com/lyndonkl/claude/blob/main/skills/scene-construction-scam/SKILL.md) `skills/scene-construction-scam`: Helps nonfiction writers choose, report and arrange scenes. Use for Storycraft coaching on scene versus summary, reveal…
 - [scientific-clarity-checker](https://github.com/lyndonkl/claude/blob/main/skills/scientific-clarity-checker/SKILL.md) `skills/scientific-clarity-checker`: Reviews scientific documents for logical clarity, argument soundness, and rigor by auditing hypothesis-data alignment,…
 - [scientific-email-polishing](https://github.com/lyndonkl/claude/blob/main/skills/scientific-email-polishing/SKILL.md) `skills/scientific-email-polishing`: Composes and polishes professional scientific correspondence -- emails to collaborators, journal cover letters, and res…
 - [scientific-manuscript-review](https://github.com/lyndonkl/claude/blob/main/skills/scientific-manuscript-review/SKILL.md) `skills/scientific-manuscript-review`: Guides systematic multi-pass review and editing of scientific manuscripts (research articles, reviews, perspectives) to…
@@ -1043,8 +1044,8 @@ _Agents, skills and anything else to use with claude_
 - [spoken-draft-cleanup](https://github.com/lyndonkl/claude/blob/main/skills/spoken-draft-cleanup/SKILL.md) `skills/spoken-draft-cleanup`: Cleans a raw dictation transcript before editing. Use for mechanical cleanup of fillers, false starts, punctuation and…
 - [stakeholders-org-design](https://github.com/lyndonkl/claude/blob/main/skills/stakeholders-org-design/SKILL.md) `skills/stakeholders-org-design`: Provides frameworks for mapping stakeholder influence networks, designing team structures aligned with system architect…
 - [statement-reconciler](https://github.com/lyndonkl/claude/blob/main/skills/statement-reconciler/SKILL.md) `skills/statement-reconciler`: Verifies that an extracted statement is internally consistent by checking that opening_balance + sum(transactions) = cl…
-- [story-arc-review](https://github.com/lyndonkl/claude/blob/main/skills/story-arc-review/SKILL.md) `skills/story-arc-review`: Helps a nonfiction writer test plot points, sketch a narrative arc and decide when to reveal details. Use for Storycraf…
-- [story-discovery](https://github.com/lyndonkl/claude/blob/main/skills/story-discovery/SKILL.md) `skills/story-discovery`: Helps a nonfiction writer choose a protagonist, trace actions and complications, and explore possible resolutions and r…
+- [story-arc-review](https://github.com/lyndonkl/claude/blob/main/skills/story-arc-review/SKILL.md) `skills/story-arc-review`: Helps nonfiction writers shape a short or long story narrative. Use for Storycraft coaching on length, scene count, sub…
+- [story-discovery](https://github.com/lyndonkl/claude/blob/main/skills/story-discovery/SKILL.md) `skills/story-discovery`: Helps nonfiction writers choose a form, theme and protagonist. Use for Storycraft questions about conflict and resoluti…
 - [strategist-voice](https://github.com/lyndonkl/claude/blob/main/skills/strategist-voice/SKILL.md) `skills/strategist-voice`: Applies the publication’s analyst style to a long-form strategy report. Use when turning working notes into a final rep…
 - [strategy-and-competitive-analysis](https://github.com/lyndonkl/claude/blob/main/skills/strategy-and-competitive-analysis/SKILL.md) `skills/strategy-and-competitive-analysis`: Develops business strategies grounded in rigorous competitive and market analysis using proven frameworks (Good Strateg…
 - [stress-test-analogy](https://github.com/lyndonkl/claude/blob/main/skills/stress-test-analogy/SKILL.md) `skills/stress-test-analogy`: Stress-tests a proposed analogy by finding the edge where the mapping breaks, then frames that break as a teaching oppo…
@@ -1100,7 +1101,7 @@ _Agents, skills and anything else to use with claude_
 - [write-section-promise](https://github.com/lyndonkl/claude/blob/main/skills/write-section-promise/SKILL.md) `skills/write-section-promise`: Crafts the one-sentence promise a substacker section makes to its reader — specific, testable, non-overlapping with oth…
 - [write-weekly-digest](https://github.com/lyndonkl/claude/blob/main/skills/write-weekly-digest/SKILL.md) `skills/write-weekly-digest`: Renders the Trend Scout ranked keep-and-drop lists into ops/trend-scout/YYYY-WW-digest.md using the agent voice profile…
 - [write-weekly-report](https://github.com/lyndonkl/claude/blob/main/skills/write-weekly-report/SKILL.md) `skills/write-weekly-report`: Composes the substacker final ops/growth-analyst/YYYY-WW-report.md from ingest + baseline + attribute + per-section + p…
-- [writing-checklist](https://github.com/lyndonkl/claude/blob/main/skills/writing-checklist/SKILL.md) `skills/writing-checklist`: Tracks a writer’s decisions across a piece. Use for Storycraft coaching, gaps in a draft or readiness to share. Skip th…
+- [writing-checklist](https://github.com/lyndonkl/claude/blob/main/skills/writing-checklist/SKILL.md) `skills/writing-checklist`: Tracks a writer’s decisions across a piece. Use for Storycraft coaching, local story maps, gaps in a draft or readiness…
 - [writing-pre-publish-checklist](https://github.com/lyndonkl/claude/blob/main/skills/writing-pre-publish-checklist/SKILL.md) `skills/writing-pre-publish-checklist`: Reviews a finished piece for accuracy, organization, clarity, style, polish and final checks. Use for a pre-publication…
 - [writing-revision](https://github.com/lyndonkl/claude/blob/main/skills/writing-revision/SKILL.md) `skills/writing-revision`: Reviews an existing draft for excess wording, difficult sentences and rhythm. Use for editing, tightening or improving…
 - [writing-stickiness](https://github.com/lyndonkl/claude/blob/main/skills/writing-stickiness/SKILL.md) `skills/writing-stickiness`: Uses the Heath brothers’ SUCCESs framework to assess what readers may remember. Use for a pitch, essay or presentation…
@@ -1147,7 +1148,7 @@ _Claude Skills for Obsidian Vault Management_
 
 ## [terkelg/anki-markdown](https://github.com/terkelg/anki-markdown)
 
-47 stars, 1 skills, MIT
+48 stars, 1 skills, MIT
 
 _Anki add-on for Markdown notes with syntax highlighting powered by Shiki_
 

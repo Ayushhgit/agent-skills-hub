@@ -6,7 +6,7 @@ GSAP, Three.js, WebGL shaders, Motion, Remotion, HyperFrames, Awwwards-style scr
 
 ## [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
 
-112.5k stars, 24 skills, Apache-2.0
+115.5k stars, 25 skills, Apache-2.0
 
 _HyperFrames: HTML-based video and motion graphics framework with agent skills._
 
@@ -16,6 +16,7 @@ _HyperFrames: HTML-based video and motion graphics framework with agent skills._
 - [motion-doctrine](https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/motion-doctrine/SKILL.md) `.agents/skills/motion-doctrine` (2 copies): GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-…
 - [oversized-cursor](https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/oversized-cursor/SKILL.md) `.agents/skills/oversized-cursor` (2 copies): House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a…
 - [seam-craft](https://github.com/heygen-com/hyperframes/blob/main/.agents/skills/seam-craft/SKILL.md) `.agents/skills/seam-craft` (2 copies): Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transit…
+- [hyperframes-docs](https://github.com/heygen-com/hyperframes/blob/main/docs/skill.md) `docs`: Find answers in the HyperFrames documentation (HTML rendered to video). Use to look up how a HyperFrames feature, CLI c…
 - [canopy-part-title](https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/canopy-part-title/SKILL.md) `registry/blocks/canopy-part-title`: Leaves sweep through the frame and part to reveal the headline. HyperFrames block, 1920×1080, 12s, 11 variables.
 - [code-slice-hero](https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/code-slice-hero/SKILL.md) `registry/blocks/code-slice-hero`: A tiled headline surface flips cell by cell under a sweeping depth field to reveal the rear headline. HyperFrames block…
 - [cuboid-carousel](https://github.com/heygen-com/hyperframes/blob/main/registry/blocks/cuboid-carousel/SKILL.md) `registry/blocks/cuboid-carousel`: A chain of bevelled cuboids rides a travelling wave as a content carousel. HyperFrames block, 1920×1080, 6.666666666666…
@@ -37,7 +38,7 @@ _HyperFrames: HTML-based video and motion graphics framework with agent skills._
 
 ## [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)
 
-90.6k stars, 92 skills, AGPL-3.0
+91.6k stars, 92 skills, AGPL-3.0
 
 _Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editin…_
 
@@ -136,37 +137,31 @@ _Create and edit videos with AI agents. OpenMontage is an open-source video prod
 
 ## [emilkowalski/skills](https://github.com/emilkowalski/skills)
 
-67.5k stars, 23 skills, MIT
+68.9k stars, 17 skills, MIT
 
 _Emil Kowalski's animation and interface-craft skills (web animation, easing, transitions)._
 
 - [animate-expo](https://github.com/emilkowalski/skills/blob/main/skills/animate-expo/SKILL.md) `skills/animate-expo`: Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right —…
-- [animate](https://github.com/emilkowalski/skills/blob/main/skills/animate/SKILL.md) `skills/animate`: Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it a…
-- [animation-performance](https://github.com/emilkowalski/skills/blob/main/skills/animation-performance/SKILL.md) `skills/animation-performance`: Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when t…
 - [animation-vocabulary](https://github.com/emilkowalski/skills/blob/main/skills/animation-vocabulary/SKILL.md) `skills/animation-vocabulary`: Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term ("the bo…
 - [apple-design](https://github.com/emilkowalski/skills/blob/main/skills/apple-design/SKILL.md) `skills/apple-design`: Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing…
 - [ask-emil](https://github.com/emilkowalski/skills/blob/main/skills/ask-emil/SKILL.md) `skills/ask-emil`: Ask which skill or flow fits your situation. A router over the skills in this repo.
 - [ask-sonner](https://github.com/emilkowalski/skills/blob/main/skills/ask-sonner/SKILL.md) `skills/ask-sonner`: Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and lo…
 - [break-ui](https://github.com/emilkowalski/skills/blob/main/skills/break-ui/SKILL.md) `skills/break-ui`: Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fi…
 - [choreograph](https://github.com/emilkowalski/skills/blob/main/skills/choreograph/SKILL.md) `skills/choreograph`: Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what s…
-- [emil-design-eng](https://github.com/emilkowalski/skills/blob/main/skills/emil-design-eng/SKILL.md) `skills/emil-design-eng`: Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible d…
-- [find-animation-opportunities](https://github.com/emilkowalski/skills/blob/main/skills/find-animation-opportunities/SKILL.md) `skills/find-animation-opportunities`: Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it p…
-- [fix-layout-shift](https://github.com/emilkowalski/skills/blob/main/skills/fix-layout-shift/SKILL.md) `skills/fix-layout-shift`: Find and fix every layout shift in an app — content that jumps when fonts, images, or data arrive, buttons that move ri…
+- [emil-design-eng](https://github.com/emilkowalski/skills/blob/main/skills/emil-design-eng/SKILL.md) `skills/emil-design-eng`: Build and polish UI motion and the invisible details that make an interface feel great. Decides whether something shoul…
+- [fix-layout-shift](https://github.com/emilkowalski/skills/blob/main/skills/fix-layout-shift/SKILL.md) `skills/fix-layout-shift`: Fix interfaces that move when they shouldn't, in one component or across a whole app — content that jumps when fonts, i…
 - [gestures](https://github.com/emilkowalski/skills/blob/main/skills/gestures/SKILL.md) `skills/gestures`: Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing…
-- [improve-animations](https://github.com/emilkowalski/skills/blob/main/skills/improve-animations/SKILL.md) `skills/improve-animations`: Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-con…
-- [interrupt-ui](https://github.com/emilkowalski/skills/blob/main/skills/interrupt-ui/SKILL.md) `skills/interrupt-ui`: Make every animation interruptible — interrupt each one halfway, find the ones that jump, restart, ignore clicks, or bl…
+- [improve-animations](https://github.com/emilkowalski/skills/blob/main/skills/improve-animations/SKILL.md) `skills/improve-animations`: Review, audit, and fix motion that already exists, in a diff, a component, or a whole app. Use when asked to review or…
 - [learn-taste](https://github.com/emilkowalski/skills/blob/main/skills/learn-taste/SKILL.md) `skills/learn-taste`: Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check.
 - [mobile-native](https://github.com/emilkowalski/skills/blob/main/skills/mobile-native/SKILL.md) `skills/mobile-native`: Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate "a website in a browser" from so…
 - [pick-ui-library](https://github.com/emilkowalski/skills/blob/main/skills/pick-ui-library/SKILL.md) `skills/pick-ui-library`: Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command menus, OTP, numbers, ch…
 - [prototype](https://github.com/emilkowalski/skills/blob/main/skills/prototype/SKILL.md) `skills/prototype`: Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip…
-- [remove-animations](https://github.com/emilkowalski/skills/blob/main/skills/remove-animations/SKILL.md) `skills/remove-animations`: Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, fu…
-- [review-animations](https://github.com/emilkowalski/skills/blob/main/skills/review-animations/SKILL.md) `skills/review-animations`: Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy.…
 - [ui-research](https://github.com/emilkowalski/skills/blob/main/skills/ui-research/SKILL.md) `skills/ui-research`: Research a UI question before building — open the products, open-source components, and docs that solve it best, measur…
 - [write-swift](https://github.com/emilkowalski/skills/blob/main/skills/write-swift/SKILL.md) `skills/write-swift`: How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@con…
 
 ## [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)
 
-28.6k stars, 1 skills, Apache-2.0
+29.6k stars, 1 skills, Apache-2.0
 
 _AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN)…_
 
@@ -174,7 +169,7 @@ _AI video skill for Claude Code & Codex — cinematic, editable product promos w
 
 ## [greensock/gsap-skills](https://github.com/greensock/gsap-skills)
 
-20.3k stars, 8 skills, MIT
+20.6k stars, 8 skills, MIT
 
 _Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage._
 
@@ -187,25 +182,25 @@ _Official AI skills for GSAP. These skills teach AI coding agents how to correct
 - [gsap-timeline](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-timeline/SKILL.md) `skills/gsap-timeline`: Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. Use when sequencing animati…
 - [gsap-utils](https://github.com/greensock/gsap-skills/blob/main/skills/gsap-utils/SKILL.md) `skills/gsap-utils`: Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use wh…
 
-## [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx)
-
-13.8k stars, 1 skills, MIT
-
-_244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own._
-
-- [pixelfx](https://github.com/patch-gg/pixelfx/blob/main/skills/pixelfx/SKILL.md) `skills/pixelfx`: Make pixel art effects and sprite animations in code with the pixelfx library, which has 244 ready-made ones, acted out…
-
 ## [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director)
 
-13.3k stars, 1 skills, MIT
+15.1k stars, 1 skills, MIT
 
 _AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT)._
 
 - [directing-stickman-videos](https://github.com/doorlessai/stickman-video-director/blob/main/skills/directing-stickman-videos/SKILL.md) `skills/directing-stickman-videos`: Turn topics, notes, articles or scripts into finished 2D stickman (stick figure) & whiteboard animated MP4 videos for e…
 
+## [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx)
+
+14.4k stars, 1 skills, MIT
+
+_244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own._
+
+- [pixelfx](https://github.com/patch-gg/pixelfx/blob/main/skills/pixelfx/SKILL.md) `skills/pixelfx`: Make pixel art effects and sprite animations in code with the pixelfx library, which has 244 ready-made ones, acted out…
+
 ## [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts)
 
-7.6k stars, 1 skills, MIT
+8.0k stars, 1 skills, MIT
 
 _Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion_
 
@@ -213,25 +208,30 @@ _Free Claude skill: viral animated story shorts (2D characters in a 3D world) wi
 
 ## [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills)
 
-5.6k stars, 13 skills, MIT
+5.8k stars, 18 skills, MIT
 
 - [threejs-animation](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-animation/SKILL.md) `skills/threejs-animation`: Keyframe, skeletal and morph-target animation, procedural motion and clip blending, on WebGL or with WebGPU and TSL. Us…
 - [threejs-asset-pipeline](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-asset-pipeline/SKILL.md) `skills/threejs-asset-pipeline`: Shrinking glTF assets for three.js with gltf-transform: inspect, validate and optimize commands, Draco, meshopt and qua…
-- [threejs-fundamentals](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-fundamentals/SKILL.md) `skills/threejs-fundamentals`: Three.js scene setup: scenes and fog, cameras, the renderer and tone mapping, the animation loop, object hierarchies, t…
+- [threejs-audio](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-audio/SKILL.md) `skills/threejs-audio`: Sound in three.js: background music, positional 3D audio with falloff and direction, the browser autoplay rule, overlap…
+- [threejs-exporters](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-exporters/SKILL.md) `skills/threejs-exporters`: Saving three.js content to files in the browser: glTF and GLB, STL for 3D printing, USDZ for iPhone AR, OBJ, PLY, HDR r…
+- [threejs-fundamentals](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-fundamentals/SKILL.md) `skills/threejs-fundamentals`: Start here for any new 3D page, demo, game or visual in the browser, even a single index.html: the current three.js ver…
 - [threejs-geometry](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-geometry/SKILL.md) `skills/threejs-geometry`: Creating and shaping three.js geometry: built-in shapes, 3D text, vertex buffers and attributes, merging, instancing, b…
 - [threejs-interaction](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-interaction/SKILL.md) `skills/threejs-interaction`: Picking with raycasting, camera controls, transform gizmos, drag, hover and box selection for three.js, identical under…
+- [threejs-labels](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-labels/SKILL.md) `skills/threejs-labels`: Labels, tooltips and embedded HTML in three.js scenes: flat and 3D-transformed DOM overlays, canvas-text sprites, hidin…
 - [threejs-lighting](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-lighting/SKILL.md) `skills/threejs-lighting`: Light types and physical units, shadow maps, HDR environment lighting, light probes, and lighting performance, on WebGL…
 - [threejs-loaders](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-loaders/SKILL.md) `skills/threejs-loaders`: Loading three.js assets: glTF with Draco, meshopt and KTX2 compression, other model formats, textures, HDR and EXR envi…
 - [threejs-materials](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-materials/SKILL.md) `skills/threejs-materials`: Choosing and configuring three.js materials - unlit, diffuse, specular, PBR, toon, point and line materials - shared pr…
 - [threejs-performance](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-performance/SKILL.md) `skills/threejs-performance`: Measuring and optimizing three.js speed: render statistics, memory counters, fewer draw calls via merging, instancing,…
+- [threejs-physics](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-physics/SKILL.md) `skills/threejs-physics`: Physics for three.js with Rapier: rigid bodies, colliders from meshes and models, fixed-step loops with interpolation,…
 - [threejs-postprocessing](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-postprocessing/SKILL.md) `skills/threejs-postprocessing`: Three.js post-processing: composer pass chains, built-in renderer effects, and the WebGPU/TSL node pipeline — bloom, de…
 - [threejs-react-three-fiber](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-react-three-fiber/SKILL.md) `skills/threejs-react-three-fiber`: Building three.js scenes from React with React Three Fiber and drei: renderer setup, the scene graph as JSX, frame-loop…
 - [threejs-shaders](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-shaders/SKILL.md) `skills/threejs-shaders`: Custom GLSL vertex and fragment shaders: uniforms, varyings, shader chunks, extending built-in materials, instanced att…
 - [threejs-textures](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-textures/SKILL.md) `skills/threejs-textures`: Three.js textures: image loading, color spaces, UV channels and transforms, texture types from canvas to HDR and KTX2,…
+- [threejs-webxr](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-webxr/SKILL.md) `skills/threejs-webxr`: VR and AR in three.js with WebXR: session buttons, headset camera rigs, controllers and hands, pointing, grabbing, tele…
 
 ## [elvarofficial/teardown](https://github.com/elvarofficial/teardown)
 
-5.4k stars, 1 skills, MIT
+5.5k stars, 1 skills, MIT
 
 _A Claude Code skill that turns any machine into a 3D simulator you can take apart_
 
@@ -239,7 +239,7 @@ _A Claude Code skill that turns any machine into a 3D simulator you can take apa
 
 ## [nexu-io/html-video](https://github.com/nexu-io/html-video)
 
-5.0k stars, 14 skills, Apache-2.0
+5.1k stars, 14 skills, Apache-2.0
 
 _Programmatic video for coding agents — HTML to video on your laptop. Turn HTML, CSS & data into real MP4s with pluggable render engines, 21 templates, AI soundtrack. Apache-2.0, no per-render fees. A…_
 
@@ -260,7 +260,7 @@ _Programmatic video for coding agents — HTML to video on your laptop. Turn HTM
 
 ## [aldegad/sprite-gen](https://github.com/aldegad/sprite-gen)
 
-4.8k stars, 1 skills, Apache-2.0
+4.9k stars, 1 skills, Apache-2.0
 
 _Generate clean 2D game sprites & animation atlases — component-row pipeline: state rows, alpha cleanup, frame extraction, runtime atlases. Codex/Claude skill._
 
@@ -268,7 +268,7 @@ _Generate clean 2D game sprites & animation atlases — component-row pipeline: 
 
 ## [NiazMorshed2007/reanimate](https://github.com/NiazMorshed2007/reanimate)
 
-4.3k stars, 1 skills, MIT
+4.4k stars, 1 skills, MIT
 
 _A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same._
 
@@ -276,7 +276,7 @@ _A Claude Code skill that reverse-engineers any animation frame by frame, then p
 
 ## [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer)
 
-4.2k stars, 1 skills, NOASSERTION
+4.3k stars, 1 skills, NOASSERTION
 
 _Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar.…_
 
@@ -284,37 +284,18 @@ _Topic in, narrated explainer video out. A Claude Code / Codex skill that turns 
 
 ## [Motionsites-AI/claude-skill](https://github.com/Motionsites-AI/claude-skill)
 
-3.8k stars, 1 skills, NOASSERTION
+4.3k stars, 4 skills, NOASSERTION
 
-_Free Claude skill: make Claude build award-level, cinematic landing pages. By MotionSites._
+_MotionSites Cinematic Web Builder: make Claude build websites that feel like a movie. 4 free skills, 39 designs with their full prompts._
 
+- [3d-website-builder](https://github.com/Motionsites-AI/claude-skill/blob/main/plugins/motionsites-web-builder/skills/3d-website-builder/SKILL.md) `plugins/motionsites-web-builder/skills/3d-website-builder`: Build a 3D website, a real page with a live, interactive 3D scene (three.js / WebGL) that visitors can turn, scroll thr…
+- [cinematic-scroll-websites](https://github.com/Motionsites-AI/claude-skill/blob/main/plugins/motionsites-web-builder/skills/cinematic-scroll-websites/SKILL.md) `plugins/motionsites-web-builder/skills/cinematic-scroll-websites`: Build a cinematic scroll website (a "scroll story"), where scrolling plays a film or an animation that tells the story…
 - [motionsites-web-builder](https://github.com/Motionsites-AI/claude-skill/blob/main/plugins/motionsites-web-builder/skills/motionsites-web-builder/SKILL.md) `plugins/motionsites-web-builder/skills/motionsites-web-builder`: Build cinematic, award-level websites, landing pages and hero sections (or detailed prompts for Lovable, Bolt, v0 and o…
-
-## [nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit)
-
-3.8k stars, 15 skills, NOASSERTION
-
-_Herk Edit Kit by Nate Herk: edit videos, reels, and YouTube Shorts with Codex or Claude Code. 15 skills, transcript-driven cuts, storytelling, 406 motion-graphics cards, and HyperFrames templates._
-
-- [cut-mistakes](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/cut-mistakes/SKILL.md) `.agents/skills/cut-mistakes` (2 copies): Agent 2 of the video editing pipeline. Finds and removes spoken mistakes — stutters, repeated words, false starts, and…
-- [cut-silences](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/cut-silences/SKILL.md) `.agents/skills/cut-silences` (2 copies): Agent 1 of the video editing pipeline. Removes silences and dead air from a talking-head recording. Use when asked to c…
-- [edit-video](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/edit-video/SKILL.md) `.agents/skills/edit-video` (2 copies): Edit a raw talking-head video through transcription, silence trimming, mistake review, visual storytelling, motion grap…
-- [gsap](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/gsap/SKILL.md) `.agents/skills/gsap` (2 copies): GSAP animation reference for HyperFrames. Covers gsap.to(), from(), fromTo(), easing, stagger, defaults, timelines (gsa…
-- [hyperframes-cli](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/hyperframes-cli/SKILL.md) `.agents/skills/hyperframes-cli` (2 copies): HyperFrames CLI tool — hyperframes init, lint, preview, render, transcribe, tts, doctor, browser, info, upgrade, compos…
-- [hyperframes-registry](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/hyperframes-registry/SKILL.md) `.agents/skills/hyperframes-registry` (2 copies): Install and wire registry blocks and components into HyperFrames compositions. Use when running hyperframes add, instal…
-- [hyperframes-video-beats](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/hyperframes-video-beats/SKILL.md) `.agents/skills/hyperframes-video-beats` (2 copies): Plan, write, time, style, and validate motion-graphic beats for long-form talking-head HyperFrames videos. Use when Cod…
-- [hyperframes](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/hyperframes/SKILL.md) `.agents/skills/hyperframes` (2 copies): Create video compositions, animations, title cards, overlays, captions, voiceovers, audio-reactive visuals, and scene t…
-- [make-a-video](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/make-a-video/SKILL.md) `.agents/skills/make-a-video` (2 copies): Beginner-friendly end-to-end video creator for HyperFrames. Use when the user says "make a video", "create a video", "n…
-- [motion-showreel](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/motion-showreel/SKILL.md) `.agents/skills/motion-showreel` (2 copies): Design and build a 10-30 second motion-design showreel or brand reel in the style of Nate's Opus 5.5 "CLAUDE / MOTION R…
-- [short-form-edit](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/short-form-edit/SKILL.md) `.agents/skills/short-form-edit` (2 copies): Turn talking-head footage into a finished reel, YouTube Short, or short advertisement with curiosity-led openings, earn…
-- [short-form-video](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/short-form-video/SKILL.md) `.agents/skills/short-form-video` (2 copies): Maintain the existing May Shorts teaching compositions using their legacy face-mode, scene-overlay, and karaoke-caption…
-- [style-library](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/style-library/SKILL.md) `.agents/skills/style-library` (2 copies): Select, customize, or extend the project's reusable motion-graphics card library and style templates. Use for choosing…
-- [video-storytelling](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/video-storytelling/SKILL.md) `.agents/skills/video-storytelling` (2 copies): Design and build the visual layer of a long-form talking-head video as one persistent world the camera moves through, i…
-- [website-to-hyperframes](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/website-to-hyperframes/SKILL.md) `.agents/skills/website-to-hyperframes` (2 copies): Capture a website and create a HyperFrames video from it. Use when: (1) a user provides a URL and wants a video, (2) so…
+- [walk-in](https://github.com/Motionsites-AI/claude-skill/blob/main/plugins/motionsites-web-builder/skills/walk-in/SKILL.md) `plugins/motionsites-web-builder/skills/walk-in`: Build a "walk-in website": a site whose first screen walks the visitor into a real place (a shop, cafe, gym, salon, hot…
 
 ## [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills)
 
-3.6k stars, 16 skills, MIT
+4.3k stars, 16 skills, MIT
 
 _Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea._
 
@@ -335,9 +316,31 @@ _Sixteen Claude Code skills that make animations for reels, no footage needed: P
 - [zach-3d-films](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/zach-3d-films/SKILL.md) `skills/zach-3d-films`: Makes a 3D cartoon "what if" explainer short (9:16) entirely in code with three.js, in the style of Zack D. Films-type…
 - [zach-d-films](https://github.com/artemnovitckii/claude-animation-skills/blob/main/skills/zach-d-films/SKILL.md) `skills/zach-d-films`: Makes a 3D cartoon "what if" explainer short (9:16) in the style of Zack D. Films-type videos, entirely in code with th…
 
+## [nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit)
+
+3.9k stars, 15 skills, NOASSERTION
+
+_Herk Edit Kit by Nate Herk: edit videos, reels, and YouTube Shorts with Codex or Claude Code. 15 skills, transcript-driven cuts, storytelling, 406 motion-graphics cards, and HyperFrames templates._
+
+- [cut-mistakes](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/cut-mistakes/SKILL.md) `.agents/skills/cut-mistakes` (2 copies): Agent 2 of the video editing pipeline. Finds and removes spoken mistakes — stutters, repeated words, false starts, and…
+- [cut-silences](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/cut-silences/SKILL.md) `.agents/skills/cut-silences` (2 copies): Agent 1 of the video editing pipeline. Removes silences and dead air from a talking-head recording. Use when asked to c…
+- [edit-video](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/edit-video/SKILL.md) `.agents/skills/edit-video` (2 copies): Edit a raw talking-head video through transcription, silence trimming, mistake review, visual storytelling, motion grap…
+- [gsap](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/gsap/SKILL.md) `.agents/skills/gsap` (2 copies): GSAP animation reference for HyperFrames. Covers gsap.to(), from(), fromTo(), easing, stagger, defaults, timelines (gsa…
+- [hyperframes-cli](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/hyperframes-cli/SKILL.md) `.agents/skills/hyperframes-cli` (2 copies): HyperFrames CLI tool — hyperframes init, lint, preview, render, transcribe, tts, doctor, browser, info, upgrade, compos…
+- [hyperframes-registry](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/hyperframes-registry/SKILL.md) `.agents/skills/hyperframes-registry` (2 copies): Install and wire registry blocks and components into HyperFrames compositions. Use when running hyperframes add, instal…
+- [hyperframes-video-beats](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/hyperframes-video-beats/SKILL.md) `.agents/skills/hyperframes-video-beats` (2 copies): Plan, write, time, style, and validate motion-graphic beats for long-form talking-head HyperFrames videos. Use when Cod…
+- [hyperframes](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/hyperframes/SKILL.md) `.agents/skills/hyperframes` (2 copies): Create video compositions, animations, title cards, overlays, captions, voiceovers, audio-reactive visuals, and scene t…
+- [make-a-video](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/make-a-video/SKILL.md) `.agents/skills/make-a-video` (2 copies): Beginner-friendly end-to-end video creator for HyperFrames. Use when the user says "make a video", "create a video", "n…
+- [motion-showreel](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/motion-showreel/SKILL.md) `.agents/skills/motion-showreel` (2 copies): Design and build a 10-30 second motion-design showreel or brand reel in the style of Nate's Opus 5.5 "CLAUDE / MOTION R…
+- [short-form-edit](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/short-form-edit/SKILL.md) `.agents/skills/short-form-edit` (2 copies): Turn talking-head footage into a finished reel, YouTube Short, or short advertisement with curiosity-led openings, earn…
+- [short-form-video](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/short-form-video/SKILL.md) `.agents/skills/short-form-video` (2 copies): Maintain the existing May Shorts teaching compositions using their legacy face-mode, scene-overlay, and karaoke-caption…
+- [style-library](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/style-library/SKILL.md) `.agents/skills/style-library` (2 copies): Select, customize, or extend the project's reusable motion-graphics card library and style templates. Use for choosing…
+- [video-storytelling](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/video-storytelling/SKILL.md) `.agents/skills/video-storytelling` (2 copies): Design and build the visual layer of a long-form talking-head video as one persistent world the camera moves through, i…
+- [website-to-hyperframes](https://github.com/nateherkai/herk-edit-kit/blob/main/.agents/skills/website-to-hyperframes/SKILL.md) `.agents/skills/website-to-hyperframes` (2 copies): Capture a website and create a HyperFrames video from it. Use when: (1) a user provides a URL and wants a video, (2) so…
+
 ## [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills)
 
-3.6k stars, 10 skills, MIT
+3.8k stars, 10 skills, MIT
 
 _56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.…_
 
@@ -370,7 +373,7 @@ _AI logo animation skill: turn raster logos into smooth SVG animation, animated 
 
 ## [Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing)
 
-2.4k stars, 1 skills, Apache-2.0
+2.5k stars, 1 skills, Apache-2.0
 
 _Looksmaxxing for motion graphics. An agent skill that turns AI slop videos into films that look made by a motion designer._
 
@@ -384,9 +387,17 @@ _341 种代码动画风格提示词、196 张参考静帧与离线挑选器，�
 
 - [code-animation-prompts](https://github.com/XiaoyeCodes/code-animation-prompts/blob/main/skills/code-animation-prompts/SKILL.md) `skills/code-animation-prompts`: 使用 341 种风格提示词和参考静帧制作代码动画、HTML 动效或视频。适用于按风格编号选型、组合视觉风格、把内容转成可编辑动画并渲染成片。
 
+## [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill)
+
+2.2k stars, 1 skills, NOASSERTION
+
+_Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desk…_
+
+- [scrolltide-ai-studio](https://github.com/scrolltide/ai-studio-skill/blob/main/skills/scrolltide-ai-studio/SKILL.md) `skills/scrolltide-ai-studio`: Build scroll-driven websites (pinned scroll films, layered parallax scenes, paths that draw themselves, sideways reels)…
+
 ## [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill)
 
-1.9k stars, 1 skills, MIT
+2.0k stars, 1 skills, MIT
 
 _Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound des…_
 
@@ -394,7 +405,7 @@ _Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claud
 
 ## [Barty-Bart/motion-graphics](https://github.com/Barty-Bart/motion-graphics)
 
-1.9k stars, 6 skills, NOASSERTION
+2.0k stars, 6 skills, NOASSERTION
 
 _Motion-graphics skills for Claude Code and Codex._
 
@@ -405,14 +416,6 @@ _Motion-graphics skills for Claude Code and Codex._
 - [object-separation](https://github.com/Barty-Bart/motion-graphics/blob/main/skills/object-separation/SKILL.md) `skills/object-separation`: Separate a person, product or hand from the background in a video, on the user's own computer with SAM 2. Scans the mac…
 - [sound-effects](https://github.com/Barty-Bart/motion-graphics/blob/main/skills/sound-effects/SKILL.md) `skills/sound-effects`: Add a measured sound pass to a motion-graphics video made with Claude Code (HyperFrames, Remotion, GSAP, Claude Motion…
 
-## [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill)
-
-1.8k stars, 1 skills, NOASSERTION
-
-_Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desk…_
-
-- [scrolltide-ai-studio](https://github.com/scrolltide/ai-studio-skill/blob/main/skills/scrolltide-ai-studio/SKILL.md) `skills/scrolltide-ai-studio`: Build scroll-driven websites (pinned scroll films, layered parallax scenes, paths that draw themselves, sideways reels)…
-
 ## [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation)
 
 1.8k stars, 1 skills, MIT
@@ -421,30 +424,41 @@ _A Claude skill and TypeScript library for animated line-art SVG components: ink
 
 - [line-art-animation](https://github.com/JDhruv14/line-art-animation/blob/main/SKILL.md) `.` (2 copies): Build animated line-art components in SVG and TypeScript — thin ink lines on paper, people and animals that walk, run,…
 
-## [echris6/motion-video-kit](https://github.com/echris6/motion-video-kit)
-
-1.5k stars, 1 skills, MIT
-
-_Claude Code skill kit for premium AI-assisted business videos: independent critic loop, motion principles from 28 launch films, quality bar, sound design, business offers, Three.js patterns, scripts_
-
-- [business-motion-film](https://github.com/echris6/motion-video-kit/blob/main/business-motion-film/SKILL.md) `business-motion-film`: Plan, build and quality-check a premium short commercial for a real business (roofing, property, ecommerce, B2B softwar…
-
-## [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills)
-
-1.5k stars, 1 skills, MIT
-
-_Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2. Start with an editable scene, change the lighting or geometry, and bundle it into a single shader…_
-
-- [shader-art-coding](https://github.com/gokayfem/shader-skills/blob/main/skills/shader-art-coding/SKILL.md) `skills/shader-art-coding`: Create, debug, optimize, port and explain procedural GLSL fragment shaders for Shadertoy (mainImage) and WebGL2 (GLSL E…
-
 ## [kurbaitaev/ghost-editor](https://github.com/kurbaitaev/ghost-editor)
 
-1.5k stars, 2 skills, MIT
+1.7k stars, 2 skills, MIT
 
 _ghost-editor is a free, open-source Claude Code video editing skill under the MIT license that also works with Codex._
 
 - [ghost-editor](https://github.com/kurbaitaev/ghost-editor/blob/main/SKILL.md) `.`: Open-source AI video editor for Claude Code. Turns a raw talking-head phone take into a finished vertical 1080x1920 ree…
 - [zernio-publish](https://github.com/kurbaitaev/ghost-editor/blob/main/skills/zernio/SKILL.md) `skills/zernio`: Post, publish, schedule or save as a draft a finished video or Ghost Editor reel on Instagram, TikTok or YouTube Shorts…
+
+## [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills)
+
+1.6k stars, 1 skills, MIT
+
+_Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2. Start with an editable scene, change the lighting or geometry, and bundle it into a single shader…_
+
+- [shader-art-coding](https://github.com/gokayfem/shader-skills/blob/main/skills/shader-art-coding/SKILL.md) `skills/shader-art-coding`: Create, debug, optimize, port and explain procedural GLSL fragment shaders for Shadertoy (mainImage) and WebGL2 (GLSL E…
+
+## [echris6/motion-video-kit](https://github.com/echris6/motion-video-kit)
+
+1.6k stars, 1 skills, MIT
+
+_Claude Code skill kit for premium AI-assisted business videos: independent critic loop, motion principles from 28 launch films, quality bar, sound design, business offers, Three.js patterns, scripts_
+
+- [business-motion-film](https://github.com/echris6/motion-video-kit/blob/main/business-motion-film/SKILL.md) `business-motion-film`: Plan, build and quality-check a premium short commercial for a real business (roofing, property, ecommerce, B2B softwar…
+
+## [fahniazz/shorts-studio-skills](https://github.com/fahniazz/shorts-studio-skills)
+
+1.2k stars, 4 skills, MIT
+
+_Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js._
+
+- [captions](https://github.com/fahniazz/shorts-studio-skills/blob/main/skills/captions/SKILL.md) `skills/captions`: Make word-synced captions for a short as a SEPARATE green-screen clip (plus optional ProRes 4444 alpha) for After Effec…
+- [cartoon-3d-short](https://github.com/fahniazz/shorts-studio-skills/blob/main/skills/cartoon-3d-short/SKILL.md) `skills/cartoon-3d-short`: Make a ~55-70 s vertical cartoon story short ("2D characters in a 3D world", rendered with three.js in Remotion). Looks…
+- [minecraft-shorts](https://github.com/fahniazz/shorts-studio-skills/blob/main/skills/minecraft-shorts/SKILL.md) `skills/minecraft-shorts`: Write ~30-60 s Minecraft short scripts (narration EN + ID, fact check, in-game test list, footage prep) with five forma…
+- [minecraft-story](https://github.com/fahniazz/shorts-studio-skills/blob/main/skills/minecraft-story/SKILL.md) `skills/minecraft-story`: Bikin video cerita Minecraft format "In this world / In this town" (fiktif, vertikal) yang dirender penuh di Remotion +…
 
 ## [cclank/lanshu-animated-architecture-diagram](https://github.com/cclank/lanshu-animated-architecture-diagram)
 
@@ -462,17 +476,6 @@ _Turn any SVG into a professional 60 fps animation. A Claude Code skill that bri
 
 - [rossark-motion-skill](https://github.com/rossark0/rossark-motion-skill/blob/main/SKILL.md) `.`: Bring anything drawn to life with calm, believable motion. It covers characters and creatures (gliding pupils, blinks,…
 
-## [fahniazz/shorts-studio-skills](https://github.com/fahniazz/shorts-studio-skills)
-
-1.1k stars, 4 skills, MIT
-
-_Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js._
-
-- [captions](https://github.com/fahniazz/shorts-studio-skills/blob/main/skills/captions/SKILL.md) `skills/captions`: Make word-synced captions for a short as a SEPARATE green-screen clip (plus optional ProRes 4444 alpha) for After Effec…
-- [cartoon-3d-short](https://github.com/fahniazz/shorts-studio-skills/blob/main/skills/cartoon-3d-short/SKILL.md) `skills/cartoon-3d-short`: Make a ~55-70 s vertical cartoon story short ("2D characters in a 3D world", rendered with three.js in Remotion). Looks…
-- [minecraft-shorts](https://github.com/fahniazz/shorts-studio-skills/blob/main/skills/minecraft-shorts/SKILL.md) `skills/minecraft-shorts`: Write ~30-60 s Minecraft short scripts (narration EN + ID, fact check, in-game test list, footage prep) with three prov…
-- [minecraft-story](https://github.com/fahniazz/shorts-studio-skills/blob/main/skills/minecraft-story/SKILL.md) `skills/minecraft-story`: Bikin video cerita Minecraft format "In this world / In this town" (fiktif, vertikal) yang dirender penuh di Remotion +…
-
 ## [op7418/guizang-product-video-skill](https://github.com/op7418/guizang-product-video-skill)
 
 1.0k stars, 1 skills, AGPL-3.0
@@ -481,21 +484,38 @@ _归藏 product video skill：复用真实产品组件和设计语言，用代�
 
 - [guizang-product-video-skill](https://github.com/op7418/guizang-product-video-skill/blob/main/SKILL.md) `.`: 制作代码驱动的软件产品宣传片和版本更新片（product promo、release notes video、changelog promo）。从真实功能和产品设计出发定方向，用真实组件、GSAP/Three.js 动效、原创配乐和动作音…
 
+## [AgriciDaniel/claude-shorts](https://github.com/AgriciDaniel/claude-shorts)
+
+1.0k stars, 1 skills, MIT
+
+_Interactive longform-to-shortform video creator — Claude Code skill with Remotion-rendered animated captions, AI segment scoring, cursor tracking, and audio-aware boundary snapping_
+
+- [shorts](https://github.com/AgriciDaniel/claude-shorts/blob/main/SKILL.md) `.`: Interactive longform-to-shortform video creator. Extracts viral-ready short clips from long videos using Claude as the…
+
 ## [howseen-ai/claude-motion-design](https://github.com/howseen-ai/claude-motion-design)
 
-981 stars, 1 skills, MIT
+988 stars, 1 skills, MIT
 
 _A Claude Code skill to make motion design videos in pure code: HTML + Playwright + ffmpeg. No After Effects, no Remotion license._
 
 - [motion-design](https://github.com/howseen-ai/claude-motion-design/blob/main/skill/motion-design/SKILL.md) `skill/motion-design`: Code-only motion design pipeline (no After Effects) for Raphaël / Howseen: launch films, showreels, product promos, Lin…
 
-## [AgriciDaniel/claude-shorts](https://github.com/AgriciDaniel/claude-shorts)
+## [AirsupHQ/machine-skill](https://github.com/AirsupHQ/machine-skill)
 
-950 stars, 1 skills, MIT
+954 stars, 1 skills, MIT
 
-_Interactive longform-to-shortform video creator — Claude Code skill with Remotion-rendered animated captions, AI segment scoring, cursor tracking, and audio-aware boundary snapping_
+_Describe any machine in one line. Claude builds a photoreal, physics based, interactive simulation of it in one HTML file, plus the film to post it. An open source Claude Code skill._
 
-- [shorts](https://github.com/AgriciDaniel/claude-shorts/blob/main/SKILL.md) `.`: Interactive longform-to-shortform video creator. Extracts viral-ready short clips from long videos using Claude as the…
+- [machine](https://github.com/AirsupHQ/machine-skill/blob/main/SKILL.md) `.`: Turn one line ("a turbofan jet engine", "a mechanical watch", "an LVAD heart pump") into a photoreal, physics based, in…
+
+## [GenielabsOpenSource/spine-animation-ai](https://github.com/GenielabsOpenSource/spine-animation-ai)
+
+947 stars, 2 skills, NOASSERTION
+
+_AI-powered Claude skill for Spine 2D skeletal animation — auto-rig, animate, and preview characters_
+
+- [genie-studio](https://github.com/GenielabsOpenSource/spine-animation-ai/blob/main/reskin-app/design-system/genie-studio/SKILL.md) `reskin-app/design-system/genie-studio`
+- [spine-animation](https://github.com/GenielabsOpenSource/spine-animation-ai/blob/main/SKILL.md) `.`: Create Spine 2D skeletal animations from pre-existing character assets (separated body-part PNGs, atlas spritesheet, or…
 
 ## [agiwhitelist/auteur](https://github.com/agiwhitelist/auteur)
 
@@ -505,26 +525,31 @@ _The Claude Code skill that directs a website like a film. Commit-sheet, generat
 
 - [auteur](https://github.com/agiwhitelist/auteur/blob/main/SKILL.md) `.`: Design and build complete web experiences from scratch — award-level product and marketing pages, cinematic scroll-dire…
 
-## [GenielabsOpenSource/spine-animation-ai](https://github.com/GenielabsOpenSource/spine-animation-ai)
+## [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)
 
-925 stars, 2 skills, NOASSERTION
+854 stars, 15 skills, MIT
 
-_AI-powered Claude skill for Spine 2D skeletal animation — auto-rig, animate, and preview characters_
+_AI video editor for coding agents: Claude Code, Codex or Cursor edits your footage, makes motion graphics, adds narration and captions, and renders a checked MP4. Open-source alternative to Claude Mo…_
 
-- [genie-studio](https://github.com/GenielabsOpenSource/spine-animation-ai/blob/main/reskin-app/design-system/genie-studio/SKILL.md) `reskin-app/design-system/genie-studio`
-- [spine-animation](https://github.com/GenielabsOpenSource/spine-animation-ai/blob/main/SKILL.md) `.`: Create Spine 2D skeletal animations from pre-existing character assets (separated body-part PNGs, atlas spritesheet, or…
-
-## [AirsupHQ/machine-skill](https://github.com/AirsupHQ/machine-skill)
-
-917 stars, 1 skills, MIT
-
-_Describe any machine in one line. Claude builds a photoreal, physics based, interactive simulation of it in one HTML file, plus the film to post it. An open source Claude Code skill._
-
-- [machine](https://github.com/AirsupHQ/machine-skill/blob/main/SKILL.md) `.`: Turn one line ("a turbofan jet engine", "a mechanical watch", "an LVAD heart pump") into a photoreal, physics based, in…
+- [composition-design-review](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/composition-design-review/SKILL.md) `packages/skills/composition-design-review`: Design review layer for OrkasVideoStudio COMPOSE previews and drafts. Review the complete snapshot index and inspect th…
+- [design-system-importer](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/design-system-importer/SKILL.md) `packages/skills/design-system-importer`: Turns reference images, videos, screenshots and brand guides into concrete visual and timing constraints (reproduce, ed…
+- [frontend-design](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/frontend-design/SKILL.md) `packages/skills/frontend-design`: Visual direction for page-rendered video: design presets, type, palette, layout and motion. Read as needed before writi…
+- [gate-control](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/gate-control/SKILL.md) `packages/skills/gate-control`: Resolve review gates for an explicitly requested legacy plan workflow.
+- [orchestration](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/orchestration/SKILL.md) `packages/skills/orchestration`: Compatibility entry for multi-source production; use video-studio for current work.
+- [stage-assemble](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-assemble/SKILL.md) `packages/skills/stage-assemble`: Assemble legacy EDL parts or a current mixed-source video.
+- [stage-compose](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-compose/SKILL.md) `packages/skills/stage-compose`: Author scene-based HTML video with declarative HyperFrames timing; retain legacy v2 composition APIs for existing proje…
+- [stage-consistency](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-consistency/SKILL.md) `packages/skills/stage-consistency`: Keep recurring characters, props and shot geography consistent across generated shots.
+- [stage-decide](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-decide/SKILL.md) `packages/skills/stage-decide`: EDIT with content judgment: pick highlights, remove dead air or fillers, shorten recordings into a reviewable rough cut.
+- [stage-edit](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-edit/SKILL.md) `packages/skills/stage-edit`: Work on real footage with ffmpeg: trim, join, reframe, mix, burn subtitles, overlay, extract frames.
+- [stage-generate](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-generate/SKILL.md) `packages/skills/stage-generate`: Produce authorized native image/video shots while preserving references, settings and completed outputs.
+- [stage-plan](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-plan/SKILL.md) `packages/skills/stage-plan`: Maintain an existing legacy EDL or prepare a user-requested plan.
+- [video-craft](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/video-craft/SKILL.md) `packages/skills/video-craft`: What makes a video good: hooks, pacing, hierarchy, type, motion, captions, audio, platform norms and a pre-publish chec…
+- [video-router](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/video-router/SKILL.md) `packages/skills/video-router`: Compatibility entry for earlier skill installations. Start new work with video-studio.
+- [video-studio](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/video-studio/SKILL.md) `packages/skills/video-studio`: Make a whole video from one request: gather material, produce, check and deliver. Read first for a new video or script…
 
 ## [dylantarre/animation-principles](https://github.com/dylantarre/animation-principles)
 
-815 stars, 144 skills, MIT
+827 stars, 144 skills, MIT
 
 _Disney's 12 Animation Principles - Claude Code Skill Marketplace_
 
@@ -673,31 +698,9 @@ _Disney's 12 Animation Principles - Claude Code Skill Marketplace_
 - [user-feedback-clarity](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/user-feedback-clarity/SKILL.md) `skills/12-by-problem-type/user-feedback-clarity`: Use when users don't notice feedback, miss state changes, or can't tell if their action worked
 - [ux-friction](https://github.com/dylantarre/animation-principles/blob/main/skills/12-by-problem-type/ux-friction/SKILL.md) `skills/12-by-problem-type/ux-friction`: Use when animation causes user confusion, delays task completion, or creates frustration
 
-## [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)
-
-752 stars, 15 skills, MIT
-
-_AI video editor for coding agents: Claude Code, Codex or Cursor edits your footage, makes motion graphics, adds narration and captions, and renders a checked MP4. Open-source alternative to Claude Mo…_
-
-- [composition-design-review](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/composition-design-review/SKILL.md) `packages/skills/composition-design-review`: Design review layer for OrkasVideoStudio COMPOSE previews and drafts. Review the complete snapshot index and inspect th…
-- [design-system-importer](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/design-system-importer/SKILL.md) `packages/skills/design-system-importer`: Turns reference images, videos, screenshots and brand guides into concrete visual and timing constraints (reproduce, ed…
-- [frontend-design](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/frontend-design/SKILL.md) `packages/skills/frontend-design`: Visual direction for page-rendered video: design presets, type, palette, layout and motion. Read as needed before writi…
-- [gate-control](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/gate-control/SKILL.md) `packages/skills/gate-control`: Resolve review gates for an explicitly requested legacy plan workflow.
-- [orchestration](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/orchestration/SKILL.md) `packages/skills/orchestration`: Compatibility entry for multi-source production; use video-studio for current work.
-- [stage-assemble](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-assemble/SKILL.md) `packages/skills/stage-assemble`: Assemble legacy EDL parts or a current mixed-source video.
-- [stage-compose](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-compose/SKILL.md) `packages/skills/stage-compose`: Author scene-based HTML video with declarative HyperFrames timing; retain legacy v2 composition APIs for existing proje…
-- [stage-consistency](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-consistency/SKILL.md) `packages/skills/stage-consistency`: Keep recurring characters, props and shot geography consistent across generated shots.
-- [stage-decide](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-decide/SKILL.md) `packages/skills/stage-decide`: EDIT with content judgment: pick highlights, remove dead air or fillers, shorten recordings into a reviewable rough cut.
-- [stage-edit](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-edit/SKILL.md) `packages/skills/stage-edit`: Work on real footage with ffmpeg: trim, join, reframe, mix, burn subtitles, overlay, extract frames.
-- [stage-generate](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-generate/SKILL.md) `packages/skills/stage-generate`: Produce authorized native image/video shots while preserving references, settings and completed outputs.
-- [stage-plan](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/stage-plan/SKILL.md) `packages/skills/stage-plan`: Maintain an existing legacy EDL or prepare a user-requested plan.
-- [video-craft](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/video-craft/SKILL.md) `packages/skills/video-craft`: What makes a video good: hooks, pacing, hierarchy, type, motion, captions, audio, platform norms and a pre-publish chec…
-- [video-router](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/video-router/SKILL.md) `packages/skills/video-router`: Compatibility entry for earlier skill installations. Start new work with video-studio.
-- [video-studio](https://github.com/Orkas-AI/Orkas-VideoStudio/blob/main/packages/skills/video-studio/SKILL.md) `packages/skills/video-studio`: Make a whole video from one request: gather material, produce, check and deliver. Read first for a new video or script…
-
 ## [0xS4N4TG/kinetograph](https://github.com/0xS4N4TG/kinetograph)
 
-586 stars, 8 skills, Apache-2.0
+595 stars, 8 skills, Apache-2.0
 
 _A blazingly fast programmatic video engine, made for agents._
 
@@ -712,7 +715,7 @@ _A blazingly fast programmatic video engine, made for agents._
 
 ## [Kianzzz/xilo-opus-video](https://github.com/Kianzzz/xilo-opus-video)
 
-499 stars, 1 skills, MIT
+506 stars, 1 skills, MIT
 
 _用 Claude Opus 5.5 写代码做视频：先给三个方案和预览，确认后逐帧渲染成片 \| Canvas / WebGL / Three.js / Remotion / HyperFrames \| Claude Code Skill_
 
@@ -720,7 +723,7 @@ _用 Claude Opus 5.5 写代码做视频：先给三个方案和预览，确认�
 
 ## [AustinZ21/cinematic-skills](https://github.com/AustinZ21/cinematic-skills)
 
-437 stars, 2 skills, MIT
+496 stars, 2 skills, MIT
 
 _Agent skills that direct films, not just generate them: camera language, shot planning and a still-to-film pipeline for any AI agent._
 
@@ -729,23 +732,15 @@ _Agent skills that direct films, not just generate them: camera language, shot p
 
 ## [mattypark/Motion-graphics-skill](https://github.com/mattypark/Motion-graphics-skill)
 
-338 stars, 1 skills, NOASSERTION
+376 stars, 1 skills, NOASSERTION
 
 _Best Motion graphics and video editing skill for Claude Code, Codex and Cursor. Plan, animate, edit, caption and sound-design complete videos, rendered locally without After Effects._
 
 - [motion-video-director](https://github.com/mattypark/Motion-graphics-skill/blob/main/skills/motion-video-director/SKILL.md) `skills/motion-video-director`: Plan, direct, and produce code-drawn 2D/3D motion graphics and edited videos (reels, hooks, SaaS/product explainers, ta…
 
-## [199-biotechnologies/motion-dev-animations-skill](https://github.com/199-biotechnologies/motion-dev-animations-skill)
-
-256 stars, 1 skills, MIT
-
-_Claude Code skill for Motion.dev -- 120fps web animations, spring physics, scroll effects, gesture interactions_
-
-- [motion-dev-animations](https://github.com/199-biotechnologies/motion-dev-animations-skill/blob/main/SKILL.md) `.`: Creates 120fps GPU-accelerated animations with Motion.dev (Framer Motion successor) for React, Next.js, Svelte, and Ast…
-
 ## [remi-kailli/blender-procedural-animation-skill](https://github.com/remi-kailli/blender-procedural-animation-skill)
 
-237 stars, 10 skills, NOASSERTION
+283 stars, 10 skills, NOASSERTION
 
 _Agent skills to direct, animate, review and deliver short 3D films in Blender through Python, with a multi-agent quality pipeline (golden poses, 12 principles, hands, contacts)._
 
@@ -760,9 +755,17 @@ _Agent skills to direct, animate, review and deliver short 3D films in Blender t
 - [three-d-rigging](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/three-d-rigging/SKILL.md) `skills/three-d-rigging`: Use when building or validating animation rigs.
 - [three-d-staging](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/skills/three-d-staging/SKILL.md) `skills/three-d-staging`: Use when designing 3D story, staging and cameras.
 
+## [199-biotechnologies/motion-dev-animations-skill](https://github.com/199-biotechnologies/motion-dev-animations-skill)
+
+257 stars, 1 skills, MIT
+
+_Claude Code skill for Motion.dev -- 120fps web animations, spring physics, scroll effects, gesture interactions_
+
+- [motion-dev-animations](https://github.com/199-biotechnologies/motion-dev-animations-skill/blob/main/SKILL.md) `.`: Creates 120fps GPU-accelerated animations with Motion.dev (Framer Motion successor) for React, Next.js, Svelte, and Ast…
+
 ## [buildwithhanif/claude-animation-skill](https://github.com/buildwithhanif/claude-animation-skill)
 
-226 stars, 1 skills, MIT
+240 stars, 1 skills, MIT
 
 _Hand-drawn 2D animation written as code: detail bible, a detailed ant rig, brush/watercolour pen, frame-matched recreation loop, synthesised sound. Node canvas + ffmpeg._
 
@@ -770,7 +773,7 @@ _Hand-drawn 2D animation written as code: detail bible, a detailed ant rig, brus
 
 ## [Liamrjohnston/remotion-motion-graphics-skill](https://github.com/Liamrjohnston/remotion-motion-graphics-skill)
 
-210 stars, 4 skills, MIT
+219 stars, 4 skills, MIT
 
 _Production-ready Remotion motion graphics skills for AI video workflows_
 
@@ -781,7 +784,7 @@ _Production-ready Remotion motion graphics skills for AI video workflows_
 
 ## [camilleroux/genart-skill](https://github.com/camilleroux/genart-skill)
 
-205 stars, 1 skills, MIT
+206 stars, 1 skills, MIT
 
 _Generative art skill for Claude Code — deterministic, hash-seeded, onchain-ready_
 
@@ -789,7 +792,7 @@ _Generative art skill for Claude Code — deterministic, hash-seeded, onchain-re
 
 ## [Hype-yolo/claude-motion-skill](https://github.com/Hype-yolo/claude-motion-skill)
 
-169 stars, 2 skills, MIT
+170 stars, 2 skills, MIT
 
 _Source-assisted animation Skill: 47 open-source cases, editable scenes and MP4 export. Public beta._
 
@@ -798,7 +801,7 @@ _Source-assisted animation Skill: 47 open-source cases, editable scenes and MP4 
 
 ## [iart-ai/web-animation-skills](https://github.com/iart-ai/web-animation-skills)
 
-146 stars, 9 skills, MIT
+155 stars, 9 skills, MIT
 
 _Web animation skills for Claude Code — GSAP, SVG, Lottie, micro-interactions, page transitions, and 60fps performance, installed straight into your agent._
 

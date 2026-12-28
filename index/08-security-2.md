@@ -471,7 +471,7 @@ _Claude Skills for Governance, Risk, & Compliance (GRC): Expert-level compliance
 
 ## [BrownFineSecurity/iothackbot](https://github.com/BrownFineSecurity/iothackbot)
 
-905 stars, 14 skills, MIT
+906 stars, 14 skills, MIT
 
 _IoT HackBot: A collection of Claude Skills and custom tooling for hybrid IoT pentesting_
 
@@ -492,7 +492,7 @@ _IoT HackBot: A collection of Claude Skills and custom tooling for hybrid IoT pe
 
 ## [transilienceai/communitytools](https://github.com/transilienceai/communitytools)
 
-658 stars, 49 skills, MIT
+662 stars, 49 skills, MIT
 
 _Open-source Claude Code skills, agents, and slash commands for AI-powered penetration testing, bug bounty hunting, and security research_
 
@@ -548,7 +548,7 @@ _Open-source Claude Code skills, agents, and slash commands for AI-powered penet
 
 ## [7onez/cti-expert](https://github.com/7onez/cti-expert)
 
-635 stars, 1 skills, NOASSERTION
+637 stars, 1 skills, NOASSERTION
 
 _CTI Expert — Cyber Threat Intelligence & OSINT analysis skill for Claude Code / Codex. 120+ commands, 57 techniques, 79 typed MCP tools, deterministic case pipeline + ICD-203 reports. No API keys req…_
 
@@ -556,7 +556,7 @@ _CTI Expert — Cyber Threat Intelligence & OSINT analysis skill for Claude Code
 
 ## [briiirussell/cybersecurity-skills](https://github.com/briiirussell/cybersecurity-skills)
 
-583 stars, 42 skills, MIT
+588 stars, 42 skills, MIT
 
 _Cybersecurity skills for AI coding agents (Claude Code, Cursor, Codex)_
 
@@ -605,7 +605,7 @@ _Cybersecurity skills for AI coding agents (Claude Code, Cursor, Codex)_
 
 ## [trailofbits/skills-curated](https://github.com/trailofbits/skills-curated)
 
-557 stars, 31 skills, CC-BY-SA-4.0
+560 stars, 29 skills, CC-BY-SA-4.0
 
 _Curated, community-vetted Claude Code plugin marketplace_
 
@@ -635,15 +635,13 @@ _Curated, community-vetted Claude Code plugin marketplace_
 - [teach](https://github.com/trailofbits/skills-curated/blob/main/plugins/productivity/skills/teach/SKILL.md) `plugins/productivity/skills/teach`: Teaches the user a new skill or concept over multiple sessions, using the current directory as a stateful teaching work…
 - [writing-great-skills](https://github.com/trailofbits/skills-curated/blob/main/plugins/productivity/skills/writing-great-skills/SKILL.md) `plugins/productivity/skills/writing-great-skills`: Reference for writing and editing agent skills well — the vocabulary and principles that make a skill predictable. Cons…
 - [react-pdf](https://github.com/trailofbits/skills-curated/blob/main/plugins/react-pdf/skills/react-pdf/SKILL.md) `plugins/react-pdf/skills/react-pdf`: Generates PDF documents using the React-PDF library (@react-pdf/renderer) with TypeScript and JSX. Use when creating PD…
-- [scv-scan](https://github.com/trailofbits/skills-curated/blob/main/plugins/scv-scan/skills/scv-scan/SKILL.md) `plugins/scv-scan/skills/scv-scan`: Audits Solidity codebases for smart contract vulnerabilities using a four-phase workflow (cheatsheet loading, codebase…
 - [security-awareness](https://github.com/trailofbits/skills-curated/blob/main/plugins/security-awareness/skills/security-awareness/SKILL.md) `plugins/security-awareness/skills/security-awareness`: Teaches agents to recognize and avoid security threats during normal activity. Covers phishing detection, credential pr…
 - [skill-extractor](https://github.com/trailofbits/skills-curated/blob/main/plugins/skill-extractor/skills/skill-extractor/SKILL.md) `plugins/skill-extractor/skills/skill-extractor`: Extracts reusable skills from work sessions. Use when: (1) a non-obvious problem was solved worth preserving, (2) a pat…
-- [wooyun-legacy](https://github.com/trailofbits/skills-curated/blob/main/plugins/wooyun-legacy/skills/wooyun-legacy/SKILL.md) `plugins/wooyun-legacy/skills/wooyun-legacy`: Provides web vulnerability testing methodology distilled from 88,636 real-world cases from the WooYun vulnerability dat…
 - [x-research](https://github.com/trailofbits/skills-curated/blob/main/plugins/x-research/skills/x-research/SKILL.md) `plugins/x-research/skills/x-research`: Searches X/Twitter for real-time perspectives, dev discussions, product feedback, breaking news, and expert opinions us…
 
 ## [agamm/claude-code-owasp](https://github.com/agamm/claude-code-owasp)
 
-537 stars, 1 skills, MIT
+540 stars, 1 skills, MIT
 
 _Claude Code skill for OWASP security best practices (2025-2026). Includes Top 10:2025, ASVS 5.0, Agentic AI security, and 20+ language-specific security quirks._
 
@@ -666,7 +664,7 @@ _Ghost Security's collection of AppSec skills for AI coding agents_
 
 ## [Gabson0x/bountyforge](https://github.com/Gabson0x/bountyforge)
 
-478 stars, 30 skills, NOASSERTION
+480 stars, 30 skills, NOASSERTION
 
 _all round pentest skill_
 
@@ -703,7 +701,7 @@ _all round pentest skill_
 
 ## [GRCEngClub/claude-grc-engineering](https://github.com/GRCEngClub/claude-grc-engineering)
 
-461 stars, 222 skills, NOASSERTION
+462 stars, 222 skills, NOASSERTION
 
 _Open-source GRC toolkit from the GRC Engineering Club. Claude Code plugins for evidence collection, SCF crosswalks, multi-framework gap reports, OSCAL workflows._
 
@@ -932,7 +930,7 @@ _Open-source GRC toolkit from the GRC Engineering Club. Claude Code plugins for 
 
 ## [DragonJAR/Android-Pentesting-Skill](https://github.com/DragonJAR/Android-Pentesting-Skill)
 
-449 stars, 1 skills, Apache-2.0
+452 stars, 1 skills, Apache-2.0
 
 _Skill de Pentesting para Android_
 
@@ -940,7 +938,7 @@ _Skill de Pentesting para Android_
 
 ## [cellebrite-labs/ghidra-rpc](https://github.com/cellebrite-labs/ghidra-rpc)
 
-408 stars, 1 skills, NOASSERTION
+410 stars, 1 skills, NOASSERTION
 
 _A Ghidra agentic reverse engineering skill._
 
@@ -958,7 +956,7 @@ _A collection of skills for AI coding agents from Semgrep_
 
 ## [tsale/awesome-dfir-skills](https://github.com/tsale/awesome-dfir-skills)
 
-328 stars, 9 skills, Apache-2.0
+331 stars, 9 skills, Apache-2.0
 
 _A curated collection of DFIR skills and workflows for InfoSec practitioners._
 
@@ -974,7 +972,7 @@ _A curated collection of DFIR skills and workflows for InfoSec practitioners._
 
 ## [CSS-Electronics/can-bus-reverse-engineering-skills](https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills)
 
-271 stars, 5 skills, MIT
+274 stars, 5 skills, MIT
 
 _Claude Code skills for reverse-engineering CAN bus signals into DBC files using the CANsub CAN bus interface_
 
@@ -986,7 +984,7 @@ _Claude Code skills for reverse-engineering CAN bus signals into DBC files using
 
 ## [AgentSecOps/SecOpsAgentKit](https://github.com/AgentSecOps/SecOpsAgentKit)
 
-245 stars, 43 skills, NOASSERTION
+246 stars, 43 skills, NOASSERTION
 
 _Security operations toolkit for AI coding agents. Give Claude Code 25+ skills to catch vulnerabilities, scan containers, detect secrets, and enforce policies automatically._
 
@@ -1036,7 +1034,7 @@ _Security operations toolkit for AI coding agents. Give Claude Code 25+ skills t
 
 ## [trilwu/secskills](https://github.com/trilwu/secskills)
 
-233 stars, 94 skills, MIT
+236 stars, 94 skills, MIT
 
 _Transform Claude Code into your personal security engineer_
 
@@ -1137,7 +1135,7 @@ _Transform Claude Code into your personal security engineer_
 
 ## [OpenZeppelin/openzeppelin-skills](https://github.com/OpenZeppelin/openzeppelin-skills)
 
-231 stars, 12 skills, AGPL-3.0
+232 stars, 12 skills, AGPL-3.0
 
 _Agent skills for secure smart contract development with OpenZeppelin Contracts libraries_
 
@@ -1156,7 +1154,7 @@ _Agent skills for secure smart contract development with OpenZeppelin Contracts 
 
 ## [forefy/.context](https://github.com/forefy/.context)
 
-161 stars, 43 skills, MIT
+163 stars, 43 skills, MIT
 
 _AI Agent Skills, Goals and Dynamic Workflows for Security Auditing, Pentesting and Research_
 
@@ -1214,7 +1212,7 @@ _AI Agent Skills, Goals and Dynamic Workflows for Security Auditing, Pentesting 
 
 ## [UnitOneAI/SecuritySkills](https://github.com/UnitOneAI/SecuritySkills)
 
-136 stars, 50 skills, MIT
+142 stars, 50 skills, MIT
 
 _Open-source security skills for AI coding agents. Grounded in OWASP, NIST, MITRE ATT&CK, CIS. Works with Claude Code, Gemini CLI, Cursor, Codex CLI, OpenClaw, Kiro._
 
@@ -1279,7 +1277,7 @@ _Solidity smart contract auditor leveraging static analysis, Solodit findings an
 
 ## [DarkNavySecurity/web3-skills](https://github.com/DarkNavySecurity/web3-skills)
 
-124 stars, 3 skills, MIT
+125 stars, 3 skills, MIT
 
 _Web3 security skills kit — smart contract auditing, blockchain client analysis, and on-chain exploit investigation._
 
@@ -1306,6 +1304,15 @@ _A collection of skills, agents, commands, and workflows for security researcher
 - [sca-security](https://github.com/hardw00t/ai-security-arsenal/blob/main/skills/sca-security/SKILL.md) `skills/sca-security`: Software Composition Analysis: find vulnerable dependencies, correlate CVE/GHSA/OSV across ecosystems, generate Cyclone…
 - [threat-modeling](https://github.com/hardw00t/ai-security-arsenal/blob/main/skills/threat-modeling/SKILL.md) `skills/threat-modeling`: Systematic threat modeling skill for applications, APIs, and systems using STRIDE, PASTA, Attack Trees, DREAD, LINDDUN,…
 
+## [hassan-algo/open-sesame](https://github.com/hassan-algo/open-sesame)
+
+111 stars, 2 skills, NOASSERTION
+
+_🔓 An AI web-pentest skill for Claude Code. Point it at a site you're authorized to test — it maps the attack surface, works through the OWASP WSTG, validates findings, and writes dev + stakeholder re…_
+
+- [net-pentest](https://github.com/hassan-algo/open-sesame/blob/main/.claude/skills/net-pentest/SKILL.md) `.claude/skills/net-pentest`: Guides authorized network and infrastructure penetration testing — external perimeter and internal/Active Directory — f…
+- [web-pentest](https://github.com/hassan-algo/open-sesame/blob/main/.claude/skills/web-pentest/SKILL.md) `.claude/skills/web-pentest`: Guides authorized web-application penetration testing from recon through reporting. Use this skill whenever the user is…
+
 ## [kadenzipfel/scv-scan](https://github.com/kadenzipfel/scv-scan)
 
 110 stars, 1 skills, NOASSERTION
@@ -1314,18 +1321,9 @@ _A Claude Code skill that scans Solidity codebases for security vulnerabilities 
 
 - [scv-scan](https://github.com/kadenzipfel/scv-scan/blob/main/SKILL.md) `.`: Systematically audit Solidity smart contract codebases for security vulnerabilities using a 4-phase approach - load a v…
 
-## [hassan-algo/open-sesame](https://github.com/hassan-algo/open-sesame)
-
-110 stars, 2 skills, NOASSERTION
-
-_🔓 An AI web-pentest skill for Claude Code. Point it at a site you're authorized to test — it maps the attack surface, works through the OWASP WSTG, validates findings, and writes dev + stakeholder re…_
-
-- [net-pentest](https://github.com/hassan-algo/open-sesame/blob/main/.claude/skills/net-pentest/SKILL.md) `.claude/skills/net-pentest`: Guides authorized network and infrastructure penetration testing — external perimeter and internal/Active Directory — f…
-- [web-pentest](https://github.com/hassan-algo/open-sesame/blob/main/.claude/skills/web-pentest/SKILL.md) `.claude/skills/web-pentest`: Guides authorized web-application penetration testing from recon through reporting. Use this skill whenever the user is…
-
 ## [highflame-ai/ramparts](https://github.com/highflame-ai/ramparts)
 
-102 stars, 1 skills, Apache-2.0
+103 stars, 1 skills, Apache-2.0
 
 _MCP & SKILL scanner that scans any mcp server or skills for indirect attack vectors and security or configuration vulnerabilities. Aligned with OWASP SKILL Top 10 and OWASP MCP Top 10 threats & vulne…_
 
@@ -1437,7 +1435,7 @@ _Open GRC skills for AI agents. By ISMS Copilot._
 
 ## [BountyForge-xyz/pwn-skill](https://github.com/BountyForge-xyz/pwn-skill)
 
-56 stars, 1 skills, MIT
+57 stars, 1 skills, MIT
 
 _Agent skill for binary exploitation and CTF pwn — stack, heap, format string, kernel, seccomp bypass._
 

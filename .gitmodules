@@ -1408,9 +1408,9 @@
 	url = https://github.com/testdino-hq/playwright-skill.git
 	branch = main
 	shallow = true
-[submodule "02-engineering/athola__claude-night-market"]
-	path = 02-engineering/athola__claude-night-market
-	url = https://github.com/athola/claude-night-market.git
+[submodule "02-engineering/athola__night-market-flow"]
+	path = 02-engineering/athola__night-market-flow
+	url = https://github.com/athola/night-market-flow.git
 	branch = master
 	shallow = true
 [submodule "02-engineering/antithesishq__antithesis-skills"]
@@ -1691,7 +1691,7 @@
 [submodule "04-design/inference-sh__skills"]
 	path = 04-design/inference-sh__skills
 	url = https://github.com/inference-sh/skills.git
-	branch = main
+	branch = dev
 	shallow = true
 [submodule "04-design/bitwize-music-studio__claude-ai-music-skills"]
 	path = 04-design/bitwize-music-studio__claude-ai-music-skills
@@ -3243,9 +3243,9 @@
 	url = https://github.com/rewrite-rs/skills.git
 	branch = main
 	shallow = true
-[submodule "13-languages-platforms/wdm0006__python-skills"]
-	path = 13-languages-platforms/wdm0006__python-skills
-	url = https://github.com/wdm0006/python-skills.git
+[submodule "13-languages-platforms/wdm0006__dev-skills"]
+	path = 13-languages-platforms/wdm0006__dev-skills
+	url = https://github.com/wdm0006/dev-skills.git
 	branch = main
 	shallow = true
 [submodule "13-languages-platforms/denoland__skills"]

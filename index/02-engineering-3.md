@@ -6,7 +6,7 @@ Methodologies and skill packs that change how an agent plans, codes, reviews, te
 
 ## [ArabelaTso/Skills-4-SE](https://github.com/ArabelaTso/Skills-4-SE)
 
-267 stars, 188 skills, Apache-2.0
+266 stars, 188 skills, Apache-2.0
 
 _A curated list of 180+ useful Claude Skills for Software Engineering and resources for customizing AI for SE workflows._
 
@@ -199,20 +199,9 @@ _A curated list of 180+ useful Claude Skills for Software Engineering and resour
 - [vulnerability-pattern-matcher](https://github.com/ArabelaTso/Skills-4-SE/blob/main/skills/vulnerability-pattern-matcher/SKILL.md) `skills/vulnerability-pattern-matcher`: Detects security vulnerabilities by matching code against known vulnerability patterns, insecure coding idioms, and CVE…
 - [vulnerability-root-cause-analyzer](https://github.com/ArabelaTso/Skills-4-SE/blob/main/skills/vulnerability-root-cause-analyzer/SKILL.md) `skills/vulnerability-root-cause-analyzer`: Analyze vulnerable code to identify underlying root causes such as violated assumptions, incorrect invariants, missing…
 
-## [coderabbitai/skills](https://github.com/coderabbitai/skills)
-
-262 stars, 6 skills, MIT
-
-- [code-review](https://github.com/coderabbitai/skills/blob/main/packaging/mcp/skills/code-review/SKILL.md) `packaging/mcp/skills/code-review`: Use when the user asks for code review, PR feedback, or an authorized fix and review cycle with CodeRabbit. Review thro…
-- [setup](https://github.com/coderabbitai/skills/blob/main/packaging/mcp/skills/setup/SKILL.md) `packaging/mcp/skills/setup`: Use when setting up CodeRabbit, connecting the plugin, tailoring repository review settings or path instructions, or re…
-- [coderabbit-autofix](https://github.com/coderabbitai/skills/blob/main/skills/coderabbit-autofix/SKILL.md) `skills/coderabbit-autofix`: Apply fixes from existing CodeRabbit PR feedback or saved review findings. Use when the user asks to autofix or address…
-- [coderabbit-config](https://github.com/coderabbitai/skills/blob/main/skills/coderabbit-config/SKILL.md) `skills/coderabbit-config`: Set up or reconnect CodeRabbit, check account and local review readiness, configure inline review cards, and create, up…
-- [coderabbit-review](https://github.com/coderabbitai/skills/blob/main/skills/coderabbit-review/SKILL.md) `skills/coderabbit-review`: Review code changes with CodeRabbit, inspect existing PR feedback or saved findings, and apply independently validated…
-- [coderabbit-secure](https://github.com/coderabbitai/skills/blob/main/skills/coderabbit-secure/SKILL.md) `skills/coderabbit-secure`: Triage CodeRabbit Deep Scan findings and secrets, prioritize fixes, draft tickets, and manage scans, schedules, exports…
-
 ## [pproenca/dot-skills](https://github.com/pproenca/dot-skills)
 
-238 stars, 209 skills, MIT
+237 stars, 209 skills, MIT
 
 _A collection of AI agent skills following the Agent Skills open format_
 
@@ -428,7 +417,7 @@ _A collection of AI agent skills following the Agent Skills open format_
 
 ## [ertugrul-dmr/clean-code-skills](https://github.com/ertugrul-dmr/clean-code-skills)
 
-230 stars, 8 skills, MIT
+233 stars, 8 skills, MIT
 
 - [boy-scout](https://github.com/ertugrul-dmr/clean-code-skills/blob/main/skills/python/boy-scout/SKILL.md) `skills/python/boy-scout` (2 copies): Use when fixing, editing, changing, debugging, or working with any Python code. Applies the Boy Scout Rule—always leave…
 - [clean-comments](https://github.com/ertugrul-dmr/clean-code-skills/blob/main/skills/python/clean-comments/SKILL.md) `skills/python/clean-comments` (2 copies): Use when writing, fixing, editing, or reviewing Python comments and docstrings. Enforces Clean Code principles—no metad…
@@ -450,7 +439,7 @@ _A commit-message skill for coding agents and a cross-platform CLI for your term
 
 ## [proyecto26/system-design-skills](https://github.com/proyecto26/system-design-skills)
 
-175 stars, 22 skills, MIT
+179 stars, 22 skills, MIT
 
 _A divide-and-conquer wiki of system-design skills for Claude Code — reason about scalable systems, don't memorize architectures._
 
@@ -487,19 +476,19 @@ _tdd skill for coding agents_
 
 ## [AccessLint/skills](https://github.com/AccessLint/skills)
 
-130 stars, 7 skills, NOASSERTION
+133 stars, 7 skills, NOASSERTION
 
 - [accessibility-audit](https://github.com/AccessLint/skills/blob/main/plugins/accesslint/skills/accessibility-audit/SKILL.md) `plugins/accesslint/skills/accessibility-audit`: Whole site or product — a full web accessibility (a11y) audit against WCAG 2.2, following the WCAG-EM methodology. Defi…
 - [accessibility-diff](https://github.com/AccessLint/skills/blob/main/plugins/accesslint/skills/accessibility-diff/SKILL.md) `plugins/accesslint/skills/accessibility-diff`: Regression check — diff a live page's web accessibility (a11y) violations against a baseline. By default it compares yo…
 - [accessibility-fix](https://github.com/AccessLint/skills/blob/main/plugins/accesslint/skills/accessibility-fix/SKILL.md) `plugins/accesslint/skills/accessibility-fix`: Remediation only — repair web accessibility (a11y) violations against WCAG 2.2 with a baseline, edit, and verify loop.…
 - [accessibility-inspect](https://github.com/AccessLint/skills/blob/main/plugins/accesslint/skills/accessibility-inspect/SKILL.md) `plugins/accesslint/skills/accessibility-inspect`: One page, hands-on manual tier — drive a live page through the web accessibility (a11y) checks a rule engine can't deci…
 - [accessibility-scan](https://github.com/AccessLint/skills/blob/main/plugins/accesslint/skills/accessibility-scan/SKILL.md) `plugins/accesslint/skills/accessibility-scan`: One page, automated tier — run the web accessibility (a11y) rule engine against a live page and locate every violation…
-- [setup](https://github.com/AccessLint/skills/blob/main/plugins/screen-reader-lab/skills/setup/SKILL.md) `plugins/screen-reader-lab/skills/setup`: Set up or troubleshoot Screen Reader Lab. Verify the local VoiceOver VM or help pair a Mac with AccessLint for hosted M…
-- [voiceover](https://github.com/AccessLint/skills/blob/main/plugins/screen-reader-lab/skills/voiceover/SKILL.md) `plugins/screen-reader-lab/skills/voiceover`: Run a VoiceOver test in Safari when the user asks for Screen Reader Lab or AccessLint. Read the cursor, check announcem…
+- [setup](https://github.com/AccessLint/skills/blob/main/plugins/screen-reader-lab/skills/setup/SKILL.md) `plugins/screen-reader-lab/skills/setup`: Set up the local Screen Reader Lab plugin on this Mac and verify the VoiceOver cursor in its unpaired VM.
+- [voiceover](https://github.com/AccessLint/skills/blob/main/plugins/screen-reader-lab/skills/voiceover/SKILL.md) `plugins/screen-reader-lab/skills/voiceover`: Test websites with VoiceOver in Safari on this Mac using the local Screen Reader Lab plugin. Read the cursor, check ann…
 
 ## [nathankim0/clean-architecture-skills](https://github.com/nathankim0/clean-architecture-skills)
 
-124 stars, 2 skills, MIT
+125 stars, 2 skills, MIT
 
 _Clean Architecture and Kent Beck refactoring skills for Claude Code and OpenAI Codex: code review, architecture design, SOLID, and simple design._
 
@@ -508,7 +497,7 @@ _Clean Architecture and Kent Beck refactoring skills for Claude Code and OpenAI 
 
 ## [existential-birds/beagle](https://github.com/existential-birds/beagle)
 
-94 stars, 86 skills, Apache-2.0
+93 stars, 86 skills, Apache-2.0
 
 _framework-aware skills for code review, documentation, test-plan generation, AI-writing detection, architectural analysis, and git workflows — for Python, Go, Rust, Elixir, React, Remix, and iOS/Swif…_
 
@@ -601,13 +590,13 @@ _framework-aware skills for code review, documentation, test-plan generation, AI
 
 ## [skillrecordings/adr-skill](https://github.com/skillrecordings/adr-skill)
 
-92 stars, 1 skills, NOASSERTION
+93 stars, 1 skills, NOASSERTION
 
 - [adr-skill](https://github.com/skillrecordings/adr-skill/blob/main/skills/adr-skill/SKILL.md) `skills/adr-skill` (2 copies): Create and maintain Architecture Decision Records (ADRs) optimized for agentic coding workflows. Use when you need to p…
 
 ## [mkanat/skills](https://github.com/mkanat/skills)
 
-72 stars, 1 skills, CC0-1.0
+73 stars, 1 skills, CC0-1.0
 
 _Code-quality skills by Max Kanat-Alexander._
 
@@ -615,7 +604,7 @@ _Code-quality skills by Max Kanat-Alexander._
 
 ## [mgifford/accessibility-skills](https://github.com/mgifford/accessibility-skills)
 
-68 stars, 34 skills, AGPL-3.0
+71 stars, 34 skills, AGPL-3.0
 
 _A collection of Claude Skill to mirror https://mgifford.github.io/ACCESSIBILITY.md_
 
@@ -697,7 +686,7 @@ _Python refactoring "skills" for Claude Code and others_
 32 stars, 13 skills, MIT
 
 - [assess-ultracache-impact](https://github.com/nrwl/nx-ai-agents-config/blob/main/plugins/nx-cloud/skills/assess-ultracache-impact/SKILL.md) `plugins/nx-cloud/skills/assess-ultracache-impact`: Use when the user says "assess ultracache impact" or asks how many Nx task runs or how much compute file-based caching…
-- [ci-optimization](https://github.com/nrwl/nx-ai-agents-config/blob/main/plugins/nx-cloud/skills/ci-optimization/SKILL.md) `plugins/nx-cloud/skills/ci-optimization`: Optimize Nx Cloud CI after onboarding or migration and in existing workspaces. Atomize only costly e2e or similar integ…
+- [ci-optimization](https://github.com/nrwl/nx-ai-agents-config/blob/main/plugins/nx-cloud/skills/ci-optimization/SKILL.md) `plugins/nx-cloud/skills/ci-optimization`: Set up or move CI to Nx Cloud CI, improve an open Nx Cloud setup PR on its branch, or optimize existing CI on Nx Cloud…
 - [debarrel](https://github.com/nrwl/nx-ai-agents-config/blob/main/plugins/nx-cloud/skills/debarrel/SKILL.md) `plugins/nx-cloud/skills/debarrel`: Rewrite TypeScript and JavaScript imports across applications and libraries to bypass barrels such as index.ts and impo…
 - [link-workspace-packages](https://github.com/nrwl/nx-ai-agents-config/blob/main/skills/link-workspace-packages/SKILL.md) `skills/link-workspace-packages` (5 copies): Link workspace packages in monorepos (npm, yarn, pnpm, bun). USE WHEN: (1) you just created or generated new packages a…
 - [monitor-ci](https://github.com/nrwl/nx-ai-agents-config/blob/main/skills/monitor-ci/SKILL.md) `skills/monitor-ci` (5 copies): Monitor Nx Cloud CI pipeline and handle self-healing fixes. USE WHEN user says "monitor ci", "watch ci", "ci monitor",…

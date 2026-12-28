@@ -6,7 +6,7 @@ Let the agent drive a real browser, run Playwright and check its own work.
 
 ## [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
 
-56.7k stars, 13 skills, Apache-2.0
+57.0k stars, 13 skills, Apache-2.0
 
 _Browser automation CLI for AI agents_
 
@@ -26,7 +26,7 @@ _Browser automation CLI for AI agents_
 
 ## [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli)
 
-16.2k stars, 2 skills, Apache-2.0
+16.3k stars, 2 skills, Apache-2.0
 
 _CLI for common Playwright actions. Record and generate Playwright code, inspect selectors and take screenshots._
 
